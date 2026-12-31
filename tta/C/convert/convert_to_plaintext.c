@@ -5546,7 +5546,7 @@ convert_to_plaintext_internal (CONVERTER *self, const ELEMENT *element)
         }
       else if ((cmd == CM_item || cmd == CM_itemx)
                && element->e.c->contents.number > 0
-               && element->e.c->contents.list[0]->type == ET_line_arg)
+               && element->e.c->contents.list[0]->type == ET_argument)
         {
           if (!empty_spaces_argument (element->e.c->contents.list[0]))
             {

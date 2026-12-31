@@ -18,7 +18,7 @@ $result_tree_text{'split_nocopying_split'} = '*document_root C6
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -26,7 +26,7 @@ $result_tree_text{'split_nocopying_split'} = '*document_root C6
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C5
+   *argument C5
     {ignorable_leading_space: }
     {normal_text:Test file used to test split Info without }
     *normal_command@@
@@ -38,7 +38,7 @@ $result_tree_text{'split_nocopying_split'} = '*document_root C6
   {empty_line:\\n}
   *normal_command@menu C3 split_nocopying.texi:l8
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 split_nocopying.texi:l9
     {normal_text:* }
@@ -52,7 +52,7 @@ $result_tree_text{'split_nocopying_split'} = '*document_root C6
       {normal_text:\\n}
    *normal_command@end C1 split_nocopying.texi:l10
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -61,7 +61,7 @@ $result_tree_text{'split_nocopying_split'} = '*document_root C6
  |node_number:{2}
  |target_identifier:{Ch1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Ch1}
     {ignorable_space_after:\\n}
@@ -70,7 +70,7 @@ $result_tree_text{'split_nocopying_split'} = '*document_root C6
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Ch1}
     {ignorable_space_after:\\n}

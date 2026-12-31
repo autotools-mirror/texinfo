@@ -16,7 +16,7 @@ $result_tree_text{'auto_top_section'} = '*document_root C3
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -24,7 +24,7 @@ $result_tree_text{'auto_top_section'} = '*document_root C3
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Test manual}
     {ignorable_space_after:\\n}

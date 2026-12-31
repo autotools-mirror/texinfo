@@ -16,7 +16,7 @@ $result_tree_text{'glossary'} = '*document_root C5
   *preamble C8
    *normal_command@setfilename C1 glossary.texi:l3
    |text_arg:{glossary}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:glossary}
      {ignorable_space_after:\\n}
@@ -32,7 +32,7 @@ $result_tree_text{'glossary'} = '*document_root C5
     {raw:@table @asis\\n}
     *normal_command@end C1 glossary.texi:l7
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
@@ -50,7 +50,7 @@ $result_tree_text{'glossary'} = '*document_root C5
     {raw:\\n}
     *normal_command@end C1 glossary.texi:l13
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
@@ -95,7 +95,7 @@ $result_tree_text{'glossary'} = '*document_root C5
     {raw:\\n}
     *normal_command@end C1 glossary.texi:l33
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
@@ -104,7 +104,7 @@ $result_tree_text{'glossary'} = '*document_root C5
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -112,14 +112,14 @@ $result_tree_text{'glossary'} = '*document_root C5
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 glossary.texi:l38
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space: \\n}
    *menu_entry C4 glossary.texi:l39
     {normal_text:* }
@@ -133,7 +133,7 @@ $result_tree_text{'glossary'} = '*document_root C5
       {normal_text:\\n}
    *normal_command@end C1 glossary.texi:l40
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -156,7 +156,7 @@ $result_tree_text{'glossary'} = '*document_root C5
    >expanded_conditional_command<start;1><p:4>
     >*normal_command@ifhtml C1 glossary.texi:l42:@gentry
      >*arguments_line C1
-      >*line_arg C1
+      >*argument C1
        >{ignorable_leading_space:\\n}
    *normal_command@ref C2 glossary.texi:l42:@gentry
     *argument C2
@@ -173,19 +173,19 @@ $result_tree_text{'glossary'} = '*document_root C5
    >expanded_conditional_command<end;1><p:1>
     >*normal_command@end C1 glossary.texi:l42:@gentry
     >|text_arg:{ifhtml}
-     >*line_arg C3
+     >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:ifhtml}
       >{ignorable_space_after:\\n}
    >ignored_conditional_block<1><p:1>
     >*normal_command@ifnothtml C3 glossary.texi:l42:@gentry
      >*arguments_line C1
-      >*line_arg C1
+      >*argument C1
        >{ignorable_leading_space:\\n}
      >{raw:name1 (@pxref{id1})\\n}
      >*normal_command@end C1 glossary.texi:l42:@gentry
      >|text_arg:{ifnothtml}
-      >*line_arg C3
+      >*argument C3
        >{ignorable_leading_space: }
        >{normal_text:ifnothtml}
        >{ignorable_space_after:\\n}
@@ -220,7 +220,7 @@ $result_tree_text{'glossary'} = '*document_root C5
     {raw:@end macro\\n}
     *normal_command@end C1 glossary.texi:l42:@gentry
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
@@ -244,7 +244,7 @@ $result_tree_text{'glossary'} = '*document_root C5
     {raw:text1, arg1 \\n}
     *normal_command@end C1 glossary.texi:l42:@expandglossary
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       >SOURCEMARKS
@@ -265,7 +265,7 @@ $result_tree_text{'glossary'} = '*document_root C5
    >expanded_conditional_command<start;2><p:29>
     >*normal_command@ifhtml C1 glossary.texi:l43:@gentry
      >*arguments_line C1
-      >*line_arg C1
+      >*argument C1
        >{ignorable_leading_space:\\n}
    *normal_command@ref C2 glossary.texi:l43:@gentry
     *argument C2
@@ -282,19 +282,19 @@ $result_tree_text{'glossary'} = '*document_root C5
    >expanded_conditional_command<end;2><p:1>
     >*normal_command@end C1 glossary.texi:l43:@gentry
     >|text_arg:{ifhtml}
-     >*line_arg C3
+     >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:ifhtml}
       >{ignorable_space_after:\\n}
    >ignored_conditional_block<2><p:1>
     >*normal_command@ifnothtml C3 glossary.texi:l43:@gentry
      >*arguments_line C1
-      >*line_arg C1
+      >*argument C1
        >{ignorable_leading_space:\\n}
      >{raw:name2 (@pxref{id2})\\n}
      >*normal_command@end C1 glossary.texi:l43:@gentry
      >|text_arg:{ifnothtml}
-      >*line_arg C3
+      >*argument C3
        >{ignorable_leading_space: }
        >{normal_text:ifnothtml}
        >{ignorable_space_after:\\n}
@@ -329,7 +329,7 @@ $result_tree_text{'glossary'} = '*document_root C5
     {raw:@end macro\\n}
     *normal_command@end C1 glossary.texi:l43:@gentry
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
@@ -353,7 +353,7 @@ $result_tree_text{'glossary'} = '*document_root C5
     {raw:text2\\n}
     *normal_command@end C1 glossary.texi:l43:@expandglossary
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       >SOURCEMARKS
@@ -365,7 +365,7 @@ $result_tree_text{'glossary'} = '*document_root C5
  |node_number:{2}
  |target_identifier:{glossary}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:glossary}
     {ignorable_space_after:\\n}
@@ -374,7 +374,7 @@ $result_tree_text{'glossary'} = '*document_root C5
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:glossary}
     {ignorable_space_after:\\n}

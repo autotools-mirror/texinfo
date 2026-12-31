@@ -21,14 +21,14 @@ $result_tree_text{'macro_in_table_empty_before_item'} = '*document_root C1
       {ignorable_space_after:\\n}
     *normal_command@end C1 l2
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
   *normal_command@table C4 l4
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@code l4
      {ignorable_space_after:\\n}
@@ -42,13 +42,13 @@ $result_tree_text{'macro_in_table_empty_before_item'} = '*document_root C1
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l5
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:citem}
        {ignorable_space_after:\\n}
    *normal_command@end C1 l6
    |text_arg:{table}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:table}
      {ignorable_space_after:\\n}

@@ -13,7 +13,7 @@ $result_tree_text{'formats_titles'} = '*document_root C1
   *preamble
   *normal_command@itemize C4 l1
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *before_item C1
     *paragraph C1
@@ -25,14 +25,14 @@ $result_tree_text{'formats_titles'} = '*document_root C1
      {normal_text:item\\n}
    *normal_command@end C1 l4
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C4 l6
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *before_item C1
     *paragraph C1
@@ -44,14 +44,14 @@ $result_tree_text{'formats_titles'} = '*document_root C1
      {normal_text:enum\\n}
    *normal_command@end C1 l9
    |text_arg:{enumerate}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:enumerate}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C4 l11
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@emph l11
      {ignorable_space_after:\\n}
@@ -61,20 +61,20 @@ $result_tree_text{'formats_titles'} = '*document_root C1
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l13
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:tab}
        {ignorable_space_after:\\n}
    *normal_command@end C1 l14
    |text_arg:{table}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:table}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@vtable C4 l16
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@asis l16
      {ignorable_space_after:\\n}
@@ -85,13 +85,13 @@ $result_tree_text{'formats_titles'} = '*document_root C1
     *table_term C1
      *normal_command@item C1 l18
      |index_entry:I{vr,1}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:vtab}
        {ignorable_space_after:\\n}
    *normal_command@end C1 l19
    |text_arg:{vtable}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:vtable}
      {ignorable_space_after:\\n}
@@ -99,11 +99,11 @@ $result_tree_text{'formats_titles'} = '*document_root C1
   *normal_command@multitable C4 l21
   |max_columns:{2}
    *arguments_line C1
-    *line_arg C2
+    *argument C2
      {ignorable_leading_space: }
      *normal_command@columnfractions C1 l21
      |misc_args:A{0.5|0.5}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:0.5 0.5}
        {ignorable_space_after:\\n}
@@ -125,7 +125,7 @@ $result_tree_text{'formats_titles'} = '*document_root C1
        {normal_text:tab multit\\n}
    *normal_command@end C1 l24
    |text_arg:{multitable}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:multitable}
      {ignorable_space_after:\\n}

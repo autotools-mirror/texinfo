@@ -15,7 +15,7 @@ $result_tree_text{'nodedescription_description'} = '*document_root C9
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -23,7 +23,7 @@ $result_tree_text{'nodedescription_description'} = '*document_root C9
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:test of descriptions with nodedescription*}
     {ignorable_space_after:\\n}
@@ -32,7 +32,7 @@ $result_tree_text{'nodedescription_description'} = '*document_root C9
  |node_number:{2}
  |target_identifier:{toto}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:toto}
     {ignorable_space_after:\\n}
@@ -41,13 +41,13 @@ $result_tree_text{'nodedescription_description'} = '*document_root C9
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Toto}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@nodedescription C1 l7
-   *line_arg C10
+   *argument C10
     {ignorable_leading_space: }
     {normal_text:toto is there:: and the }
     *normal_command@emph C1 l7
@@ -78,13 +78,13 @@ $result_tree_text{'nodedescription_description'} = '*document_root C9
   {empty_line:\\n}
   *normal_command@nodedescriptionblock C3 l9
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:Block along line node description for toto\\n}
    *normal_command@end C1 l11
    |text_arg:{nodedescriptionblock}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:nodedescriptionblock}
      {ignorable_space_after:\\n}
@@ -93,7 +93,7 @@ $result_tree_text{'nodedescription_description'} = '*document_root C9
  |node_number:{3}
  |target_identifier:{titi}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:titi}
     {ignorable_space_after:\\n}
@@ -102,20 +102,20 @@ $result_tree_text{'nodedescription_description'} = '*document_root C9
  |section_level:{1}
  |section_number:{3}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Titi}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@nodedescriptionblock C3 l16
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:description of titi in block\\n}
    *normal_command@end C1 l18
    |text_arg:{nodedescriptionblock}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:nodedescriptionblock}
      {ignorable_space_after:\\n}
@@ -124,7 +124,7 @@ $result_tree_text{'nodedescription_description'} = '*document_root C9
  |node_number:{4}
  |target_identifier:{other}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:other}
     {ignorable_space_after:\\n}
@@ -133,13 +133,13 @@ $result_tree_text{'nodedescription_description'} = '*document_root C9
  |section_level:{1}
  |section_number:{4}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Other}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@nodedescription C1 l23
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:other comes here}
     {ignorable_space_after:\\n}

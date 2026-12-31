@@ -53,7 +53,7 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -61,7 +61,7 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
@@ -72,7 +72,7 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
    >include<start;1><p:17>
     >*normal_command@include C1 l13
     >|text_arg:{incl-incl.txi}
-     >*line_arg C3
+     >*argument C3
       >{ignorable_leading_space: }
       >>SOURCEMARKS
       >>value_expansion<start;1><p:1>{incl-incl.txi}
@@ -100,7 +100,7 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
   *normal_command@verbatiminclude C1 l15
   |input_encoding_name:{utf-8}
   |text_arg:{incl-incl.txi}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >value_expansion<start;2><p:1>{incl-incl.txi}
@@ -121,7 +121,7 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
    >include<start;2><p:18>
     >*normal_command@include C1 l18
     >|text_arg:{incl-incl.txi}
-     >*line_arg C3
+     >*argument C3
       >{ignorable_leading_space: }
       >>SOURCEMARKS
       >>value_expansion<start;3><p:1>{incl-incl.tx}
@@ -149,7 +149,7 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
   *normal_command@verbatiminclude C1 l20
   |input_encoding_name:{utf-8}
   |text_arg:{incl-incl.txi}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >value_expansion<start;4><p:1>{incl-incl.tx}
@@ -170,7 +170,7 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
    >include<start;3><p:18>
     >*normal_command@include C1 l23
     >|text_arg:{incl-incl.txi}
-     >*line_arg C3
+     >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:incl-incl.txi}
       >>SOURCEMARKS
@@ -197,7 +197,7 @@ $result_tree_text{'value_expansion_in_include'} = '*document_root C3
   *normal_command@verbatiminclude C1 l25
   |input_encoding_name:{utf-8}
   |text_arg:{incl-incl.txi}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:incl-incl.txi}
     >SOURCEMARKS

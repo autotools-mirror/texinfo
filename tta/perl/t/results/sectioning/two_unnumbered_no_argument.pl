@@ -15,13 +15,13 @@ $result_tree_text{'two_unnumbered_no_argument'} = '*document_root C3
  |section_level:{1}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C1
+   *argument C1
     {ignorable_leading_space:\\n}
  *normal_command@unnumbered C1 l2
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C1
+   *argument C1
     {ignorable_leading_space:\\n}
 ';
 

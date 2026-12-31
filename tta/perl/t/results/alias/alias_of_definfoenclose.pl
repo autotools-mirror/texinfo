@@ -13,14 +13,14 @@ $result_tree_text{'alias_of_definfoenclose'} = '*document_root C1
   *preamble C4
    *normal_command@definfoenclose C1 l1
    |misc_args:A{phoo|;|:}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:phoo,;,:}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@alias C1 l3
    |misc_args:A{new|phoo}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:new = phoo}
      {ignorable_space_after:\\n}

@@ -16,7 +16,7 @@ $result_tree_text{'index_no_node_no_top'} = '*document_root C7
   *preamble
   *index_entry_command@cindex C1 index_no_node_no_top.texi:l3
   |index_entry:I{cp,1}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:truc}
     {ignorable_space_after:\\n}
@@ -25,7 +25,7 @@ $result_tree_text{'index_no_node_no_top'} = '*document_root C7
   *normal_command@printindex C1 index_no_node_no_top.texi:l5
   |global_command_number:{1}
   |misc_args:A{cp}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:cp}
     {ignorable_space_after:\\n}
@@ -36,20 +36,20 @@ $result_tree_text{'index_no_node_no_top'} = '*document_root C7
  |section_number:{1}
  |target_identifier:{unnumbered}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:unnumbered}
     {ignorable_space_after:\\n}
   *normal_command@printindex C1 index_no_node_no_top.texi:l9
   |global_command_number:{2}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:bidule}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 index_no_node_no_top.texi:l11
   |index_entry:I{cp,2}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:unnumbered}
     {ignorable_space_after:\\n}
@@ -57,7 +57,7 @@ $result_tree_text{'index_no_node_no_top'} = '*document_root C7
    {normal_text:in unnumbered\\n}
    *index_entry_command@cindex C1 index_no_node_no_top.texi:l13
    |index_entry:I{cp,3}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:unnumbered after text}
      {ignorable_space_after:\\n}
@@ -65,7 +65,7 @@ $result_tree_text{'index_no_node_no_top'} = '*document_root C7
   *normal_command@printindex C1 index_no_node_no_top.texi:l15
   |global_command_number:{3}
   |misc_args:A{cp}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:cp}
     {ignorable_space_after:\\n}
@@ -75,44 +75,44 @@ $result_tree_text{'index_no_node_no_top'} = '*document_root C7
  |section_number:{2}
  |target_identifier:{top-_0028chapter_0029-section}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top (chapter) section}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 index_no_node_no_top.texi:l19
   |index_entry:I{cp,4}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top section}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_no_node_no_top.texi:l20
   |index_entry:I{cp,5}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top section}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_no_node_no_top.texi:l21
   |index_entry:I{cp,6}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top section}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_no_node_no_top.texi:l22
   |index_entry:I{cp,7}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top section}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_no_node_no_top.texi:l23
   |index_entry:I{cp,8}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top section}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_no_node_no_top.texi:l24
   |index_entry:I{cp,9}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top section}
     {ignorable_space_after:\\n}
@@ -122,14 +122,14 @@ $result_tree_text{'index_no_node_no_top'} = '*document_root C7
   *normal_command@printindex C1 index_no_node_no_top.texi:l27
   |global_command_number:{4}
   |misc_args:A{cp}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:cp}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 index_no_node_no_top.texi:l29
   |index_entry:I{cp,10}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top section1}
     {ignorable_space_after:\\n}
@@ -140,7 +140,7 @@ $result_tree_text{'index_no_node_no_top'} = '*document_root C7
  |section_number:{3}
  |target_identifier:{second}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:second}
     {ignorable_space_after:\\n}
@@ -148,13 +148,13 @@ $result_tree_text{'index_no_node_no_top'} = '*document_root C7
   *normal_command@printindex C1 index_no_node_no_top.texi:l34
   |global_command_number:{5}
   |misc_args:A{cp}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:cp}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_no_node_no_top.texi:l35
   |index_entry:I{cp,11}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:second}
     {ignorable_space_after:\\n}
@@ -162,7 +162,7 @@ $result_tree_text{'index_no_node_no_top'} = '*document_root C7
    {normal_text:second node\\n}
    *index_entry_command@cindex C1 index_no_node_no_top.texi:l37
    |index_entry:I{cp,12}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:second}
      {ignorable_space_after:\\n}
@@ -170,7 +170,7 @@ $result_tree_text{'index_no_node_no_top'} = '*document_root C7
   *normal_command@printindex C1 index_no_node_no_top.texi:l39
   |global_command_number:{6}
   |misc_args:A{cp}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:cp}
     {ignorable_space_after:\\n}
@@ -180,13 +180,13 @@ $result_tree_text{'index_no_node_no_top'} = '*document_root C7
  |section_number:{4}
  |target_identifier:{Chapter}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 index_no_node_no_top.texi:l41
   |index_entry:I{cp,13}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
@@ -194,7 +194,7 @@ $result_tree_text{'index_no_node_no_top'} = '*document_root C7
   *normal_command@printindex C1 index_no_node_no_top.texi:l43
   |global_command_number:{7}
   |misc_args:A{cp}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:cp}
     {ignorable_space_after:\\n}
@@ -202,7 +202,7 @@ $result_tree_text{'index_no_node_no_top'} = '*document_root C7
    {normal_text:Text of chapter\\n}
    *index_entry_command@cindex C1 index_no_node_no_top.texi:l45
    |index_entry:I{cp,14}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:Chapter2}
      {ignorable_space_after:\\n}
@@ -213,7 +213,7 @@ $result_tree_text{'index_no_node_no_top'} = '*document_root C7
  |section_number:{5}
  |target_identifier:{Chapter-2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter 2}
     {ignorable_space_after:\\n}

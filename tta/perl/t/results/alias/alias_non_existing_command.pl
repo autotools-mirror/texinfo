@@ -13,7 +13,7 @@ $result_tree_text{'alias_non_existing_command'} = '*document_root C1
   *preamble C2
    *normal_command@alias C1 l1
    |misc_args:A{myalias|userdefined}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:myalias = userdefined}
      {ignorable_space_after:\\n}

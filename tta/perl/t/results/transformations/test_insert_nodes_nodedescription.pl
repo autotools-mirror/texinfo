@@ -16,7 +16,7 @@ $result_tree_text{'test_insert_nodes_nodedescription'} = '*document_root C9
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -24,12 +24,12 @@ $result_tree_text{'test_insert_nodes_nodedescription'} = '*document_root C9
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   *normal_command@nodedescription C1 l2
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:D1}
     {ignorable_space_after:\\n}
@@ -39,7 +39,7 @@ $result_tree_text{'test_insert_nodes_nodedescription'} = '*document_root C9
  |node_number:{2}
  |target_identifier:{Chap}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chap}
     {ignorable_space_after:\\n}
@@ -48,7 +48,7 @@ $result_tree_text{'test_insert_nodes_nodedescription'} = '*document_root C9
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chap}
     {ignorable_space_after:\\n}
@@ -58,7 +58,7 @@ $result_tree_text{'test_insert_nodes_nodedescription'} = '*document_root C9
  |node_number:{3}
  |target_identifier:{Sec}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Sec}
     {ignorable_space_after:\\n}
@@ -67,17 +67,17 @@ $result_tree_text{'test_insert_nodes_nodedescription'} = '*document_root C9
  |section_level:{2}
  |section_number:{3}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Sec}
     {ignorable_space_after:\\n}
   *normal_command@nodedescription C1 l7
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:D2}
     {ignorable_space_after:\\n}
   *normal_command@nodedescription C1 l8
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:D3}
     {ignorable_space_after:\\n}
@@ -87,7 +87,7 @@ $result_tree_text{'test_insert_nodes_nodedescription'} = '*document_root C9
  |node_number:{4}
  |target_identifier:{Subsec}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Subsec}
     {ignorable_space_after:\\n}
@@ -96,7 +96,7 @@ $result_tree_text{'test_insert_nodes_nodedescription'} = '*document_root C9
  |section_level:{3}
  |section_number:{4}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Subsec}
     {ignorable_space_after:\\n}

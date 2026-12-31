@@ -17,7 +17,7 @@ $result_tree_text{'indent_before_macro_definition_and_other'} = '*document_root 
    {ignorable_leading_space:\\n}
   *normal_command@author C1 l3
   |global_command_number:{1}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:someone}
     {ignorable_space_after:\\n}
@@ -38,29 +38,29 @@ $result_tree_text{'indent_before_macro_definition_and_other'} = '*document_root 
   >ignored_conditional_block<1>
    >*normal_command@ifnothtml C3 l9
     >*arguments_line C1
-     >*line_arg C1
+     >*argument C1
       >{ignorable_leading_space:\\n}
     >{raw:not html\\n}
     >*normal_command@end C1 l11
     >|text_arg:{ifnothtml}
-     >*line_arg C3
+     >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:ifnothtml}
       >{ignorable_space_after:\\n}
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *rawpreformatted C1
     {normal_text:<code>in c</code>\\n}
    *normal_command@end C1 l8
    |text_arg:{html}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:html}
      {ignorable_space_after:\\n}
   *normal_command@setchapternewpage C1 l12
   |misc_args:A{on}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:on}
     {ignorable_space_after:\\n}
@@ -73,7 +73,7 @@ $result_tree_text{'indent_before_macro_definition_and_other'} = '*document_root 
   {ignorable_leading_space:\\n}
   *index_entry_command@cpindex C1 l14
   |index_entry:I{cp,1}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:ei}
     {ignorable_space_after:\\n}
@@ -93,7 +93,7 @@ $result_tree_text{'indent_before_macro_definition_and_other'} = '*document_root 
    {raw:ll /g/\\n}
    *normal_command@end C1 l17
    |text_arg:{macro}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}

@@ -23,13 +23,13 @@ $result_tree_text{'heading_in_footnote'} = '*document_root C1
      *normal_command@heading C1 l3
      |global_command_number:{1}
      |heading_number:{1}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:H1}
        {ignorable_space_after:\\n}
      *index_entry_command@cindex C1 l4
      |index_entry:I{cp,1}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:ind e}
        {ignorable_space_after:\\n}

@@ -72,7 +72,7 @@ sub _correct_level($$;$) {
                                     'parent' => $parent});
       push @{$parent->{'contents'}}, $element;
       my $line_args
-        = Texinfo::TreeElement::new({'type' => 'line_arg',
+        = Texinfo::TreeElement::new({'type' => 'argument',
                             'contents' => [
              Texinfo::TreeElement::new({'type' => 'ignorable_leading_space',
                                         'text' => "\n"}),
@@ -150,7 +150,7 @@ sub fill_gaps_in_sectioning_in_document($;$) {
                                        'parent' => $new_section});
 
         my $line_arg
-          = Texinfo::TreeElement::new({'type' => 'line_arg',
+          = Texinfo::TreeElement::new({'type' => 'argument',
                                        'parent' => $arguments_line,});
         $arguments_line->{'contents'} = [$line_arg];
 

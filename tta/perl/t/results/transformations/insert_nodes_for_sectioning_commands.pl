@@ -16,7 +16,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -24,7 +24,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top section}
     {ignorable_space_after:\\n}
@@ -34,7 +34,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |section_level:{0}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:part}
     {ignorable_space_after:\\n}
@@ -44,7 +44,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |node_number:{2}
  |target_identifier:{chap_002c-a-chap}
   *arguments_line C1
-   *line_arg C6
+   *argument C6
     {ignorable_leading_space: }
     {normal_text:chap}
     *normal_command@comma C1
@@ -63,7 +63,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |section_level:{1}
  |section_number:{3}
   *arguments_line C1
-   *line_arg C4
+   *argument C4
     {ignorable_leading_space: }
     {normal_text:chap, }
     *normal_command@code C1 l5
@@ -77,7 +77,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |node_number:{3}
  |target_identifier:{a-node}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:a node}
     {ignorable_space_after:\\n}
@@ -86,7 +86,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |section_level:{2}
  |section_number:{4}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:section}
     {ignorable_space_after:\\n}
@@ -96,7 +96,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |node_number:{4}
  |target_identifier:{truc}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:truc}
     {ignorable_space_after:\\n}
@@ -105,7 +105,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |section_level:{2}
  |section_number:{5}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:truc}
     {ignorable_space_after:\\n}
@@ -114,7 +114,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |node_number:{5}
  |target_identifier:{sub1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:sub1}
     {ignorable_space_after:\\n}
@@ -123,7 +123,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |section_level:{3}
  |section_number:{6}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:sub1}
     {ignorable_space_after:\\n}
@@ -136,7 +136,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |node_number:{6}
  |target_identifier:{sub2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:sub2}
     {ignorable_space_after:\\n}
@@ -145,7 +145,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |section_level:{3}
  |section_number:{7}
   *arguments_line C1
-   *line_arg C4
+   *argument C4
     {ignorable_leading_space: }
     {normal_text:sub2}
     {ignorable_space_after: }
@@ -160,7 +160,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |node_number:{7}
  |target_identifier:{section-_005b_002b1_002b_005d}
   *arguments_line C1
-   *line_arg C4
+   *argument C4
     {ignorable_leading_space: }
     {normal_text:section}
     {normal_text: [+1+]}
@@ -170,7 +170,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |section_level:{2}
  |section_number:{8}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:section}
     {ignorable_space_after:\\n}
@@ -180,7 +180,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |node_number:{8}
  |target_identifier:{section-_005b_002b2_002b_005d}
   *arguments_line C1
-   *line_arg C4
+   *argument C4
     {ignorable_leading_space: }
     {normal_text:section}
     {normal_text: [+2+]}
@@ -190,7 +190,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |section_level:{2}
  |section_number:{9}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:section}
     {ignorable_space_after:\\n}
@@ -200,7 +200,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |node_number:{9}
  |target_identifier:{-_005b_002b1_002b_005d}
   *arguments_line C1
-   *line_arg C4
+   *argument C4
     {ignorable_leading_space: }
     {normal_text:}
     {normal_text: [+1+]}
@@ -209,7 +209,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |section_level:{1}
  |section_number:{10}
   *arguments_line C1
-   *line_arg C1
+   *argument C1
     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l23 {@asis{} [+2+]}
@@ -217,7 +217,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |node_number:{10}
  |target_identifier:{-_005b_002b2_002b_005d}
   *arguments_line C1
-   *line_arg C4
+   *argument C4
     {ignorable_leading_space: }
     *normal_command@asis C1
      *argument C2
@@ -229,7 +229,7 @@ $result_tree_text{'insert_nodes_for_sectioning_commands'} = '*document_root C23
  |section_level:{2}
  |section_number:{11}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     *normal_command@asis C1 l23
      *argument C2

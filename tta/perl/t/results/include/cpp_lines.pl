@@ -15,7 +15,7 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
   *preamble C3
    *normal_command@setfilename C1 cpp_lines.texi:l2
    |text_arg:{cpp_lines.info}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:cpp_lines.info}
      {ignorable_space_after:\\n}
@@ -36,7 +36,7 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -44,7 +44,7 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
@@ -57,13 +57,13 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
   {empty_line:\\n}
   *normal_command@verbatim C4 g_f:l48
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    {raw:\\n}
    {raw:  #line 5 "f"\\n}
    *normal_command@end C1 g_f:l51
    |text_arg:{verbatim}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:verbatim}
      {ignorable_space_after:\\n}
@@ -79,7 +79,7 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
    {raw:# line 7 "k"\\n}
    *normal_command@end C1 g_f:l55
    |text_arg:{macro}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
@@ -120,7 +120,7 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
    {raw:# line 666 "x"\\n}
    *normal_command@end C1 g_f:l66
    |text_arg:{macro}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
@@ -155,7 +155,7 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
   >include<start;1><p:1>
    >*normal_command@include C1 g_f:l74
    >|text_arg:{file_with_cpp_lines.texi}
-    >*line_arg C3
+    >*argument C3
      >{ignorable_leading_space: }
      >{normal_text:file_with_cpp_lines.texi}
      >{ignorable_space_after:\\n}
@@ -313,7 +313,7 @@ $result_tree_text{'cpp_lines'} = '*document_root C4
   *normal_command@documentlanguage C1 accentêd:l7
   |global_command_number:{1}
   |text_arg:{làng}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:làng}
     {ignorable_space_after:\\n}

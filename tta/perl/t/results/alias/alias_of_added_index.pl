@@ -13,14 +13,14 @@ $result_tree_text{'alias_of_added_index'} = '*document_root C5
   *preamble C4
    *normal_command@defindex C1 l1
    |misc_args:A{sli}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:sli}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@alias C1 l3
    |misc_args:A{new|sliindex}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:new = sliindex}
      {ignorable_space_after:\\n}
@@ -29,7 +29,7 @@ $result_tree_text{'alias_of_added_index'} = '*document_root C5
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -37,7 +37,7 @@ $result_tree_text{'alias_of_added_index'} = '*document_root C5
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
@@ -46,7 +46,7 @@ $result_tree_text{'alias_of_added_index'} = '*document_root C5
   |alias_of:{new}
   |element_node:{Top}
   |index_entry:I{sli,1}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:entry}
     {ignorable_space_after:\\n}
@@ -56,7 +56,7 @@ $result_tree_text{'alias_of_added_index'} = '*document_root C5
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
@@ -65,7 +65,7 @@ $result_tree_text{'alias_of_added_index'} = '*document_root C5
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}
@@ -73,7 +73,7 @@ $result_tree_text{'alias_of_added_index'} = '*document_root C5
   *normal_command@printindex C1 l13
   |global_command_number:{1}
   |misc_args:A{sli}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:sli}
     {ignorable_space_after:\\n}

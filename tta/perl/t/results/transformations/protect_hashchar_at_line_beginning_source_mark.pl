@@ -28,7 +28,7 @@ $result_tree_text{'protect_hashchar_at_line_beginning_source_mark'} = '*document
     {raw:#line 30 "toto"\\n}
     *normal_command@end C1 cpp_directives_line_value_macro.texi:l4
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
@@ -62,7 +62,7 @@ $result_tree_text{'protect_hashchar_at_line_beginning_source_mark'} = '*document
    {raw:#\\n}
    *normal_command@end C1 cpp_directives_line_value_macro.texi:l10
    |text_arg:{macro}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
@@ -97,7 +97,7 @@ $result_tree_text{'protect_hashchar_at_line_beginning_source_mark'} = '*document
    {raw:\\arg\\ "titi" 3\\arg\\\\n}
    *normal_command@end C1 cpp_directives_line_value_macro.texi:l16
    |text_arg:{macro}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}

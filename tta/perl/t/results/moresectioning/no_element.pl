@@ -12,7 +12,7 @@ $result_tree_text{'no_element'} = '*document_root C1
  *before_node_section C17
   *preamble C4
    *normal_command@settitle C1 l1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:no_element test}
      {ignorable_space_after:\\n}
@@ -20,7 +20,7 @@ $result_tree_text{'no_element'} = '*document_root C1
    |global_command_number:{1}
    |input_encoding_name:{iso-8859-1}
    |text_arg:{ISO-8859-1}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:ISO-8859-1}
      {ignorable_space_after:\\n}
@@ -91,9 +91,9 @@ $result_tree_text{'no_element'} = '*document_root C1
   |global_command_number:{1}
   |target_identifier:{float-anchor}
    *arguments_line C2
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space: }
-    *line_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:float anchor}
@@ -102,7 +102,7 @@ $result_tree_text{'no_element'} = '*document_root C1
     {normal_text:In float\\n}
    *normal_command@end C1 l23
    |text_arg:{float}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
@@ -120,7 +120,7 @@ $result_tree_text{'no_element'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@menu C3 l28
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 l29
     {normal_text:* }
@@ -134,14 +134,14 @@ $result_tree_text{'no_element'} = '*document_root C1
       {normal_text:menu entry pointing to the anchor.\\n}
    *normal_command@end C1 l30
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 l32
   |index_entry:I{cp,1}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:index entry}
     {ignorable_space_after:\\n}

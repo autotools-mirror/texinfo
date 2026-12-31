@@ -26,7 +26,7 @@ $result_tree_text{'protect_node_after_label_source_mark_in_protected'} = '*docum
     {raw:some text .,\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}

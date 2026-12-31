@@ -17,7 +17,7 @@ $result_tree_text{'float_type_with_tieaccent'} = '*document_root C1
   |global_command_number:{1}
   |target_identifier:{label}
    *arguments_line C2
-    *line_arg C7
+    *argument C7
      {ignorable_leading_space: }
      {normal_text:A }
      *normal_command@tieaccent C1 l1
@@ -40,7 +40,7 @@ $result_tree_text{'float_type_with_tieaccent'} = '*document_root C1
          {normal_text:e}
        {normal_text:一 and text}
        {ignorable_delimiter:}}
-    *line_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:label}
@@ -49,7 +49,7 @@ $result_tree_text{'float_type_with_tieaccent'} = '*document_root C1
     {normal_text:inside\\n}
    *normal_command@end C1 l3
    |text_arg:{float}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
@@ -57,7 +57,7 @@ $result_tree_text{'float_type_with_tieaccent'} = '*document_root C1
   *normal_command@listoffloats C1 l5
   |float_type:{A 1͡a 第͡H ê͡一 and text}
   |global_command_number:{1}
-   *line_arg C8
+   *argument C8
     {ignorable_leading_space: }
     {normal_text:A }
     *normal_command@tieaccent C1 l5

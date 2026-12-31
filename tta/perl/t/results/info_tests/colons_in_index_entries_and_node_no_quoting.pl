@@ -15,14 +15,14 @@ $result_tree_text{'colons_in_index_entries_and_node_no_quoting'} = '*document_ro
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 l3
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 l4
     {normal_text:* }
@@ -57,7 +57,7 @@ $result_tree_text{'colons_in_index_entries_and_node_no_quoting'} = '*document_ro
       {normal_text:\\n}
    *normal_command@end C1 l6
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -66,7 +66,7 @@ $result_tree_text{'colons_in_index_entries_and_node_no_quoting'} = '*document_ro
  |node_number:{2}
  |target_identifier:{One_003a_003anode_002c-with-entries_002e}
   *arguments_line C1
-   *line_arg C7
+   *argument C7
     {ignorable_leading_space: }
     {normal_text:One}
     *normal_command@asis C1 l8
@@ -85,34 +85,34 @@ $result_tree_text{'colons_in_index_entries_and_node_no_quoting'} = '*document_ro
   *index_entry_command@cindex C1 l10
   |element_node:{One_003a_003anode_002c-with-entries_002e}
   |index_entry:I{cp,1}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text::}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l11
   |element_node:{One_003a_003anode_002c-with-entries_002e}
   |index_entry:I{cp,2}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text::a}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l12
   |element_node:{One_003a_003anode_002c-with-entries_002e}
   |index_entry:I{cp,3}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:b:c}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l14
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *preformatted C1
     {normal_text:some example just to have text\\n}
    *normal_command@end C1 l16
    |text_arg:{example}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
@@ -120,21 +120,21 @@ $result_tree_text{'colons_in_index_entries_and_node_no_quoting'} = '*document_ro
   *index_entry_command@cindex C1 l18
   |element_node:{One_003a_003anode_002c-with-entries_002e}
   |index_entry:I{cp,4}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:d::e}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l19
   |element_node:{One_003a_003anode_002c-with-entries_002e}
   |index_entry:I{cp,5}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:f :d}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l20
   |element_node:{One_003a_003anode_002c-with-entries_002e}
   |index_entry:I{cp,6}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:g: h}
     {ignorable_space_after:\\n}
@@ -147,7 +147,7 @@ $result_tree_text{'colons_in_index_entries_and_node_no_quoting'} = '*document_ro
  |node_number:{3}
  |target_identifier:{Concept-Index}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Concept Index}
     {ignorable_space_after:\\n}
@@ -155,7 +155,7 @@ $result_tree_text{'colons_in_index_entries_and_node_no_quoting'} = '*document_ro
   *normal_command@printindex C1 l26
   |global_command_number:{1}
   |misc_args:A{cp}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:cp}
     {ignorable_space_after:\\n}

@@ -16,7 +16,7 @@ $result_tree_text{'nested_multitable'} = '*document_root C1
   *normal_command@multitable C3 l2
   |max_columns:{2}
    *arguments_line C1
-    *line_arg C5
+    *argument C5
      {ignorable_leading_space: }
      *bracketed_arg C3 l2
       {normal_text:truc AAAA }
@@ -35,7 +35,7 @@ $result_tree_text{'nested_multitable'} = '*document_root C1
       *normal_command@multitable C3 l4
       |max_columns:{2}
        *arguments_line C1
-        *line_arg C5
+        *argument C5
          {ignorable_leading_space: }
          *bracketed_arg C1 l4
           {normal_text:AAAA}
@@ -58,7 +58,7 @@ $result_tree_text{'nested_multitable'} = '*document_root C1
            {normal_text:machin\\n}
        *normal_command@end C1 l6
        |text_arg:{multitable}
-        *line_arg C3
+        *argument C3
          {ignorable_leading_space: }
          {normal_text:multitable}
          {ignorable_space_after:\\n}
@@ -82,7 +82,7 @@ $result_tree_text{'nested_multitable'} = '*document_root C1
        {normal_text:in tab\\n}
    *normal_command@end C1 l9
    |text_arg:{multitable}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:multitable}
      {ignorable_space_after:\\n}

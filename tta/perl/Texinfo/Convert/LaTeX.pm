@@ -4414,7 +4414,7 @@ sub _convert($$) {
       }
       return $result unless ($root_commands{$element->{'cmdname'}});
     } elsif (($cmdname eq 'item' or $cmdname eq 'itemx')
-             and $element->{'contents'}->[0]->{'type'} eq 'line_arg') {
+             and $element->{'contents'}->[0]->{'type'} eq 'argument') {
       # item in @*table
       my $last_item = 0;
       if (!Texinfo::Common::empty_spaces_argument(

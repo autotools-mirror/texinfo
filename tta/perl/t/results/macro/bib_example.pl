@@ -99,7 +99,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
      {raw:%**start of header}
      {ignorable_space_after:\\n}
    *normal_command@settitle C1 bib-example.texi:l23
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:Texinfo with a Bibliography and References}
      {ignorable_space_after:\\n}
@@ -108,7 +108,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
    >include<start;1><p:1>
     >*normal_command@include C1 bib-example.texi:l25
     >|text_arg:{my-bib-macros.texi}
-     >*line_arg C3
+     >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:my-bib-macros.texi}
       >{ignorable_space_after:\\n}
@@ -812,7 +812,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
     {raw:@set mybibrefnode \\node\\\\n}
     *normal_command@end C1 my-bib-macros.texi:l164
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
@@ -842,7 +842,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
     {raw:@value{mybibrefnode}\\n}
     *normal_command@end C1 my-bib-macros.texi:l171
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
@@ -877,7 +877,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
     {raw:@mybibsetrefnode{\\node\\}\\n}
     *normal_command@end C1 my-bib-macros.texi:l182
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
@@ -912,7 +912,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
     {raw:@mybibsetrefnode{\\node\\}\\n}
     *normal_command@end C1 my-bib-macros.texi:l193
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
@@ -946,7 +946,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
     {raw:\\n}
     *normal_command@end C1 my-bib-macros.texi:l207
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
@@ -970,7 +970,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
     {raw:(See item [\\ref\\] in @ref{\\node\\, \\ref\\}.)\\n}
     *normal_command@end C1 my-bib-macros.texi:l211
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
@@ -1009,7 +1009,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
     {raw:\\n}
     *normal_command@end C1 my-bib-macros.texi:l230
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
@@ -1030,14 +1030,14 @@ $result_tree_text{'bib_example'} = '*document_root C9
    >ignored_conditional_block<1>
     >*normal_command@ifset C3 bib-example.texi:l26:@mybibuselist
      >*arguments_line C1
-      >*line_arg C3
+      >*argument C3
        >{ignorable_leading_space: }
        >{normal_text:mybibtable}
        >{ignorable_space_after:\\n}
      >{raw:@clear mybibtable\\n}
      >*normal_command@end C1 bib-example.texi:l26:@mybibuselist
      >|text_arg:{ifset}
-      >*line_arg C3
+      >*argument C3
        >{ignorable_leading_space: }
        >{normal_text:ifset}
        >{ignorable_space_after:\\n}
@@ -1074,7 +1074,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -1082,14 +1082,14 @@ $result_tree_text{'bib_example'} = '*document_root C9
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 bib-example.texi:l33
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 bib-example.texi:l34
     {normal_text:* }
@@ -1128,7 +1128,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
      {empty_line:\\n}
    *normal_command@end C1 bib-example.texi:l37
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -1137,7 +1137,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
  |node_number:{2}
  |target_identifier:{Introduction}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Introduction}
     {ignorable_space_after:\\n}
@@ -1146,7 +1146,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Introduction}
     {ignorable_space_after:\\n}
@@ -1162,14 +1162,14 @@ $result_tree_text{'bib_example'} = '*document_root C9
    >ignored_conditional_block<2><p:33>
     >*normal_command@ifclear C3 bib-example.texi:l43:@mybibcite
      >*arguments_line C1
-      >*line_arg C3
+      >*argument C3
        >{ignorable_leading_space: }
        >{normal_text:mybibrefnode}
        >{ignorable_space_after:\\n}
      >{raw:@mybibmakeref{mybibsetrefnode was not used, LaTeX2e}\\n}
      >*normal_command@end C1 bib-example.texi:l43:@mybibcite
      >|text_arg:{ifclear}
-      >*line_arg C3
+      >*argument C3
        >{ignorable_leading_space: }
        >{normal_text:ifclear}
        >{ignorable_space_after:\\n}
@@ -1178,7 +1178,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
    >expanded_conditional_command<start;1>
     >*normal_command@ifset C1 bib-example.texi:l43:@mybibcite
      >*arguments_line C1
-      >*line_arg C3
+      >*argument C3
        >{ignorable_leading_space: }
        >{normal_text:mybibrefnode}
        >{ignorable_space_after:\\n}
@@ -1225,7 +1225,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
    >expanded_conditional_command<end;1><p:3>
     >*normal_command@end C1 bib-example.texi:l43:@mybibcite
     >|text_arg:{ifset}
-     >*line_arg C3
+     >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:ifset}
       >{ignorable_space_after:\\n}
@@ -1237,7 +1237,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
  |node_number:{3}
  |target_identifier:{References}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >macro_expansion<start;7><p:1>
@@ -1259,14 +1259,14 @@ $result_tree_text{'bib_example'} = '*document_root C9
  |section_level:{1}
  |section_number:{3}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:References}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C4 bib-example.texi:l49
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@w C1 bib-example.texi:l49
       *argument C2
@@ -1283,7 +1283,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
     >ignored_conditional_block<3><p:1>
      >*normal_command@ifclear C5 bib-example.texi:l51:@mybibitem
       >*arguments_line C1
-       >*line_arg C3
+       >*argument C3
         >{ignorable_leading_space: }
         >{normal_text:mybiblist}
         >{ignorable_space_after:\\n}
@@ -1292,14 +1292,14 @@ $result_tree_text{'bib_example'} = '*document_root C9
       >{raw:@end ifclear\\n}
       >*normal_command@end C1 bib-example.texi:l51:@mybibitem
       >|text_arg:{ifclear}
-       >*line_arg C3
+       >*argument C3
         >{ignorable_leading_space: }
         >{normal_text:ifclear}
         >{ignorable_space_after:\\n}
     >expanded_conditional_command<start;2><p:1>
      >*normal_command@ifset C1 bib-example.texi:l51:@mybibitem
       >*arguments_line C1
-       >*line_arg C3
+       >*argument C3
         >{ignorable_leading_space: }
         >{normal_text:mybiblist}
         >{ignorable_space_after:\\n}
@@ -1318,7 +1318,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
      >expanded_conditional_command<end;2><p:10>
       >*normal_command@end C1 bib-example.texi:l51:@mybibitem
       >|text_arg:{ifset}
-       >*line_arg C3
+       >*argument C3
         >{ignorable_leading_space: }
         >{normal_text:ifset}
         >{ignorable_space_after:\\n}
@@ -1327,14 +1327,14 @@ $result_tree_text{'bib_example'} = '*document_root C9
      >ignored_conditional_block<4>
       >*normal_command@ifset C3 bib-example.texi:l51:@mybibitem
        >*arguments_line C1
-        >*line_arg C3
+        >*argument C3
          >{ignorable_leading_space: }
          >{normal_text:mybibtable}
          >{ignorable_space_after:\\n}
        >{raw:@item @anchor{LaTeX2e}[LaTeX2e]\\n}
        >*normal_command@end C1 bib-example.texi:l51:@mybibitem
        >|text_arg:{ifset}
-        >*line_arg C3
+        >*argument C3
          >{ignorable_leading_space: }
          >{normal_text:ifset}
          >{ignorable_space_after:\\n}
@@ -1349,7 +1349,7 @@ $result_tree_text{'bib_example'} = '*document_root C9
     {empty_line:\\n}
    *normal_command@end C1 bib-example.texi:l55
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}

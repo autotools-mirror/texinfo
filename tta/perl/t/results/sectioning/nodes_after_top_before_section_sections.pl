@@ -19,7 +19,7 @@ NodeUp: [U0]
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -27,7 +27,7 @@ NodeUp: [U0]
    {normal_text:Top node\\n}
   *normal_command@menu C4 l3
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 l4
     {normal_text:* }
@@ -51,7 +51,7 @@ NodeUp: [U0]
       {normal_text:\\n}
    *normal_command@end C1 l6
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -60,21 +60,21 @@ NodeUp: [U0]
  |node_number:{2}
  |target_identifier:{chap-node}
   *arguments_line C4
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {normal_text:chap node}
-   *line_arg C3
+   *argument C3
    |node_content:A{2|2}
    |normalized_target:{third-node}
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:third node}
-   *line_arg C2
+   *argument C2
    |node_content:A{1|1}
    |normalized_target:{Top}
     {ignorable_delimiter:,}
     {normal_text:Top}
-   *line_arg C3
+   *argument C3
    |node_content:A{1|1}
    |normalized_target:{Top}
     {ignorable_delimiter:,}
@@ -88,17 +88,17 @@ NodeUp: [U0]
  |node_number:{3}
  |target_identifier:{third-node}
   *arguments_line C4
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {normal_text:third node}
-   *line_arg C1
+   *argument C1
     {ignorable_delimiter:,}
-   *line_arg C2
+   *argument C2
    |node_content:A{1|1}
    |normalized_target:{chap-node}
     {ignorable_delimiter:,}
     {normal_text:chap node}
-   *line_arg C3
+   *argument C3
    |node_content:A{1|1}
    |normalized_target:{Top}
     {ignorable_delimiter:,}
@@ -109,7 +109,7 @@ NodeUp: [U0]
  |section_level:{3}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:subsection}
     {ignorable_space_after:\\n}

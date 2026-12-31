@@ -13,7 +13,7 @@ $result_tree_text{'simple'} = '*document_root C1
   *preamble C1
    *normal_command@defindex C1 l1
    |misc_args:A{idx}
-    *line_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {normal_text:idx}
 ';

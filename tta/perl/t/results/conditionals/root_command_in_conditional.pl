@@ -16,35 +16,35 @@ $result_tree_text{'root_command_in_conditional'} = '*document_root C2
    >expanded_conditional_command<start;1>
     >*normal_command@ifnottex C1 l1
      >*arguments_line C1
-      >*line_arg C1
+      >*argument C1
        >{ignorable_leading_space:\\n}
  *normal_command@node C1 l2 {Getting Started}
  |node_number:{1}
  |target_identifier:{Getting-Started}
   *arguments_line C4
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {normal_text:Getting Started}
-   *line_arg C3
+   *argument C3
    |node_content:A{2|2}
    |normalized_target:{Tutorial}
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:Tutorial}
-   *line_arg C3
+   *argument C3
    |node_content:A{2|2}
    |normalized_target:{Top}
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:Top}
-   *line_arg C4
+   *argument C4
    |node_content:A{2|2}
    |normalized_target:{Top}
    >SOURCEMARKS
    >expanded_conditional_command<end;1>
     >*normal_command@end C1 l3
     >|text_arg:{ifnottex}
-     >*line_arg C3
+     >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:ifnottex}
       >{ignorable_space_after:\\n}

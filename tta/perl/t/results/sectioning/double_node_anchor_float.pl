@@ -15,7 +15,7 @@ $result_tree_text{'double_node_anchor_float'} = '*document_root C5
  |node_number:{1}
  |target_identifier:{node1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:node1}
     {ignorable_space_after:\\n}
@@ -23,7 +23,7 @@ $result_tree_text{'double_node_anchor_float'} = '*document_root C5
  *normal_command@node C8 l3 {node1}
  |node_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:node1}
     {ignorable_space_after:\\n}
@@ -46,7 +46,7 @@ $result_tree_text{'double_node_anchor_float'} = '*document_root C5
  *normal_command@node C8 l9 {anchor1}
  |node_number:{3}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:anchor1}
     {ignorable_space_after:\\n}
@@ -55,17 +55,17 @@ $result_tree_text{'double_node_anchor_float'} = '*document_root C5
   |float_type:{Text}
   |global_command_number:{1}
    *arguments_line C2
-    *line_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {normal_text:Text}
-    *line_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:node1}
      {ignorable_space_after:\\n}
    *normal_command@end C1 l12
    |text_arg:{float}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
@@ -74,17 +74,17 @@ $result_tree_text{'double_node_anchor_float'} = '*document_root C5
   |float_type:{Text}
   |global_command_number:{2}
    *arguments_line C2
-    *line_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {normal_text:Text}
-    *line_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:anchor1}
      {ignorable_space_after:\\n}
    *normal_command@end C1 l15
    |text_arg:{float}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
@@ -95,17 +95,17 @@ $result_tree_text{'double_node_anchor_float'} = '*document_root C5
   |global_command_number:{3}
   |target_identifier:{float1}
    *arguments_line C2
-    *line_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {normal_text:Text}
-    *line_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:float1}
      {ignorable_space_after:\\n}
    *normal_command@end C1 l18
    |text_arg:{float}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
@@ -113,7 +113,7 @@ $result_tree_text{'double_node_anchor_float'} = '*document_root C5
  *normal_command@node C1 l20 {float1}
  |node_number:{4}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:float1}
     {ignorable_space_after:\\n}

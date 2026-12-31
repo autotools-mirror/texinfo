@@ -14,94 +14,94 @@ $result_tree_text{'documentscript_argument'} = '*document_root C1
    *normal_command@documentscript C1 l1
    |global_command_number:{1}
    |text_arg:{Kits}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:Kits}
      {ignorable_space_after:\\n}
    *normal_command@documentscript C1 l2
    |global_command_number:{2}
    |text_arg:{kits}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:kits}
      {ignorable_space_after:\\n}
    *normal_command@documentscript C1 l3
    |global_command_number:{3}
    |text_arg:{cyrillic}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:cyrillic}
      {ignorable_space_after:\\n}
    *normal_command@documentscript C1 l4
    |global_command_number:{4}
    |text_arg:{Cyrillic}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:Cyrillic}
      {ignorable_space_after:  \\n}
    *normal_command@documentscript C1 l5
    |global_command_number:{5}
    |text_arg:{}
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:     \\n}
    *normal_command@documentscript C1 l6
    |global_command_number:{6}
    |text_arg:{unknown}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:unknown}
      {ignorable_space_after:\\n}
    *normal_command@documentscript C1 l7
    |global_command_number:{7}
    |text_arg:{}
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *normal_command@documentscript C1 l8
    |global_command_number:{8}
    |text_arg:{UKNO}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:UKNO}
      {ignorable_space_after:\\n}
    *normal_command@documentscript C1 l9
    |global_command_number:{9}
    |text_arg:{AÂbc}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:AÂbc}
      {ignorable_space_after:\\n}
    *normal_command@documentscript C1 l10
    |global_command_number:{10}
    |text_arg:{M让}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:M让}
      {ignorable_space_after:\\n}
    *normal_command@documentscript C1 l11
    |global_command_number:{11}
    |text_arg:{a}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:a}
      {ignorable_space_after:\\n}
    *normal_command@documentscript C1 l12
    |global_command_number:{12}
    |text_arg:{UknowN}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:UknowN}
      {ignorable_space_after:\\n}
    *normal_command@documentscript C1 l13
    |global_command_number:{13}
    |text_arg:{j  k}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:j  k}
      {ignorable_space_after:\\n}
    *normal_command@documentscript C1 l14
    |global_command_number:{14}
    |text_arg:{a%}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:a%}
      {ignorable_space_after:\\n}

@@ -15,7 +15,7 @@ $result_tree_text{'paragraphindent_possibilities'} = '*document_root C5
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -23,7 +23,7 @@ $result_tree_text{'paragraphindent_possibilities'} = '*document_root C5
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
@@ -32,7 +32,7 @@ $result_tree_text{'paragraphindent_possibilities'} = '*document_root C5
  |node_number:{2}
  |target_identifier:{chapter}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
@@ -41,7 +41,7 @@ $result_tree_text{'paragraphindent_possibilities'} = '*document_root C5
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
@@ -57,7 +57,7 @@ $result_tree_text{'paragraphindent_possibilities'} = '*document_root C5
   *normal_command@paragraphindent C1 l11
   |global_command_number:{1}
   |misc_args:A{asis}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:asis}
     {ignorable_space_after:\\n}
@@ -69,7 +69,7 @@ $result_tree_text{'paragraphindent_possibilities'} = '*document_root C5
   *normal_command@paragraphindent C1 l15
   |global_command_number:{2}
   |misc_args:A{none}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:none}
     {ignorable_space_after:\\n}
@@ -81,7 +81,7 @@ $result_tree_text{'paragraphindent_possibilities'} = '*document_root C5
   *normal_command@paragraphindent C1 l19
   |global_command_number:{3}
   |misc_args:A{23}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:23}
     {ignorable_space_after:\\n}
@@ -93,7 +93,7 @@ $result_tree_text{'paragraphindent_possibilities'} = '*document_root C5
   *normal_command@paragraphindent C1 l23
   |global_command_number:{4}
   |misc_args:A{-2}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:-2}
     {ignorable_space_after:\\n}
@@ -105,7 +105,7 @@ $result_tree_text{'paragraphindent_possibilities'} = '*document_root C5
   *normal_command@paragraphindent C1 l27
   |global_command_number:{5}
   |misc_args:A{0}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:0}
     {ignorable_space_after:\\n}
@@ -116,7 +116,7 @@ $result_tree_text{'paragraphindent_possibilities'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@paragraphindent C1 l31
   |global_command_number:{6}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:-4}
     {ignorable_space_after:\\n}
@@ -127,7 +127,7 @@ $result_tree_text{'paragraphindent_possibilities'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@paragraphindent C1 l35
   |global_command_number:{7}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:something}
     {ignorable_space_after:\\n}

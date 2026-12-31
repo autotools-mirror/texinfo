@@ -30,7 +30,7 @@ $result_tree_text{'form_feeds'} = '*document_root C1
     {raw:f \\a\\ n \\b\\\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
@@ -50,7 +50,7 @@ $result_tree_text{'form_feeds'} = '*document_root C1
     {raw:g \\c\\ v\\n}
     *normal_command@end C1 l7
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
@@ -79,7 +79,7 @@ $result_tree_text{'form_feeds'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;2>
     >*macro_call_line@oneargmacro C1
-     >*line_arg C2
+     >*argument C2
       >{ignorable_leading_space: \\f \\f }
       >{normal_text:a@{rgline}
    *normal_command@{

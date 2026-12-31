@@ -1,5 +1,34 @@
 2026-12-31  Patrice Dumas  <pertusus@free.fr>
 
+	use argument for line_arg too
+
+	* tta/C/parsetexi/separator.c (handle_close_brace),
+	tta/perl/Texinfo/ParserNonXS.pm (_handle_close_brace): check that
+	there is a parent parent before accessing it.
+
+	* tta/C/main/element_types.txt, tta/C/parsetexi/close.c
+	(argument_command, close_current), tta/C/parsetexi/end_line.c
+	(end_line), tta/C/parsetexi/handle_commands.c (handle_line_command)
+	(handle_block_command), tta/perl/Texinfo/ParserNonXS.pm
+	(_argument_command, _close_current, _end_line, _handle_line_command)
+	(_handle_block_command): rename line_arg_cmd as argument_command and
+	return the command tree element.  Use argument for line_arg.  Update
+	code checking line_arg to close block or line commands to use the
+	parent command flag, being the item command (as it is a line command
+	in that case) or having index_entry_command type.  Use argument
+	instead of line_arg for line and block commands arguments container.
+	Update elements creation and conditions on type in converters.
+
+	* tta/perl/Texinfo/Common.pm (@inline_types, element_inline_or_block),
+	tta/perl/Texinfo/Convert/TextContent.pm (_argument_command, _convert):
+	update for change in tree.
+
+	* tta/perl/ext/tex4ht.pm (tex4ht_prepare): call
+	convert_contents_to_texinfo instead of convert_to_texinfo.  Remove
+	test for a type not existing anymore.
+
+2026-12-31  Patrice Dumas  <pertusus@free.fr>
+
 	rename brace_arg type to argument
 
 	* tta/C/main/element_types.txt, tta/C/parsetexi/parser.c

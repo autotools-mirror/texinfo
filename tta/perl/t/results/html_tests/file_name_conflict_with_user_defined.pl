@@ -15,7 +15,7 @@ $result_tree_text{'file_name_conflict_with_user_defined'} = '*document_root C7
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -23,7 +23,7 @@ $result_tree_text{'file_name_conflict_with_user_defined'} = '*document_root C7
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
@@ -32,7 +32,7 @@ $result_tree_text{'file_name_conflict_with_user_defined'} = '*document_root C7
  |node_number:{2}
  |target_identifier:{Chapter-1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter 1}
     {ignorable_space_after:\\n}
@@ -41,7 +41,7 @@ $result_tree_text{'file_name_conflict_with_user_defined'} = '*document_root C7
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chap 1}
     {ignorable_space_after:\\n}
@@ -58,7 +58,7 @@ $result_tree_text{'file_name_conflict_with_user_defined'} = '*document_root C7
  |node_number:{3}
  |target_identifier:{Chapter-2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter 2}
     {ignorable_space_after:\\n}
@@ -67,7 +67,7 @@ $result_tree_text{'file_name_conflict_with_user_defined'} = '*document_root C7
  |section_level:{1}
  |section_number:{3}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chap 2}
     {ignorable_space_after:\\n}

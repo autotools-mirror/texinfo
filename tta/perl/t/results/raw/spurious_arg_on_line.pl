@@ -15,7 +15,7 @@ $result_tree_text{'spurious_arg_on_line'} = '*document_root C1
   *preamble C2
    *normal_command@tex C3 l2
     *arguments_line C1
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:argt}
       {ignorable_space_after:\\n}
@@ -23,28 +23,28 @@ $result_tree_text{'spurious_arg_on_line'} = '*document_root C1
      {normal_text:in tex\\n}
     *normal_command@end C1 l4
     |text_arg:{tex}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:tex}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
   *normal_command@verbatim C3 l6
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:argverbatim}
      {ignorable_space_after:\\n}
    {raw:in verbatim\\n}
    *normal_command@end C1 l8
    |text_arg:{verbatim}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:verbatim}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@html C3 l10
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:argh}
      {ignorable_space_after:\\n}
@@ -52,7 +52,7 @@ $result_tree_text{'spurious_arg_on_line'} = '*document_root C1
     {raw:in html\\n}
    *normal_command@end C1 l12
    |text_arg:{html}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:html}
      {ignorable_space_after:\\n}

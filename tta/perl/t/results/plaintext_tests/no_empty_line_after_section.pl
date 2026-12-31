@@ -18,7 +18,7 @@ $result_tree_text{'no_empty_line_after_section'} = '*document_root C5
  |section_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
@@ -31,7 +31,7 @@ $result_tree_text{'no_empty_line_after_section'} = '*document_root C5
  |section_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
@@ -54,7 +54,7 @@ $result_tree_text{'no_empty_line_after_section'} = '*document_root C5
  |section_number:{3}
  |target_identifier:{sec}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:sec}
     {ignorable_space_after:\\n}
@@ -68,7 +68,7 @@ $result_tree_text{'no_empty_line_after_section'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@sp C1 l13
   |misc_args:A{3}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:3}
     {ignorable_space_after:\\n}
@@ -78,7 +78,7 @@ $result_tree_text{'no_empty_line_after_section'} = '*document_root C5
  |section_number:{4}
  |target_identifier:{after-sp}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:after sp}
     {ignorable_space_after:\\n}

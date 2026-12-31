@@ -18,7 +18,7 @@ $result_tree_text{'end_of_line_protect_at_end'} = '*document_root C1
    |def_command:{deffn}
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
-    *line_arg C7
+    *argument C7
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1

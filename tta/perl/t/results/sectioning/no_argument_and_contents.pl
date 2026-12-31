@@ -21,7 +21,7 @@ $result_tree_text{'no_argument_and_contents'} = '*document_root C3
  |section_number:{1}
  |target_identifier:{for-example}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:for example}
     {ignorable_space_after:\\n}
@@ -31,7 +31,7 @@ $result_tree_text{'no_argument_and_contents'} = '*document_root C3
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     *normal_command@asis C1 l5
      *argument C2

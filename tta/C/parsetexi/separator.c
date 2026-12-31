@@ -256,6 +256,7 @@ handle_close_brace (ELEMENT *current, const char **line_inout)
      This makes the brace command the parent element. */
   if (current->e.c->parent
       && current->e.c->parent->type == ET_argument
+      && current->e.c->parent->e.c->parent
       && parsed_command_data(current->e.c->parent->e.c->parent->e.c->cmd).flags
                                                     & CF_brace
       && parsed_command_data(current->e.c->parent->e.c->parent->e.c->cmd).data

@@ -12,7 +12,7 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
  *before_node_section C1
   *preamble C2
    *normal_command@settitle C1 l1
-    *line_arg C4
+    *argument C4
      {ignorable_leading_space: }
      {normal_text:Settitle }
      *normal_command@ 
@@ -26,7 +26,7 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C4
+   *argument C4
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:  }
@@ -39,7 +39,7 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C5
+   *argument C5
     {ignorable_leading_space: }
     {normal_text:top element}
     *normal_command@ 
@@ -55,7 +55,7 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
-   *line_arg C4
+   *argument C4
     {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after: }
@@ -69,7 +69,7 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C5
+   *argument C5
     {ignorable_leading_space: }
     {normal_text:Chapter}
     *normal_command@ 
@@ -83,7 +83,7 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
   *normal_command@frenchspacing C1 l9
   |global_command_number:{1}
   |misc_args:A{on}
-   *line_arg C4
+   *argument C4
     {ignorable_leading_space: }
     {normal_text:on}
     {ignorable_space_after: }
@@ -96,7 +96,7 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
   *normal_command@microtype C1 l11
   |global_command_number:{1}
   |misc_args:A{off}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:off}
     *normal_command@c C1
@@ -108,7 +108,7 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
   *index_entry_command@cindex C1 l13
   |element_node:{chap}
   |index_entry:I{cp,1}
-   *line_arg C5
+   *argument C5
     {ignorable_leading_space: }
     {normal_text:index entry }
     *normal_command@ 
@@ -122,7 +122,7 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
   *normal_command@heading C1 l15
   |global_command_number:{1}
   |heading_number:{1}
-   *line_arg C5
+   *argument C5
     {ignorable_leading_space: }
     {normal_text:Heading }
     *normal_command@ 
@@ -136,7 +136,7 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
   *normal_command@printindex C1 l17
   |global_command_number:{1}
   |misc_args:A{cp}
-   *line_arg C4
+   *argument C4
     {ignorable_leading_space: }
     {normal_text:cp}
     {ignorable_space_after: }
@@ -152,10 +152,10 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
   |global_command_number:{1}
   |target_identifier:{label}
    *arguments_line C2
-    *line_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {normal_text:Text}
-    *line_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:label}
@@ -164,7 +164,7 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
     {normal_text:float\\n}
    *normal_command@end C1 l21
    |text_arg:{float}
-    *line_arg C4
+    *argument C4
      {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after: }
@@ -177,7 +177,7 @@ $result_tree_text{'comment_space_command_on_line'} = '*document_root C6
   *normal_command@listoffloats C1 l23
   |float_type:{Text  }
   |global_command_number:{1}
-   *line_arg C4
+   *argument C4
     {ignorable_leading_space: }
     {normal_text:Text }
     *normal_command@ 

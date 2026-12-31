@@ -13,18 +13,18 @@ $result_tree_text{'inter_item_commands_in_table_in_example'} = '*document_root C
   *preamble
   *normal_command@example C3 l1
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *normal_command@table C4 l2
     *arguments_line C1
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       *normal_command@var l2
       {ignorable_space_after:\\n}
     *table_entry C2
      *table_term C5
       *normal_command@item C1 l3
-       *line_arg C3
+       *argument C3
         {ignorable_leading_space: }
         {normal_text:a--b}
         {ignorable_space_after:\\n}
@@ -32,7 +32,7 @@ $result_tree_text{'inter_item_commands_in_table_in_example'} = '*document_root C
        *preformatted C3
         *index_entry_command@cindex C1 l4
         |index_entry:I{cp,1}
-         *line_arg C3
+         *argument C3
           {ignorable_leading_space: }
           {normal_text:index entry between item and itemx}
           {ignorable_space_after:\\n}
@@ -47,7 +47,7 @@ $result_tree_text{'inter_item_commands_in_table_in_example'} = '*document_root C
           {raw:and another comment}
           {ignorable_space_after:\\n}
       *normal_command@itemx C1 l7
-       *line_arg C3
+       *argument C3
         {ignorable_leading_space: }
         {normal_text:b}
         {ignorable_space_after:\\n}
@@ -55,7 +55,7 @@ $result_tree_text{'inter_item_commands_in_table_in_example'} = '*document_root C
        *preformatted C1
         {empty_line:\\n}
       *normal_command@itemx C1 l9
-       *line_arg C3
+       *argument C3
         {ignorable_leading_space: }
         {normal_text:c}
         {ignorable_space_after:\\n}
@@ -65,19 +65,19 @@ $result_tree_text{'inter_item_commands_in_table_in_example'} = '*document_root C
     *table_entry C1
      *table_term C1
       *normal_command@item C1 l11
-       *line_arg C3
+       *argument C3
         {ignorable_leading_space: }
         {normal_text:d}
         {ignorable_space_after:\\n}
     *normal_command@end C1 l12
     |text_arg:{table}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:table}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l13
    |text_arg:{example}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}

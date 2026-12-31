@@ -13,7 +13,7 @@ $result_tree_text{'nested_ignore'} = '*document_root C1
   *preamble C1
    *normal_command@ignore C14 l1
     *arguments_line C1
-     *line_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     {raw:@ignore\\n}
     {raw:\\n}

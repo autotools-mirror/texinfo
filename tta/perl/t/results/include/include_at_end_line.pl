@@ -13,7 +13,7 @@ $result_tree_text{'include_at_end_line'} = '*document_root C1
   *preamble C2
    *normal_command@include C1 l1
    |text_arg:{inc_file.texi}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:inc_file.texi}
      *normal_command@\\n

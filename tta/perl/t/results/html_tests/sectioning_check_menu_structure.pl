@@ -18,15 +18,15 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C3
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {normal_text:Top}
-   *line_arg C2
+   *argument C2
    |node_content:A{1|1}
    |normalized_target:{First-node}
     {ignorable_delimiter:,}
     {normal_text:First node}
-   *line_arg C5
+   *argument C5
    |manual_content:A{2|2}
     {ignorable_delimiter:,}
     {normal_text:(}
@@ -37,11 +37,11 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C1
+   *argument C1
     {ignorable_leading_space:\\n}
   *normal_command@menu C11 sectioning.texi:l5
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 sectioning.texi:l6
     {normal_text:* }
@@ -135,7 +135,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
      {empty_line:\\n}
    *normal_command@end C1 sectioning.texi:l27
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -144,17 +144,17 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
  |node_number:{2}
  |target_identifier:{First-node}
   *arguments_line C4
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {normal_text:First node}
-   *line_arg C1
+   *argument C1
     {ignorable_delimiter:,}
-   *line_arg C2
+   *argument C2
    |node_content:A{1|1}
    |normalized_target:{Top}
     {ignorable_delimiter:,}
     {normal_text:Top}
-   *line_arg C3
+   *argument C3
    |node_content:A{1|1}
    |normalized_target:{Top}
     {ignorable_delimiter:,}
@@ -165,7 +165,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:first node chapter}
     {ignorable_space_after:\\n}
@@ -174,7 +174,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
    {normal_text:first node chapter text\\n}
   *normal_command@menu C6 sectioning.texi:l33
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 sectioning.texi:l34
     {normal_text:* }
@@ -211,7 +211,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
      {empty_line:\\n}
    *normal_command@end C1 sectioning.texi:l38
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -220,7 +220,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
  |node_number:{3}
  |target_identifier:{unnumbered}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:unnumbered}
     {ignorable_space_after:\\n}
@@ -228,14 +228,14 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
  |section_level:{2}
  |section_number:{3}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:unnumbered section}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C6 sectioning.texi:l43
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 sectioning.texi:l44
     {normal_text:* }
@@ -279,7 +279,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
       {normal_text:nu2\\n}
    *normal_command@end C1 sectioning.texi:l48
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -288,7 +288,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
  |node_number:{4}
  |target_identifier:{unnumbered-sub}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:unnumbered sub}
     {ignorable_space_after:\\n}
@@ -296,7 +296,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
  |section_level:{3}
  |section_number:{4}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:unnumbered subsection}
     {ignorable_space_after:\\n}
@@ -305,7 +305,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
  |node_number:{5}
  |target_identifier:{numbered-sub}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:numbered sub}
     {ignorable_space_after:\\n}
@@ -313,7 +313,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
  |section_level:{3}
  |section_number:{5}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:numbered subsection}
     {ignorable_space_after:\\n}
@@ -322,7 +322,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
  |node_number:{6}
  |target_identifier:{unnumbered-sub2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:unnumbered sub2}
     {ignorable_space_after:\\n}
@@ -330,7 +330,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
  |section_level:{3}
  |section_number:{6}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:unnumbered subsection2}
     {ignorable_space_after:\\n}
@@ -339,7 +339,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
  |node_number:{7}
  |target_identifier:{numbered-sub2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:numbered sub2}
     {ignorable_space_after:\\n}
@@ -347,7 +347,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
  |section_level:{3}
  |section_number:{7}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:numbered subsection2}
     {ignorable_space_after:\\n}
@@ -356,7 +356,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
  |node_number:{8}
  |target_identifier:{unnumbered2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:unnumbered2}
     {ignorable_space_after:\\n}
@@ -364,14 +364,14 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
  |section_level:{2}
  |section_number:{8}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:unnumbered section2}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 sectioning.texi:l65
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 sectioning.texi:l66
     {normal_text:*  }
@@ -385,7 +385,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
       {normal_text:\\n}
    *normal_command@end C1 sectioning.texi:l67
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -394,7 +394,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
  |node_number:{9}
  |target_identifier:{numbered-sub3}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:numbered sub3}
     {ignorable_space_after:\\n}
@@ -402,7 +402,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
  |section_level:{3}
  |section_number:{9}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:numbered subsection3}
     {ignorable_space_after:\\n}
@@ -412,7 +412,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
  |node_number:{10}
  |target_identifier:{numbered}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:numbered}
     {ignorable_space_after:\\n}
@@ -421,7 +421,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
  |section_level:{2}
  |section_number:{10}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space:  }
     {normal_text:numbered section}
     {ignorable_space_after:\\n}
@@ -430,14 +430,14 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
  |node_number:{11}
  |target_identifier:{between-node}
   *arguments_line C4
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {normal_text:between node}
-   *line_arg C1
+   *argument C1
     {ignorable_delimiter:,}
-   *line_arg C1
+   *argument C1
     {ignorable_delimiter:,}
-   *line_arg C3
+   *argument C3
    |node_content:A{1|1}
    |normalized_target:{Top}
     {ignorable_delimiter:,}
@@ -451,17 +451,17 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
  |node_number:{12}
  |target_identifier:{Second-node}
   *arguments_line C4
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {normal_text:Second node}
-   *line_arg C2
+   *argument C2
    |node_content:A{1|1}
    |normalized_target:{Third-node-unnumbered}
     {ignorable_delimiter:,}
     {normal_text:Third node unnumbered}
-   *line_arg C1
+   *argument C1
     {ignorable_delimiter:,}
-   *line_arg C3
+   *argument C3
    |node_content:A{1|1}
    |normalized_target:{Top}
     {ignorable_delimiter:,}
@@ -476,7 +476,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
  |section_level:{1}
  |section_number:{11}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:second node chapter}
     {ignorable_space_after:\\n}
@@ -488,7 +488,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
  |node_number:{13}
  |target_identifier:{Third-node-unnumbered}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Third node unnumbered}
     {ignorable_space_after:\\n}
@@ -496,7 +496,7 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
  |section_level:{1}
  |section_number:{12}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:unnumbered chapter}
     {ignorable_space_after:\\n}
@@ -509,17 +509,17 @@ $result_tree_text{'sectioning_check_menu_structure'} = '*document_root C29
  |node_number:{14}
  |target_identifier:{Last-node-no-description}
   *arguments_line C4
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {normal_text:Last node no description}
-   *line_arg C1
+   *argument C1
     {ignorable_delimiter:,}
-   *line_arg C2
+   *argument C2
    |node_content:A{1|1}
    |normalized_target:{Third-node-unnumbered}
     {ignorable_delimiter:,}
     {normal_text:Third node unnumbered}
-   *line_arg C3
+   *argument C3
    |node_content:A{1|1}
    |normalized_target:{Top}
     {ignorable_delimiter:,}

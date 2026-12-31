@@ -13,14 +13,14 @@ $result_tree_text{'defblock_no_defline'} = '*document_root C1
   *preamble
   *normal_command@defblock C3 l1
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *before_defline C1
     *paragraph C1
      {normal_text:misc text inside\\n}
    *normal_command@end C1 l3
    |text_arg:{defblock}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:defblock}
      {ignorable_space_after:\\n}

@@ -13,7 +13,7 @@ $result_tree_text{'unknown_printindex'} = '*document_root C1
   *preamble
   *normal_command@printindex C1 l1
   |global_command_number:{1}
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {normal_text:bidule}
 ';

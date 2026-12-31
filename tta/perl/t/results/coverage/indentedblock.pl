@@ -13,7 +13,7 @@ $result_tree_text{'indentedblock'} = '*document_root C1
   *preamble
   *normal_command@indentedblock C6 l1
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    {spaces_before_paragraph:  }
    *paragraph C1
@@ -23,7 +23,7 @@ $result_tree_text{'indentedblock'} = '*document_root C1
     {normal_text:Text\\n}
    *normal_command@end C1 l5
    |text_arg:{indentedblock}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:indentedblock}
      {ignorable_space_after:\\n}

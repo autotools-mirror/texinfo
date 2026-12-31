@@ -17,7 +17,7 @@ $result_tree_text{'some_at_commands_in_ref_nodes'} = '*document_root C5
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -25,14 +25,14 @@ $result_tree_text{'some_at_commands_in_ref_nodes'} = '*document_root C5
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l5
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 l6
     {normal_text:* }
@@ -104,7 +104,7 @@ $result_tree_text{'some_at_commands_in_ref_nodes'} = '*document_root C5
       {normal_text:\\n}
    *normal_command@end C1 l7
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -113,7 +113,7 @@ $result_tree_text{'some_at_commands_in_ref_nodes'} = '*document_root C5
  |node_number:{2}
  |target_identifier:{A-sc-_00f1-_00e5-TeX-node-_00ef-_00ef-_1e14-_0142-_1e08-_00a1}
   *arguments_line C1
-   *line_arg C16
+   *argument C16
     {ignorable_leading_space: }
     {normal_text:A }
     *normal_command@sc C1 l9
@@ -180,7 +180,7 @@ $result_tree_text{'some_at_commands_in_ref_nodes'} = '*document_root C5
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C16
+   *argument C16
     {ignorable_leading_space:  }
     {normal_text:A }
     *normal_command@sc C1 l10

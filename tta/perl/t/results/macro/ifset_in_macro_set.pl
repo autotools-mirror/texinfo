@@ -29,7 +29,7 @@ $result_tree_text{'ifset_in_macro_set'} = '*document_root C1
     {raw:@end ifset\\n}
     *normal_command@end C1 l5
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
@@ -43,7 +43,7 @@ $result_tree_text{'ifset_in_macro_set'} = '*document_root C1
    >expanded_conditional_command<start;1><p:1>
     >*normal_command@ifset C1 l9:@note
      >*arguments_line C1
-      >*line_arg C3
+      >*argument C3
        >{ignorable_leading_space: }
        >{normal_text:notes}
        >{ignorable_space_after: \\n}
@@ -54,7 +54,7 @@ $result_tree_text{'ifset_in_macro_set'} = '*document_root C1
   >expanded_conditional_command<end;1><p:1>
    >*normal_command@end C1 l9:@note
    >|text_arg:{ifset}
-    >*line_arg C3
+    >*argument C3
      >{ignorable_leading_space: }
      >{normal_text:ifset}
      >>SOURCEMARKS

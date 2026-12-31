@@ -17,7 +17,7 @@ $result_tree_text{'node_line_arguments'} = '*document_root C8
  |node_number:{1}
  |target_identifier:{one-arg1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:one arg1}
     {ignorable_space_after: \\n}
@@ -25,10 +25,10 @@ $result_tree_text{'node_line_arguments'} = '*document_root C8
  |node_number:{2}
  |target_identifier:{one-arg2}
   *arguments_line C2
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {normal_text:one arg2}
-   *line_arg C4
+   *argument C4
    |node_content:A{2|2}
    |normalized_target:{two-arg}
     {ignorable_delimiter:,}
@@ -39,16 +39,16 @@ $result_tree_text{'node_line_arguments'} = '*document_root C8
  |node_number:{3}
  |target_identifier:{one-arg3}
   *arguments_line C3
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {normal_text:one arg3}
-   *line_arg C3
+   *argument C3
    |node_content:A{2|2}
    |normalized_target:{two-arg}
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:two arg}
-   *line_arg C4
+   *argument C4
    |node_content:A{2|2}
    |normalized_target:{three-arg}
     {ignorable_delimiter:,}
@@ -59,22 +59,22 @@ $result_tree_text{'node_line_arguments'} = '*document_root C8
  |node_number:{4}
  |target_identifier:{one-arg4}
   *arguments_line C4
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {normal_text:one arg4}
-   *line_arg C3
+   *argument C3
    |node_content:A{2|2}
    |normalized_target:{two-arg}
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:two arg}
-   *line_arg C3
+   *argument C3
    |node_content:A{2|2}
    |normalized_target:{three-arg}
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:three arg}
-   *line_arg C4
+   *argument C4
    |node_content:A{2|2}
    |normalized_target:{four-arg}
     {ignorable_delimiter:,}
@@ -85,22 +85,22 @@ $result_tree_text{'node_line_arguments'} = '*document_root C8
  |node_number:{5}
  |target_identifier:{one-arg5}
   *arguments_line C4
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {normal_text:one arg5}
-   *line_arg C3
+   *argument C3
    |node_content:A{2|2}
    |normalized_target:{two-arg}
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:two arg}
-   *line_arg C3
+   *argument C3
    |node_content:A{2|2}
    |normalized_target:{three-arg}
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:three arg}
-   *line_arg C4
+   *argument C4
    |node_content:A{2|2}
    |normalized_target:{four-arg-five-arg}
     {ignorable_delimiter:,}
@@ -112,7 +112,7 @@ $result_tree_text{'node_line_arguments'} = '*document_root C8
  |node_number:{6}
  |target_identifier:{comment}
   *arguments_line C1
-   *line_arg C4
+   *argument C4
     {ignorable_leading_space: }
     {normal_text:comment}
     {ignorable_space_after: }
@@ -124,7 +124,7 @@ $result_tree_text{'node_line_arguments'} = '*document_root C8
  |node_number:{7}
  |target_identifier:{arg1-_002c-arg2}
   *arguments_line C3
-   *line_arg C4
+   *argument C4
     {ignorable_leading_space: }
     {normal_text:arg1 }
     *normal_command@comma C1 l10
@@ -132,7 +132,7 @@ $result_tree_text{'node_line_arguments'} = '*document_root C8
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
     {normal_text: arg2}
-   *line_arg C4
+   *argument C4
    |node_content:A{2|3}
    |normalized_target:{_00e7edilla}
     {ignorable_delimiter:,}
@@ -141,7 +141,7 @@ $result_tree_text{'node_line_arguments'} = '*document_root C8
      *following_arg C1
       {normal_text:c}
     {normal_text:edilla}
-   *line_arg C5
+   *argument C5
    |node_content:A{2|2}
    |normalized_target:{comma-in-strong_002c}
     {ignorable_delimiter:,}

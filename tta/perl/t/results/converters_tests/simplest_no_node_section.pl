@@ -16,7 +16,7 @@ $result_tree_text{'simplest_no_node_section'} = '*document_root C2
   *preamble C2
    *normal_command@setfilename C1 simplest_no_node_section.texi:l3
    |text_arg:{simplest_no_node_section.info}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:simplest_no_node_section.info}
      {ignorable_space_after:\\n}

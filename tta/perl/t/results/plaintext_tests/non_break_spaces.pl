@@ -15,7 +15,7 @@ $result_tree_text{'non_break_spaces'} = '*document_root C2
    |global_command_number:{1}
    |input_encoding_name:{utf-8}
    |text_arg:{utf-8}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:utf-8}
      {ignorable_space_after:\\n}
@@ -24,7 +24,7 @@ $result_tree_text{'non_break_spaces'} = '*document_root C2
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}

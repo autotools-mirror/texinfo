@@ -22,7 +22,7 @@ $result_tree_text{'macro_in_def_delimiters'} = '*document_root C1
     {raw:aa(b *c)\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
@@ -32,7 +32,7 @@ $result_tree_text{'macro_in_def_delimiters'} = '*document_root C1
    |def_command:{deffn}
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
-    *line_arg C40
+    *argument C40
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1

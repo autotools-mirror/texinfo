@@ -21,7 +21,7 @@ $result_tree_text{'novalidate_empty_refs'} = '*document_root C5
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -50,18 +50,18 @@ $result_tree_text{'novalidate_empty_refs'} = '*document_root C5
  *normal_command@node C1 l9 {@
 }
   *arguments_line C1
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     *normal_command@\\n
  *normal_command@node C1 l10 {@:}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     *normal_command@:
     {ignorable_space_after:\\n}
  *normal_command@node C1 l11 {@asis{ }}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     *normal_command@asis C1 l11
      *argument C3

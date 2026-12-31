@@ -15,7 +15,7 @@ $result_tree_text{'quotation_in_ref'} = '*document_root C2
  |node_number:{1}
  |target_identifier:{first}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:first}
     {ignorable_space_after:\\n}
@@ -30,13 +30,13 @@ $result_tree_text{'quotation_in_ref'} = '*document_root C2
      {ignorable_leading_space:\\n}
   *normal_command@quotation C3 l4
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:quotation in ref\\n}
    *normal_command@end C1 l6
    |text_arg:{quotation}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation}
      {ignorable_space_after:\\n}

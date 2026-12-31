@@ -15,19 +15,19 @@ $result_tree_text{'table'} = '*document_root C1
   *preamble
   *normal_command@table C3 l2
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@asis l2
      {ignorable_space_after:\\n}
    *table_entry C2
     *table_term C2
      *normal_command@item C1 l3
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:table item}
        {ignorable_space_after:\\n}
      *normal_command@itemx C1 l4
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:table itemx}
        {ignorable_space_after:\\n}
@@ -37,14 +37,14 @@ $result_tree_text{'table'} = '*document_root C1
       {normal_text:In table\\n}
    *normal_command@end C1 l7
    |text_arg:{table}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:table}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@vtable C4 l9
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@samp l9
      *normal_command@c C1
@@ -60,7 +60,7 @@ $result_tree_text{'table'} = '*document_root C1
       {ignorable_space_after:\\n}
     *index_entry_command@cindex C1 l11
     |index_entry:I{cp,1}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:index entry}
       {ignorable_space_after:\\n}
@@ -69,7 +69,7 @@ $result_tree_text{'table'} = '*document_root C1
     *table_term C4
      *normal_command@item C1 l13
      |index_entry:I{vr,1}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:vtable item}
        {ignorable_space_after:\\n}
@@ -81,13 +81,13 @@ $result_tree_text{'table'} = '*document_root C1
         {ignorable_space_after:\\n}
      *index_entry_command@kindex C1 l15
      |index_entry:I{ky,1}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:key}
        {ignorable_space_after:\\n}
      *normal_command@itemx C1 l16
      |index_entry:I{vr,2}
-      *line_arg C4
+      *argument C4
        {ignorable_leading_space: }
        {normal_text:itemx vtable}
        {ignorable_space_after: }
@@ -100,27 +100,27 @@ $result_tree_text{'table'} = '*document_root C1
      {empty_line:\\n}
    *normal_command@end C1 l18
    |text_arg:{vtable}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:vtable}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C3 l20
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@strong l20
      {ignorable_space_after:\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l21
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:unknown command after indicating command}
        {ignorable_space_after:\\n}
    *normal_command@end C1 l22
    |text_arg:{table}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:table}
      {ignorable_space_after:\\n}

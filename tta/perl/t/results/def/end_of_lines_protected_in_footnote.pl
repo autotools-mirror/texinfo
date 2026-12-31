@@ -22,7 +22,7 @@ $result_tree_text{'end_of_lines_protected_in_footnote'} = '*document_root C1
       |def_command:{deffn}
       |index_entry:I{fn,1}
       |original_def_cmdname:{deffn}
-       *line_arg C23
+       *argument C23
         {ignorable_leading_space: }
         *def_category C1
          *def_line_arg C1
@@ -79,7 +79,7 @@ $result_tree_text{'end_of_lines_protected_in_footnote'} = '*document_root C1
         {normal_text:deffn\\n}
       *normal_command@end C1 l7
       |text_arg:{deffn}
-       *line_arg C3
+       *argument C3
         {ignorable_leading_space: }
         {normal_text:deffn}
         {ignorable_space_after:\\n}

@@ -26,7 +26,7 @@ $result_tree_text{'macro_with_error_at_end_line_after_macro'} = '*document_root 
     {raw:@center\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
@@ -37,7 +37,7 @@ $result_tree_text{'macro_with_error_at_end_line_after_macro'} = '*document_root 
      >*argument C1
       >{raw:aaa}
   *normal_command@center C1 l5:@witherror
-   *line_arg C1
+   *argument C1
     {ignorable_leading_space:\\n}
     >SOURCEMARKS
     >macro_expansion<end;1>

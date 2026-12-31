@@ -22,7 +22,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     {raw:atext\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
@@ -38,7 +38,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     {raw:Top\\n}
     *normal_command@end C1 l7
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
@@ -47,7 +47,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >macro_expansion<start;1><p:1>
@@ -61,7 +61,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top atext}
     >SOURCEMARKS
@@ -73,7 +73,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
   *normal_command@subheading C1 l11
   |global_command_number:{1}
   |heading_number:{1}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Comment like: atext}
     >SOURCEMARKS
@@ -107,7 +107,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    {raw:en\\n}
    *normal_command@end C1 l18
    |text_arg:{macro}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
@@ -122,7 +122,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    {raw:@documentlanguage\\n}
    *normal_command@end C1 l21
    |text_arg:{macro}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
@@ -132,7 +132,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    *normal_command@documentlanguage C1 l23
    |global_command_number:{1}
    |text_arg:{en}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space:  }
      >SOURCEMARKS
      >macro_expansion<start;4><p:2>
@@ -152,7 +152,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    *normal_command@documentlanguage C1 l26:@documentlanguagecommand
    |global_command_number:{2}
    |text_arg:{en}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space:  }
      >SOURCEMARKS
      >macro_expansion<end;5>
@@ -171,7 +171,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    {raw:200mm,150mm\\n}
    *normal_command@end C1 l31
    |text_arg:{macro}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
@@ -187,7 +187,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    {raw:@afourpaper\\n}
    *normal_command@end C1 l35
    |text_arg:{macro}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
@@ -197,7 +197,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
   >macro_expansion<start;7>
    >*macro_call@afourpapermacro C1
     >*argument
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >macro_expansion<start;6><p:1>
@@ -214,7 +214,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     >macro_expansion<end;7>
   *normal_command@headings C1 l39
   |global_command_number:{1}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:on line following headings atext}
     >SOURCEMARKS
@@ -224,7 +224,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     >macro_expansion<end;8><p:32>
     {ignorable_space_after:\\n}
   *normal_command@oddfooting C1 l40
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:on line following oddfooting atext}
     >SOURCEMARKS
@@ -234,7 +234,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     >macro_expansion<end;9><p:34>
     {ignorable_space_after:\\n}
   *normal_command@everyheading C1 l41
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:on line following everyheading atext}
     >SOURCEMARKS
@@ -255,14 +255,14 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    {raw:0.1\\n}
    *normal_command@end C1 l45
    |text_arg:{macro}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@need C1 l47
   |misc_args:A{0.1}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >macro_expansion<start;11><p:1>
@@ -288,7 +288,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    {raw:@raisesections\\n}
    *normal_command@end C1 l51
    |text_arg:{macro}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
@@ -312,7 +312,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    {raw:@lowersections\\n}
    *normal_command@end C1 l55
    |text_arg:{macro}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
@@ -327,7 +327,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    {normal_text:definfoenclose phoo,//,\\\\  }
    *normal_command@definfoenclose C1 l58
    |misc_args:A{phoo|//|\\\\}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:phoo,//,\\\\}
      {ignorable_space_after:\\n}
@@ -353,13 +353,13 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    {raw:phi\\n}
    *normal_command@end C1 l64
    |text_arg:{macro}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
   *normal_command@definfoenclose C1 l65
   |misc_args:A{phi|:|:}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >macro_expansion<start;14><p:1>
@@ -391,7 +391,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    {raw:@strong\\n}
    *normal_command@end C1 l71
    |text_arg:{macro}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
@@ -406,7 +406,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    {raw:strong\\n}
    *normal_command@end C1 l74
    |text_arg:{macro}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
@@ -428,7 +428,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
   {empty_line:\\n}
   *normal_command@definfoenclose C1 l78
   |misc_args:A{strong|(strong:|:)}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >macro_expansion<start;16><p:1>
@@ -479,14 +479,14 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    {raw:code\\n}
    *normal_command@end C1 l86
    |text_arg:{macro}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
   *normal_command@kbdinputstyle C1 l87
   |global_command_number:{1}
   |misc_args:A{code}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >macro_expansion<start;19><p:1>
@@ -508,7 +508,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
   {empty_line:\\n}
   *normal_command@example C3 l91
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *preformatted C2
     *normal_command@kbd C1 l92
@@ -520,7 +520,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     {normal_text:\\n}
    *normal_command@end C1 l93
    |text_arg:{example}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
@@ -536,7 +536,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    {raw:asis\\n}
    *normal_command@end C1 l97
    |text_arg:{macro}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
@@ -551,7 +551,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    {raw:0\\n}
    *normal_command@end C1 l100
    |text_arg:{macro}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
@@ -566,7 +566,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    {raw:none\\n}
    *normal_command@end C1 l103
    |text_arg:{macro}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
@@ -581,7 +581,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    {raw:4\\n}
    *normal_command@end C1 l106
    |text_arg:{macro}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
@@ -596,7 +596,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    {raw:6\\n}
    *normal_command@end C1 l109
    |text_arg:{macro}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
@@ -604,7 +604,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
   *normal_command@paragraphindent C1 l111
   |global_command_number:{1}
   |misc_args:A{asis}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >macro_expansion<start;20><p:1>
@@ -617,7 +617,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
   *normal_command@paragraphindent C1 l112
   |global_command_number:{2}
   |misc_args:A{0}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >macro_expansion<start;21><p:1>
@@ -630,7 +630,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
   *normal_command@paragraphindent C1 l113
   |global_command_number:{3}
   |misc_args:A{none}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >macro_expansion<start;22><p:1>
@@ -643,7 +643,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
   *normal_command@paragraphindent C1 l114
   |global_command_number:{4}
   |misc_args:A{4}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >macro_expansion<start;23><p:1>
@@ -656,7 +656,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
   *normal_command@firstparagraphindent C1 l115
   |global_command_number:{1}
   |misc_args:A{none}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >macro_expansion<start;24><p:1>
@@ -669,7 +669,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
   *normal_command@exampleindent C1 l116
   |global_command_number:{1}
   |misc_args:A{6}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >macro_expansion<start;25><p:1>
@@ -691,7 +691,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    {raw:end\\n}
    *normal_command@end C1 l120
    |text_arg:{macro}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
@@ -706,13 +706,13 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    {raw:separate \\n}
    *normal_command@end C1 l123
    |text_arg:{macro}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
   *normal_command@footnotestyle C1 l124
   |misc_args:A{end}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >macro_expansion<start;26><p:1>
@@ -724,7 +724,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
     {ignorable_space_after:\\n}
   *normal_command@footnotestyle C1 l125
   |misc_args:A{separate}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >macro_expansion<start;27><p:1>
@@ -746,7 +746,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    {raw:on\\n}
    *normal_command@end C1 l129
    |text_arg:{macro}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
@@ -761,14 +761,14 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    {raw:off\\n}
    *normal_command@end C1 l132
    |text_arg:{macro}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
   *normal_command@frenchspacing C1 l133
   |global_command_number:{1}
   |misc_args:A{on}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >macro_expansion<start;28><p:1>
@@ -781,7 +781,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
   *normal_command@frenchspacing C1 l134
   |global_command_number:{2}
   |misc_args:A{off}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >macro_expansion<start;29><p:1>
@@ -808,13 +808,13 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    {raw:10\\n}
    *normal_command@end C1 l139
    |text_arg:{macro}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
   *normal_command@fonttextsize C1 l140
   |misc_args:A{10}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >macro_expansion<start;30><p:1>
@@ -840,7 +840,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    {raw:false\\n}
    *normal_command@end C1 l144
    |text_arg:{macro}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
@@ -855,14 +855,14 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    {raw:true\\n}
    *normal_command@end C1 l147
    |text_arg:{macro}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
   *normal_command@allowcodebreaks C1 l148
   |global_command_number:{1}
   |misc_args:A{false}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >macro_expansion<start;31><p:1>
@@ -876,7 +876,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
   *normal_command@allowcodebreaks C1 l150
   |global_command_number:{2}
   |misc_args:A{true}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >macro_expansion<start;32><p:1>
@@ -898,7 +898,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    {raw:@page\\n}
    *normal_command@end C1 l154
    |text_arg:{macro}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
@@ -913,7 +913,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    {raw:@noindent\\n}
    *normal_command@end C1 l157
    |text_arg:{macro}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
@@ -928,7 +928,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    {raw:@refill\\n}
    *normal_command@end C1 l160
    |text_arg:{macro}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
@@ -1072,7 +1072,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    {raw:@contents\\n}
    *normal_command@end C1 l178
    |text_arg:{macro}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
@@ -1104,12 +1104,12 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    {raw:@exdent\\n}
    *normal_command@end C1 l185
    |text_arg:{macro}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
   *normal_command@exdent C1 l186:@exdentmacro
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >macro_expansion<end;45>
@@ -1127,13 +1127,13 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    {raw:2\\n}
    *normal_command@end C1 l190
    |text_arg:{macro}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
   *normal_command@sp C1 l191
   |misc_args:A{2}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >macro_expansion<start;46><p:1>
@@ -1146,7 +1146,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
   {empty_line:\\n}
   *normal_command@menu C3 l193
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 l194
     {normal_text:* }
@@ -1165,7 +1165,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
       {normal_text:\\n}
    *normal_command@end C1 l195
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -1174,7 +1174,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
  |node_number:{2}
  |target_identifier:{node-atext}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:node atext}
     >SOURCEMARKS
@@ -1188,7 +1188,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
@@ -1219,7 +1219,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    {raw:@shortcontents\\n}
    *normal_command@end C1 l204
    |text_arg:{macro}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
@@ -1241,7 +1241,7 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
    {raw:@bye\\n}
    *normal_command@end C1 l209
    |text_arg:{macro}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}

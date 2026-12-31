@@ -14,7 +14,7 @@ $result_tree_text{'inter_item_commands_in_multitable'} = '*document_root C1
   *normal_command@multitable C4 l1
   |max_columns:{1}
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *bracketed_arg C1 l1
       {normal_text:truc}
@@ -37,7 +37,7 @@ $result_tree_text{'inter_item_commands_in_multitable'} = '*document_root C1
       {empty_line:\\n}
       *index_entry_command@cindex C1 l6
       |index_entry:I{cp,1}
-       *line_arg C3
+       *argument C3
         {ignorable_leading_space: }
         {normal_text:index entry between empty lines}
         {ignorable_space_after:\\n}
@@ -56,7 +56,7 @@ $result_tree_text{'inter_item_commands_in_multitable'} = '*document_root C1
          {ignorable_space_after:\\n}
    *normal_command@end C1 l10
    |text_arg:{multitable}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:multitable}
      {ignorable_space_after:\\n}
@@ -64,11 +64,11 @@ $result_tree_text{'inter_item_commands_in_multitable'} = '*document_root C1
   *normal_command@multitable C4 l12
   |max_columns:{2}
    *arguments_line C1
-    *line_arg C2
+    *argument C2
      {ignorable_leading_space: }
      *normal_command@columnfractions C1 l12
      |misc_args:A{0.6|0.4}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:0.6 0.4}
        {ignorable_space_after:\\n}
@@ -117,7 +117,7 @@ $result_tree_text{'inter_item_commands_in_multitable'} = '*document_root C1
        {normal_text:multitable tab 2\\n}
        *index_entry_command@cindex C1 l17
        |index_entry:I{cp,2}
-        *line_arg C3
+        *argument C3
          {ignorable_leading_space: }
          {normal_text:index entry within multitable}
          {ignorable_space_after:\\n}
@@ -130,7 +130,7 @@ $result_tree_text{'inter_item_commands_in_multitable'} = '*document_root C1
        {normal_text:lone mu--ltitable item\\n}
    *normal_command@end C1 l19
    |text_arg:{multitable}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:multitable}
      {ignorable_space_after:\\n}
@@ -138,7 +138,7 @@ $result_tree_text{'inter_item_commands_in_multitable'} = '*document_root C1
   *normal_command@multitable C4 l21
   |max_columns:{1}
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *bracketed_arg C1 l21
       {normal_text:thing}
@@ -148,7 +148,7 @@ $result_tree_text{'inter_item_commands_in_multitable'} = '*document_root C1
      {normal_text:Title\\n}
      *index_entry_command@cindex C1 l23
      |index_entry:I{cp,3}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:cindex}
        {ignorable_space_after:\\n}
@@ -162,7 +162,7 @@ $result_tree_text{'inter_item_commands_in_multitable'} = '*document_root C1
        {normal_text:thing\\n}
    *normal_command@end C1 l25
    |text_arg:{multitable}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:multitable}
      {ignorable_space_after:\\n}

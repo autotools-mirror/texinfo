@@ -16,7 +16,7 @@ $result_tree_text{'text_on_conditional_line_expanded'} = '*document_root C1
    >expanded_conditional_command<start;1>
     >*normal_command@ifnothtml C1 l1
      >*arguments_line C1
-      >*line_arg C3
+      >*argument C3
        >{ignorable_leading_space: }
        >{normal_text:text following ifnothtml,}
        >{ignorable_space_after:\\n}
@@ -26,7 +26,7 @@ $result_tree_text{'text_on_conditional_line_expanded'} = '*document_root C1
    >expanded_conditional_command<end;1><p:2>
     >*normal_command@end C1 l3
     >|text_arg:{ifnothtml}
-     >*line_arg C3
+     >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:ifnothtml}
       >{ignorable_space_after:\\n}

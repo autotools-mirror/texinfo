@@ -24,14 +24,14 @@ $result_tree_text{'node_footnote_use_node_separate'} = '*document_root C8
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C6 node_footnote.texi:l7
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 node_footnote.texi:l8
     {normal_text:* }
@@ -81,7 +81,7 @@ $result_tree_text{'node_footnote_use_node_separate'} = '*document_root C8
       {normal_text:\\n}
    *normal_command@end C1 node_footnote.texi:l12
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -90,7 +90,7 @@ $result_tree_text{'node_footnote_use_node_separate'} = '*document_root C8
  |node_number:{2}
  |target_identifier:{_00e1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     *normal_command@\' C1 node_footnote.texi:l14
      *following_arg C1
@@ -120,7 +120,7 @@ $result_tree_text{'node_footnote_use_node_separate'} = '*document_root C8
  |node_number:{3}
  |target_identifier:{_00e2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     *normal_command@^ C1 node_footnote.texi:l19
      *following_arg C1
@@ -150,7 +150,7 @@ $result_tree_text{'node_footnote_use_node_separate'} = '*document_root C8
  |node_number:{4}
  |target_identifier:{chapter}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
@@ -159,14 +159,14 @@ $result_tree_text{'node_footnote_use_node_separate'} = '*document_root C8
  |section_level:{1}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 node_footnote.texi:l27
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 node_footnote.texi:l28
     {normal_text:* }
@@ -182,7 +182,7 @@ $result_tree_text{'node_footnote_use_node_separate'} = '*document_root C8
       {normal_text:\\n}
    *normal_command@end C1 node_footnote.texi:l29
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -191,7 +191,7 @@ $result_tree_text{'node_footnote_use_node_separate'} = '*document_root C8
  |node_number:{5}
  |target_identifier:{_00e0}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     *normal_command@` C1 node_footnote.texi:l31
      *following_arg C1

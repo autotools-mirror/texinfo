@@ -13,7 +13,7 @@ $result_tree_text{'anchor_in_copying_insertcopying_titlepage'} = '*document_root
   *preamble C4
    *normal_command@copying C3 l1
     *arguments_line C1
-     *line_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     *paragraph C3
      {normal_text:Cop. }
@@ -27,17 +27,17 @@ $result_tree_text{'anchor_in_copying_insertcopying_titlepage'} = '*document_root
      {normal_text:. Ying.\\n}
     *normal_command@end C1 l3
     |text_arg:{copying}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:copying}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@titlepage C8 l5
     *arguments_line C1
-     *line_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     *normal_command@title C1 l6
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:Manual}
       {ignorable_space_after:\\n}
@@ -59,7 +59,7 @@ $result_tree_text{'anchor_in_copying_insertcopying_titlepage'} = '*document_root
       {ignorable_leading_space:\\n}
     *normal_command@end C1 l11
     |text_arg:{titlepage}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:titlepage}
       {ignorable_space_after:\\n}
@@ -68,7 +68,7 @@ $result_tree_text{'anchor_in_copying_insertcopying_titlepage'} = '*document_root
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -76,7 +76,7 @@ $result_tree_text{'anchor_in_copying_insertcopying_titlepage'} = '*document_root
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
@@ -85,7 +85,7 @@ $result_tree_text{'anchor_in_copying_insertcopying_titlepage'} = '*document_root
  |node_number:{2}
  |target_identifier:{Chapter}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}
@@ -94,7 +94,7 @@ $result_tree_text{'anchor_in_copying_insertcopying_titlepage'} = '*document_root
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chap}
     {ignorable_space_after:\\n}

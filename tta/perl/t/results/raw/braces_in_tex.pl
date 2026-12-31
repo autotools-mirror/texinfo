@@ -15,7 +15,7 @@ $result_tree_text{'braces_in_tex'} = '*document_root C1
   *preamble C3
    *normal_command@tex C3 l2
     *arguments_line C1
-     *line_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     *rawpreformatted C5
      {normal_text:$$ \\n}
@@ -25,7 +25,7 @@ $result_tree_text{'braces_in_tex'} = '*document_root C1
      {normal_text:$$\\n}
     *normal_command@end C1 l8
     |text_arg:{tex}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:tex}
       {ignorable_space_after:\\n}
@@ -33,12 +33,12 @@ $result_tree_text{'braces_in_tex'} = '*document_root C1
    {empty_line:\\n}
   *normal_command@example C3 l11
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *preformatted C1
     *normal_command@tex C3 l12
      *arguments_line C1
-      *line_arg C1
+      *argument C1
        {ignorable_leading_space:\\n}
      *rawpreformatted C5
       {normal_text:$$ \\n}
@@ -48,13 +48,13 @@ $result_tree_text{'braces_in_tex'} = '*document_root C1
       {normal_text:$$\\n}
      *normal_command@end C1 l18
      |text_arg:{tex}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:tex}
        {ignorable_space_after:\\n}
    *normal_command@end C1 l19
    |text_arg:{example}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}

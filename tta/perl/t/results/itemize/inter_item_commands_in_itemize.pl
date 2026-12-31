@@ -15,7 +15,7 @@ $result_tree_text{'inter_item_commands_in_itemize'} = '*document_root C5
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -23,7 +23,7 @@ $result_tree_text{'inter_item_commands_in_itemize'} = '*document_root C5
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
@@ -32,7 +32,7 @@ $result_tree_text{'inter_item_commands_in_itemize'} = '*document_root C5
  |node_number:{2}
  |target_identifier:{chapter}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
@@ -41,14 +41,14 @@ $result_tree_text{'inter_item_commands_in_itemize'} = '*document_root C5
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C4 l7
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@minus l7
      {ignorable_space_after:\\n}
@@ -61,7 +61,7 @@ $result_tree_text{'inter_item_commands_in_itemize'} = '*document_root C5
     *index_entry_command@cindex C1 l9
     |element_node:{chapter}
     |index_entry:I{cp,1}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:also a cindex in itemize}
       {ignorable_space_after:\\n}
@@ -72,14 +72,14 @@ $result_tree_text{'inter_item_commands_in_itemize'} = '*document_root C5
      {normal_text:e--mph item\\n}
    *normal_command@end C1 l11
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C5 l13
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@bullet l13
      {ignorable_space_after:\\n}
@@ -87,7 +87,7 @@ $result_tree_text{'inter_item_commands_in_itemize'} = '*document_root C5
     *index_entry_command@cindex C1 l14
     |element_node:{chapter}
     |index_entry:I{cp,2}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:index entry within itemize}
       {ignorable_space_after:\\n}
@@ -102,7 +102,7 @@ $result_tree_text{'inter_item_commands_in_itemize'} = '*document_root C5
     *index_entry_command@cindex C1 l16
     |element_node:{chapter}
     |index_entry:I{cp,3}
-     *line_arg C5
+     *argument C5
       {ignorable_leading_space: }
       {normal_text:index entry right after }
       *normal_command@@
@@ -112,14 +112,14 @@ $result_tree_text{'inter_item_commands_in_itemize'} = '*document_root C5
      {normal_text:i--tem 2\\n}
    *normal_command@end C1 l18
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C4 l20
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *before_item C2
     *normal_command@c C1
@@ -132,7 +132,7 @@ $result_tree_text{'inter_item_commands_in_itemize'} = '*document_root C5
      *index_entry_command@cindex C1 l23
      |element_node:{chapter}
      |index_entry:I{cp,4}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:also a cindex in itemize}
        {ignorable_space_after:\\n}
@@ -143,7 +143,7 @@ $result_tree_text{'inter_item_commands_in_itemize'} = '*document_root C5
      {normal_text:bullet item\\n}
    *normal_command@end C1 l25
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}

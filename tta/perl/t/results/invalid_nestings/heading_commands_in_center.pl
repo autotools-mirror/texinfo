@@ -12,7 +12,7 @@ $result_tree_text{'heading_commands_in_center'} = '*document_root C1
  *before_node_section C2
   *preamble
   *normal_command@center C1 l1
-   *line_arg C10
+   *argument C10
     {ignorable_leading_space: }
     *normal_command@code C1 l1
      *argument C4

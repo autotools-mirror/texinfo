@@ -13,14 +13,14 @@ $result_tree_text{'item_in_ref'} = '*document_root C1
   *preamble
   *normal_command@table C4 l1
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@asis l1
      {ignorable_space_after:\\n}
    *table_entry C2
     *table_term C1
      *normal_command@item C1 l2
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:first item}
        {ignorable_space_after:\\n}
@@ -43,13 +43,13 @@ $result_tree_text{'item_in_ref'} = '*document_root C1
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l6
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:second item}
        {ignorable_space_after:\\n}
    *normal_command@end C1 l7
    |text_arg:{table}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:table}
      {ignorable_space_after:\\n}

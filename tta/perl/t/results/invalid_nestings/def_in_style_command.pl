@@ -21,7 +21,7 @@ $result_tree_text{'def_in_style_command'} = '*document_root C1
    |def_command:{defun}
    |index_entry:I{fn,1}
    |original_def_cmdname:{defun}
-    *line_arg C7
+    *argument C7
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -41,7 +41,7 @@ $result_tree_text{'def_in_style_command'} = '*document_root C1
      {normal_text:text\\n}
    *normal_command@end C1 l4
    |text_arg:{defun}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:defun}
      {ignorable_space_after:\\n}

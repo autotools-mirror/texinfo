@@ -13,7 +13,7 @@ $result_tree_text{'definfoenclose_no_braces'} = '*document_root C1
   *preamble C1
    *normal_command@definfoenclose C1 l1
    |misc_args:A{phoo|;|:}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:phoo,;,:}
      {ignorable_space_after:\\n}

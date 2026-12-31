@@ -14,7 +14,7 @@ $result_tree_text{'multitable_not_closed'} = '*document_root C1
   *normal_command@multitable C1 l1
   |max_columns:{2}
    *arguments_line C1
-    *line_arg C5
+    *argument C5
      {ignorable_leading_space: }
      *bracketed_arg C1 l1
       {normal_text:r}

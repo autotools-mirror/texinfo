@@ -18,7 +18,7 @@ $result_tree_text{'simplest_test_prefix'} = '*document_root C3
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}

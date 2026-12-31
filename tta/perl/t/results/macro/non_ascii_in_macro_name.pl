@@ -21,7 +21,7 @@ $result_tree_text{'non_ascii_in_macro_name'} = '*document_root C1
     {raw:(@`{\\a\\})\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}

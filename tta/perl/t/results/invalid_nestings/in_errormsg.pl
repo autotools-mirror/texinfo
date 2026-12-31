@@ -48,20 +48,20 @@ $result_tree_text{'in_errormsg'} = '*document_root C1
     {ignorable_leading_space:\\n}
   *normal_command@table C3 l6
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@asis l6
      {ignorable_space_after:\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l7
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:item}
        {ignorable_space_after:\\n}
    *normal_command@end C1 l8
    |text_arg:{table}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:table}
      {ignorable_space_after:\\n}

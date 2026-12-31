@@ -13,51 +13,51 @@ $result_tree_text{'nested_indentedblock'} = '*document_root C1
   *preamble
   *normal_command@example C4 l1
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *preformatted C1
     {normal_text:in example\\n}
    *normal_command@indentedblock C3 l3
     *arguments_line C1
-     *line_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     *preformatted C1
      {normal_text:   f  f  f``g\\n}
     *normal_command@end C1 l5
     |text_arg:{indentedblock}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:indentedblock}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l6
    |text_arg:{example}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@indentedblock C5 l8
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    {spaces_before_paragraph:   }
    *paragraph C1
     {normal_text:v  v  v``a\\n}
    *normal_command@example C3 l10
     *arguments_line C1
-     *line_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     *preformatted C1
      {normal_text:in example\\n}
     *normal_command@end C1 l12
     |text_arg:{example}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:example}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l13
    |text_arg:{indentedblock}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:indentedblock}
      {ignorable_space_after:\\n}

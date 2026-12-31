@@ -26,7 +26,7 @@ $result_tree_text{'zero_argument_comment'} = '*document_root C1
     {raw:in foo\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
@@ -43,7 +43,7 @@ $result_tree_text{'zero_argument_comment'} = '*document_root C1
     {raw:in bar\\n}
     *normal_command@end C1 l7
     |text_arg:{macro}
-     *line_arg C2
+     *argument C2
       {ignorable_leading_space: }
       {normal_text:macro}
 ';

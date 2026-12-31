@@ -13,7 +13,7 @@ $result_tree_text{'katex_with_texinfo'} = '*document_root C1
   *preamble
   *normal_command@displaymath C7 l1
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    {normal_text:a}
    *normal_command@sup C1 l2
@@ -39,7 +39,7 @@ $result_tree_text{'katex_with_texinfo'} = '*document_root C1
    {normal_text:\\n}
    *normal_command@end C1 l3
    |text_arg:{displaymath}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:displaymath}
      {ignorable_space_after:\\n}

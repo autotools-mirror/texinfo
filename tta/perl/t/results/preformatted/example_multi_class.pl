@@ -13,19 +13,19 @@ $result_tree_text{'example_multi_class'} = '*document_root C1
   *preamble
   *normal_command@example C3 l1
    *arguments_line C4
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:C++}
      {ignorable_space_after: }
-    *line_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:gothic}
-    *line_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:purple}
-    *line_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:embed}
@@ -62,7 +62,7 @@ $result_tree_text{'example_multi_class'} = '*document_root C1
     {normal_text:\\n}
    *normal_command@end C1 l16
    |text_arg:{example}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}

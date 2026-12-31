@@ -32,7 +32,7 @@ $result_tree_text{'bad_formal_arg'} = '*document_root C1
     {raw:in bad macro\\n}
     *normal_command@end C1 l4
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
@@ -55,7 +55,7 @@ $result_tree_text{'bad_formal_arg'} = '*document_root C1
     {raw:bad space\\n}
     *normal_command@end C1 l8
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
@@ -78,7 +78,7 @@ $result_tree_text{'bad_formal_arg'} = '*document_root C1
     {raw:@end macro\\n}
     *normal_command@end C1 l15
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}

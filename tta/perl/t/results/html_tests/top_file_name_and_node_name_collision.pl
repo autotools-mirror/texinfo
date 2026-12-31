@@ -15,7 +15,7 @@ $result_tree_text{'top_file_name_and_node_name_collision'} = '*document_root C6
  |node_number:{1}
  |target_identifier:{my-node}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:my node}
     {ignorable_space_after:\\n}
@@ -24,7 +24,7 @@ $result_tree_text{'top_file_name_and_node_name_collision'} = '*document_root C6
  |section_level:{1}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chap my node}
     {ignorable_space_after:\\n}
@@ -33,7 +33,7 @@ $result_tree_text{'top_file_name_and_node_name_collision'} = '*document_root C6
  |node_number:{2}
  |target_identifier:{other-node}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:other node}
     {ignorable_space_after:\\n}
@@ -42,7 +42,7 @@ $result_tree_text{'top_file_name_and_node_name_collision'} = '*document_root C6
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
@@ -52,7 +52,7 @@ $result_tree_text{'top_file_name_and_node_name_collision'} = '*document_root C6
  |section_number:{3}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}

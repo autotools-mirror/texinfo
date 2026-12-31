@@ -17,10 +17,10 @@ $result_tree_text{'simple'} = '*document_root C1
   |global_command_number:{1}
   |target_identifier:{Label}
    *arguments_line C2
-    *line_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {normal_text:Type}
-    *line_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:Label}
@@ -37,7 +37,7 @@ $result_tree_text{'simple'} = '*document_root C1
    {ignorable_leading_space:\\n}
    *normal_command@end C1 l5
    |text_arg:{float}
-    *line_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {normal_text:float}
 ';

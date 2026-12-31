@@ -13,31 +13,31 @@ $result_tree_text{'empty_quotation'} = '*document_root C1
   *preamble
   *normal_command@quotation C2 l1
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *normal_command@end C1 l2
    |text_arg:{quotation}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@quotation C2 l4
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:Empty}
      {ignorable_space_after:\\n}
    *normal_command@end C1 l5
    |text_arg:{quotation}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@quotation C2 l7
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@asis C1 l7
       *argument C2
@@ -46,20 +46,20 @@ $result_tree_text{'empty_quotation'} = '*document_root C1
      {ignorable_space_after:\\n}
    *normal_command@end C1 l8
    |text_arg:{quotation}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@quotation C2 l10
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@*
      {ignorable_space_after:\\n}
    *normal_command@end C1 l11
    |text_arg:{quotation}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation}
      {ignorable_space_after:\\n}

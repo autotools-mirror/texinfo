@@ -32,7 +32,7 @@ $result_tree_text{'value_on_ifset'} = '*document_root C1
    >expanded_conditional_command<start;1><p:1>
     >*normal_command@ifset C1 l4
      >*arguments_line C1
-      >*line_arg C3
+      >*argument C3
        >{ignorable_leading_space: }
        >>SOURCEMARKS
        >>value_expansion<start;1><p:1>{x}
@@ -51,7 +51,7 @@ $result_tree_text{'value_on_ifset'} = '*document_root C1
    >expanded_conditional_command<end;1><p:9>
     >*normal_command@end C1 l6
     >|text_arg:{ifset}
-     >*line_arg C3
+     >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:ifset}
       >{ignorable_space_after:\\n}
@@ -60,7 +60,7 @@ $result_tree_text{'value_on_ifset'} = '*document_root C1
   >ignored_conditional_block<1><p:1>
    >*normal_command@ifset C5 l8
     >*arguments_line C1
-     >*line_arg C3
+     >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:b}
       >{ignorable_space_after:\\n}
@@ -69,7 +69,7 @@ $result_tree_text{'value_on_ifset'} = '*document_root C1
     >{raw:@end ifset\\n}
     >*normal_command@end C1 l12
     >|text_arg:{ifset}
-     >*line_arg C3
+     >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:ifset}
       >{ignorable_space_after:\\n}

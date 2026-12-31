@@ -15,7 +15,7 @@ $result_tree_text{'item_container'} = '*document_root C1
   *preamble
   *normal_command@itemize C3 l2
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:+}
      {ignorable_space_after:\\n}
@@ -26,14 +26,14 @@ $result_tree_text{'item_container'} = '*document_root C1
      {normal_text:i--tem +\\n}
    *normal_command@end C1 l4
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l6
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@bullet l6
      {ignorable_space_after:\\n}
@@ -45,14 +45,14 @@ $result_tree_text{'item_container'} = '*document_root C1
      {normal_text:b--ullet\\n}
    *normal_command@end C1 l9
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l11
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *normal_command@item C2 l12
    |item_number:{1}
@@ -61,7 +61,7 @@ $result_tree_text{'item_container'} = '*document_root C1
      {normal_text:no itemize argument\\n}
    *normal_command@end C1 l13
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}

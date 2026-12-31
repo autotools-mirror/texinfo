@@ -14,7 +14,7 @@ $result_tree_text{'thischapter_in_math_in_evenfooting'} = '*document_root C1
    {empty_line:\\n}
   *preamble C1
    *normal_command@evenfooting C1 l2
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@math C1 l2
       *argument C4

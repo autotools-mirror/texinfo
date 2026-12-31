@@ -18,7 +18,7 @@ $result_tree_text{'navigation_no_header_vertical'} = '*document_root C10
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -26,14 +26,14 @@ $result_tree_text{'navigation_no_header_vertical'} = '*document_root C10
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:File used for navigation testing}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 navigation.texi:l6
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 navigation.texi:l7
     {normal_text:* }
@@ -47,7 +47,7 @@ $result_tree_text{'navigation_no_header_vertical'} = '*document_root C10
       {normal_text:\\n}
    *normal_command@end C1 navigation.texi:l8
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -56,7 +56,7 @@ $result_tree_text{'navigation_no_header_vertical'} = '*document_root C10
  |node_number:{2}
  |target_identifier:{chapter}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
@@ -65,14 +65,14 @@ $result_tree_text{'navigation_no_header_vertical'} = '*document_root C10
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:First chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 navigation.texi:l13
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 navigation.texi:l14
     {normal_text:* }
@@ -86,7 +86,7 @@ $result_tree_text{'navigation_no_header_vertical'} = '*document_root C10
       {normal_text:\\n}
    *normal_command@end C1 navigation.texi:l15
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -95,7 +95,7 @@ $result_tree_text{'navigation_no_header_vertical'} = '*document_root C10
  |node_number:{3}
  |target_identifier:{section}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:section}
     {ignorable_space_after:\\n}
@@ -104,7 +104,7 @@ $result_tree_text{'navigation_no_header_vertical'} = '*document_root C10
  |section_level:{2}
  |section_number:{3}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Section in chapter}
     {ignorable_space_after:\\n}
@@ -151,7 +151,7 @@ $result_tree_text{'navigation_no_header_vertical'} = '*document_root C10
   {empty_line:\\n}
   *normal_command@menu C3 navigation.texi:l47
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 navigation.texi:l48
     {normal_text:* }
@@ -165,7 +165,7 @@ $result_tree_text{'navigation_no_header_vertical'} = '*document_root C10
       {normal_text:\\n}
    *normal_command@end C1 navigation.texi:l49
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -174,7 +174,7 @@ $result_tree_text{'navigation_no_header_vertical'} = '*document_root C10
  |node_number:{4}
  |target_identifier:{subsection}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:subsection}
     {ignorable_space_after:\\n}
@@ -183,7 +183,7 @@ $result_tree_text{'navigation_no_header_vertical'} = '*document_root C10
  |section_level:{3}
  |section_number:{4}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Sub section in section}
     {ignorable_space_after:\\n}

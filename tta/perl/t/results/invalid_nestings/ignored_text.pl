@@ -15,7 +15,7 @@ $result_tree_text{'ignored_text'} = '*document_root C2
  |node_number:{1}
  |target_identifier:{before-ignore}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:before ignore}
     {ignorable_space_after: }
@@ -23,7 +23,7 @@ $result_tree_text{'ignored_text'} = '*document_root C2
     >ignored_conditional_block<1><p:1>
      >*normal_command@ifinfo C1 l1
       >*arguments_line C1
-       >*line_arg C1
+       >*argument C1
         >{ignorable_leading_space:\\n}
   *paragraph C1
    {normal_text:in ifinfo\\n}

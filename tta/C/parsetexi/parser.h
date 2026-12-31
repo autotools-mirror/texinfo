@@ -45,7 +45,7 @@ ELEMENT *close_commands (ELEMENT *current, enum command_id closed_block_cmd,
 ELEMENT *close_all_style_commands (ELEMENT *current,
                                enum command_id closed_block_cmd,
                                enum command_id interrupting_cmd);
-enum command_id line_arg_cmd (const ELEMENT *current);
+const ELEMENT *argument_command (const ELEMENT *current);
 ELEMENT *close_current (ELEMENT *current,
                         enum command_id closed_block_cmd,
                         enum command_id interrupting_cmd);

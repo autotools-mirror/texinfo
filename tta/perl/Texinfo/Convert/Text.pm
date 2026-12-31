@@ -553,7 +553,7 @@ sub _convert($$) {
     $cmdname = $element->{'cmdname'};
     if ($cmdname eq 'item'
         and exists($element->{'contents'})
-        and $element->{'contents'}->[0]->{'type'} eq 'line_arg') {
+        and $element->{'contents'}->[0]->{'type'} eq 'argument') {
       $data_cmdname = 'item_LINE';
     } elsif ($element->{'type'} eq 'definfoenclose_command') {
       $data_cmdname = 'definfoenclose_command';

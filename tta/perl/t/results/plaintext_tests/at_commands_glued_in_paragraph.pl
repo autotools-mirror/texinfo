@@ -96,7 +96,7 @@ $result_tree_text{'at_commands_glued_in_paragraph'} = '*document_root C1
    {normal_text:sp}
   *normal_command@sp C1 l12
   |misc_args:A{4}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:4}
     {ignorable_space_after:\\n}
@@ -112,7 +112,7 @@ $result_tree_text{'at_commands_glued_in_paragraph'} = '*document_root C1
    {normal_text:index}
    *index_entry_command@cindex C1 l14
    |index_entry:I{cp,1}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:index}
      {ignorable_space_after:\\n}

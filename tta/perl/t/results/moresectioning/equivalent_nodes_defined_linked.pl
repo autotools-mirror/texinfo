@@ -15,10 +15,10 @@ $result_tree_text{'equivalent_nodes_defined_linked'} = '*document_root C3
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C2
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {normal_text:Top}
-   *line_arg C4
+   *argument C4
    |node_content:A{2|2}
    |normalized_target:{chap}
     {ignorable_delimiter:,}
@@ -32,7 +32,7 @@ $result_tree_text{'equivalent_nodes_defined_linked'} = '*document_root C3
   {empty_line:\\n}
   *normal_command@menu C3 l3
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 l4
     {normal_text:* }
@@ -50,7 +50,7 @@ $result_tree_text{'equivalent_nodes_defined_linked'} = '*document_root C3
       {normal_text:\\n}
    *normal_command@end C1 l5
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -59,7 +59,7 @@ $result_tree_text{'equivalent_nodes_defined_linked'} = '*document_root C3
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
@@ -68,10 +68,10 @@ $result_tree_text{'equivalent_nodes_defined_linked'} = '*document_root C3
   |float_type:{Figure}
   |global_command_number:{1}
    *arguments_line C2
-    *line_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {normal_text:Figure}
-    *line_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      *normal_command@samp C1 l9
@@ -84,7 +84,7 @@ $result_tree_text{'equivalent_nodes_defined_linked'} = '*document_root C3
     {normal_text:A figure\\n}
    *normal_command@end C1 l11
    |text_arg:{float}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
@@ -92,7 +92,7 @@ $result_tree_text{'equivalent_nodes_defined_linked'} = '*document_root C3
   *normal_command@listoffloats C1 l13
   |float_type:{Figure}
   |global_command_number:{1}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Figure}
     {ignorable_space_after:\\n}

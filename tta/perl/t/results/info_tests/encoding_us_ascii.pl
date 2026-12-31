@@ -17,7 +17,7 @@ $result_tree_text{'encoding_us_ascii'} = '*document_root C2
    |global_command_number:{1}
    |input_encoding_name:{us-ascii}
    |text_arg:{US-ASCII}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:US-ASCII}
      {ignorable_space_after:\\n}
@@ -26,7 +26,7 @@ $result_tree_text{'encoding_us_ascii'} = '*document_root C2
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}

@@ -37,7 +37,7 @@ $result_tree_text{'macro_call_empty_middle_arg'} = '*document_root C1
     {raw:third \\cc\\,\\n}
     *normal_command@end C1 l5
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}

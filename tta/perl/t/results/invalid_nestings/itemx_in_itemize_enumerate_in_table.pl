@@ -13,14 +13,14 @@ $result_tree_text{'itemx_in_itemize_enumerate_in_table'} = '*document_root C1
   *preamble
   *normal_command@table C3 l1
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@strong l1
      {ignorable_space_after:\\n}
    *table_entry C2
     *table_term C1
      *normal_command@item C1 l2
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:item}
        {ignorable_space_after:\\n}
@@ -30,41 +30,41 @@ $result_tree_text{'itemx_in_itemize_enumerate_in_table'} = '*document_root C1
       {normal_text:In item, nested itemize\\n}
      *normal_command@itemize C3 l5
       *arguments_line C1
-       *line_arg C1
+       *argument C1
         {ignorable_leading_space:\\n}
       *before_item C1
        *normal_command@itemx C1 l6
-        *line_arg C3
+        *argument C3
          {ignorable_leading_space: }
          {normal_text:in nested itemize itemx}
          {ignorable_space_after:\\n}
       *normal_command@end C1 l7
       |text_arg:{itemize}
-       *line_arg C3
+       *argument C3
         {ignorable_leading_space: }
         {normal_text:itemize}
         {ignorable_space_after:\\n}
      {empty_line:\\n}
      *normal_command@enumerate C3 l9
       *arguments_line C1
-       *line_arg C1
+       *argument C1
         {ignorable_leading_space:\\n}
       *before_item C1
        *normal_command@itemx C1 l10
-        *line_arg C3
+        *argument C3
          {ignorable_leading_space: }
          {normal_text:in nested enumerate itemx}
          {ignorable_space_after:\\n}
       *normal_command@end C1 l11
       |text_arg:{enumerate}
-       *line_arg C3
+       *argument C3
         {ignorable_leading_space: }
         {normal_text:enumerate}
         {ignorable_space_after:\\n}
      {empty_line:\\n}
    *normal_command@end C1 l13
    |text_arg:{table}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:table}
      {ignorable_space_after:\\n}

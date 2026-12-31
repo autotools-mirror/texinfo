@@ -13,7 +13,7 @@ $result_tree_text{'comments_on_misc_command_line'} = '*document_root C1
   *preamble C4
    *normal_command@setfilename C1 l1
    |text_arg:{comments_on_misc_command_line.info}
-    *line_arg C4
+    *argument C4
      {ignorable_leading_space:  }
      {normal_text:comments_on_misc_command_line.info}
      {ignorable_space_after:  }
@@ -24,7 +24,7 @@ $result_tree_text{'comments_on_misc_command_line'} = '*document_root C1
        {ignorable_space_after:\\n}
    *normal_command@definfoenclose C1 l2
    |misc_args:A{phoo|;|:}
-    *line_arg C4
+    *argument C4
      {ignorable_leading_space: }
      {normal_text:phoo,;,:}
      {ignorable_space_after:  }
@@ -36,7 +36,7 @@ $result_tree_text{'comments_on_misc_command_line'} = '*document_root C1
    *normal_command@firstparagraphindent C1 l3
    |global_command_number:{1}
    |misc_args:A{none}
-    *line_arg C4
+    *argument C4
      {ignorable_leading_space: }
      {normal_text:none}
      {ignorable_space_after: }
@@ -63,7 +63,7 @@ $result_tree_text{'comments_on_misc_command_line'} = '*document_root C1
       {raw:(noarg)}
       {ignorable_space_after:\\n}
   *normal_command@pagesizes C1 l6
-   *line_arg C4
+   *argument C4
     {ignorable_leading_space: }
     {normal_text:200mm}
     {ignorable_space_after: }
@@ -73,7 +73,7 @@ $result_tree_text{'comments_on_misc_command_line'} = '*document_root C1
       {raw:pagesizes  (line)}
       {ignorable_space_after:\\n}
   *normal_command@everyheading C1 l7
-   *line_arg C7
+   *argument C7
     {ignorable_leading_space: }
     *normal_command@thispage
     {normal_text: }

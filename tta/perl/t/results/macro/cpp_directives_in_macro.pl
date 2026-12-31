@@ -28,7 +28,7 @@ $result_tree_text{'cpp_directives_in_macro'} = '*document_root C1
     {raw:\\out\\\\n}
     *normal_command@end C1 cpp_directives_in_macro.texi:l4
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}

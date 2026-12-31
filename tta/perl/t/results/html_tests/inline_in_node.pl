@@ -12,7 +12,7 @@ $result_tree_text{'inline_in_node'} = '*document_root C5
  *before_node_section C1
   *preamble C2
    *normal_command@settitle C1 l1
-    *line_arg C5
+    *argument C5
      {ignorable_leading_space: }
      *normal_command@inlineraw C2 l1
      |inline_index:{1}
@@ -39,7 +39,7 @@ $result_tree_text{'inline_in_node'} = '*document_root C5
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -47,14 +47,14 @@ $result_tree_text{'inline_in_node'} = '*document_root C5
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C1
+   *argument C1
     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l6 {@inlineraw{html,<code class="tnode">}One@inlineraw{html,</code>}}
  |node_number:{2}
  |target_identifier:{htmlOnehtml}
   *arguments_line C1
-   *line_arg C5
+   *argument C5
     {ignorable_leading_space: }
     *normal_command@inlineraw C2 l6
     |inline_index:{1}
@@ -81,7 +81,7 @@ $result_tree_text{'inline_in_node'} = '*document_root C5
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C5
+   *argument C5
     {ignorable_leading_space: }
     *normal_command@inlineraw C2 l7
     |inline_index:{1}

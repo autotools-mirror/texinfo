@@ -15,10 +15,10 @@ $result_tree_text{'double_top_in_menu'} = '*document_root C3
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C2
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {normal_text:ToP}
-   *line_arg C4
+   *argument C4
    |node_content:A{2|2}
    |normalized_target:{Top}
     {ignorable_delimiter:,}
@@ -30,7 +30,7 @@ $result_tree_text{'double_top_in_menu'} = '*document_root C3
   {empty_line:\\n}
   *normal_command@menu C4 l4
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 l5
     {normal_text:* }
@@ -54,7 +54,7 @@ $result_tree_text{'double_top_in_menu'} = '*document_root C3
       {normal_text:myself\\n}
    *normal_command@end C1 l7
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -62,17 +62,17 @@ $result_tree_text{'double_top_in_menu'} = '*document_root C3
  *normal_command@node C2 l9 {top}
  |node_number:{2}
   *arguments_line C4
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {normal_text:top}
-   *line_arg C1
+   *argument C1
     {ignorable_delimiter:,}
-   *line_arg C2
+   *argument C2
    |node_content:A{1|1}
    |normalized_target:{Top}
     {ignorable_delimiter:,}
     {normal_text:ToP}
-   *line_arg C3
+   *argument C3
    |node_content:A{1|1}
    |normalized_target:{Top}
     {ignorable_delimiter:,}

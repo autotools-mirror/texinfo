@@ -20,7 +20,7 @@ $result_tree_text{'multitable_in_style_command'} = '*document_root C1
   *normal_command@multitable C3 l3
   |max_columns:{2}
    *arguments_line C1
-    *line_arg C5
+    *argument C5
      {ignorable_leading_space: }
      *bracketed_arg C1 l3
       {normal_text:truc}
@@ -43,7 +43,7 @@ $result_tree_text{'multitable_in_style_command'} = '*document_root C1
        {normal_text:machin\\n}
    *normal_command@end C1 l5
    |text_arg:{multitable}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:multitable}
      {ignorable_space_after:\\n}

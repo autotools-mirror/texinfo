@@ -16,7 +16,7 @@ $result_tree_text{'test_fill_gaps_in_sectioning'} = '*document_root C6
  |section_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
@@ -27,7 +27,7 @@ $result_tree_text{'test_fill_gaps_in_sectioning'} = '*document_root C6
  |section_number:{2}
  |target_identifier:{Chap}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chap}
     {ignorable_space_after:\\n}
@@ -38,7 +38,7 @@ $result_tree_text{'test_fill_gaps_in_sectioning'} = '*document_root C6
  |section_number:{3}
  |target_identifier:{Section}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Section}
     {ignorable_space_after:\\n}
@@ -47,7 +47,7 @@ $result_tree_text{'test_fill_gaps_in_sectioning'} = '*document_root C6
  |section_level:{3}
  |section_number:{4}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     *normal_command@asis C1
      *argument C2
@@ -60,7 +60,7 @@ $result_tree_text{'test_fill_gaps_in_sectioning'} = '*document_root C6
  |section_number:{5}
  |target_identifier:{There}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:There}
     {ignorable_space_after:\\n}

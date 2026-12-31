@@ -14,7 +14,7 @@ $result_tree_text{'documentlanguage_generated_master_menu'} = '*document_root C1
    *normal_command@documentlanguage C1 l1
    |global_command_number:{1}
    |text_arg:{pt}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:pt}
      {ignorable_space_after:\\n}
@@ -22,7 +22,7 @@ $result_tree_text{'documentlanguage_generated_master_menu'} = '*document_root C1
    *normal_command@documentlanguage C1 l3
    |global_command_number:{2}
    |text_arg:{de}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:de}
      {ignorable_space_after:\\n}
@@ -31,7 +31,7 @@ $result_tree_text{'documentlanguage_generated_master_menu'} = '*document_root C1
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -39,7 +39,7 @@ $result_tree_text{'documentlanguage_generated_master_menu'} = '*document_root C1
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
@@ -49,7 +49,7 @@ $result_tree_text{'documentlanguage_generated_master_menu'} = '*document_root C1
  |section_level:{0}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Part I}
     {ignorable_space_after:\\n}
@@ -58,7 +58,7 @@ $result_tree_text{'documentlanguage_generated_master_menu'} = '*document_root C1
  |node_number:{2}
  |target_identifier:{chapter}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
@@ -67,7 +67,7 @@ $result_tree_text{'documentlanguage_generated_master_menu'} = '*document_root C1
  |section_level:{1}
  |section_number:{3}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chap}
     {ignorable_space_after:\\n}
@@ -75,7 +75,7 @@ $result_tree_text{'documentlanguage_generated_master_menu'} = '*document_root C1
   *normal_command@documentlanguage C1 l13
   |global_command_number:{3}
   |text_arg:{fr}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:fr}
     {ignorable_space_after:\\n}
@@ -85,7 +85,7 @@ $result_tree_text{'documentlanguage_generated_master_menu'} = '*document_root C1
  |section_level:{0}
  |section_number:{4}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Part II}
     {ignorable_space_after:\\n}
@@ -94,7 +94,7 @@ $result_tree_text{'documentlanguage_generated_master_menu'} = '*document_root C1
  |node_number:{3}
  |target_identifier:{other-chap}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:other chap}
     {ignorable_space_after:\\n}
@@ -103,7 +103,7 @@ $result_tree_text{'documentlanguage_generated_master_menu'} = '*document_root C1
  |section_level:{1}
  |section_number:{5}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Other chap}
     {ignorable_space_after:\\n}
@@ -111,7 +111,7 @@ $result_tree_text{'documentlanguage_generated_master_menu'} = '*document_root C1
   *normal_command@documentlanguage C1 l20
   |global_command_number:{4}
   |text_arg:{hr}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space:  }
     {normal_text:hr}
     {ignorable_space_after:\\n}
@@ -120,7 +120,7 @@ $result_tree_text{'documentlanguage_generated_master_menu'} = '*document_root C1
  |node_number:{4}
  |target_identifier:{appendix}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:appendix}
     {ignorable_space_after:\\n}
@@ -129,7 +129,7 @@ $result_tree_text{'documentlanguage_generated_master_menu'} = '*document_root C1
  |section_level:{1}
  |section_number:{6}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:App}
     {ignorable_space_after:\\n}

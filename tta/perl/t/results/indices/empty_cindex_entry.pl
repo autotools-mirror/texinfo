@@ -15,7 +15,7 @@ $result_tree_text{'empty_cindex_entry'} = '*document_root C3
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -23,12 +23,12 @@ $result_tree_text{'empty_cindex_entry'} = '*document_root C3
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
   *index_entry_command@cindex C1 l3
-   *line_arg C1
+   *argument C1
     {ignorable_leading_space:\\n}
 ';
 

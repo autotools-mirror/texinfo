@@ -9950,7 +9950,7 @@ html_convert_item_command (CONVERTER *self, const enum command_id cmd,
         }
     }
   else if (element->e.c->contents.number > 0
-           && element->e.c->contents.list[0]->type == ET_line_arg)
+           && element->e.c->contents.list[0]->type == ET_argument)
     {
       if (! empty_spaces_argument (element->e.c->contents.list[0]))
         {

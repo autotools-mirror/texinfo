@@ -1526,7 +1526,7 @@ html_convert_tree_append (CONVERTER *self, const ELEMENT *element,
                   && command_data[data_cmd].data == LINE_line)
               || ((cmd == CM_item || cmd == CM_itemx)
                   && element->e.c->contents.number > 0
-                  && element->e.c->contents.list[0]->type == ET_line_arg)
+                  && element->e.c->contents.list[0]->type == ET_argument)
               || (cmd == CM_quotation || cmd == CM_smallquotation)
               || cmd == CM_float
               || cmd == CM_cartouche)

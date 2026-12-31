@@ -16,7 +16,7 @@ $result_tree_text{'inter_item_commands_in_def'} = '*document_root C1
    |def_command:{deffn}
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
-    *line_arg C9
+    *argument C9
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -49,7 +49,7 @@ $result_tree_text{'inter_item_commands_in_def'} = '*document_root C1
    |def_command:{deffn}
    |index_entry:I{fn,2}
    |original_def_cmdname:{deffnx}
-    *line_arg C7
+    *argument C7
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -66,7 +66,7 @@ $result_tree_text{'inter_item_commands_in_def'} = '*document_root C1
    *inter_def_item C1
     *index_entry_command@cindex C1 l5
     |index_entry:I{cp,1}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:between deffnx}
       {ignorable_space_after:\\n}
@@ -74,7 +74,7 @@ $result_tree_text{'inter_item_commands_in_def'} = '*document_root C1
    |def_command:{deffn}
    |index_entry:I{fn,3}
    |original_def_cmdname:{deffnx}
-    *line_arg C7
+    *argument C7
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -101,7 +101,7 @@ $result_tree_text{'inter_item_commands_in_def'} = '*document_root C1
    *def_item C3
     *index_entry_command@cindex C1 l7
     |index_entry:I{cp,2}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:cindex in deff item}
       {ignorable_space_after:\\n}
@@ -110,7 +110,7 @@ $result_tree_text{'inter_item_commands_in_def'} = '*document_root C1
      {normal_text:In deff item.\\n}
    *normal_command@end C1 l10
    |text_arg:{deffn}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deffn}
      {ignorable_space_after:\\n}

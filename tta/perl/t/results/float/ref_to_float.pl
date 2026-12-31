@@ -17,10 +17,10 @@ $result_tree_text{'ref_to_float'} = '*document_root C1
   |global_command_number:{1}
   |target_identifier:{Label1}
    *arguments_line C2
-    *line_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {normal_text:Text}
-    *line_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:Label1}
@@ -29,7 +29,7 @@ $result_tree_text{'ref_to_float'} = '*document_root C1
     {normal_text:Float\\n}
    *normal_command@end C1 l3
    |text_arg:{float}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
@@ -40,9 +40,9 @@ $result_tree_text{'ref_to_float'} = '*document_root C1
   |global_command_number:{2}
   |target_identifier:{Label2}
    *arguments_line C2
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space: }
-    *line_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:Label2}
@@ -51,7 +51,7 @@ $result_tree_text{'ref_to_float'} = '*document_root C1
     {normal_text:In foat 2.\\n}
    *normal_command@end C1 l7
    |text_arg:{float}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}

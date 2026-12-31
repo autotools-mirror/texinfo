@@ -23,14 +23,14 @@ $result_tree_text{'ifclear_in_ifset_set'} = '*document_root C1
    >expanded_conditional_command<start;1><p:1>
     >*normal_command@ifset C1 l4
      >*arguments_line C1
-      >*line_arg C3
+      >*argument C3
        >{ignorable_leading_space: }
        >{normal_text:a}
        >{ignorable_space_after:\\n}
    >expanded_conditional_command<start;2><p:1>
     >*normal_command@ifclear C1 l5
      >*arguments_line C1
-      >*line_arg C4
+      >*argument C4
        >{ignorable_leading_space: }
        >{normal_text:ok}
        >{ignorable_space_after: }
@@ -41,7 +41,7 @@ $result_tree_text{'ifclear_in_ifset_set'} = '*document_root C1
          >{ignorable_space_after:\\n}
    *normal_command@end C1 l6
    |text_arg:{junky   - ok, ignored}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:junky   - ok, ignored}
      {ignorable_space_after:\\n}

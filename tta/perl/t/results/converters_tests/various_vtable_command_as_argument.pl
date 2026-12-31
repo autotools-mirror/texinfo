@@ -15,7 +15,7 @@ $result_tree_text{'various_vtable_command_as_argument'} = '*document_root C7
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -23,7 +23,7 @@ $result_tree_text{'various_vtable_command_as_argument'} = '*document_root C7
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
@@ -32,7 +32,7 @@ $result_tree_text{'various_vtable_command_as_argument'} = '*document_root C7
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
@@ -41,14 +41,14 @@ $result_tree_text{'various_vtable_command_as_argument'} = '*document_root C7
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chap}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@vtable C5 l7
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@inlineraw l7
      {ignorable_space_after:\\n}
@@ -57,7 +57,7 @@ $result_tree_text{'various_vtable_command_as_argument'} = '*document_root C7
      *normal_command@item C1 l8
      |element_node:{chap}
      |index_entry:I{vr,1}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:html}
        {ignorable_space_after:\\n}
@@ -66,7 +66,7 @@ $result_tree_text{'various_vtable_command_as_argument'} = '*document_root C7
      *normal_command@item C1 l9
      |element_node:{chap}
      |index_entry:I{vr,2}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:docbook}
        {ignorable_space_after:\\n}
@@ -75,20 +75,20 @@ $result_tree_text{'various_vtable_command_as_argument'} = '*document_root C7
      *normal_command@item C1 l10
      |element_node:{chap}
      |index_entry:I{vr,3}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:titi}
        {ignorable_space_after:\\n}
    *normal_command@end C1 l11
    |text_arg:{vtable}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:vtable}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@vtable C3 l13
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@image l13
      {ignorable_space_after:\\n}
@@ -97,27 +97,27 @@ $result_tree_text{'various_vtable_command_as_argument'} = '*document_root C7
      *normal_command@item C1 l14
      |element_node:{chap}
      |index_entry:I{vr,4}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:first}
        {ignorable_space_after:\\n}
      *normal_command@itemx C1 l15
      |element_node:{chap}
      |index_entry:I{vr,5}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:second}
        {ignorable_space_after:\\n}
    *normal_command@end C1 l16
    |text_arg:{vtable}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:vtable}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@vtable C3 l18
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@footnote l18
      {ignorable_space_after:\\n}
@@ -126,27 +126,27 @@ $result_tree_text{'various_vtable_command_as_argument'} = '*document_root C7
      *normal_command@item C1 l19
      |element_node:{chap}
      |index_entry:I{vr,6}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:aa}
        {ignorable_space_after:\\n}
      *normal_command@itemx C1 l20
      |element_node:{chap}
      |index_entry:I{vr,7}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:bb}
        {ignorable_space_after:\\n}
    *normal_command@end C1 l21
    |text_arg:{vtable}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:vtable}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@vtable C3 l23
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@caption l23
      {ignorable_space_after:\\n}
@@ -155,27 +155,27 @@ $result_tree_text{'various_vtable_command_as_argument'} = '*document_root C7
      *normal_command@item C1 l24
      |element_node:{chap}
      |index_entry:I{vr,8}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:caa}
        {ignorable_space_after:\\n}
      *normal_command@itemx C1 l25
      |element_node:{chap}
      |index_entry:I{vr,9}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:cbb}
        {ignorable_space_after:\\n}
    *normal_command@end C1 l26
    |text_arg:{vtable}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:vtable}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@vtable C4 l28
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@math l28
      {ignorable_space_after:\\n}
@@ -184,7 +184,7 @@ $result_tree_text{'various_vtable_command_as_argument'} = '*document_root C7
      *normal_command@item C1 l29
      |element_node:{chap}
      |index_entry:I{vr,10}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:a + b}
        {ignorable_space_after:\\n}
@@ -193,7 +193,7 @@ $result_tree_text{'various_vtable_command_as_argument'} = '*document_root C7
      *normal_command@item C1 l30
      |element_node:{chap}
      |index_entry:I{vr,11}
-      *line_arg C4
+      *argument C4
        {ignorable_leading_space: }
        {normal_text:a}
        *normal_command@sup C1 l30
@@ -204,14 +204,14 @@ $result_tree_text{'various_vtable_command_as_argument'} = '*document_root C7
        {ignorable_space_after:\\n}
    *normal_command@end C1 l31
    |text_arg:{vtable}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:vtable}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@vtable C3 l33
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@anchor l33
      {ignorable_space_after:\\n}
@@ -220,27 +220,27 @@ $result_tree_text{'various_vtable_command_as_argument'} = '*document_root C7
      *normal_command@item C1 l34
      |element_node:{chap}
      |index_entry:I{vr,12}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:anchor 1}
        {ignorable_space_after:\\n}
      *normal_command@itemx C1 l35
      |element_node:{chap}
      |index_entry:I{vr,13}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:anchor 2}
        {ignorable_space_after:\\n}
    *normal_command@end C1 l36
    |text_arg:{vtable}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:vtable}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@vtable C3 l38
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@verb l38
      {ignorable_space_after:\\n}
@@ -249,20 +249,20 @@ $result_tree_text{'various_vtable_command_as_argument'} = '*document_root C7
      *normal_command@item C1 l39
      |element_node:{chap}
      |index_entry:I{vr,14}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text::uu:}
        {ignorable_space_after:\\n}
      *normal_command@itemx C1 l40
      |element_node:{chap}
      |index_entry:I{vr,15}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:?nn?}
        {ignorable_space_after:\\n}
    *normal_command@end C1 l41
    |text_arg:{vtable}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:vtable}
      {ignorable_space_after:\\n}
@@ -272,7 +272,7 @@ $result_tree_text{'various_vtable_command_as_argument'} = '*document_root C7
  |node_number:{3}
  |target_identifier:{Indices}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Indices}
     {ignorable_space_after:\\n}
@@ -281,7 +281,7 @@ $result_tree_text{'various_vtable_command_as_argument'} = '*document_root C7
  |section_level:{1}
  |section_number:{3}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Print the index}
     {ignorable_space_after:\\n}
@@ -289,7 +289,7 @@ $result_tree_text{'various_vtable_command_as_argument'} = '*document_root C7
   *normal_command@printindex C1 l46
   |global_command_number:{1}
   |misc_args:A{vr}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:vr}
     {ignorable_space_after:\\n}

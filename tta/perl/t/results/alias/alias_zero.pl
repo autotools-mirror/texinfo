@@ -13,7 +13,7 @@ $result_tree_text{'alias_zero'} = '*document_root C1
   *preamble C1
    *normal_command@alias C1 l1
    |misc_args:A{0|strong}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:0 = strong}
      {ignorable_space_after:\\n}

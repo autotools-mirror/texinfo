@@ -15,7 +15,7 @@ $result_tree_text{'lowered_subsubsection'} = '*document_root C16
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -23,12 +23,12 @@ $result_tree_text{'lowered_subsubsection'} = '*document_root C16
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C1
+   *argument C1
     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l4
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 l5
     {normal_text:* }
@@ -42,7 +42,7 @@ $result_tree_text{'lowered_subsubsection'} = '*document_root C16
       {normal_text:\\n}
    *normal_command@end C1 l6
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -51,7 +51,7 @@ $result_tree_text{'lowered_subsubsection'} = '*document_root C16
  |node_number:{2}
  |target_identifier:{Chapter}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}
@@ -60,14 +60,14 @@ $result_tree_text{'lowered_subsubsection'} = '*document_root C16
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l11
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 l12
     {normal_text:* }
@@ -81,7 +81,7 @@ $result_tree_text{'lowered_subsubsection'} = '*document_root C16
       {normal_text:\\n}
    *normal_command@end C1 l13
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -90,7 +90,7 @@ $result_tree_text{'lowered_subsubsection'} = '*document_root C16
  |node_number:{3}
  |target_identifier:{Section}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Section}
     {ignorable_space_after:\\n}
@@ -99,14 +99,14 @@ $result_tree_text{'lowered_subsubsection'} = '*document_root C16
  |section_level:{2}
  |section_number:{3}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Section}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l18
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 l19
     {normal_text:* }
@@ -120,7 +120,7 @@ $result_tree_text{'lowered_subsubsection'} = '*document_root C16
       {normal_text:\\n}
    *normal_command@end C1 l20
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -129,7 +129,7 @@ $result_tree_text{'lowered_subsubsection'} = '*document_root C16
  |node_number:{4}
  |target_identifier:{Subsection}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Subsection}
     {ignorable_space_after:\\n}
@@ -138,14 +138,14 @@ $result_tree_text{'lowered_subsubsection'} = '*document_root C16
  |section_level:{3}
  |section_number:{4}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Subsection}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 l25
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 l26
     {normal_text:* }
@@ -169,7 +169,7 @@ $result_tree_text{'lowered_subsubsection'} = '*document_root C16
       {normal_text:\\n}
    *normal_command@end C1 l28
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -178,7 +178,7 @@ $result_tree_text{'lowered_subsubsection'} = '*document_root C16
  |node_number:{5}
  |target_identifier:{Subsubsection}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Subsubsection}
     {ignorable_space_after:\\n}
@@ -187,7 +187,7 @@ $result_tree_text{'lowered_subsubsection'} = '*document_root C16
  |section_level:{4}
  |section_number:{5}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Subsubsection}
     {ignorable_space_after:\\n}
@@ -199,7 +199,7 @@ $result_tree_text{'lowered_subsubsection'} = '*document_root C16
  |node_number:{6}
  |target_identifier:{Lowered-subsec}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Lowered subsec}
     {ignorable_space_after:\\n}
@@ -209,14 +209,14 @@ $result_tree_text{'lowered_subsubsection'} = '*document_root C16
  |section_level:{4}
  |section_number:{6}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Lowered subsec}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l37
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 l38
     {normal_text:* }
@@ -230,7 +230,7 @@ $result_tree_text{'lowered_subsubsection'} = '*document_root C16
       {normal_text:\\n}
    *normal_command@end C1 l39
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -239,7 +239,7 @@ $result_tree_text{'lowered_subsubsection'} = '*document_root C16
  |node_number:{7}
  |target_identifier:{Lowered-subsubsection}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Lowered subsubsection}
     {ignorable_space_after:\\n}
@@ -249,7 +249,7 @@ $result_tree_text{'lowered_subsubsection'} = '*document_root C16
  |section_level:{4}
  |section_number:{7}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Lowered subsubsection}
     {ignorable_space_after:\\n}

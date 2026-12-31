@@ -13,7 +13,7 @@ $result_tree_text{'copying_not_closed'} = '*document_root C1
   *preamble C1
    *normal_command@copying C3 l1
     *arguments_line C1
-     *line_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     {empty_line:\\n}
     *paragraph C1

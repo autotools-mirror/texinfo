@@ -16,7 +16,7 @@ $result_tree_text{'empty_def_command'} = '*document_root C1
    |def_command:{deffn}
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
-    *line_arg C5
+    *argument C5
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -28,7 +28,7 @@ $result_tree_text{'empty_def_command'} = '*document_root C1
      {ignorable_space_after:\\n}
    *normal_command@end C1 l2
    |text_arg:{deffn}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deffn}
      {ignorable_space_after:\\n}
@@ -38,7 +38,7 @@ $result_tree_text{'empty_def_command'} = '*document_root C1
    |def_command:{deffn}
    |index_entry:I{fn,2}
    |original_def_cmdname:{deffn}
-    *line_arg C9
+    *argument C9
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -60,7 +60,7 @@ $result_tree_text{'empty_def_command'} = '*document_root C1
    |def_command:{deffn}
    |index_entry:I{fn,3}
    |original_def_cmdname:{deffnx}
-    *line_arg C5
+    *argument C5
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -72,7 +72,7 @@ $result_tree_text{'empty_def_command'} = '*document_root C1
      {ignorable_space_after:\\n}
    *normal_command@end C1 l6
    |text_arg:{deffn}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deffn}
      {ignorable_space_after:\\n}

@@ -15,7 +15,7 @@ $result_tree_text{'printindex_set_direction'} = '*document_root C11
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -23,7 +23,7 @@ $result_tree_text{'printindex_set_direction'} = '*document_root C11
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
@@ -32,7 +32,7 @@ $result_tree_text{'printindex_set_direction'} = '*document_root C11
  |node_number:{2}
  |target_identifier:{Chapter}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}
@@ -41,7 +41,7 @@ $result_tree_text{'printindex_set_direction'} = '*document_root C11
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
@@ -49,21 +49,21 @@ $result_tree_text{'printindex_set_direction'} = '*document_root C11
   *index_entry_command@cindex C1 l7
   |element_node:{Chapter}
   |index_entry:I{cp,1}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:CC}
     {ignorable_space_after:\\n}
   *index_entry_command@vindex C1 l8
   |element_node:{Chapter}
   |index_entry:I{vr,1}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:VV}
     {ignorable_space_after:\\n}
   *index_entry_command@findex C1 l9
   |element_node:{Chapter}
   |index_entry:I{fn,1}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:FF}
     {ignorable_space_after:\\n}
@@ -73,7 +73,7 @@ $result_tree_text{'printindex_set_direction'} = '*document_root C11
  |node_number:{3}
  |target_identifier:{Vindex}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Vindex}
     {ignorable_space_after:\\n}
@@ -82,7 +82,7 @@ $result_tree_text{'printindex_set_direction'} = '*document_root C11
  |section_level:{1}
  |section_number:{3}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Vindex}
     {ignorable_space_after:\\n}
@@ -90,7 +90,7 @@ $result_tree_text{'printindex_set_direction'} = '*document_root C11
   *normal_command@printindex C1 l14
   |global_command_number:{1}
   |misc_args:A{vr}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:vr}
     {ignorable_space_after:\\n}
@@ -100,7 +100,7 @@ $result_tree_text{'printindex_set_direction'} = '*document_root C11
  |node_number:{4}
  |target_identifier:{Cindex}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Cindex}
     {ignorable_space_after:\\n}
@@ -109,7 +109,7 @@ $result_tree_text{'printindex_set_direction'} = '*document_root C11
  |section_level:{1}
  |section_number:{4}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Cindex}
     {ignorable_space_after:\\n}
@@ -117,7 +117,7 @@ $result_tree_text{'printindex_set_direction'} = '*document_root C11
   *normal_command@printindex C1 l19
   |global_command_number:{2}
   |misc_args:A{cp}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:cp}
     {ignorable_space_after:\\n}
@@ -127,7 +127,7 @@ $result_tree_text{'printindex_set_direction'} = '*document_root C11
  |node_number:{5}
  |target_identifier:{Findex}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Findex}
     {ignorable_space_after:\\n}
@@ -136,7 +136,7 @@ $result_tree_text{'printindex_set_direction'} = '*document_root C11
  |section_level:{1}
  |section_number:{5}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Findex}
     {ignorable_space_after:\\n}
@@ -144,7 +144,7 @@ $result_tree_text{'printindex_set_direction'} = '*document_root C11
   *normal_command@printindex C1 l24
   |global_command_number:{3}
   |misc_args:A{fn}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:fn}
     {ignorable_space_after:\\n}

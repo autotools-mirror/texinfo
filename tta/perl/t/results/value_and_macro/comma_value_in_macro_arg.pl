@@ -43,7 +43,7 @@ $result_tree_text{'comma_value_in_macro_arg'} = '*document_root C1
     {raw:result: @emph{\\arg1\\} protected \\\\ -> \\\\arg1\\\\ @emph{\\arg2\\}\\n}
     *normal_command@end C1 l5
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}

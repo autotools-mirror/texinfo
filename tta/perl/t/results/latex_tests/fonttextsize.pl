@@ -13,7 +13,7 @@ $result_tree_text{'fonttextsize'} = '*document_root C10
   *preamble C2
    *normal_command@fonttextsize C1 l1
    |misc_args:A{10}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:10}
      {ignorable_space_after:\\n}
@@ -22,7 +22,7 @@ $result_tree_text{'fonttextsize'} = '*document_root C10
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -30,7 +30,7 @@ $result_tree_text{'fonttextsize'} = '*document_root C10
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:section top}
     {ignorable_space_after:\\n}
@@ -39,7 +39,7 @@ $result_tree_text{'fonttextsize'} = '*document_root C10
  |node_number:{2}
  |target_identifier:{chapter}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
@@ -48,7 +48,7 @@ $result_tree_text{'fonttextsize'} = '*document_root C10
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}
@@ -59,7 +59,7 @@ $result_tree_text{'fonttextsize'} = '*document_root C10
  |section_number:{3}
  |target_identifier:{section}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:section}
     {ignorable_space_after:\\n}
@@ -70,7 +70,7 @@ $result_tree_text{'fonttextsize'} = '*document_root C10
  |section_number:{4}
  |target_identifier:{Subsection-10pts}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Subsection 10pts}
     {ignorable_space_after:\\n}
@@ -79,7 +79,7 @@ $result_tree_text{'fonttextsize'} = '*document_root C10
   {empty_line:\\n}
   *normal_command@fonttextsize C1 l14
   |misc_args:A{11}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:11}
     {ignorable_space_after:\\n}
@@ -89,7 +89,7 @@ $result_tree_text{'fonttextsize'} = '*document_root C10
  |section_number:{5}
  |target_identifier:{Subsection-11pts}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Subsection 11pts}
     {ignorable_space_after:\\n}
@@ -98,7 +98,7 @@ $result_tree_text{'fonttextsize'} = '*document_root C10
    {normal_text:In 11pts\\n}
   {empty_line:\\n}
   *normal_command@fonttextsize C1 l19
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:8}
     {ignorable_space_after:\\n}
@@ -108,7 +108,7 @@ $result_tree_text{'fonttextsize'} = '*document_root C10
  |section_number:{6}
  |target_identifier:{Subsection-8pts}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Subsection 8pts}
     {ignorable_space_after:\\n}
@@ -117,7 +117,7 @@ $result_tree_text{'fonttextsize'} = '*document_root C10
    {normal_text:In 8pts\\n}
   {empty_line:\\n}
   *normal_command@fonttextsize C1 l24
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:15}
     {ignorable_space_after:\\n}
@@ -127,7 +127,7 @@ $result_tree_text{'fonttextsize'} = '*document_root C10
  |section_number:{7}
  |target_identifier:{Subsection-15pts}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Subsection 15pts}
     {ignorable_space_after:\\n}

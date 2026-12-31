@@ -13,7 +13,7 @@ $result_tree_text{'table_in_itemize'} = '*document_root C1
   *preamble
   *normal_command@itemize C5 l1
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@bullet l1
      {ignorable_space_after:\\n}
@@ -27,14 +27,14 @@ $result_tree_text{'table_in_itemize'} = '*document_root C1
     {ignorable_leading_space:\\n}
     *normal_command@table C4 l4
      *arguments_line C1
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        *normal_command@asis l4
        {ignorable_space_after:\\n}
      *table_entry C2
       *table_term C1
        *normal_command@item C1 l5
-        *line_arg C3
+        *argument C3
          {ignorable_leading_space: }
          {normal_text:table one}
          {ignorable_space_after:\\n}
@@ -47,7 +47,7 @@ $result_tree_text{'table_in_itemize'} = '*document_root C1
      *table_entry C2
       *table_term C1
        *normal_command@item C1 l9
-        *line_arg C3
+        *argument C3
          {ignorable_leading_space: }
          {normal_text:table two}
          {ignorable_space_after:\\n}
@@ -59,7 +59,7 @@ $result_tree_text{'table_in_itemize'} = '*document_root C1
         {normal_text:New para.\\n}
      *normal_command@end C1 l13
      |text_arg:{table}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:table}
        {ignorable_space_after:\\n}
@@ -70,7 +70,7 @@ $result_tree_text{'table_in_itemize'} = '*document_root C1
      {normal_text:item three\\n}
    *normal_command@end C1 l15
    |text_arg:{itemize}
-    *line_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {normal_text:itemize}
 ';

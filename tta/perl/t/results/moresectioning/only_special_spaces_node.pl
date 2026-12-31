@@ -17,7 +17,7 @@ $result_tree_text{'only_special_spaces_node'} = '*document_root C16
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -25,7 +25,7 @@ $result_tree_text{'only_special_spaces_node'} = '*document_root C16
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
@@ -34,7 +34,7 @@ $result_tree_text{'only_special_spaces_node'} = '*document_root C16
  |node_number:{2}
  |target_identifier:{_2002_2003_2002}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:   }
     {ignorable_space_after:\\n}
@@ -43,14 +43,14 @@ $result_tree_text{'only_special_spaces_node'} = '*document_root C16
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:EN QUAD| | EM QUAD| | EN SPACE| |}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 only_special_spaces_node.texi:l8
   *arguments_line C1
-   *line_arg C1
+   *argument C1
     {ignorable_leading_space: \\t\\f\\n}
  *normal_command@chapter C2 only_special_spaces_node.texi:l9 {CHARACTER TABULATION|	| FORM FEED|| LINE TABULATION||}
  |section_heading_number:{2}
@@ -58,14 +58,14 @@ $result_tree_text{'only_special_spaces_node'} = '*document_root C16
  |section_number:{3}
  |target_identifier:{CHARACTER-TABULATION_007c-_007c-FORM-FEED_007c-_007c-LINE-TABULATION_007c-_007c}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:CHARACTER TABULATION|\\t| FORM FEED|\\f| LINE TABULATION||}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 only_special_spaces_node.texi:l11
   *arguments_line C1
-   *line_arg C1
+   *argument C1
     {ignorable_leading_space: \\r\\n}
  *normal_command@chapter C2 only_special_spaces_node.texi:l12 {CARRIAGE RETURN|'."\r".'|}
  |section_heading_number:{3}
@@ -73,7 +73,7 @@ $result_tree_text{'only_special_spaces_node'} = '*document_root C16
  |section_number:{4}
  |target_identifier:{CARRIAGE-RETURN_007c-_007c}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:CARRIAGE RETURN|\\r|}
     {ignorable_space_after:\\n}
@@ -82,7 +82,7 @@ $result_tree_text{'only_special_spaces_node'} = '*document_root C16
  |node_number:{3}
  |target_identifier:{_0085_00a0_1680}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:  }
     {ignorable_space_after:\\n}
@@ -91,7 +91,7 @@ $result_tree_text{'only_special_spaces_node'} = '*document_root C16
  |section_level:{1}
  |section_number:{5}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:NO-BREAK SPACE| |}
     {ignorable_space_after:\\n}
@@ -110,7 +110,7 @@ $result_tree_text{'only_special_spaces_node'} = '*document_root C16
  |node_number:{4}
  |target_identifier:{_180e_2003}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:᠎ }
     {ignorable_space_after:\\n}
@@ -119,7 +119,7 @@ $result_tree_text{'only_special_spaces_node'} = '*document_root C16
  |section_level:{1}
  |section_number:{6}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:EM SPACE| |}
     {ignorable_space_after:\\n}
@@ -138,7 +138,7 @@ $result_tree_text{'only_special_spaces_node'} = '*document_root C16
  |node_number:{5}
  |target_identifier:{_2004_2005_2006_2007_2008_2009_200a_202f_205f_3000}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:         　}
     {ignorable_space_after:\\n}
@@ -147,7 +147,7 @@ $result_tree_text{'only_special_spaces_node'} = '*document_root C16
  |section_level:{1}
  |section_number:{7}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:THREE-PER-EM SPACE| | FOUR-PER-EM SPACE| | SIX-PER-EM SPACE| | PUNCTUATION SPACE| | THIN SPACE| | HAIR SPACE| | NARROW NO-BREAK SPACE| | IDEOGRAPHIC SPACE|　|}
     {ignorable_space_after:\\n}

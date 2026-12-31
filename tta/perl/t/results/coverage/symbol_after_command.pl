@@ -13,26 +13,26 @@ $result_tree_text{'symbol_after_command'} = '*document_root C1
   *preamble
   *normal_command@table C9 l1
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@asis l1
      {ignorable_space_after:\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l2
-      *line_arg C2
+      *argument C2
        {normal_text:. dot}
        {ignorable_space_after:\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l3
-      *line_arg C2
+      *argument C2
        {normal_text:, comma}
        {ignorable_space_after:\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l4
-      *line_arg C4
+      *argument C4
        *normal_command@@
        {normal_text: }
        *normal_command@@
@@ -40,7 +40,7 @@ $result_tree_text{'symbol_after_command'} = '*document_root C1
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l5
-      *line_arg C4
+      *argument C4
        *normal_command@{
        {normal_text: }
        *normal_command@{
@@ -48,24 +48,24 @@ $result_tree_text{'symbol_after_command'} = '*document_root C1
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l6
-      *line_arg C2
+      *argument C2
        {normal_text:! exclam}
        {ignorable_space_after:\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l7
-      *line_arg C2
+      *argument C2
        {normal_text:\'\' quotes}
        {ignorable_space_after:\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l8
-      *line_arg C2
+      *argument C2
        {normal_text:: colon}
        {ignorable_space_after:\\n}
    *normal_command@end C1 l9
    |text_arg:{table}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:table}
      {ignorable_space_after:\\n}

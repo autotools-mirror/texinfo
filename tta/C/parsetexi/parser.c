@@ -1190,7 +1190,7 @@ kbd_formatted_as_code (void)
 int
 parent_of_command_as_argument (ELEMENT *current)
 {
-  return current->type == ET_line_arg
+  return current->type == ET_argument
     && current->e.c->parent->e.c->parent
     && (current->e.c->parent->e.c->parent->e.c->cmd == CM_itemize
         || parsed_command_data(current->e.c->parent->e.c->parent->e.c->cmd).data
@@ -1305,14 +1305,14 @@ check_valid_nesting (ELEMENT *current, enum command_id cmd)
 
   /* first three conditions check if in the main contents of the commands
      or in the arguments where there is checking of nesting */
-  if (outer_flags & CF_root && current->type != ET_line_arg)
+  if (outer_flags & CF_root && current->type != ET_argument)
     ok = 1;
   else if (outer_flags & CF_block
-           && current->type != ET_line_arg)
+           && current->type != ET_argument)
     ok = 1;
   else if ((outer == CM_item
            || outer == CM_itemx)
-           && current->type != ET_line_arg)
+           && current->type != ET_argument)
     ok = 1;
   else if (outer_flags & CF_contain_plain_text)
     {
@@ -2607,7 +2607,7 @@ process_remaining_on_line (ELEMENT **current_inout, const char **line_inout)
               && counter_value (&count_remaining_args,
                                 current->e.c->parent->e.c->parent) > 0))
         current = handle_comma (current, &line);
-      else if (current->type == ET_line_arg
+      else if (current->type == ET_argument
               /* this avoids detecting the comma in @cindex as being on the
                  node line in the following case:
                  @node some node

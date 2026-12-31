@@ -13,7 +13,7 @@ $result_tree_text{'two_footnotes_in_nodes_separate'} = '*document_root C5
   *preamble C1
    *normal_command@footnotestyle C1 l1
    |misc_args:A{separate}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:separate}
      {ignorable_space_after:\\n}
@@ -21,7 +21,7 @@ $result_tree_text{'two_footnotes_in_nodes_separate'} = '*document_root C5
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -29,7 +29,7 @@ $result_tree_text{'two_footnotes_in_nodes_separate'} = '*document_root C5
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:2 footnotes in 2 nodes}
     {ignorable_space_after:\\n}
@@ -64,7 +64,7 @@ $result_tree_text{'two_footnotes_in_nodes_separate'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@menu C3 l13
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 l14
     {normal_text:* }
@@ -78,7 +78,7 @@ $result_tree_text{'two_footnotes_in_nodes_separate'} = '*document_root C5
       {normal_text:\\n}
    *normal_command@end C1 l15
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -87,7 +87,7 @@ $result_tree_text{'two_footnotes_in_nodes_separate'} = '*document_root C5
  |node_number:{2}
  |target_identifier:{chapter}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
@@ -96,7 +96,7 @@ $result_tree_text{'two_footnotes_in_nodes_separate'} = '*document_root C5
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}

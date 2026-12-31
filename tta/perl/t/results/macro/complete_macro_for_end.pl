@@ -22,14 +22,14 @@ $result_tree_text{'complete_macro_for_end'} = '*document_root C1
     {raw:@end cartouche\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
   *normal_command@cartouche C2 l5
    *arguments_line C1
-    *line_arg C1
+    *argument C1
     >SOURCEMARKS
     >macro_expansion<start;1>
      >*macro_call@theend C1
@@ -37,7 +37,7 @@ $result_tree_text{'complete_macro_for_end'} = '*document_root C1
      {ignorable_leading_space:\\n}
    *normal_command@end C1 l6:@theend
    |text_arg:{cartouche}
-    *line_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {normal_text:cartouche}
      >SOURCEMARKS

@@ -15,7 +15,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -23,7 +23,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top section}
     {ignorable_space_after:\\n}
@@ -32,7 +32,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
  |node_number:{2}
  |target_identifier:{chapter}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
@@ -41,7 +41,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
@@ -52,7 +52,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
-    *line_arg C9
+    *argument C9
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -87,7 +87,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      {normal_text:\\n}
    *normal_command@end C1 l9
    |text_arg:{deffn}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deffn}
      {ignorable_space_after:\\n}
@@ -98,7 +98,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,2}
    |original_def_cmdname:{deffn}
-    *line_arg C9
+    *argument C9
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -141,7 +141,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      {normal_text:\\n}
    *normal_command@end C1 l13
    |text_arg:{deffn}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deffn}
      {ignorable_space_after:\\n}
@@ -152,7 +152,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,3}
    |original_def_cmdname:{deffn}
-    *line_arg C9
+    *argument C9
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -203,7 +203,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      {normal_text:\\n}
    *normal_command@end C1 l17
    |text_arg:{deffn}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deffn}
      {ignorable_space_after:\\n}
@@ -214,7 +214,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,4}
    |original_def_cmdname:{defspec}
-    *line_arg C21
+    *argument C21
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -256,7 +256,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,5}
    |original_def_cmdname:{defspecx}
-    *line_arg C20
+    *argument C20
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -315,7 +315,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,6}
    |original_def_cmdname:{defspecx}
-    *line_arg C20
+    *argument C20
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -374,7 +374,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,7}
    |original_def_cmdname:{defspecx}
-    *line_arg C20
+    *argument C20
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -433,7 +433,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,8}
    |original_def_cmdname:{defspecx}
-    *line_arg C20
+    *argument C20
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -492,7 +492,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,9}
    |original_def_cmdname:{defspecx}
-    *line_arg C20
+    *argument C20
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -551,7 +551,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,10}
    |original_def_cmdname:{defspecx}
-    *line_arg C20
+    *argument C20
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -622,7 +622,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,11}
    |original_def_cmdname:{defspecx}
-    *line_arg C20
+    *argument C20
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -693,7 +693,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,12}
    |original_def_cmdname:{defspecx}
-    *line_arg C20
+    *argument C20
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -764,7 +764,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,13}
    |original_def_cmdname:{defspecx}
-    *line_arg C20
+    *argument C20
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -835,7 +835,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,14}
    |original_def_cmdname:{defspecx}
-    *line_arg C20
+    *argument C20
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -906,7 +906,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,15}
    |original_def_cmdname:{defspecx}
-    *line_arg C20
+    *argument C20
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -977,7 +977,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,16}
    |original_def_cmdname:{defspecx}
-    *line_arg C20
+    *argument C20
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -1048,7 +1048,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,17}
    |original_def_cmdname:{defspecx}
-    *line_arg C20
+    *argument C20
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -1119,7 +1119,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,18}
    |original_def_cmdname:{defspecx}
-    *line_arg C20
+    *argument C20
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -1190,7 +1190,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      {normal_text:separators\\n}
    *normal_command@end C1 l35
    |text_arg:{defspec}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:defspec}
      {ignorable_space_after:\\n}
@@ -1201,7 +1201,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,19}
    |original_def_cmdname:{defspec}
-    *line_arg C9
+    *argument C9
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -1225,7 +1225,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,20}
    |original_def_cmdname:{defspecx}
-    *line_arg C9
+    *argument C9
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -1253,7 +1253,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,21}
    |original_def_cmdname:{defspecx}
-    *line_arg C9
+    *argument C9
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -1281,7 +1281,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,22}
    |original_def_cmdname:{defspecx}
-    *line_arg C9
+    *argument C9
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -1309,7 +1309,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,23}
    |original_def_cmdname:{defspecx}
-    *line_arg C9
+    *argument C9
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -1337,7 +1337,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,24}
    |original_def_cmdname:{defspecx}
-    *line_arg C9
+    *argument C9
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -1365,7 +1365,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,25}
    |original_def_cmdname:{defspecx}
-    *line_arg C9
+    *argument C9
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -1397,7 +1397,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,26}
    |original_def_cmdname:{defspecx}
-    *line_arg C9
+    *argument C9
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -1429,7 +1429,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,27}
    |original_def_cmdname:{defspecx}
-    *line_arg C9
+    *argument C9
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -1461,7 +1461,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,28}
    |original_def_cmdname:{defspecx}
-    *line_arg C9
+    *argument C9
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -1493,7 +1493,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,29}
    |original_def_cmdname:{defspecx}
-    *line_arg C9
+    *argument C9
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -1525,7 +1525,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,30}
    |original_def_cmdname:{defspecx}
-    *line_arg C9
+    *argument C9
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -1557,7 +1557,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,31}
    |original_def_cmdname:{defspecx}
-    *line_arg C9
+    *argument C9
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -1589,7 +1589,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,32}
    |original_def_cmdname:{defspecx}
-    *line_arg C9
+    *argument C9
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -1621,7 +1621,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,33}
    |original_def_cmdname:{defspecx}
-    *line_arg C9
+    *argument C9
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -1653,7 +1653,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      {normal_text:name\\n}
    *normal_command@end C1 l53
    |text_arg:{defspec}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:defspec}
      {ignorable_space_after:\\n}
@@ -1664,7 +1664,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,34}
    |original_def_cmdname:{deffn}
-    *line_arg C9
+    *argument C9
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -1697,7 +1697,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,35}
    |original_def_cmdname:{deffnx}
-    *line_arg C5
+    *argument C5
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C3
@@ -1734,7 +1734,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,36}
    |original_def_cmdname:{deffnx}
-    *line_arg C5
+    *argument C5
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C3
@@ -1771,7 +1771,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,37}
    |original_def_cmdname:{deffnx}
-    *line_arg C9
+    *argument C9
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C3
@@ -1835,7 +1835,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,38}
    |original_def_cmdname:{deffnx}
-    *line_arg C5
+    *argument C5
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -1889,7 +1889,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      {normal_text:).\\n}
    *normal_command@end C1 l63
    |text_arg:{deffn}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deffn}
      {ignorable_space_after:\\n}
@@ -1900,7 +1900,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,39}
    |original_def_cmdname:{defspec}
-    *line_arg C59
+    *argument C59
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -2174,7 +2174,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,40}
    |original_def_cmdname:{defspecx}
-    *line_arg C22
+    *argument C22
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -2265,7 +2265,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      {normal_text:test formatting of separators\\n}
    *normal_command@end C1 l68
    |text_arg:{defspec}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:defspec}
      {ignorable_space_after:\\n}
@@ -2276,7 +2276,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,41}
    |original_def_cmdname:{deftypefn}
-    *line_arg C18
+    *argument C18
      {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l70
@@ -2338,7 +2338,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      {normal_text:\\n}
    *normal_command@end C1 l72
    |text_arg:{deftypefn}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypefn}
      {ignorable_space_after:\\n}
@@ -2349,7 +2349,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,42}
    |original_def_cmdname:{deftypefn}
-    *line_arg C18
+    *argument C18
      {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l74
@@ -2419,7 +2419,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      {normal_text:\\n}
    *normal_command@end C1 l76
    |text_arg:{deftypefn}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypefn}
      {ignorable_space_after:\\n}
@@ -2435,7 +2435,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{vr,1}
    |original_def_cmdname:{defcv}
-    *line_arg C7
+    *argument C7
      {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l79
@@ -2458,7 +2458,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      {normal_text:\\n}
    *normal_command@end C1 l81
    |text_arg:{defcv}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:defcv}
      {ignorable_space_after:\\n}
@@ -2469,7 +2469,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{vr,2}
    |original_def_cmdname:{deftypecv}
-    *line_arg C9
+    *argument C9
      {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l83
@@ -2500,14 +2500,14 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      {normal_text:\\n}
    *normal_command@end C1 l85
    |text_arg:{deftypecv}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypecv}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@quotation C3 l87
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *normal_command@deftypefn C3 l88
     *arguments_line C1 l88
@@ -2515,7 +2515,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
     |element_node:{chapter}
     |index_entry:I{fn,43}
     |original_def_cmdname:{deftypefn}
-     *line_arg C18
+     *argument C18
       {ignorable_leading_space: }
       *def_category C1
        *bracketed_arg C1 l88
@@ -2577,13 +2577,13 @@ $result_tree_text{'definition_commands'} = '*document_root C5
       {normal_text:\\n}
     *normal_command@end C1 l90
     |text_arg:{deftypefn}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:deftypefn}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l91
    |text_arg:{quotation}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation}
      {ignorable_space_after:\\n}
@@ -2594,7 +2594,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,44}
    |original_def_cmdname:{defun}
-    *line_arg C11
+    *argument C11
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -2639,7 +2639,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      {normal_text:\\n}
    *normal_command@end C1 l95
    |text_arg:{defun}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:defun}
      {ignorable_space_after:\\n}
@@ -2650,7 +2650,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,45}
    |original_def_cmdname:{defun}
-    *line_arg C11
+    *argument C11
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -2698,7 +2698,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      {normal_text:\\n}
    *normal_command@end C1 l99
    |text_arg:{defun}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:defun}
      {ignorable_space_after:\\n}
@@ -2709,7 +2709,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,46}
    |original_def_cmdname:{deffn}
-    *line_arg C33
+    *argument C33
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -2806,7 +2806,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      {normal_text:In deffn with code and var used\\n}
    *normal_command@end C1 l104
    |text_arg:{deffn}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deffn}
      {ignorable_space_after:\\n}
@@ -2817,7 +2817,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,47}
    |original_def_cmdname:{deftypefn}
-    *line_arg C22
+    *argument C22
      {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l106
@@ -2869,7 +2869,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,48}
    |original_def_cmdname:{deftypefnx}
-    *line_arg C22
+    *argument C22
      {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l107
@@ -2933,7 +2933,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,49}
    |original_def_cmdname:{deftypefnx}
-    *line_arg C22
+    *argument C22
      {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l108
@@ -2997,7 +2997,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,50}
    |original_def_cmdname:{deftypefnx}
-    *line_arg C22
+    *argument C22
      {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l109
@@ -3061,7 +3061,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,51}
    |original_def_cmdname:{deftypefnx}
-    *line_arg C22
+    *argument C22
      {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l110
@@ -3125,7 +3125,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,52}
    |original_def_cmdname:{deftypefnx}
-    *line_arg C22
+    *argument C22
      {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l111
@@ -3189,7 +3189,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,53}
    |original_def_cmdname:{deftypefnx}
-    *line_arg C22
+    *argument C22
      {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l112
@@ -3261,7 +3261,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,54}
    |original_def_cmdname:{deftypefnx}
-    *line_arg C22
+    *argument C22
      {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l113
@@ -3333,7 +3333,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,55}
    |original_def_cmdname:{deftypefnx}
-    *line_arg C22
+    *argument C22
      {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l114
@@ -3405,7 +3405,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,56}
    |original_def_cmdname:{deftypefnx}
-    *line_arg C22
+    *argument C22
      {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l115
@@ -3477,7 +3477,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,57}
    |original_def_cmdname:{deftypefnx}
-    *line_arg C22
+    *argument C22
      {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l116
@@ -3549,7 +3549,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,58}
    |original_def_cmdname:{deftypefnx}
-    *line_arg C22
+    *argument C22
      {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l117
@@ -3621,7 +3621,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,59}
    |original_def_cmdname:{deftypefnx}
-    *line_arg C22
+    *argument C22
      {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l118
@@ -3693,7 +3693,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,60}
    |original_def_cmdname:{deftypefnx}
-    *line_arg C22
+    *argument C22
      {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l119
@@ -3765,7 +3765,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,61}
    |original_def_cmdname:{deftypefnx}
-    *line_arg C22
+    *argument C22
      {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l120
@@ -3837,7 +3837,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      {normal_text:separators\\n}
    *normal_command@end C1 l122
    |text_arg:{deftypefn}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypefn}
      {ignorable_space_after:\\n}
@@ -3848,7 +3848,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,62}
    |original_def_cmdname:{deftypefn}
-    *line_arg C22
+    *argument C22
      {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l124
@@ -3900,7 +3900,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,63}
    |original_def_cmdname:{deftypefnx}
-    *line_arg C22
+    *argument C22
      {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l125
@@ -3956,7 +3956,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,64}
    |original_def_cmdname:{deftypefnx}
-    *line_arg C22
+    *argument C22
      {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l126
@@ -4012,7 +4012,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,65}
    |original_def_cmdname:{deftypefnx}
-    *line_arg C22
+    *argument C22
      {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l127
@@ -4068,7 +4068,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,66}
    |original_def_cmdname:{deftypefnx}
-    *line_arg C22
+    *argument C22
      {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l128
@@ -4124,7 +4124,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,67}
    |original_def_cmdname:{deftypefnx}
-    *line_arg C22
+    *argument C22
      {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l129
@@ -4180,7 +4180,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,68}
    |original_def_cmdname:{deftypefnx}
-    *line_arg C22
+    *argument C22
      {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l130
@@ -4240,7 +4240,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,69}
    |original_def_cmdname:{deftypefnx}
-    *line_arg C22
+    *argument C22
      {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l131
@@ -4300,7 +4300,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,70}
    |original_def_cmdname:{deftypefnx}
-    *line_arg C22
+    *argument C22
      {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l132
@@ -4360,7 +4360,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,71}
    |original_def_cmdname:{deftypefnx}
-    *line_arg C22
+    *argument C22
      {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l133
@@ -4420,7 +4420,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,72}
    |original_def_cmdname:{deftypefnx}
-    *line_arg C22
+    *argument C22
      {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l134
@@ -4480,7 +4480,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,73}
    |original_def_cmdname:{deftypefnx}
-    *line_arg C22
+    *argument C22
      {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l135
@@ -4540,7 +4540,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,74}
    |original_def_cmdname:{deftypefnx}
-    *line_arg C22
+    *argument C22
      {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l136
@@ -4600,7 +4600,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,75}
    |original_def_cmdname:{deftypefnx}
-    *line_arg C22
+    *argument C22
      {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l137
@@ -4660,7 +4660,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
    |element_node:{chapter}
    |index_entry:I{fn,76}
    |original_def_cmdname:{deftypefnx}
-    *line_arg C22
+    *argument C22
      {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l138
@@ -4720,7 +4720,7 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      {normal_text:name\\n}
    *normal_command@end C1 l140
    |text_arg:{deftypefn}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypefn}
      {ignorable_space_after:\\n}

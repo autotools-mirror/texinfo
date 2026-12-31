@@ -21,7 +21,7 @@ FastForward: [U1]
  |section_number:{1}
  |target_identifier:{top-section}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top section}
     {ignorable_space_after:\\n}
@@ -40,14 +40,14 @@ NodeUp: (dir)
  |node_number:{1}
  |target_identifier:{second}
   *arguments_line C4
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {normal_text:second}
-   *line_arg C1
+   *argument C1
     {ignorable_delimiter:,}
-   *line_arg C1
+   *argument C1
     {ignorable_delimiter:,}
-   *line_arg C5
+   *argument C5
    |manual_content:A{2|2}
     {ignorable_delimiter:,}
     {normal_text:(}
@@ -59,7 +59,7 @@ NodeUp: (dir)
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}

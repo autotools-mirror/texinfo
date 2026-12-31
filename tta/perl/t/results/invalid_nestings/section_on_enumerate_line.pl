@@ -13,7 +13,7 @@ $result_tree_text{'section_on_enumerate_line'} = '*document_root C3
   *preamble
   *normal_command@enumerate C1 l1
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:something}
      {ignorable_space_after: }
@@ -23,14 +23,14 @@ $result_tree_text{'section_on_enumerate_line'} = '*document_root C3
  |section_number:{1}
  |target_identifier:{first}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:first}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C1 l3
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:4}
      {ignorable_space_after: }
@@ -40,7 +40,7 @@ $result_tree_text{'section_on_enumerate_line'} = '*document_root C3
  |section_number:{2}
  |target_identifier:{second}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:second}
     {ignorable_space_after:\\n}

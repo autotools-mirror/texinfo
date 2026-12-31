@@ -16,11 +16,11 @@ $result_tree_text{'multitable'} = '*document_root C1
   *normal_command@multitable C4 l2
   |max_columns:{2}
    *arguments_line C1
-    *line_arg C2
+    *argument C2
      {ignorable_leading_space: }
      *normal_command@columnfractions C1 l2
      |misc_args:A{0.6|0.4}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:0.6 0.4}
        {ignorable_space_after:\\n}
@@ -69,7 +69,7 @@ $result_tree_text{'multitable'} = '*document_root C1
        {normal_text:multitable tab 2\\n}
        *index_entry_command@cindex C1 l7
        |index_entry:I{cp,1}
-        *line_arg C3
+        *argument C3
          {ignorable_leading_space: }
          {normal_text:index entry within multitable}
          {ignorable_space_after:\\n}
@@ -82,7 +82,7 @@ $result_tree_text{'multitable'} = '*document_root C1
        {normal_text:lone mu--ltitable item\\n}
    *normal_command@end C1 l9
    |text_arg:{multitable}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:multitable}
      {ignorable_space_after:\\n}
@@ -90,7 +90,7 @@ $result_tree_text{'multitable'} = '*document_root C1
   *normal_command@multitable C3 l11
   |max_columns:{2}
    *arguments_line C1
-    *line_arg C5
+    *argument C5
      {ignorable_leading_space: }
      *bracketed_arg C1 l11
       {normal_text:truc}
@@ -113,7 +113,7 @@ $result_tree_text{'multitable'} = '*document_root C1
        {normal_text:bidule\\n}
    *normal_command@end C1 l13
    |text_arg:{multitable}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:multitable}
      {ignorable_space_after:\\n}

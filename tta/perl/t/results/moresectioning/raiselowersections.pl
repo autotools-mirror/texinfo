@@ -18,7 +18,7 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -26,11 +26,11 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C1
+   *argument C1
     {ignorable_leading_space:\\n}
   *normal_command@menu C4 l5
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 l6
     {normal_text:* }
@@ -54,7 +54,7 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
       {normal_text:\\n}
    *normal_command@end C1 l8
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -63,7 +63,7 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
  |node_number:{2}
  |target_identifier:{Chapter}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}
@@ -72,21 +72,21 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 l13
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_comment
    >SOURCEMARKS
    >expanded_conditional_command<start;1>
     >*normal_command@ifclear C1 l14
      >*arguments_line C1
-      >*line_arg C3
+      >*argument C3
        >{ignorable_leading_space: }
        >{normal_text:include}
        >{ignorable_space_after:\\n}
@@ -104,13 +104,13 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
       >expanded_conditional_command<end;1><p:1>
        >*normal_command@end C1 l16
        >|text_arg:{ifclear}
-        >*line_arg C3
+        >*argument C3
          >{ignorable_leading_space: }
          >{normal_text:ifclear}
          >{ignorable_space_after:\\n}
    *normal_command@end C1 l17
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -129,14 +129,14 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
   >expanded_conditional_command<start;2><p:1>
    >*normal_command@ifclear C1 l23
     >*arguments_line C1
-     >*line_arg C3
+     >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:include}
       >{ignorable_space_after:\\n}
   >include<start;1><p:1>
    >*normal_command@include C1 l24
    >|text_arg:{section_file.texi}
-    >*line_arg C3
+    >*argument C3
      >{ignorable_leading_space: }
      >{normal_text:section_file.texi}
      >{ignorable_space_after:\\n}
@@ -152,7 +152,7 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
   >ignored_conditional_block<1><p:1>
    >*normal_command@ifclear C8 section_file.texi:l3
     >*arguments_line C1
-     >*line_arg C3
+     >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:do-top}
       >{ignorable_space_after:\\n}
@@ -164,7 +164,7 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
     >{raw:@end menu\\n}
     >*normal_command@end C1 section_file.texi:l10
     >|text_arg:{ifclear}
-     >*line_arg C3
+     >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:ifclear}
       >{ignorable_space_after:\\n}
@@ -173,7 +173,7 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
  |node_number:{3}
  |target_identifier:{Chapter-in-included-file}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter in included file}
     {ignorable_space_after:\\n}
@@ -183,14 +183,14 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
  |section_level:{2}
  |section_number:{3}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter in included file}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 section_file.texi:l15
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 section_file.texi:l16
     {normal_text:* }
@@ -204,7 +204,7 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
       {normal_text:\\n}
    *normal_command@end C1 section_file.texi:l17
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -213,7 +213,7 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
  |node_number:{4}
  |target_identifier:{Section}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Section}
     {ignorable_space_after:\\n}
@@ -223,14 +223,14 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
  |section_level:{3}
  |section_number:{4}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Section}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 section_file.texi:l22
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 section_file.texi:l23
     {normal_text:* }
@@ -244,7 +244,7 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
       {normal_text:\\n}
    *normal_command@end C1 section_file.texi:l24
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -253,7 +253,7 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
  |node_number:{5}
  |target_identifier:{Subsection}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Subsection}
     {ignorable_space_after:\\n}
@@ -263,7 +263,7 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
  |section_level:{4}
  |section_number:{5}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Subsection}
     {ignorable_space_after:\\n}
@@ -272,7 +272,7 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
   >ignored_conditional_block<2><p:1>
    >*normal_command@ifset C8 section_file.texi:l29
     >*arguments_line C1
-     >*line_arg C3
+     >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:subsub}
       >{ignorable_space_after:\\n}
@@ -284,7 +284,7 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
     >{raw:@subsubsection Subsubsection\\n}
     >*normal_command@end C1 section_file.texi:l36
     >|text_arg:{ifset}
-     >*line_arg C3
+     >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:ifset}
       >{ignorable_space_after:\\n}
@@ -293,7 +293,7 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
   >ignored_conditional_block<3><p:1>
    >*normal_command@ifclear C4 section_file.texi:l38
     >*arguments_line C1
-     >*line_arg C3
+     >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:do-top}
       >{ignorable_space_after:\\n}
@@ -301,7 +301,7 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
     >{raw:@bye\\n}
     >*normal_command@end C1 section_file.texi:l41
     >|text_arg:{ifclear}
-     >*line_arg C3
+     >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:ifclear}
       >{ignorable_space_after:\\n}
@@ -309,7 +309,7 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
   >expanded_conditional_command<end;2><p:1>
    >*normal_command@end C1 l25
    >|text_arg:{ifclear}
-    >*line_arg C3
+    >*argument C3
      >{ignorable_leading_space: }
      >{normal_text:ifclear}
      >{ignorable_space_after:\\n}
@@ -327,7 +327,7 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
  |node_number:{6}
  |target_identifier:{Second-chapter}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Second chapter}
     {ignorable_space_after:\\n}
@@ -336,7 +336,7 @@ $result_tree_text{'raiselowersections'} = '*document_root C14
  |section_level:{1}
  |section_number:{6}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Second chapter}
     {ignorable_space_after:\\n}

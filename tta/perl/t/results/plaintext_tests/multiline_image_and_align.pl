@@ -12,7 +12,7 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
  *before_node_section C10
   *preamble
   *normal_command@center C1 l1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     *normal_command@image C1 l1
     |input_encoding_name:{utf-8}
@@ -23,7 +23,7 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@center C1 l3
-   *line_arg C4
+   *argument C4
     {ignorable_leading_space: }
     {normal_text:CCCC }
     *normal_command@image C1 l3
@@ -35,7 +35,7 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
     {ignorable_space_after: \\n}
   {empty_line:\\n}
   *normal_command@center C1 l5
-   *line_arg C4
+   *argument C4
     {ignorable_leading_space: }
     {normal_text:fffffffffffffffffffffffffffffffffffffff }
     *normal_command@image C1 l5
@@ -47,7 +47,7 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@center C1 l7
-   *line_arg C5
+   *argument C5
     {ignorable_leading_space: }
     {normal_text:dddd }
     *normal_command@image C1 l7
@@ -61,7 +61,7 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@flushright C7 l9
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *paragraph C3
     {normal_text:AAA\\n}
@@ -101,7 +101,7 @@ $result_tree_text{'multiline_image_and_align'} = '*document_root C1
     {normal_text: JJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJ\\n}
    *normal_command@end C1 l17
    |text_arg:{flushright}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:flushright}
      {ignorable_space_after:\\n}

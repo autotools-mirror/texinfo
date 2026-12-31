@@ -4443,7 +4443,7 @@ sub _convert_item_command($$$$$) {
       return '';
     }
   } elsif (exists($command->{'contents'})
-           and $command->{'contents'}->[0]->{'type'} eq 'line_arg') {
+           and $command->{'contents'}->[0]->{'type'} eq 'argument') {
     if (!Texinfo::Common::empty_spaces_argument($command->{'contents'}->[0])) {
 
       my $result = ($cmdname eq 'item') ? '' : '<dt>';
@@ -8751,7 +8751,7 @@ sub _convert($$;$) {
     my $data_command_name;
     if ($command_name eq 'item'
         and exists($element->{'contents'})
-        and $element->{'contents'}->[0]->{'type'} eq 'line_arg') {
+        and $element->{'contents'}->[0]->{'type'} eq 'argument') {
       $data_command_name = 'item_LINE';
     } else {
       $data_command_name = $command_name;
@@ -8798,7 +8798,7 @@ sub _convert($$;$) {
               and $line_commands{$command_name} eq 'line')
           or (($command_name eq 'item' or $command_name eq 'itemx')
               and exists($element->{'contents'})
-              and $element->{'contents'}->[0]->{'type'} eq 'line_arg')
+              and $element->{'contents'}->[0]->{'type'} eq 'argument')
           or ($command_name eq 'quotation'
               or $command_name eq 'smallquotation')
           or $command_name eq 'float'

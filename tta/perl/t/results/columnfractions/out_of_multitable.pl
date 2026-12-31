@@ -13,7 +13,7 @@ $result_tree_text{'out_of_multitable'} = '*document_root C1
   *preamble C1
    *normal_command@columnfractions C1 l1
    |misc_args:A{0.6|0.4}
-    *line_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {normal_text:0.6 0.4 aaa}
 ';

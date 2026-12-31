@@ -20,7 +20,7 @@ $result_tree_text{'text_before_top_and_contents_after_title'} = '*document_root 
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -28,7 +28,7 @@ $result_tree_text{'text_before_top_and_contents_after_title'} = '*document_root 
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
@@ -42,7 +42,7 @@ $result_tree_text{'text_before_top_and_contents_after_title'} = '*document_root 
  |section_number:{2}
  |target_identifier:{the-chap}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:the chap}
     {ignorable_space_after:\\n}

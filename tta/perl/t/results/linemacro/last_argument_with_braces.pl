@@ -32,14 +32,14 @@ $result_tree_text{'last_argument_with_braces'} = '*document_root C1
     {raw:@defline expand Builtin and \\rest\\\\n}
     *normal_command@end C1 l4
     |text_arg:{linemacro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:linemacro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
   *normal_command@defblock C10 l6
    *arguments_line C1
-    *line_arg C1
+    *argument C1
     >SOURCEMARKS
     >linemacro_expansion<start;1>
      >*linemacro_call@defbuiltin C2
@@ -55,7 +55,7 @@ $result_tree_text{'last_argument_with_braces'} = '*document_root C1
    *normal_command@defline C1 l7:@defbuiltin
    |def_command:{defline}
    |original_def_cmdname:{defline}
-    *line_arg C9
+    *argument C9
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -76,7 +76,7 @@ $result_tree_text{'last_argument_with_braces'} = '*document_root C1
    *normal_command@defline C1 l7:@defbuiltin
    |def_command:{defline}
    |original_def_cmdname:{defline}
-    *line_arg C16
+    *argument C16
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -126,7 +126,7 @@ $result_tree_text{'last_argument_with_braces'} = '*document_root C1
    *normal_command@defline C1 l9:@defbuiltin
    |def_command:{defline}
    |original_def_cmdname:{defline}
-    *line_arg C9
+    *argument C9
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -147,7 +147,7 @@ $result_tree_text{'last_argument_with_braces'} = '*document_root C1
    *normal_command@defline C1 l9:@defbuiltin
    |def_command:{defline}
    |original_def_cmdname:{defline}
-    *line_arg C11
+    *argument C11
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -185,7 +185,7 @@ $result_tree_text{'last_argument_with_braces'} = '*document_root C1
    *normal_command@defline C1 l11:@defbuiltin
    |def_command:{defline}
    |original_def_cmdname:{defline}
-    *line_arg C9
+    *argument C9
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -206,7 +206,7 @@ $result_tree_text{'last_argument_with_braces'} = '*document_root C1
    *normal_command@defline C1 l11:@defbuiltin
    |def_command:{defline}
    |original_def_cmdname:{defline}
-    *line_arg C15
+    *argument C15
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -240,7 +240,7 @@ $result_tree_text{'last_argument_with_braces'} = '*document_root C1
      {ignorable_space_after:\\n}
    *normal_command@end C1 l12
    |text_arg:{defblock}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:defblock}
      {ignorable_space_after:\\n}

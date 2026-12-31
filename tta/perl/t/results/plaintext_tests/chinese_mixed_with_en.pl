@@ -17,12 +17,12 @@ $result_tree_text{'chinese_mixed_with_en'} = '*document_root C6
    |global_command_number:{1}
    |input_encoding_name:{utf-8}
    |text_arg:{utf-8}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:utf-8}
      {ignorable_space_after:\\n}
    *normal_command@settitle C1 chinese_mixed_with_en.texi:l3
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:chinese mixed with english}
      {ignorable_space_after:\\n}
@@ -31,7 +31,7 @@ $result_tree_text{'chinese_mixed_with_en'} = '*document_root C6
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -39,7 +39,7 @@ $result_tree_text{'chinese_mixed_with_en'} = '*document_root C6
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Mixed chinese and english}
     {ignorable_space_after:\\n}
@@ -51,7 +51,7 @@ $result_tree_text{'chinese_mixed_with_en'} = '*document_root C6
  |node_number:{2}
  |target_identifier:{Mixed-english-and-chinese}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Mixed english and chinese}
     {ignorable_space_after:\\n}
@@ -60,7 +60,7 @@ $result_tree_text{'chinese_mixed_with_en'} = '*document_root C6
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Mixed english and chinese}
     {ignorable_space_after:\\n}

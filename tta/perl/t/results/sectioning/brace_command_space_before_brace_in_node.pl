@@ -15,7 +15,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -23,7 +23,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
@@ -32,7 +32,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
  |node_number:{2}
  |target_identifier:{_0040-TeX-_00a1-_00c6-_1ebd-e_030a}
   *arguments_line C1
-   *line_arg C15
+   *argument C15
     {ignorable_leading_space: }
     *normal_command@atchar C2 l4
      {space_after_cmd_before_arg: }
@@ -81,7 +81,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C15
+   *argument C15
     {ignorable_leading_space: }
     *normal_command@atchar C2 l5
      {space_after_cmd_before_arg: }
@@ -131,7 +131,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
  |node_number:{3}
  |target_identifier:{s-_0040-TeX-_00a1-_00c6-_1ebd-e_030a}
   *arguments_line C1
-   *line_arg C16
+   *argument C16
     {ignorable_leading_space: }
     {normal_text:s }
     *normal_command@atchar C2
@@ -181,7 +181,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
  |section_level:{2}
  |section_number:{3}
   *arguments_line C1
-   *line_arg C16
+   *argument C16
     {ignorable_leading_space: }
     {normal_text:s }
     *normal_command@atchar C2 l7
@@ -231,7 +231,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
  |node_number:{4}
  |target_identifier:{AAA-_0040-_007b_007d-_002e-code-r-8_002e27in}
   *arguments_line C1
-   *line_arg C11
+   *argument C11
     {ignorable_leading_space: }
     *normal_command@acronym C3 l9
      {space_after_cmd_before_arg: }
@@ -279,7 +279,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
  |section_level:{1}
  |section_number:{4}
   *arguments_line C1
-   *line_arg C11
+   *argument C11
     {ignorable_leading_space: }
     *normal_command@acronym C3 l10
      {space_after_cmd_before_arg: }
@@ -328,7 +328,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
  |node_number:{5}
  |target_identifier:{s-AAA-_0040-_007b_007d-_002e-code-r-8_002e27in}
   *arguments_line C1
-   *line_arg C14
+   *argument C14
     {ignorable_leading_space: }
     {normal_text:s }
     *normal_command@acronym C3
@@ -383,7 +383,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
  |section_level:{2}
  |section_number:{5}
   *arguments_line C1
-   *line_arg C12
+   *argument C12
     {ignorable_leading_space: }
     {normal_text:s }
     *normal_command@acronym C3 l12
@@ -432,7 +432,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
  |node_number:{6}
  |target_identifier:{_0040-TeX-_00a1-_00c6-_1ebd-e_030a-AAA-_0040-_007b_007d-_002e-code-r-8_002e27in}
   *arguments_line C1
-   *line_arg C5
+   *argument C5
     {ignorable_leading_space: }
     *normal_command@link C2 l14
      {space_after_cmd_before_arg: }
@@ -536,7 +536,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
  |section_level:{1}
  |section_number:{6}
   *arguments_line C1
-   *line_arg C5
+   *argument C5
     {ignorable_leading_space: }
     *normal_command@link C2 l15
      {space_after_cmd_before_arg: }
@@ -641,7 +641,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
  |node_number:{7}
  |target_identifier:{s-_0040-TeX-_00a1-_00c6-_1ebd-e_030a-AAA-_0040-_007b_007d-_002e-code-r-8_002e27in}
   *arguments_line C1
-   *line_arg C6
+   *argument C6
     {ignorable_leading_space: }
     {normal_text:s }
     *generic_container C13
@@ -740,7 +740,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
  |section_level:{2}
  |section_number:{7}
   *arguments_line C1
-   *line_arg C6
+   *argument C6
     {ignorable_leading_space: }
     {normal_text:s }
     *normal_command@link C2 l17
@@ -845,7 +845,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
  |node_number:{8}
  |target_identifier:{external-This-lman}
   *arguments_line C1
-   *line_arg C7
+   *argument C7
     {ignorable_leading_space: }
     *normal_command@link C4 l19
      {space_after_cmd_before_arg: }
@@ -896,7 +896,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
  |section_level:{1}
  |section_number:{8}
   *arguments_line C1
-   *line_arg C7
+   *argument C7
     {ignorable_leading_space: }
     *normal_command@link C4 l20
      {space_after_cmd_before_arg: }
@@ -948,7 +948,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
  |node_number:{9}
  |target_identifier:{s-external-This-lman}
   *arguments_line C1
-   *line_arg C8
+   *argument C8
     {ignorable_leading_space: }
     {normal_text:s }
     *generic_container C1
@@ -965,7 +965,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
  |section_level:{2}
  |section_number:{9}
   *arguments_line C1
-   *line_arg C8
+   *argument C8
     {ignorable_leading_space: }
     {normal_text:s }
     *normal_command@link C4 l22
@@ -1015,7 +1015,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
   {empty_line:\\n}
   *normal_command@definfoenclose C1 l24
   |misc_args:A{phoo|;|:}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:phoo,;,:}
     {ignorable_space_after:\\n}
@@ -1023,7 +1023,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
  |node_number:{10}
  |target_identifier:{aphb}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     *definfoenclose_command@phoo C2 l25
     |infoenclose_begin:{;}
@@ -1039,7 +1039,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
  |section_level:{1}
  |section_number:{10}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     *definfoenclose_command@phoo C2 l26
     |infoenclose_begin:{;}
@@ -1056,7 +1056,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
  |node_number:{11}
  |target_identifier:{s-aphb}
   *arguments_line C1
-   *line_arg C4
+   *argument C4
     {ignorable_leading_space: }
     {normal_text:s }
     *definfoenclose_command@phoo C2
@@ -1073,7 +1073,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
  |section_level:{2}
  |section_number:{11}
   *arguments_line C1
-   *line_arg C4
+   *argument C4
     {ignorable_leading_space: }
     {normal_text:s }
     *definfoenclose_command@phoo C2 l28

@@ -16,13 +16,13 @@ $result_tree_text{'end_conditional_not_at_line_begining'} = '*document_root C1
    >ignored_conditional_block<1>
     >*normal_command@ifhtml C4 l1
      >*arguments_line C1
-      >*line_arg C1
+      >*argument C1
        >{ignorable_leading_space:\\n}
      >{raw:inhtml\\n}
      >{raw:  }
      >*normal_command@end C1 l3
      >|text_arg:{ifhtml}
-      >*line_arg C3
+      >*argument C3
        >{ignorable_leading_space: }
        >{normal_text:ifhtml}
        >{ignorable_space_after:\\n}

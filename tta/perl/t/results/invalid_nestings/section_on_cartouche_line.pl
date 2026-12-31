@@ -13,21 +13,21 @@ $result_tree_text{'section_on_cartouche_line'} = '*document_root C3
   *preamble
   *normal_command@cartouche C1 l1
    *arguments_line C1
-    *line_arg
+    *argument
  *normal_command@section C3 l1 {first}
  |section_heading_number:{1}
  |section_level:{2}
  |section_number:{1}
  |target_identifier:{first}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:first}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@cartouche C1 l3
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space: }
  *normal_command@section C1 l3 {second spaces}
  |section_heading_number:{2}
@@ -35,7 +35,7 @@ $result_tree_text{'section_on_cartouche_line'} = '*document_root C3
  |section_number:{2}
  |target_identifier:{second-spaces}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:second spaces}
     {ignorable_space_after:\\n}

@@ -13,7 +13,7 @@ $result_tree_text{'w_argument'} = '*document_root C1
   *preamble
   *normal_command@itemize C4 l1
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@w C1 l1
       *argument C2
@@ -42,7 +42,7 @@ $result_tree_text{'w_argument'} = '*document_root C1
      {normal_text: target platform on which the program is processed.\\n}
    *normal_command@end C1 l4
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}

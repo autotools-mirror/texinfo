@@ -21,7 +21,7 @@ $result_tree_text{'paragraph_and_macro'} = '*document_root C1
       {ignorable_space_after:\\n}
     *normal_command@end C1 l2
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
@@ -37,7 +37,7 @@ $result_tree_text{'paragraph_and_macro'} = '*document_root C1
     {raw:   \\n}
     *normal_command@end C1 l6
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
@@ -53,7 +53,7 @@ $result_tree_text{'paragraph_and_macro'} = '*document_root C1
     {raw:a word\\n}
     *normal_command@end C1 l10
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}

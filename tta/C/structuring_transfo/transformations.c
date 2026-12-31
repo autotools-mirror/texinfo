@@ -85,7 +85,7 @@ correct_level (const ELEMENT *section, ELEMENT *parent, int modifier)
       while (remaining_level > 0)
         {
           ELEMENT *element = new_command_element (cmd);
-          ELEMENT *line_args = new_element (ET_line_arg);
+          ELEMENT *line_args = new_element (ET_argument);
           ELEMENT *spaces_before = new_element (ET_ignorable_leading_space);
 
           add_to_element_contents (parent, element);
@@ -179,7 +179,7 @@ fill_gaps_in_sectioning_in_document (DOCUMENT *document,
               ELEMENT *new_section;
               ELEMENT *ignorable_leading_space
                  = new_text_element (ET_ignorable_leading_space);
-              ELEMENT *line_arg = new_element (ET_line_arg);
+              ELEMENT *line_arg = new_element (ET_argument);
               ELEMENT *arguments_line = new_element (ET_arguments_line);
               ELEMENT *ignorable_space_after
                 = new_text_element (ET_ignorable_space_after);

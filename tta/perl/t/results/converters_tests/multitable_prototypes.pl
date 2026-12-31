@@ -14,7 +14,7 @@ $result_tree_text{'multitable_prototypes'} = '*document_root C1
   *normal_command@multitable C3 l1
   |max_columns:{3}
    *arguments_line C1
-    *line_arg C10
+    *argument C10
      {ignorable_leading_space:  }
      *bracketed_arg C1 l1
       {normal_text:aa b}
@@ -67,7 +67,7 @@ $result_tree_text{'multitable_prototypes'} = '*document_root C1
        {normal_text:Invalid tab\\n}
    *normal_command@end C1 l6
    |text_arg:{multitable}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:multitable}
      {ignorable_space_after:\\n}

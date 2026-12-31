@@ -15,7 +15,7 @@ $result_tree_text{'top_node_normalization'} = '*document_root C2
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:ToP}
     {ignorable_space_after:\\n}
@@ -40,7 +40,7 @@ $result_tree_text{'top_node_normalization'} = '*document_root C2
   {empty_line:\\n}
   *normal_command@menu C3 l5
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 l6
     {normal_text:* }
@@ -54,7 +54,7 @@ $result_tree_text{'top_node_normalization'} = '*document_root C2
       {normal_text:\\n}
    *normal_command@end C1 l7
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}

@@ -56,7 +56,7 @@ convert_args (const ELEMENT *element, TEXT *result)
       const ELEMENT *arg = element->e.c->contents.list[i];
 
       if (arg_nr && arg->type != ET_line_following_arg
-          && arg->type != ET_line_arg)
+          && arg->type != ET_argument)
         ADD(",");
       arg_nr++;
       convert_to_texinfo_internal (arg, result);
@@ -296,7 +296,7 @@ root_heading_command_to_texinfo (const ELEMENT *element)
           && element->e.c->contents.list[0]->type == ET_arguments_line
           /* Should always be true */
           && element->e.c->contents.list[0]->e.c->contents.list[0]->type
-                                                             == ET_line_arg
+                                                             == ET_argument
           && element->e.c->contents.list[0]->e.c->contents.list[0]
                                               ->e.c->contents.number > 0)
         {

@@ -12,7 +12,7 @@ $result_tree_text{'footnote_in_center'} = '*document_root C1
  *before_node_section C2
   *preamble
   *normal_command@center C1 l1
-   *line_arg C5
+   *argument C5
     {ignorable_leading_space: }
     {normal_text:Centered text with a footnote}
     *normal_command@footnote C1 l1
@@ -25,18 +25,18 @@ $result_tree_text{'footnote_in_center'} = '*document_root C1
       {empty_line:\\n}
       *normal_command@example C3 l4
        *arguments_line C1
-        *line_arg C1
+        *argument C1
          {ignorable_leading_space:\\n}
        *normal_command@table C3 l5
         *arguments_line C1
-         *line_arg C3
+         *argument C3
           {ignorable_leading_space: }
           *normal_command@asis l5
           {ignorable_space_after:\\n}
         *table_entry C2
          *table_term C1
           *normal_command@item C1 l6
-           *line_arg C3
+           *argument C3
             {ignorable_leading_space: }
             {normal_text:item}
             {ignorable_space_after:\\n}
@@ -45,13 +45,13 @@ $result_tree_text{'footnote_in_center'} = '*document_root C1
            {normal_text:line\\n}
         *normal_command@end C1 l8
         |text_arg:{table}
-         *line_arg C3
+         *argument C3
           {ignorable_leading_space: }
           {normal_text:table}
           {ignorable_space_after: \\n}
        *normal_command@end C1 l9
        |text_arg:{example}
-        *line_arg C3
+        *argument C3
          {ignorable_leading_space: }
          {normal_text:example}
          {ignorable_space_after:\\n}

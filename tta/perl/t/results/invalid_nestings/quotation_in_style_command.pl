@@ -18,13 +18,13 @@ $result_tree_text{'quotation_in_style_command'} = '*document_root C1
      {normal_text:\\n}
   *normal_command@quotation C3 l2
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:a quotation\\n}
    *normal_command@end C1 l4
    |text_arg:{quotation}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation}
      {ignorable_space_after:\\n}

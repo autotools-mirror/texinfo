@@ -22,21 +22,21 @@ $result_tree_text{'ifset_in_command'} = '*document_root C1
      >ignored_conditional_block<1><p:1>
       >*normal_command@ifset C3 l3
        >*arguments_line C1
-        >*line_arg C3
+        >*argument C3
          >{ignorable_leading_space: }
          >{normal_text:x}
          >{ignorable_space_after:\\n}
        >{raw:xset\\n}
        >*normal_command@end C1 l5
        >|text_arg:{ifset}
-        >*line_arg C3
+        >*argument C3
          >{ignorable_leading_space: }
          >{normal_text:ifset}
          >{ignorable_space_after:\\n}
      >expanded_conditional_command<start;1><p:1>
       >*normal_command@ifclear C1 l6
        >*arguments_line C1
-        >*line_arg C3
+        >*argument C3
          >{ignorable_leading_space: }
          >{normal_text:x}
          >{ignorable_space_after:\\n}
@@ -45,7 +45,7 @@ $result_tree_text{'ifset_in_command'} = '*document_root C1
      >expanded_conditional_command<end;1><p:7>
       >*normal_command@end C1 l8
       >|text_arg:{ifclear}
-       >*line_arg C3
+       >*argument C3
         >{ignorable_leading_space: }
         >{normal_text:ifclear}
         >{ignorable_space_after:\\n}

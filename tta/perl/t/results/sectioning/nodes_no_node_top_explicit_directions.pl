@@ -21,14 +21,14 @@ NodeForward: [U1]
  |node_number:{1}
  |target_identifier:{first}
   *arguments_line C4
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {normal_text:first}
-   *line_arg C1
+   *argument C1
     {ignorable_delimiter:,}
-   *line_arg C1
+   *argument C1
     {ignorable_delimiter:,}
-   *line_arg C5
+   *argument C5
    |manual_content:A{2|2}
     {ignorable_delimiter:,}
     {normal_text:(}
@@ -40,7 +40,7 @@ NodeForward: [U1]
   {empty_line:\\n}
   *normal_command@menu C3 l4
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 l5
     {normal_text:* }
@@ -54,7 +54,7 @@ NodeForward: [U1]
       {normal_text:\\n}
    *normal_command@end C1 l6
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -71,17 +71,17 @@ NodeBack: [U0]
  |node_number:{2}
  |target_identifier:{second-node}
   *arguments_line C4
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {normal_text:second node}
-   *line_arg C1
+   *argument C1
     {ignorable_delimiter:,}
-   *line_arg C2
+   *argument C2
    |node_content:A{1|1}
    |normalized_target:{first}
     {ignorable_delimiter:,}
     {normal_text:first}
-   *line_arg C3
+   *argument C3
    |node_content:A{1|1}
    |normalized_target:{first}
     {ignorable_delimiter:,}

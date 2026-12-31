@@ -15,14 +15,14 @@ $result_tree_text{'spaces_in_empty_node_names'} = '*document_root C5
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 l3
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 l4
     {normal_text:* }
@@ -63,14 +63,14 @@ $result_tree_text{'spaces_in_empty_node_names'} = '*document_root C5
       {normal_text:\\n}
    *normal_command@end C1 l7
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C2 l9 {@ @ }
   *arguments_line C1
-   *line_arg C4
+   *argument C4
     {ignorable_leading_space: }
     *normal_command@ 
     *normal_command@ 
@@ -78,7 +78,7 @@ $result_tree_text{'spaces_in_empty_node_names'} = '*document_root C5
   {empty_line:\\n}
  *normal_command@node C2 l11 {@verb{:  :}}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     *normal_command@verb C1 l11
      *argument C5
@@ -91,7 +91,7 @@ $result_tree_text{'spaces_in_empty_node_names'} = '*document_root C5
   {empty_line:\\n}
  *normal_command@node C7 l13 {@w{  }}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     *normal_command@w C1 l13
      *argument C3

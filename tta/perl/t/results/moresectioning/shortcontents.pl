@@ -16,7 +16,7 @@ $result_tree_text{'shortcontents'} = '*document_root C12
  |section_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
@@ -27,7 +27,7 @@ $result_tree_text{'shortcontents'} = '*document_root C12
  |section_number:{2}
  |target_identifier:{chapter}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
@@ -38,7 +38,7 @@ $result_tree_text{'shortcontents'} = '*document_root C12
  |section_number:{3}
  |target_identifier:{section}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:section}
     {ignorable_space_after:\\n}
@@ -49,7 +49,7 @@ $result_tree_text{'shortcontents'} = '*document_root C12
  |section_number:{4}
  |target_identifier:{subsection}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:subsection}
     {ignorable_space_after:\\n}
@@ -60,7 +60,7 @@ $result_tree_text{'shortcontents'} = '*document_root C12
  |section_number:{5}
  |target_identifier:{subsubsection}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:subsubsection}
     {ignorable_space_after:\\n}
@@ -70,7 +70,7 @@ $result_tree_text{'shortcontents'} = '*document_root C12
  |section_level:{0}
  |section_number:{6}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:part}
     {ignorable_space_after:\\n}
@@ -81,7 +81,7 @@ $result_tree_text{'shortcontents'} = '*document_root C12
  |section_number:{7}
  |target_identifier:{chapter-in-part}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter in part}
     {ignorable_space_after:\\n}
@@ -92,7 +92,7 @@ $result_tree_text{'shortcontents'} = '*document_root C12
  |section_number:{8}
  |target_identifier:{second-chapter-in-part}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:second chapter in part}
     {ignorable_space_after:\\n}
@@ -102,7 +102,7 @@ $result_tree_text{'shortcontents'} = '*document_root C12
  |section_number:{9}
  |target_identifier:{unnumbered}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:unnumbered}
     {ignorable_space_after:\\n}
@@ -113,7 +113,7 @@ $result_tree_text{'shortcontents'} = '*document_root C12
  |section_number:{10}
  |target_identifier:{appendix}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:appendix}
     {ignorable_space_after:\\n}
@@ -124,7 +124,7 @@ $result_tree_text{'shortcontents'} = '*document_root C12
  |section_number:{11}
  |target_identifier:{appendixsec}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:appendixsec}
     {ignorable_space_after:\\n}

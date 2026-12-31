@@ -12,7 +12,7 @@ $result_tree_text{'exdent_in_top_level'} = '*document_root C1
  *before_node_section C2
   *preamble
   *normal_command@exdent C1 l1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:in exdented not in block command}
     {ignorable_space_after:\\n}

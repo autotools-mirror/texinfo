@@ -14,11 +14,11 @@ $result_tree_text{'multitable_with_empty_item_tab'} = '*document_root C1
   *normal_command@multitable C3 l1
   |max_columns:{2}
    *arguments_line C1
-    *line_arg C2
+    *argument C2
      {ignorable_leading_space: }
      *normal_command@columnfractions C1 l1
      |misc_args:A{0.3|0.7}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:0.3 0.7}
        {ignorable_space_after:\\n}
@@ -55,7 +55,7 @@ $result_tree_text{'multitable_with_empty_item_tab'} = '*document_root C1
        {normal_text:3-2\\n}
    *normal_command@end C1 l3
    |text_arg:{multitable}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:multitable}
      {ignorable_space_after:\\n}

@@ -13,7 +13,7 @@ $result_tree_text{'standard_quotations'} = '*document_root C1
   *preamble
   *normal_command@quotation C3 l1
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:Note}
      {ignorable_space_after:\\n}
@@ -21,14 +21,14 @@ $result_tree_text{'standard_quotations'} = '*document_root C1
     {normal_text:A Note\\n}
    *normal_command@end C1 l3
    |text_arg:{quotation}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@quotation C3 l5
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:note}
      {ignorable_space_after:\\n}
@@ -36,14 +36,14 @@ $result_tree_text{'standard_quotations'} = '*document_root C1
     {normal_text:A note\\n}
    *normal_command@end C1 l7
    |text_arg:{quotation}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@quotation C3 l9
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:Caution}
      {ignorable_space_after:\\n}
@@ -51,14 +51,14 @@ $result_tree_text{'standard_quotations'} = '*document_root C1
     {normal_text:Caution\\n}
    *normal_command@end C1 l11
    |text_arg:{quotation}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@quotation C3 l13
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:Important}
      {ignorable_space_after:\\n}
@@ -66,14 +66,14 @@ $result_tree_text{'standard_quotations'} = '*document_root C1
     {normal_text:Important\\n}
    *normal_command@end C1 l15
    |text_arg:{quotation}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@quotation C3 l17
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:Tip}
      {ignorable_space_after:\\n}
@@ -81,14 +81,14 @@ $result_tree_text{'standard_quotations'} = '*document_root C1
     {normal_text:a Tip\\n}
    *normal_command@end C1 l19
    |text_arg:{quotation}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@quotation C3 l21
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:Warning}
      {ignorable_space_after:\\n}
@@ -96,7 +96,7 @@ $result_tree_text{'standard_quotations'} = '*document_root C1
     {normal_text:a Warning.\\n}
    *normal_command@end C1 l23
    |text_arg:{quotation}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation}
      {ignorable_space_after:\\n}

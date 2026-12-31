@@ -15,7 +15,7 @@ $result_tree_text{'test_sp'} = '*document_root C1
    {normal_text:Para\\n}
   *normal_command@sp C1 l2
   |misc_args:A{1}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:1}
     {ignorable_space_after:\\n}
@@ -27,14 +27,14 @@ $result_tree_text{'test_sp'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@sp C1 l6
   |misc_args:A{1}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:1}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@sp C1 l8
   |misc_args:A{2}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:2}
     {ignorable_space_after:\\n}
@@ -45,7 +45,7 @@ $result_tree_text{'test_sp'} = '*document_root C1
    {normal_text:A\\n}
   *normal_command@sp C1 l12
   |misc_args:A{2}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:2}
     {ignorable_space_after:\\n}
@@ -56,7 +56,7 @@ $result_tree_text{'test_sp'} = '*document_root C1
    {normal_text:sp after para\\n}
   *normal_command@sp C1 l16
   |misc_args:A{1}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:1}
     {ignorable_space_after:\\n}

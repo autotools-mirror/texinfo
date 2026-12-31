@@ -692,7 +692,7 @@ sub _convert($$;$) {
                 or $cmdname eq 'itemx')
                and $element->{'contents'}
                and $element->{'contents'}->[0]->{'type'}
-               and $element->{'contents'}->[0]->{'type'} eq 'line_arg') {
+               and $element->{'contents'}->[0]->{'type'} eq 'argument') {
         my $table_command = $element->{'parent'}->{'parent'}->{'parent'};
         my $format_item_command;
         my $attribute = [];

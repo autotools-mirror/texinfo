@@ -24,7 +24,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -32,7 +32,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top atext}
     >SOURCEMARKS
@@ -49,7 +49,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
@@ -57,7 +57,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
   *normal_command@subheading C1 l8
   |global_command_number:{1}
   |heading_number:{1}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Comment like: atext}
     >SOURCEMARKS
@@ -104,14 +104,14 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
   >expanded_conditional_command<start;1><p:1>
    >*normal_command@ifnottex C1 l16
     >*arguments_line C1
-     >*line_arg C1
+     >*argument C1
       >{ignorable_leading_space:\\n}
   *normal_command@pagesizes C1 l17
   >SOURCEMARKS
   >expanded_conditional_command<end;1>
    >*normal_command@end C1 l18
    >|text_arg:{ifnottex}
-    >*line_arg C3
+    >*argument C3
      >{ignorable_leading_space: }
      >{normal_text:ifnottex}
      >{ignorable_space_after:\\n}
@@ -121,7 +121,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
      >{ignorable_delimiter:{}
      >{normal_text:afourpaper_macro}
      >{ignorable_delimiter:}}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >value_expansion<start;3><p:1>{200mm,150mm}
@@ -141,7 +141,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
     >value_expansion<end;4>
   *normal_command@headings C1 l20
   |global_command_number:{1}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:on line following headings atext}
     >SOURCEMARKS
@@ -154,7 +154,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
     >value_expansion<end;5><p:32>
     {ignorable_space_after:\\n}
   *normal_command@oddfooting C1 l21
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:some text ignored atext}
     >SOURCEMARKS
@@ -167,7 +167,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
     >value_expansion<end;6><p:23>
     {ignorable_space_after:\\n}
   *normal_command@everyheading C1 l22
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:on line following everyheading atext}
     >SOURCEMARKS
@@ -193,7 +193,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
   >expanded_conditional_command<start;2><p:1>
    >*normal_command@ifnottex C1 l26
     >*arguments_line C1
-     >*line_arg C1
+     >*argument C1
       >{ignorable_leading_space:\\n}
   *normal_command@need C1 l27
   |misc_args:A{0.1}
@@ -201,11 +201,11 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
   >expanded_conditional_command<end;2>
    >*normal_command@end C1 l28
    >|text_arg:{ifnottex}
-    >*line_arg C3
+    >*argument C3
      >{ignorable_leading_space: }
      >{normal_text:ifnottex}
      >{ignorable_space_after:\\n}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >value_expansion<start;8><p:1>{0.1}
@@ -265,7 +265,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
   >expanded_conditional_command<start;3>
    >*normal_command@ifnottex C1 l36
     >*arguments_line C1
-     >*line_arg C1
+     >*argument C1
       >{ignorable_leading_space:\\n}
    *line_following_arg C3
     {ignorable_leading_space: }
@@ -276,7 +276,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
    {normal_text:definfoenclose phoo,//,\\\\  }
    *normal_command@definfoenclose C1 l37
    |misc_args:A{phoo|//|\\\\}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:phoo,//,\\\\}
      {ignorable_space_after:\\n}
@@ -294,7 +294,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
    >expanded_conditional_command<end;3><p:1>
     >*normal_command@end C1 l40
     >|text_arg:{ifnottex}
-     >*line_arg C3
+     >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:ifnottex}
       >{ignorable_space_after:\\n}
@@ -309,7 +309,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
     {ignorable_space_after:\\n}
   *normal_command@definfoenclose C1 l43
   |misc_args:A{phi|:|:}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >value_expansion<start;11><p:1>{phi}
@@ -370,7 +370,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@definfoenclose C1 l52
   |misc_args:A{strong|(strong:|:)}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >value_expansion<start;13><p:1>{strong}
@@ -430,7 +430,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
   *normal_command@kbdinputstyle C1 l59
   |global_command_number:{1}
   |misc_args:A{code}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >value_expansion<start;16><p:1>{code}
@@ -455,7 +455,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
   {empty_line:\\n}
   *normal_command@example C3 l63
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *preformatted C2
     *normal_command@kbd C1 l64
@@ -467,7 +467,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
     {normal_text:\\n}
    *normal_command@end C1 l65
    |text_arg:{example}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
@@ -516,7 +516,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
   *normal_command@paragraphindent C1 l73
   |global_command_number:{1}
   |misc_args:A{asis}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >value_expansion<start;17><p:1>{asis}
@@ -532,7 +532,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
   *normal_command@paragraphindent C1 l74
   |global_command_number:{2}
   |misc_args:A{0}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >value_expansion<start;18><p:1>{0}
@@ -548,7 +548,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
   *normal_command@paragraphindent C1 l75
   |global_command_number:{3}
   |misc_args:A{none}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >value_expansion<start;19><p:1>{none}
@@ -564,7 +564,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
   *normal_command@paragraphindent C1 l76
   |global_command_number:{4}
   |misc_args:A{4}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >value_expansion<start;20><p:1>{4}
@@ -580,7 +580,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
   *normal_command@firstparagraphindent C1 l77
   |global_command_number:{1}
   |misc_args:A{none}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >value_expansion<start;21><p:1>{none}
@@ -596,7 +596,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
   *normal_command@exampleindent C1 l78
   |global_command_number:{1}
   |misc_args:A{6}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >value_expansion<start;22><p:1>{6}
@@ -628,7 +628,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
     {ignorable_space_after: \\n}
   *normal_command@footnotestyle C1 l82
   |misc_args:A{end}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >value_expansion<start;23><p:1>{end}
@@ -643,7 +643,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
     {ignorable_space_after:\\n}
   *normal_command@footnotestyle C1 l83
   |misc_args:A{separate}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >value_expansion<start;24><p:1>{separate}
@@ -669,7 +669,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
   |global_command_number:{1}
   |input_encoding_name:{iso-8859-1}
   |text_arg:{ISO-8859-1}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >value_expansion<start;25><p:1>{ISO-8859-1}
@@ -705,7 +705,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
    *normal_command@documentlanguage C1 l91
    |global_command_number:{1}
    |text_arg:{en}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space:  }
      >SOURCEMARKS
      >value_expansion<start;26><p:2>{en}
@@ -731,7 +731,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
    *normal_command@documentlanguage C1 l94
    |global_command_number:{2}
    |text_arg:{en}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space:  }
      >SOURCEMARKS
      >value_expansion<end;27>
@@ -758,7 +758,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
   *normal_command@frenchspacing C1 l99
   |global_command_number:{1}
   |misc_args:A{on}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >value_expansion<start;28><p:1>{on}
@@ -774,7 +774,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
   *normal_command@frenchspacing C1 l100
   |global_command_number:{2}
   |misc_args:A{off}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >value_expansion<start;29><p:1>{off}
@@ -803,7 +803,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
     {ignorable_space_after:\\n}
   *normal_command@fonttextsize C1 l104
   |misc_args:A{10}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >value_expansion<start;30><p:1>{10}
@@ -846,7 +846,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
   *normal_command@allowcodebreaks C1 l110
   |global_command_number:{1}
   |misc_args:A{false}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >value_expansion<start;31><p:1>{false}
@@ -863,7 +863,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
   *normal_command@allowcodebreaks C1 l112
   |global_command_number:{2}
   |misc_args:A{true}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >value_expansion<start;32><p:1>{true}
@@ -1032,7 +1032,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
     {raw:@exdent}
     {ignorable_space_after:\\n}
   *normal_command@exdent C1 l136
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >value_expansion<end;39>
@@ -1049,7 +1049,7 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
     {ignorable_space_after:\\n}
   *normal_command@sp C1 l139
   |misc_args:A{2}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     >SOURCEMARKS
     >value_expansion<start;40><p:1>{2}

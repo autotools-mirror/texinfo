@@ -26,7 +26,7 @@ $result_tree_text{'complex_argument'} = '*document_root C1
     {raw:coucou \\arg\\ after arg\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
@@ -49,7 +49,7 @@ $result_tree_text{'complex_argument'} = '*document_root C1
     {raw:4\\n}
     *normal_command@end C1 l10
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
@@ -74,7 +74,7 @@ $result_tree_text{'complex_argument'} = '*document_root C1
     {raw:&&&& \\arg\\\\n}
     *normal_command@end C1 l15
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
@@ -103,7 +103,7 @@ $result_tree_text{'complex_argument'} = '*document_root C1
      {raw:@macrofour}
      {ignorable_space_after:\\n}
    *normal_command@pagesizes C1 l38:@macrothree
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:4 1}
      >SOURCEMARKS
@@ -118,7 +118,7 @@ $result_tree_text{'complex_argument'} = '*document_root C1
    >macro_expansion<end;2><p:1>
    *normal_command@headings C1 l38:@macrothree
    |global_command_number:{1}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:doubleafter 1}
      >SOURCEMARKS
@@ -133,23 +133,23 @@ $result_tree_text{'complex_argument'} = '*document_root C1
    >macro_expansion<end;3><p:1>
   *normal_command@verbatim C3 l38:@macrothree
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    {raw:@macrotwo\\n}
    *normal_command@end C1 l38:@macrothree
    |text_arg:{verbatim}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:verbatim}
      {ignorable_space_after:\\n}
   *normal_command@ignore C3 l38:@macrothree
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    {raw:@macrofour\\n}
    *normal_command@end C1 l38:@macrothree
    |text_arg:{ignore}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:ignore}
      {ignorable_space_after:\\n}
@@ -169,7 +169,7 @@ $result_tree_text{'complex_argument'} = '*document_root C1
    {raw:@emph{\\truc\\}\\n}
    *normal_command@end C1 l38:@macrothree
    |text_arg:{macro}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
      {ignorable_space_after:\\n}
@@ -179,24 +179,24 @@ $result_tree_text{'complex_argument'} = '*document_root C1
    >ignored_conditional_block<1><p:19>
     >*normal_command@ifinfo C3 l38:@macrothree
      >*arguments_line C1
-      >*line_arg C1
+      >*argument C1
        >{ignorable_leading_space:\\n}
      >{raw:@macrofour\\n}
      >*normal_command@end C1 l38:@macrothree
      >|text_arg:{ifinfo}
-      >*line_arg C3
+      >*argument C3
        >{ignorable_leading_space: }
        >{normal_text:ifinfo}
        >{ignorable_space_after:\\n}
    >ignored_conditional_block<2><p:19>
     >*normal_command@iftex C3 l38:@macrothree
      >*arguments_line C1
-      >*line_arg C1
+      >*argument C1
        >{ignorable_leading_space:\\n}
      >{raw:@macrotwo{aa,bb}\\n}
      >*normal_command@end C1 l38:@macrothree
      >|text_arg:{iftex}
-      >*line_arg C3
+      >*argument C3
        >{ignorable_leading_space: }
        >{normal_text:iftex}
        >{ignorable_space_after:\\n}

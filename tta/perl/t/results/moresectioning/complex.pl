@@ -23,15 +23,15 @@ NodeForward: [U1]
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C3
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {normal_text:Top}
-   *line_arg C2
+   *argument C2
    |node_content:A{1|1}
    |normalized_target:{First-node}
     {ignorable_delimiter:,}
     {normal_text:First node}
-   *line_arg C5
+   *argument C5
    |manual_content:A{2|2}
     {ignorable_delimiter:,}
     {normal_text:(}
@@ -42,11 +42,11 @@ NodeForward: [U1]
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C1
+   *argument C1
     {ignorable_leading_space:\\n}
   *normal_command@menu C8 complex_sectioning_case.texi:l3
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 complex_sectioning_case.texi:l4
     {normal_text:* }
@@ -110,7 +110,7 @@ NodeForward: [U1]
       {normal_text:\\n}
    *normal_command@end C1 complex_sectioning_case.texi:l10
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -133,17 +133,17 @@ NodeBack: [U0]
  |node_number:{2}
  |target_identifier:{First-node}
   *arguments_line C4
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {normal_text:First node}
-   *line_arg C1
+   *argument C1
     {ignorable_delimiter:,}
-   *line_arg C2
+   *argument C2
    |node_content:A{1|1}
    |normalized_target:{Top}
     {ignorable_delimiter:,}
     {normal_text:Top}
-   *line_arg C3
+   *argument C3
    |node_content:A{1|1}
    |normalized_target:{Top}
     {ignorable_delimiter:,}
@@ -154,7 +154,7 @@ NodeBack: [U0]
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:first node chapter}
     {ignorable_space_after:\\n}
@@ -163,7 +163,7 @@ NodeBack: [U0]
    {normal_text:first node chapter text\\n}
   *normal_command@menu C6 complex_sectioning_case.texi:l16
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 complex_sectioning_case.texi:l17
     {normal_text:* }
@@ -200,7 +200,7 @@ NodeBack: [U0]
      {empty_line:\\n}
    *normal_command@end C1 complex_sectioning_case.texi:l21
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -223,7 +223,7 @@ NodeBack: [U1]
  |node_number:{3}
  |target_identifier:{unnumbered}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:unnumbered}
     {ignorable_space_after:\\n}
@@ -231,14 +231,14 @@ NodeBack: [U1]
  |section_level:{2}
  |section_number:{3}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:unnumbered section}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C6 complex_sectioning_case.texi:l26
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 complex_sectioning_case.texi:l27
     {normal_text:* }
@@ -282,7 +282,7 @@ NodeBack: [U1]
       {normal_text:nu2\\n}
    *normal_command@end C1 complex_sectioning_case.texi:l31
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -305,7 +305,7 @@ NodeBack: [U2]
  |node_number:{4}
  |target_identifier:{unnumbered-sub}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:unnumbered sub}
     {ignorable_space_after:\\n}
@@ -313,7 +313,7 @@ NodeBack: [U2]
  |section_level:{3}
  |section_number:{4}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:unnumbered subsection}
     {ignorable_space_after:\\n}
@@ -338,7 +338,7 @@ NodeBack: [U3]
  |node_number:{5}
  |target_identifier:{numbered-sub}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:numbered sub}
     {ignorable_space_after:\\n}
@@ -346,7 +346,7 @@ NodeBack: [U3]
  |section_level:{3}
  |section_number:{5}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:numbered subsection}
     {ignorable_space_after:\\n}
@@ -371,7 +371,7 @@ NodeBack: [U4]
  |node_number:{6}
  |target_identifier:{unnumbered-sub2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:unnumbered sub2}
     {ignorable_space_after:\\n}
@@ -379,7 +379,7 @@ NodeBack: [U4]
  |section_level:{3}
  |section_number:{6}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:unnumbered subsection2}
     {ignorable_space_after:\\n}
@@ -402,7 +402,7 @@ NodeBack: [U5]
  |node_number:{7}
  |target_identifier:{numbered-sub2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:numbered sub2}
     {ignorable_space_after:\\n}
@@ -410,7 +410,7 @@ NodeBack: [U5]
  |section_level:{3}
  |section_number:{7}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:numbered subsection2}
     {ignorable_space_after:\\n}
@@ -435,7 +435,7 @@ NodeBack: [U6]
  |node_number:{8}
  |target_identifier:{unnumbered2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:unnumbered2}
     {ignorable_space_after:\\n}
@@ -443,14 +443,14 @@ NodeBack: [U6]
  |section_level:{2}
  |section_number:{8}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:unnumbered section2}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 complex_sectioning_case.texi:l48
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 complex_sectioning_case.texi:l49
     {normal_text:*  }
@@ -464,7 +464,7 @@ NodeBack: [U6]
       {normal_text:\\n}
    *normal_command@end C1 complex_sectioning_case.texi:l50
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -485,7 +485,7 @@ NodeBack: [U7]
  |node_number:{9}
  |target_identifier:{numbered-sub3}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:numbered sub3}
     {ignorable_space_after:\\n}
@@ -493,7 +493,7 @@ NodeBack: [U7]
  |section_level:{3}
  |section_number:{9}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:numbered subsection3}
     {ignorable_space_after:\\n}
@@ -516,7 +516,7 @@ NodeBack: [U8]
  |node_number:{10}
  |target_identifier:{numbered}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:numbered}
     {ignorable_space_after:\\n}
@@ -525,7 +525,7 @@ NodeBack: [U8]
  |section_level:{2}
  |section_number:{10}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space:  }
     {normal_text:numbered section}
     {ignorable_space_after:\\n}
@@ -534,14 +534,14 @@ NodeBack: [U8]
  |node_number:{11}
  |target_identifier:{between-node}
   *arguments_line C4
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {normal_text:between node}
-   *line_arg C1
+   *argument C1
     {ignorable_delimiter:,}
-   *line_arg C1
+   *argument C1
     {ignorable_delimiter:,}
-   *line_arg C3
+   *argument C3
    |node_content:A{1|1}
    |normalized_target:{Top}
     {ignorable_delimiter:,}
@@ -569,17 +569,17 @@ NodeForward: [U11]
  |node_number:{12}
  |target_identifier:{Second-node}
   *arguments_line C4
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {normal_text:Second node}
-   *line_arg C2
+   *argument C2
    |node_content:A{1|1}
    |normalized_target:{Third-node-unnumbered}
     {ignorable_delimiter:,}
     {normal_text:Third node unnumbered}
-   *line_arg C1
+   *argument C1
     {ignorable_delimiter:,}
-   *line_arg C3
+   *argument C3
    |node_content:A{1|1}
    |normalized_target:{Top}
     {ignorable_delimiter:,}
@@ -594,7 +594,7 @@ NodeForward: [U11]
  |section_level:{1}
  |section_number:{11}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:second node chapter}
     {ignorable_space_after:\\n}
@@ -622,7 +622,7 @@ NodeBack: [U10]
  |node_number:{13}
  |target_identifier:{Third-node-unnumbered}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Third node unnumbered}
     {ignorable_space_after:\\n}
@@ -630,7 +630,7 @@ NodeBack: [U10]
  |section_level:{1}
  |section_number:{12}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:unnumbered chapter}
     {ignorable_space_after:\\n}
@@ -655,22 +655,22 @@ NodeBack: [U11]
  |node_number:{14}
  |target_identifier:{continuity}
   *arguments_line C4
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {normal_text:continuity}
-   *line_arg C3
+   *argument C3
    |node_content:A{2|2}
    |normalized_target:{Third-node-unnumbered}
     {ignorable_delimiter:,}
     {ignorable_leading_space:  }
     {normal_text:Third node unnumbered}
-   *line_arg C3
+   *argument C3
    |node_content:A{2|2}
    |normalized_target:{Last-node-no-description}
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:Last node no description}
-   *line_arg C4
+   *argument C4
    |node_content:A{2|2}
    |normalized_target:{Top}
     {ignorable_delimiter:,}
@@ -681,7 +681,7 @@ NodeBack: [U11]
  |section_level:{1}
  |section_number:{13}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:unnumbered continuity}
     {ignorable_space_after:\\n}
@@ -694,17 +694,17 @@ NodeBack: [U11]
  |node_number:{15}
  |target_identifier:{Last-node-no-description}
   *arguments_line C4
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {normal_text:Last node no description}
-   *line_arg C1
+   *argument C1
     {ignorable_delimiter:,}
-   *line_arg C2
+   *argument C2
    |node_content:A{1|1}
    |normalized_target:{continuity}
     {ignorable_delimiter:,}
     {normal_text:continuity}
-   *line_arg C3
+   *argument C3
    |node_content:A{1|1}
    |normalized_target:{Top}
     {ignorable_delimiter:,}

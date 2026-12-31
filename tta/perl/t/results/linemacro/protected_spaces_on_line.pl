@@ -33,7 +33,7 @@ $result_tree_text{'protected_spaces_on_line'} = '*document_root C1
     {raw:@end deffn\\n}
     *normal_command@end C1 l5
     |text_arg:{linemacro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:linemacro}
       {ignorable_space_after:\\n}
@@ -52,7 +52,7 @@ $result_tree_text{'protected_spaces_on_line'} = '*document_root C1
    |def_command:{deffn}
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
-    *line_arg C16
+    *argument C16
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -88,7 +88,7 @@ $result_tree_text{'protected_spaces_on_line'} = '*document_root C1
      {normal_text:something\\n}
    *normal_command@end C1 l8:@test
    |text_arg:{deffn}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deffn}
      >SOURCEMARKS
@@ -109,7 +109,7 @@ $result_tree_text{'protected_spaces_on_line'} = '*document_root C1
    |def_command:{deffn}
    |index_entry:I{fn,2}
    |original_def_cmdname:{deffn}
-    *line_arg C18
+    *argument C18
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -151,7 +151,7 @@ $result_tree_text{'protected_spaces_on_line'} = '*document_root C1
      {normal_text:something\\n}
    *normal_command@end C1 l10:@test
    |text_arg:{deffn}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deffn}
      >SOURCEMARKS
@@ -172,7 +172,7 @@ $result_tree_text{'protected_spaces_on_line'} = '*document_root C1
    |def_command:{deffn}
    |index_entry:I{fn,3}
    |original_def_cmdname:{deffn}
-    *line_arg C13
+    *argument C13
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -201,7 +201,7 @@ $result_tree_text{'protected_spaces_on_line'} = '*document_root C1
      {normal_text:something\\n}
    *normal_command@end C1 l12:@test
    |text_arg:{deffn}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deffn}
      >SOURCEMARKS

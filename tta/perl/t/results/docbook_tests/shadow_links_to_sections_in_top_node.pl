@@ -15,7 +15,7 @@ $result_tree_text{'shadow_links_to_sections_in_top_node'} = '*document_root C10
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -23,7 +23,7 @@ $result_tree_text{'shadow_links_to_sections_in_top_node'} = '*document_root C10
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Shadow}
     {ignorable_space_after:\\n}
@@ -43,7 +43,7 @@ $result_tree_text{'shadow_links_to_sections_in_top_node'} = '*document_root C10
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:foo}
     {ignorable_space_after:\\n}
@@ -65,7 +65,7 @@ $result_tree_text{'shadow_links_to_sections_in_top_node'} = '*document_root C10
  |section_number:{3}
  |target_identifier:{bar}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:bar}
     {ignorable_space_after:\\n}
@@ -87,7 +87,7 @@ $result_tree_text{'shadow_links_to_sections_in_top_node'} = '*document_root C10
  |section_number:{4}
  |target_identifier:{two}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:two}
     {ignorable_space_after:\\n}
@@ -109,7 +109,7 @@ $result_tree_text{'shadow_links_to_sections_in_top_node'} = '*document_root C10
  |node_number:{2}
  |target_identifier:{foo}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:foo}
     {ignorable_space_after:\\n}
@@ -118,7 +118,7 @@ $result_tree_text{'shadow_links_to_sections_in_top_node'} = '*document_root C10
  |section_level:{1}
  |section_number:{5}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:baz}
     {ignorable_space_after:\\n}
@@ -131,7 +131,7 @@ $result_tree_text{'shadow_links_to_sections_in_top_node'} = '*document_root C10
  |section_level:{2}
  |section_number:{6}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:two}
     {ignorable_space_after:\\n}
@@ -145,7 +145,7 @@ $result_tree_text{'shadow_links_to_sections_in_top_node'} = '*document_root C10
  |section_number:{7}
  |target_identifier:{with-foo-after}
   *arguments_line C1
-   *line_arg C5
+   *argument C5
     {ignorable_leading_space: }
     {normal_text:with }
     *normal_command@ref C2 l29

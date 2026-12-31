@@ -16,12 +16,12 @@ $result_tree_text{'ifnotinfo_exception'} = '*document_root C1
    >ignored_conditional_block<1>
     >*normal_command@ifnotinfo C3 l1
      >*arguments_line C1
-      >*line_arg C1
+      >*argument C1
        >{ignorable_leading_space:\\n}
      >{raw:in ifnotinfo\\n}
      >*normal_command@end C1 l3
      >|text_arg:{ifnotinfo}
-      >*line_arg C3
+      >*argument C3
        >{ignorable_leading_space: }
        >{normal_text:ifnotinfo}
        >{ignorable_space_after:\\n}

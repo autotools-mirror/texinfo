@@ -37,7 +37,7 @@ $result_tree_text{'comment_on_linemacro_call_out_of_braces'} = '*document_root C
     {raw:third |\\c\\|\\n}
     *normal_command@end C1 l5
     |text_arg:{linemacro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:linemacro}
       {ignorable_space_after:\\n}

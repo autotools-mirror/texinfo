@@ -3760,7 +3760,7 @@ sub _convert($$) {
       return unless(exists($root_commands{$cmdname}));
     } elsif (($cmdname eq 'item' or $cmdname eq 'itemx')
              and exists($element->{'contents'})
-             and $element->{'contents'}->[0]->{'type'} eq 'line_arg') {
+             and $element->{'contents'}->[0]->{'type'} eq 'argument') {
       if (!Texinfo::Common::empty_spaces_argument(
                                     $element->{'contents'}->[0])) {
         my $table_item_tree = $self->table_item_content_tree($element);

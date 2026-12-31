@@ -13,7 +13,7 @@ $result_tree_text{'enumerate_letters'} = '*document_root C1
   *preamble
   *normal_command@enumerate C208 l1
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:c}
      {ignorable_space_after:\\n}
@@ -1049,7 +1049,7 @@ $result_tree_text{'enumerate_letters'} = '*document_root C1
      {normal_text:aaa\\n}
    *normal_command@end C1 l208
    |text_arg:{enumerate}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:enumerate}
      {ignorable_space_after:\\n}

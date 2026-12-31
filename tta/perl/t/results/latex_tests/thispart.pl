@@ -12,7 +12,7 @@ $result_tree_text{'thispart'} = '*document_root C11
  *before_node_section C1
   *preamble C2
    *normal_command@everyheading C1 l1
-    *line_arg C11
+    *argument C11
      {ignorable_leading_space: }
      *normal_command@thispage
      {normal_text: }
@@ -29,7 +29,7 @@ $result_tree_text{'thispart'} = '*document_root C11
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -37,7 +37,7 @@ $result_tree_text{'thispart'} = '*document_root C11
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
@@ -47,7 +47,7 @@ $result_tree_text{'thispart'} = '*document_root C11
  |section_level:{0}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C5
+   *argument C5
     {ignorable_leading_space: }
     {normal_text:Part I:}
     *normal_command@*
@@ -57,7 +57,7 @@ $result_tree_text{'thispart'} = '*document_root C11
  |node_number:{2}
  |target_identifier:{first}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:first}
     {ignorable_space_after:\\n}
@@ -66,7 +66,7 @@ $result_tree_text{'thispart'} = '*document_root C11
  |section_level:{1}
  |section_number:{3}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chap1}
     {ignorable_space_after:\\n}
@@ -79,7 +79,7 @@ $result_tree_text{'thispart'} = '*document_root C11
  |section_level:{0}
  |section_number:{4}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Part II}
     {ignorable_space_after:\\n}
@@ -87,7 +87,7 @@ $result_tree_text{'thispart'} = '*document_root C11
  |node_number:{3}
  |target_identifier:{second}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:second}
     {ignorable_space_after:\\n}
@@ -96,7 +96,7 @@ $result_tree_text{'thispart'} = '*document_root C11
  |section_level:{1}
  |section_number:{5}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chap2}
     {ignorable_space_after:\\n}
@@ -109,7 +109,7 @@ $result_tree_text{'thispart'} = '*document_root C11
  |section_level:{0}
  |section_number:{6}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:App}
     {ignorable_space_after:\\n}
@@ -120,7 +120,7 @@ $result_tree_text{'thispart'} = '*document_root C11
  |section_number:{7}
  |target_identifier:{Appendix}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Appendix}
     {ignorable_space_after:\\n}

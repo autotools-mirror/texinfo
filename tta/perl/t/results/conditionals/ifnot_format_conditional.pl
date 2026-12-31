@@ -16,7 +16,7 @@ $result_tree_text{'ifnot_format_conditional'} = '*document_root C1
    >expanded_conditional_command<start;1>
     >*normal_command@ifnottex C1 l1
      >*arguments_line C1
-      >*line_arg C1
+      >*argument C1
        >{ignorable_leading_space:\\n}
   *paragraph C1
    {normal_text:not tex\\n}
@@ -24,7 +24,7 @@ $result_tree_text{'ifnot_format_conditional'} = '*document_root C1
    >expanded_conditional_command<end;1><p:8>
     >*normal_command@end C1 l3
     >|text_arg:{ifnottex}
-     >*line_arg C3
+     >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:ifnottex}
       >{ignorable_space_after:\\n}

@@ -15,13 +15,13 @@ $result_tree_text{'anchor_in_empty_center'} = '*document_root C2
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@center C1 l3
-   *line_arg C4
+   *argument C4
     {ignorable_leading_space: }
     *normal_command@asis C1 l3
      *argument C2
@@ -39,7 +39,7 @@ $result_tree_text{'anchor_in_empty_center'} = '*document_root C2
    {normal_text:a\\n}
   {empty_line:\\n}
   *normal_command@center C1 l7
-   *line_arg C5
+   *argument C5
     {ignorable_leading_space: }
     *normal_command@asis C1 l7
      *argument C2

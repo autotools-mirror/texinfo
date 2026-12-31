@@ -132,6 +132,19 @@ sub _item_line_parent($) {
   return undef;
 }
 
+# also in ParserNonXS.pm
+sub _argument_command($) {
+  my $current = shift;
+
+  if (exists($current->{'parent'}->{'cmdname'})) {
+    return $current->{'parent'};
+  } elsif (exists($current->{'parent'}->{'parent'})
+          and exists($current->{'parent'}->{'parent'}->{'cmdname'})) {
+    return $current->{'parent'}->{'parent'};
+  }
+  return undef;
+}
+
 sub _convert($$);
 
 sub _convert($$) {
@@ -236,15 +249,21 @@ sub _convert($$) {
     for (my $i = $start; $i < $contents_nr; $i++) {
       my $content = $element->{'contents'}->[$i];
       $result .= _convert($self, $content);
-      if ($content->{'type'} eq 'line_arg'
-          and $result =~ /\S/) {
-        my ($end_spaces, $end_line, $end_comment)
+      if ($content->{'type'} eq 'argument' and $result =~ /\S/) {
+        my $command = _argument_command($content);
+        my $cmdname = $command->{'cmdname'};
+        if (exists($Texinfo::Commands::block_commands{$cmdname})
+            or exists($Texinfo::Commands::line_commands{$cmdname})
+            or $cmdname eq 'item'
+            or $command->{'type'} eq 'index_entry_command') {
+          my ($end_spaces, $end_line, $end_comment)
            = $self->comment_end_line_end_space($content);
-        $result .= $end_spaces . $end_line;
-        if (defined($end_comment)
-            and !exists($self->{'formatted_line_commands'}->{
+          $result .= $end_spaces . $end_line;
+          if (defined($end_comment)
+              and !exists($self->{'formatted_line_commands'}->{
                                          $end_comment->{'cmdname'}})) {
-          $result .= "\n";
+            $result .= "\n";
+          }
         }
       }
     }

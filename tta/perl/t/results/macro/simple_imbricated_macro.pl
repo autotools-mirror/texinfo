@@ -29,7 +29,7 @@ $result_tree_text{'simple_imbricated_macro'} = '*document_root C1
     {raw:@end macro\\n}
     *normal_command@end C1 l6
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
@@ -55,7 +55,7 @@ $result_tree_text{'simple_imbricated_macro'} = '*document_root C1
     {raw:bidule.\\n}
     *normal_command@end C1 l8:@truc
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       >SOURCEMARKS

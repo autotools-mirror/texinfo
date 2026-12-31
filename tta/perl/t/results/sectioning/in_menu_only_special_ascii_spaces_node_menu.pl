@@ -15,7 +15,7 @@ $result_tree_text{'in_menu_only_special_ascii_spaces_node_menu'} = '*document_ro
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -23,14 +23,14 @@ $result_tree_text{'in_menu_only_special_ascii_spaces_node_menu'} = '*document_ro
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 in_menu_only_special_ascii_spaces_node.texi:l4
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 in_menu_only_special_ascii_spaces_node.texi:l5
     {normal_text:* \\r}
@@ -48,14 +48,14 @@ $result_tree_text{'in_menu_only_special_ascii_spaces_node_menu'} = '*document_ro
       {normal_text:\\n}
    *normal_command@end C1 in_menu_only_special_ascii_spaces_node.texi:l7
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 in_menu_only_special_ascii_spaces_node.texi:l9
   *arguments_line C1
-   *line_arg C1
+   *argument C1
     {ignorable_leading_space: \\r\\n}
  *normal_command@chapter C2 in_menu_only_special_ascii_spaces_node.texi:l10 {CARRIAGE RETURN|'."\r".'|}
  |section_heading_number:{1}
@@ -63,14 +63,14 @@ $result_tree_text{'in_menu_only_special_ascii_spaces_node_menu'} = '*document_ro
  |section_number:{2}
  |target_identifier:{CARRIAGE-RETURN_007c-_007c}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:CARRIAGE RETURN|\\r|}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
  *normal_command@node C1 in_menu_only_special_ascii_spaces_node.texi:l12
   *arguments_line C1
-   *line_arg C1
+   *argument C1
     {ignorable_leading_space: \\t\\f\\n}
  *normal_command@chapter C2 in_menu_only_special_ascii_spaces_node.texi:l13 {CHARACTER TABULATION|	| FORM FEED||}
  |section_heading_number:{2}
@@ -78,7 +78,7 @@ $result_tree_text{'in_menu_only_special_ascii_spaces_node_menu'} = '*document_ro
  |section_number:{3}
  |target_identifier:{CHARACTER-TABULATION_007c-_007c-FORM-FEED_007c-_007c}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:CHARACTER TABULATION|\\t| FORM FEED|\\f|}
     {ignorable_space_after:\\n}

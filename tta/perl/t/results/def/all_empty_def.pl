@@ -15,11 +15,11 @@ $result_tree_text{'all_empty_def'} = '*document_root C1
    *arguments_line C1 l1
    |def_command:{deffn}
    |original_def_cmdname:{deffn}
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *normal_command@end C1 l2
    |text_arg:{deffn}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deffn}
      {ignorable_space_after:\\n}
@@ -28,11 +28,11 @@ $result_tree_text{'all_empty_def'} = '*document_root C1
    *arguments_line C1 l4
    |def_command:{defvr}
    |original_def_cmdname:{defvr}
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *normal_command@end C1 l5
    |text_arg:{defvr}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:defvr}
      {ignorable_space_after:\\n}
@@ -41,11 +41,11 @@ $result_tree_text{'all_empty_def'} = '*document_root C1
    *arguments_line C1 l7
    |def_command:{deftypefn}
    |original_def_cmdname:{deftypefn}
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *normal_command@end C1 l8
    |text_arg:{deftypefn}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypefn}
      {ignorable_space_after:\\n}
@@ -54,11 +54,11 @@ $result_tree_text{'all_empty_def'} = '*document_root C1
    *arguments_line C1 l10
    |def_command:{deftypeop}
    |original_def_cmdname:{deftypeop}
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *normal_command@end C1 l11
    |text_arg:{deftypeop}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypeop}
      {ignorable_space_after:\\n}
@@ -67,11 +67,11 @@ $result_tree_text{'all_empty_def'} = '*document_root C1
    *arguments_line C1 l13
    |def_command:{deftypevr}
    |original_def_cmdname:{deftypevr}
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *normal_command@end C1 l14
    |text_arg:{deftypevr}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypevr}
      {ignorable_space_after:\\n}
@@ -80,11 +80,11 @@ $result_tree_text{'all_empty_def'} = '*document_root C1
    *arguments_line C1 l16
    |def_command:{defcv}
    |original_def_cmdname:{defcv}
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *normal_command@end C1 l17
    |text_arg:{defcv}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:defcv}
      {ignorable_space_after:\\n}
@@ -93,11 +93,11 @@ $result_tree_text{'all_empty_def'} = '*document_root C1
    *arguments_line C1 l19
    |def_command:{deftypecv}
    |original_def_cmdname:{deftypecv}
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *normal_command@end C1 l20
    |text_arg:{deftypecv}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypecv}
      {ignorable_space_after:\\n}
@@ -106,11 +106,11 @@ $result_tree_text{'all_empty_def'} = '*document_root C1
    *arguments_line C1 l22
    |def_command:{defop}
    |original_def_cmdname:{defop}
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *normal_command@end C1 l23
    |text_arg:{defop}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:defop}
      {ignorable_space_after:\\n}
@@ -119,11 +119,11 @@ $result_tree_text{'all_empty_def'} = '*document_root C1
    *arguments_line C1 l25
    |def_command:{deftp}
    |original_def_cmdname:{deftp}
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *normal_command@end C1 l26
    |text_arg:{deftp}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deftp}
      {ignorable_space_after:\\n}

@@ -18,7 +18,7 @@ $result_tree_text{'htmlxref_only_mono_nodes'} = '*document_root C9
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -26,14 +26,14 @@ $result_tree_text{'htmlxref_only_mono_nodes'} = '*document_root C9
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Test refs}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 test_refs.texi:l6
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 test_refs.texi:l7
     {normal_text:* }
@@ -47,7 +47,7 @@ $result_tree_text{'htmlxref_only_mono_nodes'} = '*document_root C9
       {normal_text:\\n}
    *normal_command@end C1 test_refs.texi:l8
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -55,7 +55,7 @@ $result_tree_text{'htmlxref_only_mono_nodes'} = '*document_root C9
   *normal_command@subheading C1 test_refs.texi:l10
   |global_command_number:{1}
   |heading_number:{1}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Testing distant nodes}
     {ignorable_space_after:\\n}
@@ -89,14 +89,14 @@ $result_tree_text{'htmlxref_only_mono_nodes'} = '*document_root C9
    {normal_text:\\n}
   *normal_command@example C3 test_refs.texi:l13
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *preformatted C2
     {normal_text:mono : manual.html#a-node\\n}
     {normal_text:split: ../manual/a-node.html#a-node\\n}
    *normal_command@end C1 test_refs.texi:l16
    |text_arg:{example}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
@@ -126,14 +126,14 @@ $result_tree_text{'htmlxref_only_mono_nodes'} = '*document_root C9
    {normal_text:\\n}
   *normal_command@example C3 test_refs.texi:l19
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *preformatted C2
     {normal_text:mono : manual.html#_003a\\n}
     {normal_text:split: ../manual/_003a.html#_003a\\n}
    *normal_command@end C1 test_refs.texi:l22
    |text_arg:{example}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
@@ -167,14 +167,14 @@ $result_tree_text{'htmlxref_only_mono_nodes'} = '*document_root C9
    {normal_text: \\n}
   *normal_command@example C3 test_refs.texi:l25
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *preformatted C2
     {normal_text:mono : manual.html#Top\\n}
     {normal_text:split: ../manual/index.html#Top\\n}
    *normal_command@end C1 test_refs.texi:l28
    |text_arg:{example}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
@@ -182,7 +182,7 @@ $result_tree_text{'htmlxref_only_mono_nodes'} = '*document_root C9
   *normal_command@subheading C1 test_refs.texi:l30
   |global_command_number:{2}
   |heading_number:{2}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Testing manual name}
     {ignorable_space_after:\\n}
@@ -214,14 +214,14 @@ $result_tree_text{'htmlxref_only_mono_nodes'} = '*document_root C9
    {normal_text:\\n}
   *normal_command@example C3 test_refs.texi:l33
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *preformatted C2
     {normal_text:mono : doc.html#node\\n}
     {normal_text:split: ../doc/node.html#node\\n}
    *normal_command@end C1 test_refs.texi:l36
    |text_arg:{example}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
@@ -229,7 +229,7 @@ $result_tree_text{'htmlxref_only_mono_nodes'} = '*document_root C9
   *normal_command@subheading C1 test_refs.texi:l38
   |global_command_number:{3}
   |heading_number:{3}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Testing local nodes}
     {ignorable_space_after:\\n}
@@ -253,13 +253,13 @@ $result_tree_text{'htmlxref_only_mono_nodes'} = '*document_root C9
    {normal_text:\\n}
   *normal_command@example C3 test_refs.texi:l41
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *preformatted C1
     {normal_text:target: #_0021_005f_0022_0023_0024_0025_0026_0027_0028_0029_002a_002b_002d_002e\\n}
    *normal_command@end C1 test_refs.texi:l43
    |text_arg:{example}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
@@ -284,13 +284,13 @@ $result_tree_text{'htmlxref_only_mono_nodes'} = '*document_root C9
    {normal_text:\\n}
   *normal_command@example C3 test_refs.texi:l46
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *preformatted C1
     {normal_text:target: #_002f_003b_003c_003d_003e_003f_005b_005c_005d_005e_005f_0060_007c_007e\\n}
    *normal_command@end C1 test_refs.texi:l48
    |text_arg:{example}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
@@ -315,13 +315,13 @@ $result_tree_text{'htmlxref_only_mono_nodes'} = '*document_root C9
    {normal_text:\\n}
   *normal_command@example C3 test_refs.texi:l51
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *preformatted C1
     {normal_text:target: #Top\\n}
    *normal_command@end C1 test_refs.texi:l53
    |text_arg:{example}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
@@ -346,13 +346,13 @@ $result_tree_text{'htmlxref_only_mono_nodes'} = '*document_root C9
    {normal_text:\\n}
   *normal_command@example C3 test_refs.texi:l56
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *preformatted C1
     {normal_text:target: #local-node\\n}
    *normal_command@end C1 test_refs.texi:l58
    |text_arg:{example}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
@@ -381,13 +381,13 @@ $result_tree_text{'htmlxref_only_mono_nodes'} = '*document_root C9
    {normal_text:\\n}
   *normal_command@example C3 test_refs.texi:l62
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *preformatted C1
     {normal_text:target: #_0028mtexinfo_0029Cross-References\\n}
    *normal_command@end C1 test_refs.texi:l64
    |text_arg:{example}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
@@ -404,22 +404,22 @@ $result_tree_text{'htmlxref_only_mono_nodes'} = '*document_root C9
  |node_number:{2}
  |target_identifier:{other-nodes}
   *arguments_line C4
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {normal_text:other nodes}
-   *line_arg C3
+   *argument C3
    |node_content:A{2|2}
    |normalized_target:{_0021_005f_0022_0023_0024_0025_0026_0027_0028_0029_002a_002b_002d_002e}
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:!_"#$%&\'()*+-.}
-   *line_arg C3
+   *argument C3
    |node_content:A{2|2}
    |normalized_target:{Top}
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:Top}
-   *line_arg C4
+   *argument C4
    |node_content:A{2|2}
    |normalized_target:{Top}
     {ignorable_delimiter:,}
@@ -431,20 +431,20 @@ $result_tree_text{'htmlxref_only_mono_nodes'} = '*document_root C9
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter with nodes}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@example C3 test_refs.texi:l71
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *preformatted C1
     {normal_text:id: other-nodes\\n}
    *normal_command@end C1 test_refs.texi:l73
    |text_arg:{example}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
@@ -469,20 +469,20 @@ $result_tree_text{'htmlxref_only_mono_nodes'} = '*document_root C9
    {normal_text:\\n}
   *normal_command@example C3 test_refs.texi:l76
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *preformatted C1
     {normal_text:target: #Top\\n}
    *normal_command@end C1 test_refs.texi:l78
    |text_arg:{example}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 test_refs.texi:l80
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 test_refs.texi:l81
     {normal_text:* }
@@ -516,7 +516,7 @@ $result_tree_text{'htmlxref_only_mono_nodes'} = '*document_root C9
       {normal_text:\\n}
    *normal_command@end C1 test_refs.texi:l84
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -525,22 +525,22 @@ $result_tree_text{'htmlxref_only_mono_nodes'} = '*document_root C9
  |node_number:{3}
  |target_identifier:{_0021_005f_0022_0023_0024_0025_0026_0027_0028_0029_002a_002b_002d_002e}
   *arguments_line C4
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {normal_text:!_"#$%&\'()*+-.}
-   *line_arg C3
+   *argument C3
    |node_content:A{2|2}
    |normalized_target:{_002f_003b_003c_003d_003e_003f_005b_005c_005d_005e_005f_0060_007c_007e}
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:/;<=>?[\\]^_`|~}
-   *line_arg C3
+   *argument C3
    |node_content:A{2|2}
    |normalized_target:{other-nodes}
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:other nodes}
-   *line_arg C4
+   *argument C4
    |node_content:A{2|2}
    |normalized_target:{other-nodes}
     {ignorable_delimiter:,}
@@ -549,13 +549,13 @@ $result_tree_text{'htmlxref_only_mono_nodes'} = '*document_root C9
     {ignorable_space_after:\\n}
   *normal_command@example C3 test_refs.texi:l87
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *preformatted C1
     {normal_text:id: _0021_005f_0022_0023_0024_0025_0026_0027_0028_0029_002a_002b_002d_002e\\n}
    *normal_command@end C1 test_refs.texi:l89
    |text_arg:{example}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
@@ -564,20 +564,20 @@ $result_tree_text{'htmlxref_only_mono_nodes'} = '*document_root C9
  |node_number:{4}
  |target_identifier:{_002f_003b_003c_003d_003e_003f_005b_005c_005d_005e_005f_0060_007c_007e}
   *arguments_line C4
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {normal_text:/;<=>?[\\]^_`|~}
-   *line_arg C2
+   *argument C2
    |node_content:A{1|1}
    |normalized_target:{local-node}
     {ignorable_delimiter:,}
     {normal_text:local   node}
-   *line_arg C2
+   *argument C2
    |node_content:A{1|1}
    |normalized_target:{_0021_005f_0022_0023_0024_0025_0026_0027_0028_0029_002a_002b_002d_002e}
     {ignorable_delimiter:,}
     {normal_text:!_"#$%&\'()*+-.}
-   *line_arg C4
+   *argument C4
    |node_content:A{2|2}
    |normalized_target:{other-nodes}
     {ignorable_delimiter:,}
@@ -586,13 +586,13 @@ $result_tree_text{'htmlxref_only_mono_nodes'} = '*document_root C9
     {ignorable_space_after:\\n}
   *normal_command@example C3 test_refs.texi:l92
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *preformatted C1
     {normal_text:id: 002f_003b_003c_003d_003e_003f_005b_005c_005d_005e_005f_0060_007c_007e\\n}
    *normal_command@end C1 test_refs.texi:l94
    |text_arg:{example}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
@@ -601,17 +601,17 @@ $result_tree_text{'htmlxref_only_mono_nodes'} = '*document_root C9
  |node_number:{5}
  |target_identifier:{local-node}
   *arguments_line C4
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space:  }
     {normal_text:local   node}
-   *line_arg C1
+   *argument C1
     {ignorable_delimiter:,}
-   *line_arg C2
+   *argument C2
    |node_content:A{1|1}
    |normalized_target:{_002f_003b_003c_003d_003e_003f_005b_005c_005d_005e_005f_0060_007c_007e}
     {ignorable_delimiter:,}
     {normal_text:/;<=>?[\\]^_`|~}
-   *line_arg C3
+   *argument C3
    |node_content:A{1|1}
    |normalized_target:{other-nodes}
     {ignorable_delimiter:,}
@@ -619,13 +619,13 @@ $result_tree_text{'htmlxref_only_mono_nodes'} = '*document_root C9
     {ignorable_space_after:\\n}
   *normal_command@example C3 test_refs.texi:l97
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *preformatted C1
     {normal_text:id: local-node\\n}
    *normal_command@end C1 test_refs.texi:l99
    |text_arg:{example}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}

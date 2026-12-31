@@ -19,10 +19,10 @@ $result_tree_text{'equivalent_nodes_novalidate'} = '*document_root C3
  |node_number:{1}
  |target_identifier:{first}
   *arguments_line C2
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {normal_text:first}
-   *line_arg C4
+   *argument C4
    |node_content:A{2|2}
    |normalized_target:{node}
     {ignorable_delimiter:,}
@@ -36,7 +36,7 @@ $result_tree_text{'equivalent_nodes_novalidate'} = '*document_root C3
   {empty_line:\\n}
   *normal_command@menu C3 l5
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 l6
     {normal_text:* }
@@ -54,7 +54,7 @@ $result_tree_text{'equivalent_nodes_novalidate'} = '*document_root C3
       {normal_text:\\n}
    *normal_command@end C1 l7
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -63,7 +63,7 @@ $result_tree_text{'equivalent_nodes_novalidate'} = '*document_root C3
  |node_number:{2}
  |target_identifier:{node}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     *normal_command@samp C1 l9
      *argument C3

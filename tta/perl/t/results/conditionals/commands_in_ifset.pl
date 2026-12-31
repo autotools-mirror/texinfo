@@ -15,7 +15,7 @@ $result_tree_text{'commands_in_ifset'} = '*document_root C1
   >ignored_conditional_block<1>
    >*normal_command@ifset C6 l2
     >*arguments_line C1
-     >*line_arg C3
+     >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:notset}
       >{ignorable_space_after:\\n}
@@ -25,7 +25,7 @@ $result_tree_text{'commands_in_ifset'} = '*document_root C1
     >{raw:open { \\n}
     >*normal_command@end C1 l7
     >|text_arg:{ifset}
-     >*line_arg C3
+     >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:ifset}
       >{ignorable_space_after:\\n}
@@ -36,7 +36,7 @@ $result_tree_text{'commands_in_ifset'} = '*document_root C1
    >ignored_conditional_block<2><p:1>
     >*normal_command@ifset C7 l9
      >*arguments_line C1
-      >*line_arg C3
+      >*argument C3
        >{ignorable_leading_space: }
        >{normal_text:notset}
        >{ignorable_space_after:\\n}
@@ -47,7 +47,7 @@ $result_tree_text{'commands_in_ifset'} = '*document_root C1
      >{raw:@bye\\n}
      >*normal_command@end C1 l15
      >|text_arg:{ifset}
-      >*line_arg C3
+      >*argument C3
        >{ignorable_leading_space: }
        >{normal_text:ifset}
        >{ignorable_space_after:\\n}

@@ -13,16 +13,16 @@ $result_tree_text{'epub_metadata'} = '*document_root C5
   *preamble C2
    *normal_command@documentinfo C4 l1
     *arguments_line C1
-     *line_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     *normal_command@title C1 l2
     >SOURCEMARKS
     >expanded_conditional_command<start;1>
      >*normal_command@ifepub C1 l3
       >*arguments_line C1
-       >*line_arg C1
+       >*argument C1
         >{ignorable_leading_space:\\n}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:The Title}
       {ignorable_space_after:\\n}
@@ -31,26 +31,26 @@ $result_tree_text{'epub_metadata'} = '*document_root C5
     >expanded_conditional_command<end;1>
      >*normal_command@end C1 l17
      >|text_arg:{ifepub}
-      >*line_arg C3
+      >*argument C3
        >{ignorable_leading_space: }
        >{normal_text:ifepub}
        >{ignorable_space_after:\\n}
     >ignored_conditional_block<1>
      >*normal_command@ifnotepub C5 l18
       >*arguments_line C1
-       >*line_arg C1
+       >*argument C1
         >{ignorable_leading_space:\\n}
       >{raw:@html\\n}
       >{raw:<meta name="creator" content="Some Body" />\\n}
       >{raw:@end html\\n}
       >*normal_command@end C1 l22
       >|text_arg:{ifnotepub}
-       >*line_arg C3
+       >*argument C3
         >{ignorable_leading_space: }
         >{normal_text:ifnotepub}
         >{ignorable_space_after:\\n}
      *arguments_line C1
-      *line_arg C1
+      *argument C1
        {ignorable_leading_space:\\n}
      *rawpreformatted C11
       {normal_text:   <dc:creator\\n}
@@ -66,13 +66,13 @@ $result_tree_text{'epub_metadata'} = '*document_root C5
       {normal_text:   </meta>\\n}
      *normal_command@end C1 l16
      |text_arg:{html}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:html}
        {ignorable_space_after:\\n}
     *normal_command@end C1 l23
     |text_arg:{documentinfo}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:documentinfo}
       {ignorable_space_after:\\n}
@@ -81,7 +81,7 @@ $result_tree_text{'epub_metadata'} = '*document_root C5
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -89,7 +89,7 @@ $result_tree_text{'epub_metadata'} = '*document_root C5
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
@@ -98,7 +98,7 @@ $result_tree_text{'epub_metadata'} = '*document_root C5
  |node_number:{2}
  |target_identifier:{chapter}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
@@ -107,7 +107,7 @@ $result_tree_text{'epub_metadata'} = '*document_root C5
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chap}
     {ignorable_space_after:\\n}

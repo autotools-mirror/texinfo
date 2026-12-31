@@ -15,7 +15,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -23,7 +23,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C1
+   *argument C1
     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C4
@@ -292,7 +292,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
   {empty_line:\\n}
   *normal_command@menu C8 nodequote.texi:l33
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 nodequote.texi:l34
     {normal_text:* }
@@ -378,7 +378,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
      {empty_line:\\n}
    *normal_command@end C1 nodequote.texi:l40
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -387,7 +387,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
  |node_number:{2}
  |target_identifier:{blah_003ablah}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:blah:blah}
     {ignorable_space_after:\\n}
@@ -396,7 +396,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:blah:blah}
     {ignorable_space_after:\\n}
@@ -408,7 +408,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
  |node_number:{3}
  |target_identifier:{blumpty_002efump}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:blumpty.fump}
     {ignorable_space_after:\\n}
@@ -417,7 +417,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
  |section_level:{1}
  |section_number:{3}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:blumpty.fump}
     {ignorable_space_after:\\n}
@@ -426,10 +426,10 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
  |node_number:{4}
  |target_identifier:{normal-node}
   *arguments_line C4
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {normal_text:normal node}
-   *line_arg C8
+   *argument C8
    |manual_content:A{3|5}
    |node_content:A{7|7}
    |normalized_target:{direction}
@@ -444,7 +444,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
     {normal_text:u:a.l}
     {normal_text:)}
     {normal_text:direction}
-   *line_arg C8
+   *argument C8
    |manual_content:A{3|3}
    |node_content:A{5|7}
    |normalized_target:{direct_002cion}
@@ -459,7 +459,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
     {normal_text:ion}
-   *line_arg C7
+   *argument C7
    |manual_content:A{3|3}
    |node_content:A{5|5}
    |normalized_target:{direct_003a_003ai_002eon}
@@ -475,7 +475,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
  |section_level:{1}
  |section_number:{4}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:normal node}
     {ignorable_space_after:\\n}
@@ -484,7 +484,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
  |node_number:{5}
  |target_identifier:{secret_002cnode}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     *normal_command@asis C1 nodequote.texi:l53
      *argument C3
@@ -497,7 +497,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
  |section_level:{1}
  |section_number:{5}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     *normal_command@asis C1 nodequote.texi:l54
      *argument C3
@@ -510,7 +510,7 @@ $result_tree_text{'quote_node_names_info'} = '*document_root C12
  |node_number:{6}
  |target_identifier:{top-secret-node}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top secret node}
     {ignorable_space_after:\\n}

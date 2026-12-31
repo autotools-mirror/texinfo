@@ -14,7 +14,7 @@ $result_tree_text{'unknown_region'} = '*document_root C3
    *normal_command@documentlanguage C1 l1
    |global_command_number:{1}
    |text_arg:{fr_NOWHERE}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:fr_NOWHERE}
      {ignorable_space_after:\\n}
@@ -23,7 +23,7 @@ $result_tree_text{'unknown_region'} = '*document_root C3
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -31,7 +31,7 @@ $result_tree_text{'unknown_region'} = '*document_root C3
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
@@ -43,7 +43,7 @@ $result_tree_text{'unknown_region'} = '*document_root C3
    |element_node:{chap}
    |index_entry:I{vr,1}
    |original_def_cmdname:{defivar}
-    *line_arg C9
+    *argument C9
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -66,7 +66,7 @@ $result_tree_text{'unknown_region'} = '*document_root C3
      {ignorable_space_after:\\n}
    *normal_command@end C1 l7
    |text_arg:{defivar}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:defivar}
      {ignorable_space_after:\\n}

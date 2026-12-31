@@ -12,7 +12,7 @@ $result_tree_text{'pagesizes'} = '*document_root C6
  *before_node_section C1
   *preamble C2
    *normal_command@pagesizes C1 l1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:200mm,150mm}
      {ignorable_space_after:\\n}
@@ -21,7 +21,7 @@ $result_tree_text{'pagesizes'} = '*document_root C6
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -29,7 +29,7 @@ $result_tree_text{'pagesizes'} = '*document_root C6
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:section top}
     {ignorable_space_after:\\n}
@@ -38,7 +38,7 @@ $result_tree_text{'pagesizes'} = '*document_root C6
  |node_number:{2}
  |target_identifier:{chapter}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
@@ -47,13 +47,13 @@ $result_tree_text{'pagesizes'} = '*document_root C6
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@pagesizes C1 l9
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:11.5in}
     {ignorable_space_after:\\n}
@@ -64,19 +64,19 @@ $result_tree_text{'pagesizes'} = '*document_root C6
  |section_number:{3}
  |target_identifier:{other-pagesizes}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:other pagesizes}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@pagesizes C1 l13
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:, 130mm}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@pagesizes C1 l15
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:,}
     {ignorable_space_after: \\n}

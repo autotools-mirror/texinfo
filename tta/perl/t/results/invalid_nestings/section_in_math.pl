@@ -29,7 +29,7 @@ $result_tree_text{'section_in_math'} = '*document_root C3
  |section_number:{1}
  |target_identifier:{sec1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:sec1}
     {ignorable_space_after:\\n}
@@ -49,7 +49,7 @@ $result_tree_text{'section_in_math'} = '*document_root C3
  |section_number:{2}
  |target_identifier:{sec2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:sec2}
     {ignorable_space_after:\\n}

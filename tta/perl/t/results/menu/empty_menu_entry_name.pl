@@ -15,14 +15,14 @@ $result_tree_text{'empty_menu_entry_name'} = '*document_root C3
  |node_number:{1}
  |target_identifier:{first}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:first}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 l3
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C6 l4
     {normal_text:* }
@@ -51,7 +51,7 @@ $result_tree_text{'empty_menu_entry_name'} = '*document_root C3
       {normal_text:\\n}
    *normal_command@end C1 l6
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -60,7 +60,7 @@ $result_tree_text{'empty_menu_entry_name'} = '*document_root C3
  |node_number:{2}
  |target_identifier:{aaa}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:aaa}
     {ignorable_space_after:\\n}

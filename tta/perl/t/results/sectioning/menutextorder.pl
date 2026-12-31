@@ -13,7 +13,7 @@ $result_tree_text{'menutextorder'} = '*document_root C15
   *preamble
   *normal_command@menu C4 l1
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 l2
     {normal_text:* }
@@ -37,7 +37,7 @@ $result_tree_text{'menutextorder'} = '*document_root C15
       {normal_text:\\n}
    *normal_command@end C1 l4
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -46,7 +46,7 @@ $result_tree_text{'menutextorder'} = '*document_root C15
  |node_number:{1}
  |target_identifier:{bar}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:bar}
     {ignorable_space_after:\\n}
@@ -55,14 +55,14 @@ $result_tree_text{'menutextorder'} = '*document_root C15
  |section_level:{1}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:bar}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l9
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 l10
     {normal_text:* }
@@ -76,7 +76,7 @@ $result_tree_text{'menutextorder'} = '*document_root C15
       {normal_text:\\n}
    *normal_command@end C1 l11
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -85,7 +85,7 @@ $result_tree_text{'menutextorder'} = '*document_root C15
  |node_number:{2}
  |target_identifier:{onesub1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:onesub1}
     {ignorable_space_after:\\n}
@@ -94,7 +94,7 @@ $result_tree_text{'menutextorder'} = '*document_root C15
  |section_level:{2}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:One sub 1}
     {ignorable_space_after:\\n}
@@ -103,7 +103,7 @@ $result_tree_text{'menutextorder'} = '*document_root C15
  |node_number:{3}
  |target_identifier:{onesub2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:onesub2}
     {ignorable_space_after:\\n}
@@ -112,7 +112,7 @@ $result_tree_text{'menutextorder'} = '*document_root C15
  |section_level:{2}
  |section_number:{3}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:One sub 2}
     {ignorable_space_after:\\n}
@@ -122,7 +122,7 @@ $result_tree_text{'menutextorder'} = '*document_root C15
  |node_number:{4}
  |target_identifier:{foo}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:foo}
     {ignorable_space_after:\\n}
@@ -131,14 +131,14 @@ $result_tree_text{'menutextorder'} = '*document_root C15
  |section_level:{1}
  |section_number:{4}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:foo}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 l23
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 l24
     {normal_text:* }
@@ -172,7 +172,7 @@ $result_tree_text{'menutextorder'} = '*document_root C15
       {normal_text:\\n}
    *normal_command@end C1 l27
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -181,7 +181,7 @@ $result_tree_text{'menutextorder'} = '*document_root C15
  |node_number:{5}
  |target_identifier:{sub1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:sub1}
     {ignorable_space_after:\\n}
@@ -190,7 +190,7 @@ $result_tree_text{'menutextorder'} = '*document_root C15
  |section_level:{2}
  |section_number:{5}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Sub1}
     {ignorable_space_after:\\n}
@@ -199,7 +199,7 @@ $result_tree_text{'menutextorder'} = '*document_root C15
  |node_number:{6}
  |target_identifier:{sub2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:sub2}
     {ignorable_space_after:\\n}
@@ -208,7 +208,7 @@ $result_tree_text{'menutextorder'} = '*document_root C15
  |section_level:{2}
  |section_number:{6}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Sub2}
     {ignorable_space_after:\\n}
@@ -217,7 +217,7 @@ $result_tree_text{'menutextorder'} = '*document_root C15
  |node_number:{7}
  |target_identifier:{sub3}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:sub3}
     {ignorable_space_after:\\n}
@@ -226,7 +226,7 @@ $result_tree_text{'menutextorder'} = '*document_root C15
  |section_level:{2}
  |section_number:{7}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Sub3}
     {ignorable_space_after:\\n}

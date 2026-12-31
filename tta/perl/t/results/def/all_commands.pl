@@ -16,7 +16,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
    |def_command:{defvr}
    |index_entry:I{vr,1}
    |original_def_cmdname:{defvr}
-    *line_arg C5
+    *argument C5
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -31,7 +31,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
      {normal_text:d--efvr\\n}
    *normal_command@end C1 l3
    |text_arg:{defvr}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:defvr}
      {ignorable_space_after:\\n}
@@ -41,7 +41,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
    |def_command:{deffn}
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
-    *line_arg C7
+    *argument C7
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -60,7 +60,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
      {normal_text:d--effn\\n}
    *normal_command@end C1 l7
    |text_arg:{deffn}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deffn}
      {ignorable_space_after:\\n}
@@ -70,7 +70,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
    |def_command:{deffn}
    |index_entry:I{fn,2}
    |original_def_cmdname:{deffn}
-    *line_arg C5
+    *argument C5
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -85,7 +85,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
      {normal_text:d--effn no arg\\n}
    *normal_command@end C1 l11
    |text_arg:{deffn}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deffn}
      {ignorable_space_after:\\n}
@@ -95,7 +95,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
    |def_command:{deftypefn}
    |index_entry:I{fn,3}
    |original_def_cmdname:{deftypefn}
-    *line_arg C9
+    *argument C9
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -118,7 +118,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
      {normal_text:d--eftypefn\\n}
    *normal_command@end C1 l15
    |text_arg:{deftypefn}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypefn}
      {ignorable_space_after:\\n}
@@ -128,7 +128,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
    |def_command:{deftypefn}
    |index_entry:I{fn,4}
    |original_def_cmdname:{deftypefn}
-    *line_arg C7
+    *argument C7
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -147,7 +147,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
      {normal_text:d--eftypefn no arg\\n}
    *normal_command@end C1 l19
    |text_arg:{deftypefn}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypefn}
      {ignorable_space_after:\\n}
@@ -157,7 +157,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
    |def_command:{deftypeop}
    |index_entry:I{fn,5}
    |original_def_cmdname:{deftypeop}
-    *line_arg C11
+    *argument C11
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -184,7 +184,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
      {normal_text:d--eftypeop\\n}
    *normal_command@end C1 l23
    |text_arg:{deftypeop}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypeop}
      {ignorable_space_after:\\n}
@@ -194,7 +194,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
    |def_command:{deftypeop}
    |index_entry:I{fn,6}
    |original_def_cmdname:{deftypeop}
-    *line_arg C9
+    *argument C9
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -217,7 +217,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
      {normal_text:d--eftypeop no arg\\n}
    *normal_command@end C1 l27
    |text_arg:{deftypeop}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypeop}
      {ignorable_space_after:\\n}
@@ -227,7 +227,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
    |def_command:{deftypevr}
    |index_entry:I{vr,2}
    |original_def_cmdname:{deftypevr}
-    *line_arg C7
+    *argument C7
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -246,7 +246,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
      {normal_text:d--eftypevr\\n}
    *normal_command@end C1 l31
    |text_arg:{deftypevr}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypevr}
      {ignorable_space_after:\\n}
@@ -256,7 +256,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
    |def_command:{defcv}
    |index_entry:I{vr,3}
    |original_def_cmdname:{defcv}
-    *line_arg C7
+    *argument C7
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -275,7 +275,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
      {normal_text:d--efcv\\n}
    *normal_command@end C1 l35
    |text_arg:{defcv}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:defcv}
      {ignorable_space_after:\\n}
@@ -285,7 +285,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
    |def_command:{defcv}
    |index_entry:I{vr,4}
    |original_def_cmdname:{defcv}
-    *line_arg C9
+    *argument C9
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -308,7 +308,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
      {normal_text:d--efcv with arguments\\n}
    *normal_command@end C1 l39
    |text_arg:{defcv}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:defcv}
      {ignorable_space_after:\\n}
@@ -318,7 +318,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
    |def_command:{deftypecv}
    |index_entry:I{vr,5}
    |original_def_cmdname:{deftypecv}
-    *line_arg C9
+    *argument C9
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -341,7 +341,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
      {normal_text:d--eftypecv\\n}
    *normal_command@end C1 l43
    |text_arg:{deftypecv}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypecv}
      {ignorable_space_after:\\n}
@@ -351,7 +351,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
    |def_command:{deftypecv}
    |index_entry:I{vr,6}
    |original_def_cmdname:{deftypecv}
-    *line_arg C11
+    *argument C11
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -378,7 +378,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
      {normal_text:d--eftypecv with arguments\\n}
    *normal_command@end C1 l47
    |text_arg:{deftypecv}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypecv}
      {ignorable_space_after:\\n}
@@ -388,7 +388,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
    |def_command:{defop}
    |index_entry:I{fn,7}
    |original_def_cmdname:{defop}
-    *line_arg C9
+    *argument C9
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -411,7 +411,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
      {normal_text:d--efop\\n}
    *normal_command@end C1 l51
    |text_arg:{defop}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:defop}
      {ignorable_space_after:\\n}
@@ -421,7 +421,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
    |def_command:{defop}
    |index_entry:I{fn,8}
    |original_def_cmdname:{defop}
-    *line_arg C7
+    *argument C7
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -440,7 +440,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
      {normal_text:d--efop no arg\\n}
    *normal_command@end C1 l55
    |text_arg:{defop}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:defop}
      {ignorable_space_after:\\n}
@@ -450,7 +450,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
    |def_command:{deftp}
    |index_entry:I{tp,1}
    |original_def_cmdname:{deftp}
-    *line_arg C7
+    *argument C7
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -469,7 +469,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
      {normal_text:d--eftp\\n}
    *normal_command@end C1 l59
    |text_arg:{deftp}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deftp}
      {ignorable_space_after:\\n}
@@ -479,7 +479,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
    |def_command:{defun}
    |index_entry:I{fn,9}
    |original_def_cmdname:{defun}
-    *line_arg C7
+    *argument C7
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -499,7 +499,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
      {normal_text:d--efun\\n}
    *normal_command@end C1 l63
    |text_arg:{defun}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:defun}
      {ignorable_space_after:\\n}
@@ -509,7 +509,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
    |def_command:{defmac}
    |index_entry:I{fn,10}
    |original_def_cmdname:{defmac}
-    *line_arg C7
+    *argument C7
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -529,7 +529,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
      {normal_text:d--efmac\\n}
    *normal_command@end C1 l67
    |text_arg:{defmac}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:defmac}
      {ignorable_space_after:\\n}
@@ -539,7 +539,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
    |def_command:{defspec}
    |index_entry:I{fn,11}
    |original_def_cmdname:{defspec}
-    *line_arg C7
+    *argument C7
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -559,7 +559,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
      {normal_text:d--efspec\\n}
    *normal_command@end C1 l71
    |text_arg:{defspec}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:defspec}
      {ignorable_space_after:\\n}
@@ -569,7 +569,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
    |def_command:{defvar}
    |index_entry:I{vr,7}
    |original_def_cmdname:{defvar}
-    *line_arg C5
+    *argument C5
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -585,7 +585,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
      {normal_text:d--efvar\\n}
    *normal_command@end C1 l75
    |text_arg:{defvar}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:defvar}
      {ignorable_space_after:\\n}
@@ -595,7 +595,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
    |def_command:{defvar}
    |index_entry:I{vr,8}
    |original_def_cmdname:{defvar}
-    *line_arg C9
+    *argument C9
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -619,7 +619,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
      {normal_text:d--efvar with args\\n}
    *normal_command@end C1 l79
    |text_arg:{defvar}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:defvar}
      {ignorable_space_after:\\n}
@@ -629,7 +629,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
    |def_command:{defopt}
    |index_entry:I{vr,9}
    |original_def_cmdname:{defopt}
-    *line_arg C5
+    *argument C5
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -645,7 +645,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
      {normal_text:d--efopt\\n}
    *normal_command@end C1 l83
    |text_arg:{defopt}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:defopt}
      {ignorable_space_after:\\n}
@@ -655,7 +655,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
    |def_command:{deftypefun}
    |index_entry:I{fn,12}
    |original_def_cmdname:{deftypefun}
-    *line_arg C9
+    *argument C9
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -679,7 +679,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
      {normal_text:d--eftypefun\\n}
    *normal_command@end C1 l87
    |text_arg:{deftypefun}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypefun}
      {ignorable_space_after:\\n}
@@ -689,7 +689,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
    |def_command:{deftypevar}
    |index_entry:I{vr,10}
    |original_def_cmdname:{deftypevar}
-    *line_arg C7
+    *argument C7
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -709,7 +709,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
      {normal_text:d--eftypevar\\n}
    *normal_command@end C1 l91
    |text_arg:{deftypevar}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypevar}
      {ignorable_space_after:\\n}
@@ -719,7 +719,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
    |def_command:{defivar}
    |index_entry:I{vr,11}
    |original_def_cmdname:{defivar}
-    *line_arg C7
+    *argument C7
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -739,7 +739,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
      {normal_text:d--efivar\\n}
    *normal_command@end C1 l95
    |text_arg:{defivar}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:defivar}
      {ignorable_space_after:\\n}
@@ -749,7 +749,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
    |def_command:{deftypeivar}
    |index_entry:I{vr,12}
    |original_def_cmdname:{deftypeivar}
-    *line_arg C9
+    *argument C9
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -773,7 +773,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
      {normal_text:d--eftypeivar\\n}
    *normal_command@end C1 l99
    |text_arg:{deftypeivar}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypeivar}
      {ignorable_space_after:\\n}
@@ -783,7 +783,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
    |def_command:{defmethod}
    |index_entry:I{fn,13}
    |original_def_cmdname:{defmethod}
-    *line_arg C9
+    *argument C9
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -807,7 +807,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
      {normal_text:d--efmethod\\n}
    *normal_command@end C1 l103
    |text_arg:{defmethod}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:defmethod}
      {ignorable_space_after:\\n}
@@ -817,7 +817,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
    |def_command:{deftypemethod}
    |index_entry:I{fn,14}
    |original_def_cmdname:{deftypemethod}
-    *line_arg C11
+    *argument C11
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -845,7 +845,7 @@ $result_tree_text{'all_commands'} = '*document_root C1
      {normal_text:d--eftypemethod\\n}
    *normal_command@end C1 l107
    |text_arg:{deftypemethod}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypemethod}
      {ignorable_space_after:\\n}

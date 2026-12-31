@@ -13,7 +13,7 @@ $result_tree_text{'unknown_macro_on_line_command'} = '*document_root C1
   *preamble C1
    *normal_command@setfilename C1 l1
    |text_arg:{file}
-    *line_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {normal_text:file}
 ';

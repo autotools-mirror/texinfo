@@ -17,7 +17,7 @@ $result_tree_text{'reference_to_only_special_spaces_node'} = '*document_root C8
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -25,7 +25,7 @@ $result_tree_text{'reference_to_only_special_spaces_node'} = '*document_root C8
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
@@ -34,7 +34,7 @@ $result_tree_text{'reference_to_only_special_spaces_node'} = '*document_root C8
  |node_number:{2}
  |target_identifier:{_2002_2003_2002}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:   }
     {ignorable_space_after:\\n}
@@ -43,7 +43,7 @@ $result_tree_text{'reference_to_only_special_spaces_node'} = '*document_root C8
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:EN QUAD| | EM QUAD| | EN SPACE| |}
     {ignorable_space_after:\\n}
@@ -66,7 +66,7 @@ $result_tree_text{'reference_to_only_special_spaces_node'} = '*document_root C8
  *normal_command@node C1 reference_to_only_special_spaces_node.texi:l10 {@code{   }}
  |node_number:{3}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     *normal_command@code C1 reference_to_only_special_spaces_node.texi:l10
      *argument C3
@@ -79,7 +79,7 @@ $result_tree_text{'reference_to_only_special_spaces_node'} = '*document_root C8
  |section_level:{1}
  |section_number:{3}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     *normal_command@code C1 reference_to_only_special_spaces_node.texi:l11
      *argument C3

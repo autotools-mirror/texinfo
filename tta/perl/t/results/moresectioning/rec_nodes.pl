@@ -15,7 +15,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -24,7 +24,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
   {empty_line:\\n}
   *normal_command@menu C4 l4
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 l5
     {normal_text:* }
@@ -48,7 +48,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
       {normal_text:\\n}
    *normal_command@end C1 l7
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -57,17 +57,17 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
  |node_number:{2}
  |target_identifier:{chap-node}
   *arguments_line C4
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {normal_text:chap node}
-   *line_arg C1
+   *argument C1
     {ignorable_delimiter:,}
-   *line_arg C2
+   *argument C2
    |node_content:A{1|1}
    |normalized_target:{Top}
     {ignorable_delimiter:,}
     {normal_text:Top}
-   *line_arg C3
+   *argument C3
    |node_content:A{1|1}
    |normalized_target:{Top}
     {ignorable_delimiter:,}
@@ -76,7 +76,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
   {empty_line:\\n}
   *normal_command@menu C4 l11
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 l12
     {normal_text:* }
@@ -100,7 +100,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
       {normal_text:\\n}
    *normal_command@end C1 l14
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -109,14 +109,14 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
  |node_number:{3}
  |target_identifier:{other-node}
   *arguments_line C4
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {normal_text:other node}
-   *line_arg C1
+   *argument C1
     {ignorable_delimiter:,}
-   *line_arg C1
+   *argument C1
     {ignorable_delimiter:,}
-   *line_arg C3
+   *argument C3
    |node_content:A{1|1}
    |normalized_target:{chap-node}
     {ignorable_delimiter:,}
@@ -125,7 +125,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
   {empty_line:\\n}
   *normal_command@menu C3 l18
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space: \\n}
    *menu_entry C4 l19
     {normal_text:* }
@@ -139,7 +139,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
       {normal_text:\\n}
    *normal_command@end C1 l20
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -148,14 +148,14 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
  |node_number:{4}
  |target_identifier:{node-up-node-following-second}
   *arguments_line C4
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {normal_text:node up node following second}
-   *line_arg C1
+   *argument C1
     {ignorable_delimiter:,}
-   *line_arg C1
+   *argument C1
     {ignorable_delimiter:,}
-   *line_arg C3
+   *argument C3
    |node_content:A{1|1}
    |normalized_target:{node-following-second}
     {ignorable_delimiter:,}
@@ -163,7 +163,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
     {ignorable_space_after:\\n}
   *normal_command@menu C3 l23
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 l24
     {normal_text:* }
@@ -177,7 +177,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
       {normal_text:\\n}
    *normal_command@end C1 l25
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -189,14 +189,14 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
  |node_number:{5}
  |target_identifier:{node-following-second}
   *arguments_line C4
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {normal_text:node following second}
-   *line_arg C1
+   *argument C1
     {ignorable_delimiter:,}
-   *line_arg C1
+   *argument C1
     {ignorable_delimiter:,}
-   *line_arg C3
+   *argument C3
    |node_content:A{1|1}
    |normalized_target:{node-up-node-following-second}
     {ignorable_delimiter:,}
@@ -207,7 +207,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
    {normal_text:in node following second\\n}
   *normal_command@menu C3 l32
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 l33
     {normal_text:* }
@@ -221,7 +221,7 @@ $result_tree_text{'rec_nodes'} = '*document_root C6
       {normal_text:\\n}
    *normal_command@end C1 l34
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}

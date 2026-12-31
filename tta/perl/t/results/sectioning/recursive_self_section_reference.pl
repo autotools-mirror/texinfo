@@ -15,7 +15,7 @@ $result_tree_text{'recursive_self_section_reference'} = '*document_root C3
  |node_number:{1}
  |target_identifier:{sharp}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:sharp}
     {ignorable_space_after:\\n}
@@ -24,7 +24,7 @@ $result_tree_text{'recursive_self_section_reference'} = '*document_root C3
  |section_level:{1}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C4
+   *argument C4
     {ignorable_leading_space: }
     *normal_command@ref C1 l2
      *argument C3

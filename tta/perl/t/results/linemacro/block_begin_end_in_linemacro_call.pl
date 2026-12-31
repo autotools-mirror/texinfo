@@ -27,7 +27,7 @@ $result_tree_text{'block_begin_end_in_linemacro_call'} = '*document_root C1
     {raw:b \\a\\ a\\n}
     *normal_command@end C1 l3
     |text_arg:{linemacro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:linemacro}
       {ignorable_space_after:\\n}
@@ -44,7 +44,7 @@ $result_tree_text{'block_begin_end_in_linemacro_call'} = '*document_root C1
       >{ignorable_delimiter:}}
   *normal_command@quotation C3 l8:@lm
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:aa}
      {ignorable_space_after:\\n}
@@ -55,14 +55,14 @@ $result_tree_text{'block_begin_end_in_linemacro_call'} = '*document_root C1
     >linemacro_expansion<end;1><p:2>
    *normal_command@end C1 l9
    |text_arg:{quotation}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@quotation C3 l11
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:hh}
      {ignorable_space_after:\\n}
@@ -78,7 +78,7 @@ $result_tree_text{'block_begin_end_in_linemacro_call'} = '*document_root C1
        >{ignorable_delimiter:}}
    *normal_command@end C1 l15:@lm
    |text_arg:{quotation}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation}
      {ignorable_space_after:\\n}
@@ -101,7 +101,7 @@ $result_tree_text{'block_begin_end_in_linemacro_call'} = '*document_root C1
       >{ignorable_delimiter:}}
   *normal_command@quotation C5 l18:@lm
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:a}
      >SOURCEMARKS
@@ -114,7 +114,7 @@ $result_tree_text{'block_begin_end_in_linemacro_call'} = '*document_root C1
     {normal_text:aa.\\n}
    *normal_command@end C1 l22
    |text_arg:{quotation}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation}
      {ignorable_space_after:\\n}
@@ -131,7 +131,7 @@ $result_tree_text{'block_begin_end_in_linemacro_call'} = '*document_root C1
       >{ignorable_delimiter:}}
    *normal_command@ignore C5 l26:@lm
     *arguments_line C1
-     *line_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     {raw:ignored  a}
     >SOURCEMARKS
@@ -140,7 +140,7 @@ $result_tree_text{'block_begin_end_in_linemacro_call'} = '*document_root C1
     {raw:still ignored\\n}
     *normal_command@end C1 l28
     |text_arg:{ignore}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:ignore}
       {ignorable_space_after:\\n}
@@ -180,14 +180,14 @@ $result_tree_text{'block_begin_end_in_linemacro_call'} = '*document_root C1
     {raw:\\n}
     *normal_command@end C1 l35
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@defblock C5 l37
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *before_defline C1
     *paragraph C1
@@ -203,7 +203,7 @@ $result_tree_text{'block_begin_end_in_linemacro_call'} = '*document_root C1
    *normal_command@defline C1 l38:@mymac
    |def_command:{defline}
    |original_def_cmdname:{defline}
-    *line_arg C9
+    *argument C9
      {ignorable_leading_space: }
      >SOURCEMARKS
      >linemacro_expansion<start;6><p:1>
@@ -237,7 +237,7 @@ $result_tree_text{'block_begin_end_in_linemacro_call'} = '*document_root C1
      >macro_expansion<end;1><p:1>
    *normal_command@end C1 l39
    |text_arg:{defblock}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:defblock}
      {ignorable_space_after:\\n}

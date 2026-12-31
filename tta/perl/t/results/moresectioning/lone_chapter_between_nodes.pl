@@ -15,7 +15,7 @@ $result_tree_text{'lone_chapter_between_nodes'} = '*document_root C8
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -23,14 +23,14 @@ $result_tree_text{'lone_chapter_between_nodes'} = '*document_root C8
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 l4
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 l5
     {normal_text:* }
@@ -54,7 +54,7 @@ $result_tree_text{'lone_chapter_between_nodes'} = '*document_root C8
       {normal_text:\\n}
    *normal_command@end C1 l7
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -63,7 +63,7 @@ $result_tree_text{'lone_chapter_between_nodes'} = '*document_root C8
  |node_number:{2}
  |target_identifier:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:1}
     {ignorable_space_after:\\n}
@@ -72,7 +72,7 @@ $result_tree_text{'lone_chapter_between_nodes'} = '*document_root C8
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:1}
     {ignorable_space_after:\\n}
@@ -83,7 +83,7 @@ $result_tree_text{'lone_chapter_between_nodes'} = '*document_root C8
  |section_number:{3}
  |target_identifier:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:2}
     {ignorable_space_after:\\n}
@@ -92,7 +92,7 @@ $result_tree_text{'lone_chapter_between_nodes'} = '*document_root C8
  |node_number:{3}
  |target_identifier:{3}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:3}
     {ignorable_space_after:\\n}
@@ -101,7 +101,7 @@ $result_tree_text{'lone_chapter_between_nodes'} = '*document_root C8
  |section_level:{1}
  |section_number:{4}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:3}
     {ignorable_space_after:\\n}

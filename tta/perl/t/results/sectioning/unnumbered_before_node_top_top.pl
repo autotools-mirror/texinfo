@@ -22,7 +22,7 @@ Next: [U1]
  |section_number:{1}
  |target_identifier:{before-nodes}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:before nodes}
     {ignorable_space_after:\\n}
@@ -41,7 +41,7 @@ Prev: [U0]
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -49,7 +49,7 @@ Prev: [U0]
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top section}
     {ignorable_space_after:\\n}

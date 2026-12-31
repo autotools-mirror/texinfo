@@ -15,7 +15,7 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -23,7 +23,7 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Element}
     {ignorable_space_after:\\n}
@@ -32,7 +32,7 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
@@ -41,26 +41,26 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C7 l7
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@emph l7
      {ignorable_space_after:\\n}
    *table_entry C2
     *table_term C2
      *normal_command@item C1 l8
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:first item}
        {ignorable_space_after:\\n}
      *normal_command@itemx C1 l9
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:second itemx}
        {ignorable_space_after:\\n}
@@ -72,14 +72,14 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
    *table_entry C2
     *table_term C1
      *normal_command@item C1 l13
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:example}
        {ignorable_space_after:\\n}
     *table_definition C1
      *normal_command@example C3 l14
       *arguments_line C1
-       *line_arg C1
+       *argument C1
         {ignorable_leading_space:\\n}
       *preformatted C3
        {normal_text:In example\\n}
@@ -87,14 +87,14 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
        {normal_text:end example.\\n}
       *normal_command@end C1 l18
       |text_arg:{example}
-       *line_arg C3
+       *argument C3
         {ignorable_leading_space: }
         {normal_text:example}
         {ignorable_space_after:\\n}
    *table_entry C2
     *table_term C1
      *normal_command@item C1 l19
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:empty line}
        {ignorable_space_after:\\n}
@@ -105,20 +105,20 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
    *table_entry C2
     *table_term C1
      *normal_command@item C1 l22
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:quotation}
        {ignorable_space_after:\\n}
     *table_definition C2
      *normal_command@quotation C3 l23
       *arguments_line C1
-       *line_arg C1
+       *argument C1
         {ignorable_leading_space:\\n}
       *paragraph C1
        {normal_text:Quotation\\n}
       *normal_command@end C1 l25
       |text_arg:{quotation}
-       *line_arg C3
+       *argument C3
         {ignorable_leading_space: }
         {normal_text:quotation}
         {ignorable_space_after:\\n}
@@ -126,7 +126,7 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
    *table_entry C2
     *table_term C1
      *normal_command@item C1 l27
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:quotation after a blank line}
        {ignorable_space_after:\\n}
@@ -134,26 +134,26 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
      {empty_line:\\n}
      *normal_command@quotation C3 l29
       *arguments_line C1
-       *line_arg C1
+       *argument C1
         {ignorable_leading_space:\\n}
       *paragraph C1
        {normal_text:quotation after a blank line\\n}
       *normal_command@end C1 l31
       |text_arg:{quotation}
-       *line_arg C3
+       *argument C3
         {ignorable_leading_space: }
         {normal_text:quotation}
         {ignorable_space_after:\\n}
    *normal_command@end C1 l32
    |text_arg:{table}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:table}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@vtable C3 l34
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@strong l34
      {ignorable_space_after:\\n}
@@ -162,7 +162,7 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
      *normal_command@item C1 l35
      |element_node:{chap}
      |index_entry:I{vr,1}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:item before ignored lines}
        {ignorable_space_after:\\n}
@@ -175,14 +175,14 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
      *index_entry_command@vindex C1 l37
      |element_node:{chap}
      |index_entry:I{vr,2}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:vindex}
        {ignorable_space_after:\\n}
      *normal_command@itemx C1 l38
      |element_node:{chap}
      |index_entry:I{vr,3}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:itemx now}
        {ignorable_space_after:\\n}
@@ -192,13 +192,13 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
       {normal_text:Description\\n}
    *normal_command@end C1 l41
    |text_arg:{vtable}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:vtable}
      {ignorable_space_after:\\n}
   *normal_command@vtable C3 l42
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@r l42
      {ignorable_space_after:\\n}
@@ -207,7 +207,7 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
      *normal_command@item C1 l43
      |element_node:{chap}
      |index_entry:I{vr,4}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:item}
        {ignorable_space_after:\\n}
@@ -216,7 +216,7 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
      *normal_command@itemx C1 l45
      |element_node:{chap}
      |index_entry:I{vr,5}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:itemx after an empty line}
        {ignorable_space_after:\\n}
@@ -227,7 +227,7 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
      {empty_line:\\n}
    *normal_command@end C1 l49
    |text_arg:{vtable}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:vtable}
      {ignorable_space_after:\\n}
@@ -236,14 +236,14 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
    {normal_text:Something.\\n}
   *normal_command@table C4 l52
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@emph l52
      {ignorable_space_after:\\n}
    *table_entry C2
     *table_term C1
      *normal_command@item C1 l53
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:in item}
        {ignorable_space_after:\\n}
@@ -253,7 +253,7 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
    *table_entry C2
     *table_term C1
      *normal_command@item C1 l55
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:second item}
        {ignorable_space_after:\\n}
@@ -262,7 +262,7 @@ $result_tree_text{'block_commands_in_table'} = '*document_root C5
       {normal_text:Text without blank line 2\\n}
    *normal_command@end C1 l57
    |text_arg:{table}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:table}
      {ignorable_space_after:\\n}

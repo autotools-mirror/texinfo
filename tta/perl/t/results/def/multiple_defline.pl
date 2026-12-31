@@ -13,12 +13,12 @@ $result_tree_text{'multiple_defline'} = '*document_root C1
   *preamble
   *normal_command@defblock C6 l1
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *normal_command@defline C1 l2
    |def_command:{defline}
    |original_def_cmdname:{defline}
-    *line_arg C9
+    *argument C9
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -41,7 +41,7 @@ $result_tree_text{'multiple_defline'} = '*document_root C1
    *normal_command@defline C1 l5
    |def_command:{defline}
    |original_def_cmdname:{defline}
-    *line_arg C12
+    *argument C12
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -68,7 +68,7 @@ $result_tree_text{'multiple_defline'} = '*document_root C1
      {normal_text:description2 description2 description2 description2 description2\\n}
    *normal_command@end C1 l8
    |text_arg:{defblock}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:defblock}
      {ignorable_space_after:\\n}

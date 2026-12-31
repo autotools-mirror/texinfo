@@ -21,14 +21,14 @@ $result_tree_text{'empty_set_in_ifclear'} = '*document_root C1
    >ignored_conditional_block<1><p:1>
     >*normal_command@ifclear C3 l3
      >*arguments_line C1
-      >*line_arg C3
+      >*argument C3
        >{ignorable_leading_space: }
        >{normal_text:a}
        >{ignorable_space_after:\\n}
      >{raw:a is set to:|@value{a}|.\\n}
      >*normal_command@end C1 l5
      >|text_arg:{ifclear}
-      >*line_arg C2
+      >*argument C2
        >{ignorable_leading_space: }
        >{normal_text:ifclear}
 ';

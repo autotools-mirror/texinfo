@@ -12,7 +12,7 @@ $result_tree_text{'command_not_closed_on_center_line'} = '*document_root C1
  *before_node_section C3
   *preamble
   *normal_command@center C1 l1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:c }
     *normal_command@strong C1 l1

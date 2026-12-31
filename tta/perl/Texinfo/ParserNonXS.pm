@@ -2358,17 +2358,16 @@ sub _close_ignored_block_conditional($$) {
   _register_source_mark($self, $parent, $source_mark);
 }
 
-sub _line_arg_cmdname($) {
+sub _argument_command($) {
   my $current = shift;
 
-  my $cmdname;
   if (exists($current->{'parent'}->{'cmdname'})) {
-    return $current->{'parent'}->{'cmdname'};
+    return $current->{'parent'};
   } elsif (exists($current->{'parent'}->{'parent'})
           and exists($current->{'parent'}->{'parent'}->{'cmdname'})) {
-    return $current->{'parent'}->{'parent'}->{'cmdname'};
+    return $current->{'parent'}->{'parent'};
   }
-  return '';
+  return undef;
 }
 
 # close the current command, with error messages and give the parent.
@@ -2436,12 +2435,16 @@ sub _close_current($$$;$$) {
        = Texinfo::TreeElement::new({'text' => '}', 'type' => 'normal_text'});
       push @{$current->{'contents'}}, $close_brace;
       $current = $current->{'parent'};
-    } elsif ($current->{'type'} eq 'line_arg') {
-      my $cmdname = _line_arg_cmdname($current);
+    } elsif ($current->{'type'} eq 'argument') {
+      my $command = _argument_command($current);
+      my $cmdname = $command->{'cmdname'};
       if (exists($block_commands{$cmdname})) {
         $current = _end_line_starting_block($self, $current, $source_info);
-      } else {
+      } elsif (exists($line_commands{$cmdname}) or $cmdname eq 'item'
+               or $command->{'type'} eq 'index_entry_command') {
         $current = _end_line_misc_line($self, $current, $source_info);
+      } else {
+        $current = _close_container($self, $current, $source_info);
       }
     } else {
       $current = _close_container($self, $current, $source_info);
@@ -5072,11 +5075,13 @@ sub _end_line($$$) {
            or $current->{'type'} eq 'menu_entry_node') {
     $current = _end_line_menu_entry($self, $current, $source_info);
   # block command lines
-  } elsif ($current->{'type'} eq 'line_arg') {
-    my $cmdname = _line_arg_cmdname($current);
+  } elsif ($current->{'type'} eq 'argument') {
+    my $command = _argument_command($current);
+    my $cmdname = $command->{'cmdname'};
     if (exists($block_commands{$cmdname})) {
       $current = _end_line_starting_block($self, $current, $source_info);
-    } else {
+    } elsif (exists($line_commands{$cmdname}) or $cmdname eq 'item'
+             or $command->{'type'} eq 'index_entry_command') {
       # misc command line arguments
       # Never go here if lineraw/noarg/...
       $current = _end_line_misc_line($self, $current, $source_info);
@@ -5112,8 +5117,19 @@ sub _end_line($$$) {
         $current = _close_current($self, $current, $source_info);
       }
     } else {
-      while (exists($current->{'parent'})
-             and !($current->{'type'} eq 'line_arg')) {
+      while (exists($current->{'parent'})) {
+        # FIXME check if it can be something else than argument
+        # when all the arguments have become argument
+        if ($current->{'type'} eq 'argument') {
+          my $command = _argument_command($current);
+          my $cmdname = $command->{'cmdname'};
+          if ($command->{'type'} eq 'index_entry_command'
+              or exists($line_commands{$cmdname})
+              or exists($block_commands{$cmdname})
+              or $cmdname eq 'item') {
+            last;
+          }
+        }
         $current = _close_current($self, $current, $source_info);
       }
     }
@@ -5266,7 +5282,7 @@ sub _parent_of_command_as_argument($) {
   my $current = shift;
 
   return (defined($current)
-      and $current->{'type'} eq 'line_arg'
+      and $current->{'type'} eq 'argument'
       and exists($current->{'parent'})
       and exists($current->{'parent'}->{'parent'})
       and exists($current->{'parent'}->{'parent'}->{'cmdname'})
@@ -5395,16 +5411,16 @@ sub _check_valid_nesting($$$$) {
           # we make sure that we are on a root @-command line and
           # not in contents
           and (!$root_commands{$parent_command->{'cmdname'}}
-               or $current->{'type'} eq 'line_arg')
+               or $current->{'type'} eq 'argument')
           # we make sure that we are on a block @-command line and
           # not in contents
           and (!defined($block_commands{$parent_command->{'cmdname'}})
-               or $current->{'type'} eq 'line_arg')
+               or $current->{'type'} eq 'argument')
           # we make sure that we are on an @item/@itemx line and
           # not in an @enumerate, @multitable or @itemize @item.
           and (($parent_command->{'cmdname'} ne 'itemx'
                 and $parent_command->{'cmdname'} ne 'item')
-               or $current->{'type'} eq 'line_arg')) {
+               or $current->{'type'} eq 'argument')) {
         $invalid_parent = $parent_command->{'cmdname'};
       }
     }
@@ -5594,7 +5610,7 @@ sub _handle_macro($$$$$$) {
          if ($args_number >= 2);
     } else {
       $macro_call_element->{'type'} = $expanded_macro->{'cmdname'}.'_call_line';
-      my $arg_elt = Texinfo::TreeElement::new({'type' => 'line_arg',
+      my $arg_elt = Texinfo::TreeElement::new({'type' => 'argument',
                                          'parent' => $macro_call_element});
       push @{$macro_call_element->{'contents'}}, $arg_elt;
       while (1) {
@@ -6422,11 +6438,11 @@ sub _handle_line_command($$$$$$) {
                                      'parent' => $current});
       $current->{'contents'} = [$arguments_line];
       $arguments_line->{'contents'} = [
-             Texinfo::TreeElement::new({ 'type' => 'line_arg',
+             Texinfo::TreeElement::new({ 'type' => 'argument',
                                          'parent' => $arguments_line })];
     } else {# def or line command
       $current->{'contents'} = [
-        Texinfo::TreeElement::new({ 'type' => 'line_arg',
+        Texinfo::TreeElement::new({ 'type' => 'argument',
                                     'parent' => $current })];
     }
     if ($self->{'basic_inline_commands'}
@@ -6637,11 +6653,11 @@ sub _handle_block_command($$$$$) {
       = Texinfo::TreeElement::new({'type' => 'arguments_line',
                                    'parent' => $block_line_e});
     $block_line_e->{'contents'} = [$arguments];
-    $bla_element = Texinfo::TreeElement::new({'type' => 'line_arg',
+    $bla_element = Texinfo::TreeElement::new({'type' => 'argument',
                                                'parent' => $arguments});
     $arguments->{'contents'} = [$bla_element];
   } else {
-    $bla_element = Texinfo::TreeElement::new({'type' => 'line_arg',
+    $bla_element = Texinfo::TreeElement::new({'type' => 'argument',
                                               'parent' => $block_line_e});
 
     $block_line_e->{'contents'} = [$bla_element];
@@ -6866,6 +6882,8 @@ sub _handle_close_brace($$$) {
   # This makes the brace command the parent element.
   if (exists($current->{'parent'})
       and $current->{'parent'}->{'type'} eq 'argument'
+      and exists($current->{'parent'}->{'parent'})
+      and exists($current->{'parent'}->{'parent'}->{'cmdname'})
       and exists($self->{'brace_commands'}->{
          $current->{'parent'}->{'parent'}->{'cmdname'}})
       and $self->{'brace_commands'}->{
@@ -7114,8 +7132,7 @@ sub _handle_comma($$$$) {
   # type corresponds to three possible containers: in brace commands,
   # line of block command (float or example) or line (node).
   #my $type = $current->{'type'};
-  #die ("type: $type\n") if ($type ne 'argument'
-  #                          and $type ne 'line_arg');
+  #die ("type: $type\n") if ($type ne 'argument');
   my $command_element;
   my $argument = $current->{'parent'};
   if ($argument->{'type'} eq 'arguments_line') {
@@ -8034,7 +8051,7 @@ sub _process_remaining_on_line($$$$) {
             and $current->{'parent'}->{'parent'}->{'remaining_args'})) {
       ($current, $line, $source_info)
          = _handle_comma($self, $current, $line, $source_info);
-    } elsif ($current->{'type'} eq 'line_arg'
+    } elsif ($current->{'type'} eq 'argument'
              # this avoids detecting the comma in @cindex as being on the
              # node line in the following case:
              # @node some node

@@ -12,7 +12,7 @@ $result_tree_text{'direntry_dircategory_and_commands'} = '*document_root C3
  *before_node_section C1
   *preamble C7
    *normal_command@dircategory C1 l1
-    *line_arg C5
+    *argument C5
      {ignorable_leading_space: }
      {normal_text:``category---}
      *normal_command@var C1 l1
@@ -24,7 +24,7 @@ $result_tree_text{'direntry_dircategory_and_commands'} = '*document_root C3
      {ignorable_space_after:\\n}
    *normal_command@direntry C3 l2
     *arguments_line C1
-     *line_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     *menu_entry C6 l3
      {normal_text:* }
@@ -48,19 +48,19 @@ $result_tree_text{'direntry_dircategory_and_commands'} = '*document_root C3
        {normal_text:?\'\'\\n}
     *normal_command@end C1 l4
     |text_arg:{direntry}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:direntry}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@dircategory C1 l6
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:cat2}
      {ignorable_space_after:\\n}
    *normal_command@direntry C4 l7
     *arguments_line C1
-     *line_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     *menu_entry C4 l8
      {normal_text:* }
@@ -79,7 +79,7 @@ $result_tree_text{'direntry_dircategory_and_commands'} = '*document_root C3
       {normal_text:menutitle\\n}
     *normal_command@end C1 l12
     |text_arg:{direntry}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:direntry}
       {ignorable_space_after:\\n}
@@ -89,7 +89,7 @@ $result_tree_text{'direntry_dircategory_and_commands'} = '*document_root C3
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -97,7 +97,7 @@ $result_tree_text{'direntry_dircategory_and_commands'} = '*document_root C3
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Test dircategory and direntry}
     {ignorable_space_after:\\n}

@@ -15,7 +15,7 @@ $result_tree_text{'equivalent_labels'} = '*document_root C2
  |node_number:{1}
  |target_identifier:{first}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:first}
     {ignorable_space_after:\\n}
@@ -39,10 +39,10 @@ $result_tree_text{'equivalent_labels'} = '*document_root C2
   |global_command_number:{1}
   |target_identifier:{floa}
    *arguments_line C2
-    *line_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {normal_text:truc}
-    *line_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:floa}
@@ -51,14 +51,14 @@ $result_tree_text{'equivalent_labels'} = '*document_root C2
     {normal_text:In float\\n}
    *normal_command@end C1 l7
    |text_arg:{float}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 l9
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 l10
     {normal_text:* }
@@ -86,7 +86,7 @@ $result_tree_text{'equivalent_labels'} = '*document_root C2
       {normal_text:\\n}
    *normal_command@end C1 l12
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}

@@ -49,7 +49,7 @@ $result_tree_text{'paragraph_command'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@definfoenclose C1 l11
   |misc_args:A{foo|\\|//}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:foo,\\,//}
     {ignorable_space_after:\\n}

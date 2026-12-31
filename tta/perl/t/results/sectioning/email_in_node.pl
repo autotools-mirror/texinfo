@@ -15,7 +15,7 @@ $result_tree_text{'email_in_node'} = '*document_root C2
  |node_number:{1}
  |target_identifier:{a-c-}
   *arguments_line C1
-   *line_arg C7
+   *argument C7
     {ignorable_leading_space: }
     *normal_command@email C1 l1
      *argument C5

@@ -16,24 +16,24 @@ $result_tree_text{'plaintext_ifinfo_ifnotplaintext'} = '*document_root C1
    >expanded_conditional_command<start;1>
     >*normal_command@ifinfo C1 l1
      >*arguments_line C1
-      >*line_arg C1
+      >*argument C1
        >{ignorable_leading_space:\\n}
    >ignored_conditional_block<1>
     >*normal_command@ifnotplaintext C3 l2
      >*arguments_line C1
-      >*line_arg C1
+      >*argument C1
        >{ignorable_leading_space:\\n}
      >{raw:This will be in Info, but not plain text.\\n}
      >*normal_command@end C1 l4
      >|text_arg:{ifnotplaintext}
-      >*line_arg C3
+      >*argument C3
        >{ignorable_leading_space: }
        >{normal_text:ifnotplaintext}
        >{ignorable_space_after:\\n}
    >expanded_conditional_command<end;1>
     >*normal_command@end C1 l5
     >|text_arg:{ifinfo}
-     >*line_arg C3
+     >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:ifinfo}
       >{ignorable_space_after:\\n}

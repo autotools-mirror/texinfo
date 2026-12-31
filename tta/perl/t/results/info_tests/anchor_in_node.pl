@@ -15,7 +15,7 @@ $result_tree_text{'anchor_in_node'} = '*document_root C3
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -24,7 +24,7 @@ $result_tree_text{'anchor_in_node'} = '*document_root C3
  |node_number:{2}
  |target_identifier:{first-after-anchor}
   *arguments_line C1
-   *line_arg C6
+   *argument C6
     {ignorable_leading_space: }
     {normal_text:first }
     *normal_command@anchor C1 l3

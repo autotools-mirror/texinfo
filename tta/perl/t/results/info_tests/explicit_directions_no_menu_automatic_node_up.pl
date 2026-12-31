@@ -15,7 +15,7 @@ $result_tree_text{'explicit_directions_no_menu_automatic_node_up'} = '*document_
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -23,7 +23,7 @@ $result_tree_text{'explicit_directions_no_menu_automatic_node_up'} = '*document_
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:The doc}
     {ignorable_space_after:\\n}
@@ -36,7 +36,7 @@ $result_tree_text{'explicit_directions_no_menu_automatic_node_up'} = '*document_
  |node_number:{2}
  |target_identifier:{Introduction}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Introduction}
     {ignorable_space_after:\\n}
@@ -44,7 +44,7 @@ $result_tree_text{'explicit_directions_no_menu_automatic_node_up'} = '*document_
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Introduction}
     {ignorable_space_after:\\n}
@@ -53,7 +53,7 @@ $result_tree_text{'explicit_directions_no_menu_automatic_node_up'} = '*document_
   {empty_line:\\n}
   *normal_command@menu C3 l9
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 l10
     {normal_text:* }
@@ -67,7 +67,7 @@ $result_tree_text{'explicit_directions_no_menu_automatic_node_up'} = '*document_
       {normal_text:Where to find\\n}
    *normal_command@end C1 l11
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -77,18 +77,18 @@ $result_tree_text{'explicit_directions_no_menu_automatic_node_up'} = '*document_
  |node_number:{3}
  |target_identifier:{Location}
   *arguments_line C4
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {normal_text:Location}
-   *line_arg C1
+   *argument C1
     {ignorable_delimiter:,}
-   *line_arg C3
+   *argument C3
    |node_content:A{2|2}
    |normalized_target:{Top}
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:Top}
-   *line_arg C4
+   *argument C4
    |node_content:A{2|2}
    |normalized_target:{Top}
     {ignorable_delimiter:,}
@@ -100,7 +100,7 @@ $result_tree_text{'explicit_directions_no_menu_automatic_node_up'} = '*document_
  |section_level:{1}
  |section_number:{3}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Where to get}
     {ignorable_space_after:\\n}

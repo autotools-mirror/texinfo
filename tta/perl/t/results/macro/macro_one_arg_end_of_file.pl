@@ -26,7 +26,7 @@ $result_tree_text{'macro_one_arg_end_of_file'} = '*document_root C1
     {raw:Arg \\arg\\.\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
@@ -36,7 +36,7 @@ $result_tree_text{'macro_one_arg_end_of_file'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*macro_call_line@onearg C1
-     >*line_arg
+     >*argument
    >macro_expansion<end;1><p:5>
 ';
 

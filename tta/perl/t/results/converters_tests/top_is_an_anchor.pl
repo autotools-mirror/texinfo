@@ -13,7 +13,7 @@ $result_tree_text{'top_is_an_anchor'} = '*document_root C1
   *preamble C2
    *normal_command@setfilename C1 l1
    |text_arg:{top_is_an_anchor.info}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:top_is_an_anchor.info}
      {ignorable_space_after:\\n}

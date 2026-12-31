@@ -203,9 +203,7 @@ sub tex4ht_prepare($$) {
           $tree = Texinfo::TreeElement::new({'type' => 'generic_container',
                                 'contents' => [@{$element->{'contents'}}]});
           while (scalar(@{$tree->{'contents'}})
-              and $tree->{'contents'}->[0]->{'type'}
-              and ($tree->{'contents'}->[0]->{'type'} eq 'empty_line_after_command'
-                   or $tree->{'contents'}->[0]->{'type'} eq 'elided_brace_command_arg'
+              and ($tree->{'contents'}->[0]->{'type'} eq 'elided_brace_command_arg'
                    or $tree->{'contents'}->[0]->{'type'} eq 'elided_rawpreformatted'
                    or $tree->{'contents'}->[0]->{'type'} eq 'arguments_line')) {
             shift @{$tree->{'contents'}};
@@ -254,7 +252,7 @@ sub tex4ht_prepare($$) {
           $text = Texinfo::Convert::LaTeX::convert_to_latex_math(undef,
                                             $tree, $options_latex_math);
         } else {
-          $text = Texinfo::Convert::Texinfo::convert_to_texinfo($tree);
+          $text = Texinfo::Convert::Texinfo::convert_contents_to_texinfo($tree);
         }
         $formats{$format}->{'commands'}->[$counter-1] = $element;
 

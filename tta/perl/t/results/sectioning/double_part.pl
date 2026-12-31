@@ -23,7 +23,7 @@ NodeForward: [U2]
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -31,14 +31,14 @@ NodeForward: [U2]
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l4
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 l5
     {normal_text:* }
@@ -52,7 +52,7 @@ NodeForward: [U2]
       {normal_text:\\n}
    *normal_command@end C1 l6
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -71,7 +71,7 @@ Prev: [U0]
  |section_level:{0}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:part first}
     {ignorable_space_after:\\n}
@@ -92,7 +92,7 @@ NodeBack: [U0]
  |section_level:{0}
  |section_number:{3}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:part second}
     {ignorable_space_after:\\n}
@@ -103,7 +103,7 @@ NodeBack: [U0]
  |node_number:{2}
  |target_identifier:{node-chapter}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:node chapter}
     {ignorable_space_after:\\n}
@@ -112,7 +112,7 @@ NodeBack: [U0]
  |section_level:{1}
  |section_number:{4}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter after 2 parts}
     {ignorable_space_after:\\n}

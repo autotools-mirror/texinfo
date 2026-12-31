@@ -13,47 +13,47 @@ $result_tree_text{'titlepage_classical'} = '*document_root C5
   *preamble C4
    *normal_command@copying C3 l1
     *arguments_line C1
-     *line_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     *paragraph C1
      {normal_text:in Copying\\n}
     *normal_command@end C1 l3
     |text_arg:{copying}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:copying}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@titlepage C13 l5
     *arguments_line C1
-     *line_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     *normal_command@title C1 l6
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:Some manual tested}
       {ignorable_space_after:\\n}
     *normal_command@subtitle C1 l7
     |global_command_number:{1}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:Subtitle manual tested}
       {ignorable_space_after:\\n}
     *normal_command@subtitle C1 l8
     |global_command_number:{2}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:Subtitle 2 manual tested}
       {ignorable_space_after:\\n}
     *normal_command@author C1 l9
     |global_command_number:{1}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:First author}
       {ignorable_space_after:\\n}
     *normal_command@author C1 l10
     |global_command_number:{2}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:Second author}
       {ignorable_space_after:\\n}
@@ -80,7 +80,7 @@ $result_tree_text{'titlepage_classical'} = '*document_root C5
       {ignorable_leading_space:\\n}
     *normal_command@end C1 l17
     |text_arg:{titlepage}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:titlepage}
       {ignorable_space_after:\\n}
@@ -89,7 +89,7 @@ $result_tree_text{'titlepage_classical'} = '*document_root C5
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -97,7 +97,7 @@ $result_tree_text{'titlepage_classical'} = '*document_root C5
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:section top}
     {ignorable_space_after:\\n}
@@ -106,7 +106,7 @@ $result_tree_text{'titlepage_classical'} = '*document_root C5
  |node_number:{2}
  |target_identifier:{chapter}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
@@ -115,7 +115,7 @@ $result_tree_text{'titlepage_classical'} = '*document_root C5
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}

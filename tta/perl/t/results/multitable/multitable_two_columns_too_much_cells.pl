@@ -14,11 +14,11 @@ $result_tree_text{'multitable_two_columns_too_much_cells'} = '*document_root C1
   *normal_command@multitable C3 l1
   |max_columns:{2}
    *arguments_line C1
-    *line_arg C2
+    *argument C2
      {ignorable_leading_space: }
      *normal_command@columnfractions C1 l1
      |misc_args:A{0.4|0.6}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:0.4 0.6}
        {ignorable_space_after:\\n}
@@ -68,7 +68,7 @@ $result_tree_text{'multitable_two_columns_too_much_cells'} = '*document_root C1
        {normal_text:first2 out\\n}
    *normal_command@end C1 l5
    |text_arg:{multitable}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:multitable}
      {ignorable_space_after:\\n}

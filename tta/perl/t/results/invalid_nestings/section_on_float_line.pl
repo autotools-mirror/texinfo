@@ -17,10 +17,10 @@ $result_tree_text{'section_on_float_line'} = '*document_root C2
   |global_command_number:{1}
   |target_identifier:{l}
    *arguments_line C2
-    *line_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {normal_text:t}
-    *line_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:l}
@@ -31,7 +31,7 @@ $result_tree_text{'section_on_float_line'} = '*document_root C2
  |section_number:{1}
  |target_identifier:{first}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:first}
     {ignorable_space_after:\\n}

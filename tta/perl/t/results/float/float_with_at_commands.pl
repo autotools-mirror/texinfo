@@ -17,14 +17,14 @@ $result_tree_text{'float_with_at_commands'} = '*document_root C1
   |global_command_number:{1}
   |target_identifier:{premi_00e8re-entr_00e9e}
    *arguments_line C2
-    *line_arg C4
+    *argument C4
      {ignorable_leading_space: }
      {normal_text:entr}
      *normal_command@\' C1 l1
       *following_arg C1
        {normal_text:e}
      {normal_text:e}
-    *line_arg C8
+    *argument C8
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:premi}
@@ -66,7 +66,7 @@ $result_tree_text{'float_with_at_commands'} = '*document_root C1
    {empty_line:\\n}
    *normal_command@end C1 l6
    |text_arg:{float}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
@@ -75,7 +75,7 @@ $result_tree_text{'float_with_at_commands'} = '*document_root C1
   *normal_command@listoffloats C1 l9
   |float_type:{entrée}
   |global_command_number:{1}
-   *line_arg C5
+   *argument C5
     {ignorable_leading_space: }
     {normal_text:entr}
     *normal_command@\' C1 l9

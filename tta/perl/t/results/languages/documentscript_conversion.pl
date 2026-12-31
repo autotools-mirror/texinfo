@@ -15,7 +15,7 @@ $result_tree_text{'documentscript_conversion'} = '*document_root C5
   *preamble C5
    *normal_command@copying C3 l2
     *arguments_line C1
-     *line_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     *normal_command@defivar C2 l3
      *arguments_line C1 l3
@@ -23,7 +23,7 @@ $result_tree_text{'documentscript_conversion'} = '*document_root C5
      |element_region:{copying}
      |index_entry:I{vr,1}
      |original_def_cmdname:{defivar}
-      *line_arg C9
+      *argument C9
        (a){ignorable_leading_space: }
        *def_category C1
        |added_for_definition:{1}
@@ -44,13 +44,13 @@ $result_tree_text{'documentscript_conversion'} = '*document_root C5
        {ignorable_space_after:\\n}
      *normal_command@end C1 l4
      |text_arg:{defivar}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:defivar}
        {ignorable_space_after:\\n}
     *normal_command@end C1 l5
     |text_arg:{copying}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:copying}
       {ignorable_space_after:\\n}
@@ -58,14 +58,14 @@ $result_tree_text{'documentscript_conversion'} = '*document_root C5
    *normal_command@documentlanguage C1 l7
    |global_command_number:{1}
    |text_arg:{qaa}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:qaa}
      {ignorable_space_after:\\n}
    *normal_command@documentscript C1 l8
    |global_command_number:{1}
    |text_arg:{Latn}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:Latn}
      {ignorable_space_after:\\n}
@@ -74,7 +74,7 @@ $result_tree_text{'documentscript_conversion'} = '*document_root C5
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -82,7 +82,7 @@ $result_tree_text{'documentscript_conversion'} = '*document_root C5
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
@@ -91,7 +91,7 @@ $result_tree_text{'documentscript_conversion'} = '*document_root C5
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
@@ -100,7 +100,7 @@ $result_tree_text{'documentscript_conversion'} = '*document_root C5
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chap}
     {ignorable_space_after:\\n}
@@ -137,7 +137,7 @@ $result_tree_text{'documentscript_conversion'} = '*document_root C5
    |element_node:{chap}
    |index_entry:I{vr,2}
    |original_def_cmdname:{defivar}
-    *line_arg C9
+    *argument C9
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -161,7 +161,7 @@ $result_tree_text{'documentscript_conversion'} = '*document_root C5
      {ignorable_space_after:\\n}
    *normal_command@end C1 l20
    |text_arg:{defivar}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:defivar}
      {ignorable_space_after:\\n}
@@ -169,7 +169,7 @@ $result_tree_text{'documentscript_conversion'} = '*document_root C5
   *normal_command@documentscript C1 l22
   |global_command_number:{2}
   |text_arg:{}
-   *line_arg C1
+   *argument C1
     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@defivar C2 l24
@@ -179,7 +179,7 @@ $result_tree_text{'documentscript_conversion'} = '*document_root C5
    |element_node:{chap}
    |index_entry:I{vr,3}
    |original_def_cmdname:{defivar}
-    *line_arg C9
+    *argument C9
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -202,7 +202,7 @@ $result_tree_text{'documentscript_conversion'} = '*document_root C5
      {ignorable_space_after:\\n}
    *normal_command@end C1 l25
    |text_arg:{defivar}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:defivar}
      {ignorable_space_after:\\n}
@@ -234,14 +234,14 @@ $result_tree_text{'documentscript_conversion'} = '*document_root C5
   *normal_command@documentscript C1 l30
   |global_command_number:{3}
   |text_arg:{Latn}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Latn}
     {ignorable_space_after:\\n}
   *normal_command@documentlanguage C1 l31
   |global_command_number:{2}
   |text_arg:{qaa}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:qaa}
     {ignorable_space_after:\\n}
@@ -278,7 +278,7 @@ $result_tree_text{'documentscript_conversion'} = '*document_root C5
    |element_node:{chap}
    |index_entry:I{vr,4}
    |original_def_cmdname:{defivar}
-    *line_arg C9
+    *argument C9
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -301,7 +301,7 @@ $result_tree_text{'documentscript_conversion'} = '*document_root C5
      {ignorable_space_after:\\n}
    *normal_command@end C1 l38
    |text_arg:{defivar}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:defivar}
      {ignorable_space_after:\\n}

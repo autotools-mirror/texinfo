@@ -29,11 +29,11 @@ $result_tree_text{'ref_in_multitable'} = '*document_root C1
   *normal_command@multitable C3 l6
   |max_columns:{2}
    *arguments_line C1
-    *line_arg C2
+    *argument C2
      {ignorable_leading_space: }
      *normal_command@columnfractions C1 l6
      |misc_args:A{.35|.65}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:.35 .65}
        {ignorable_space_after:\\n}
@@ -107,7 +107,7 @@ $result_tree_text{'ref_in_multitable'} = '*document_root C1
        {normal_text:second column\\n}
    *normal_command@end C1 l14
    |text_arg:{multitable}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:multitable}
      {ignorable_space_after:\\n}

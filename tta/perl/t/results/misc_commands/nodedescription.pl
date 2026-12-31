@@ -12,7 +12,7 @@ $result_tree_text{'nodedescription'} = '*document_root C5
  *before_node_section C3
   *preamble
   *normal_command@nodedescription C1 l1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:out of any node}
     {ignorable_space_after:\\n}
@@ -21,7 +21,7 @@ $result_tree_text{'nodedescription'} = '*document_root C5
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -29,7 +29,7 @@ $result_tree_text{'nodedescription'} = '*document_root C5
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
@@ -38,7 +38,7 @@ $result_tree_text{'nodedescription'} = '*document_root C5
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
@@ -47,13 +47,13 @@ $result_tree_text{'nodedescription'} = '*document_root C5
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@nodedescription C1 l9
-   *line_arg C4
+   *argument C4
     {ignorable_leading_space: }
     *normal_command@emph C1 l9
      *argument C3
@@ -64,7 +64,7 @@ $result_tree_text{'nodedescription'} = '*document_root C5
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@nodedescription C1 l11
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:second description }
     *normal_command@\\n

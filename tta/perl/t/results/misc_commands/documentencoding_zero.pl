@@ -14,7 +14,7 @@ $result_tree_text{'documentencoding_zero'} = '*document_root C1
    *normal_command@documentencoding C1 l1
    |global_command_number:{1}
    |text_arg:{0}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:0}
      {ignorable_space_after:\\n}

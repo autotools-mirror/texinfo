@@ -12,7 +12,7 @@ $result_tree_text{'empty_center_with_arg'} = '*document_root C1
  *before_node_section C2
   *preamble
   *normal_command@center C1 l1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     *normal_command@w C1 l1
      *argument C2

@@ -29,7 +29,7 @@ $result_tree_text{'implicit_quoting_recursion'} = '*document_root C1
     {raw:\\a\\\\b\\\\n}
     *normal_command@end C1 l3
     |text_arg:{rmacro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:rmacro}
       {ignorable_space_after:\\n}

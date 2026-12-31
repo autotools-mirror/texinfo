@@ -108,7 +108,7 @@ $result_tree_text{'documentlanguage_option'} = '*document_root C6
    *normal_command@documentlanguage C1 documentlanguage.texi:l22
    |global_command_number:{1}
    |text_arg:{pt}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:pt}
      {ignorable_space_after:\\n}
@@ -117,7 +117,7 @@ $result_tree_text{'documentlanguage_option'} = '*document_root C6
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -125,7 +125,7 @@ $result_tree_text{'documentlanguage_option'} = '*document_root C6
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top section}
     {ignorable_space_after:\\n}
@@ -135,7 +135,7 @@ $result_tree_text{'documentlanguage_option'} = '*document_root C6
  |node_number:{2}
  |target_identifier:{chapter}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
@@ -144,7 +144,7 @@ $result_tree_text{'documentlanguage_option'} = '*document_root C6
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}
@@ -166,7 +166,7 @@ $result_tree_text{'documentlanguage_option'} = '*document_root C6
    |element_node:{chapter}
    |index_entry:I{fn,1}
    |original_def_cmdname:{deftypemethod}
-    *line_arg C11
+    *argument C11
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -196,7 +196,7 @@ $result_tree_text{'documentlanguage_option'} = '*document_root C6
      {normal_text:Some text.\\n}
    *normal_command@end C1 documentlanguage.texi:l34
    |text_arg:{deftypemethod}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypemethod}
      {ignorable_space_after:\\n}
@@ -204,7 +204,7 @@ $result_tree_text{'documentlanguage_option'} = '*document_root C6
   *normal_command@printindex C1 documentlanguage.texi:l36
   |global_command_number:{1}
   |misc_args:A{fn}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:fn}
     {ignorable_space_after:\\n}

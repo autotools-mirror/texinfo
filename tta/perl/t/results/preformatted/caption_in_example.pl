@@ -15,14 +15,14 @@ $result_tree_text{'caption_in_example'} = '*document_root C1
   |float_type:{float}
   |global_command_number:{1}
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@example C6 l3
     *arguments_line C1
-     *line_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     *preformatted C2
      {normal_text:in example \\n}
@@ -40,13 +40,13 @@ $result_tree_text{'caption_in_example'} = '*document_root C1
      {normal_text:After caption\\n}
     *normal_command@end C1 l9
     |text_arg:{example}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:example}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l10
    |text_arg:{float}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}

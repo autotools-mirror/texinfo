@@ -177,7 +177,7 @@ sub _convert_args($) {
   my $arg_nr = 0;
   foreach my $arg (@{$element->{'contents'}}) {
     if ($arg_nr and $arg->{'type'} ne 'line_following_arg'
-        and $arg->{'type'} ne 'line_arg') {
+        and $arg->{'type'} ne 'argument') {
       $result .= ',';
     }
     $arg_nr++;
@@ -216,7 +216,7 @@ sub _convert_to_texinfo($) {
       my $cmdname = $element->{'cmdname'};
       my $data_cmdname;
       if ($cmdname eq 'item' and $element->{'contents'}
-          and $element->{'contents'}->[0]->{'type'} eq 'line_arg') {
+          and $element->{'contents'}->[0]->{'type'} eq 'argument') {
         $data_cmdname = 'item_LINE';
       } else {
         $data_cmdname = $cmdname;

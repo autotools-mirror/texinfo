@@ -15,16 +15,16 @@ $result_tree_text{'node_too_much_args'} = '*document_root C2
  |node_number:{1}
  |target_identifier:{first}
   *arguments_line C4
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {normal_text:first}
-   *line_arg C2
+   *argument C2
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
-   *line_arg C2
+   *argument C2
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
-   *line_arg C5
+   *argument C5
    |manual_content:A{3|3}
     {ignorable_delimiter:,}
     {ignorable_leading_space:  }

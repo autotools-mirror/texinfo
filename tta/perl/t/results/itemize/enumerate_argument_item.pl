@@ -13,7 +13,7 @@ $result_tree_text{'enumerate_argument_item'} = '*document_root C1
   *preamble
   *normal_command@enumerate C4 l1
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:1}
      {ignorable_space_after:\\n}
@@ -29,14 +29,14 @@ $result_tree_text{'enumerate_argument_item'} = '*document_root C1
      {normal_text:numeric second\\n}
    *normal_command@end C1 l4
    |text_arg:{enumerate}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:enumerate}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C4 l6
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:A}
      *normal_command@c C1
@@ -56,14 +56,14 @@ $result_tree_text{'enumerate_argument_item'} = '*document_root C1
      {normal_text:upper case second\\n}
    *normal_command@end C1 l9
    |text_arg:{enumerate}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:enumerate}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C4 l11
    *arguments_line C1
-    *line_arg C4
+    *argument C4
      {ignorable_leading_space: }
      {normal_text:z}
      {ignorable_space_after: }
@@ -84,14 +84,14 @@ $result_tree_text{'enumerate_argument_item'} = '*document_root C1
      {normal_text:lower case second\\n}
    *normal_command@end C1 l14
    |text_arg:{enumerate}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:enumerate}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C4 l16
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:0}
      {ignorable_space_after:\\n}
@@ -107,7 +107,7 @@ $result_tree_text{'enumerate_argument_item'} = '*document_root C1
      {normal_text:numeric zero second\\n}
    *normal_command@end C1 l19
    |text_arg:{enumerate}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:enumerate}
      {ignorable_space_after:\\n}

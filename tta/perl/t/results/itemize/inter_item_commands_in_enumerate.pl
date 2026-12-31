@@ -15,7 +15,7 @@ $result_tree_text{'inter_item_commands_in_enumerate'} = '*document_root C5
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -23,7 +23,7 @@ $result_tree_text{'inter_item_commands_in_enumerate'} = '*document_root C5
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
@@ -32,7 +32,7 @@ $result_tree_text{'inter_item_commands_in_enumerate'} = '*document_root C5
  |node_number:{2}
  |target_identifier:{chapter}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
@@ -41,14 +41,14 @@ $result_tree_text{'inter_item_commands_in_enumerate'} = '*document_root C5
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C4 l7
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *before_item C2
     {empty_line:\\n}
@@ -64,21 +64,21 @@ $result_tree_text{'inter_item_commands_in_enumerate'} = '*document_root C5
      {normal_text:e--numerate\\n}
    *normal_command@end C1 l11
    |text_arg:{enumerate}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:enumerate}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C4 l13
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *before_item C3
     {empty_line:\\n}
     *index_entry_command@cindex C1 l15
     |element_node:{chapter}
     |index_entry:I{cp,1}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:index inter in enumerate between lines}
       {ignorable_space_after:\\n}
@@ -90,21 +90,21 @@ $result_tree_text{'inter_item_commands_in_enumerate'} = '*document_root C5
      {normal_text:enumerate item\\n}
    *normal_command@end C1 l18
    |text_arg:{enumerate}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:enumerate}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C4 l20
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *before_item C2
     {empty_line:\\n}
     *index_entry_command@cindex C1 l22
     |element_node:{chapter}
     |index_entry:I{cp,2}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:index inter in enumerate after line}
       {ignorable_space_after:\\n}
@@ -115,20 +115,20 @@ $result_tree_text{'inter_item_commands_in_enumerate'} = '*document_root C5
      {normal_text:enumerate item\\n}
    *normal_command@end C1 l24
    |text_arg:{enumerate}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:enumerate}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C4 l26
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *before_item C2
     *index_entry_command@cindex C1 l27
     |element_node:{chapter}
     |index_entry:I{cp,3}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:index inter in enumerate before line}
       {ignorable_space_after:\\n}
@@ -140,14 +140,14 @@ $result_tree_text{'inter_item_commands_in_enumerate'} = '*document_root C5
      {normal_text:enumerate item\\n}
    *normal_command@end C1 l30
    |text_arg:{enumerate}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:enumerate}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C4 l32
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *before_item C1
     *paragraph C2
@@ -155,7 +155,7 @@ $result_tree_text{'inter_item_commands_in_enumerate'} = '*document_root C5
      *index_entry_command@cindex C1 l34
      |element_node:{chapter}
      |index_entry:I{cp,4}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:cindex}
        {ignorable_space_after:\\n}
@@ -166,20 +166,20 @@ $result_tree_text{'inter_item_commands_in_enumerate'} = '*document_root C5
      {normal_text:enum\\n}
    *normal_command@end C1 l36
    |text_arg:{enumerate}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:enumerate}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C4 l38
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *before_item C4
     *index_entry_command@cindex C1 l39
     |element_node:{chapter}
     |index_entry:I{cp,5}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:first idx}
       {ignorable_space_after:\\n}
@@ -191,14 +191,14 @@ $result_tree_text{'inter_item_commands_in_enumerate'} = '*document_root C5
     *index_entry_command@cindex C1 l41
     |element_node:{chapter}
     |index_entry:I{cp,6}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:sedond idx}
       {ignorable_space_after:\\n}
     *index_entry_command@cindex C1 l42
     |element_node:{chapter}
     |index_entry:I{cp,7}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:another}
       {ignorable_space_after:\\n}
@@ -209,7 +209,7 @@ $result_tree_text{'inter_item_commands_in_enumerate'} = '*document_root C5
      {normal_text:enum\\n}
    *normal_command@end C1 l44
    |text_arg:{enumerate}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:enumerate}
      {ignorable_space_after:\\n}

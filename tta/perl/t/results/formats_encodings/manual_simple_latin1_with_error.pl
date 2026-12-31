@@ -18,7 +18,7 @@ $result_tree_text{'manual_simple_latin1_with_error'} = '*document_root C6
    |global_command_number:{1}
    |input_encoding_name:{iso-8859-1}
    |text_arg:{iso-8859-1}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:iso-8859-1}
      {ignorable_space_after:\\n}
@@ -27,7 +27,7 @@ $result_tree_text{'manual_simple_latin1_with_error'} = '*document_root C6
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -35,7 +35,7 @@ $result_tree_text{'manual_simple_latin1_with_error'} = '*document_root C6
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Testé}
     {ignorable_space_after:\\n}
@@ -44,7 +44,7 @@ $result_tree_text{'manual_simple_latin1_with_error'} = '*document_root C6
  |node_number:{2}
  |target_identifier:{_00e9sseul_00e9}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:ésseulé}
     {ignorable_space_after:\\n}
@@ -53,7 +53,7 @@ $result_tree_text{'manual_simple_latin1_with_error'} = '*document_root C6
  |node_number:{3}
  |target_identifier:{Chapitr_00e9}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapitré}
     {ignorable_space_after:\\n}
@@ -62,7 +62,7 @@ $result_tree_text{'manual_simple_latin1_with_error'} = '*document_root C6
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapitré}
     {ignorable_space_after:\\n}

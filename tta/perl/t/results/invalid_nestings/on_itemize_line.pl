@@ -13,7 +13,7 @@ $result_tree_text{'on_itemize_line'} = '*document_root C1
   *preamble
   *normal_command@itemize C3 l1
    *arguments_line C1
-    *line_arg C9
+    *argument C9
      {ignorable_leading_space: }
      *normal_command@indent l1
      {ignorable_leading_space: }
@@ -39,7 +39,7 @@ $result_tree_text{'on_itemize_line'} = '*document_root C1
        {ignorable_delimiter:}}
      {normal_text: }
      *normal_command@exdent C1 l1
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:exdent}
        {ignorable_space_after:\\n}
@@ -50,14 +50,14 @@ $result_tree_text{'on_itemize_line'} = '*document_root C1
      {normal_text:in item.\\n}
    *normal_command@end C1 l3
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C2 l5
    *arguments_line C1
-    *line_arg C5
+    *argument C5
      {ignorable_leading_space: }
      {normal_text:on line }
      {ignorable_leading_space: }
@@ -65,7 +65,7 @@ $result_tree_text{'on_itemize_line'} = '*document_root C1
      {ignorable_space_after:\\n}
    *normal_command@end C1 l6
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}

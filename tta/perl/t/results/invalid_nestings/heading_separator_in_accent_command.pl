@@ -20,7 +20,7 @@ $result_tree_text{'heading_separator_in_accent_command'} = '*document_root C1
    {normal_text:\\n}
   {empty_line:\\n}
   *normal_command@oddfooting C1 l3
-   *line_arg C9
+   *argument C9
     {ignorable_leading_space: }
     {normal_text:a }
     *normal_command@|

@@ -15,7 +15,7 @@ $result_tree_text{'plaintext_ifinfo'} = '*document_root C1
   >expanded_conditional_command<start;1>
    >*normal_command@ifinfo C1 l2
     >*arguments_line C1
-     >*line_arg C1
+     >*argument C1
       >{ignorable_leading_space:\\n}
    {empty_line:\\n}
   *preamble
@@ -25,7 +25,7 @@ $result_tree_text{'plaintext_ifinfo'} = '*document_root C1
    >expanded_conditional_command<end;1><p:51>
     >*normal_command@end C1 l4
     >|text_arg:{ifinfo}
-     >*line_arg C3
+     >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:ifinfo}
       >{ignorable_space_after:\\n}

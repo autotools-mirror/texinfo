@@ -22,7 +22,7 @@ Next: [U1]
  |section_number:{1}
  |target_identifier:{unnumbered}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:unnumbered}
     {ignorable_space_after:\\n}
@@ -43,7 +43,7 @@ Prev: [U0]
  |section_number:{2}
  |target_identifier:{First-chapter}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:First chapter}
     {ignorable_space_after:\\n}
@@ -63,7 +63,7 @@ Up: [U1]
  |section_number:{3}
  |target_identifier:{second}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:second}
     {ignorable_space_after:\\n}
@@ -84,7 +84,7 @@ Prev: [U1]
  |section_number:{4}
  |target_identifier:{Chapter}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}
@@ -104,7 +104,7 @@ Up: [U3]
  |section_number:{5}
  |target_identifier:{Section-of-chapter}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Section of chapter}
     {ignorable_space_after:\\n}
@@ -125,7 +125,7 @@ Up: [U4]
  |section_number:{6}
  |target_identifier:{subsection-1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:subsection 1}
     {ignorable_space_after:\\n}
@@ -146,7 +146,7 @@ Up: [U4]
  |section_number:{7}
  |target_identifier:{subsection-2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:subsection 2}
     {ignorable_space_after:\\n}
@@ -164,7 +164,7 @@ Prev: [U3]
  |section_number:{8}
  |target_identifier:{Chapter-2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter 2}
     {ignorable_space_after:\\n}

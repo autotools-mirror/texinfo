@@ -42,7 +42,7 @@ $result_tree_text{'table_nested'} = '*document_root C1
     {raw:After table.\\n}
     *normal_command@end C1 l23
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
@@ -51,7 +51,7 @@ $result_tree_text{'table_nested'} = '*document_root C1
    {normal_text:Quotation\\n}
   *normal_command@quotation C7 l26
    *arguments_line C1
-    *line_arg C1
+    *argument C1
     >SOURCEMARKS
     >macro_expansion<start;1>
      >*macro_call@myvtable C1
@@ -59,7 +59,7 @@ $result_tree_text{'table_nested'} = '*document_root C1
      {ignorable_leading_space:\\n}
    *normal_command@vtable C5 l27:@myvtable
     *arguments_line C1
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       *normal_command@asis l27:@myvtable
       {ignorable_space_after:\\n}
@@ -67,13 +67,13 @@ $result_tree_text{'table_nested'} = '*document_root C1
      *table_term C2
       *normal_command@item C1 l27:@myvtable
       |index_entry:I{vr,1}
-       *line_arg C3
+       *argument C3
         {ignorable_leading_space: }
         {normal_text:first item}
         {ignorable_space_after:\\n}
       *normal_command@itemx C1 l27:@myvtable
       |index_entry:I{vr,2}
-       *line_arg C3
+       *argument C3
         {ignorable_leading_space: }
         {normal_text:second itemx}
         {ignorable_space_after:\\n}
@@ -86,7 +86,7 @@ $result_tree_text{'table_nested'} = '*document_root C1
      *table_term C1
       *normal_command@item C1 l27:@myvtable
       |index_entry:I{vr,3}
-       *line_arg C3
+       *argument C3
         {ignorable_leading_space: }
         {normal_text:second item}
         {ignorable_space_after:\\n}
@@ -99,13 +99,13 @@ $result_tree_text{'table_nested'} = '*document_root C1
      *table_term C1
       *normal_command@item C1 l27:@myvtable
       |index_entry:I{vr,4}
-       *line_arg C3
+       *argument C3
         {ignorable_leading_space: }
         {normal_text:last}
         {ignorable_space_after:\\n}
     *normal_command@end C1 l27:@myvtable
     |text_arg:{vtable}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:vtable}
       {ignorable_space_after:\\n}
@@ -114,14 +114,14 @@ $result_tree_text{'table_nested'} = '*document_root C1
     {normal_text:Something.\\n}
    *normal_command@table C4 l27:@myvtable
     *arguments_line C1
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       *normal_command@emph l27:@myvtable
       {ignorable_space_after:\\n}
     *table_entry C2
      *table_term C1
       *normal_command@item C1 l27:@myvtable
-       *line_arg C3
+       *argument C3
         {ignorable_leading_space: }
         {normal_text:in item}
         {ignorable_space_after:\\n}
@@ -131,7 +131,7 @@ $result_tree_text{'table_nested'} = '*document_root C1
     *table_entry C2
      *table_term C1
       *normal_command@item C1 l27:@myvtable
-       *line_arg C3
+       *argument C3
         {ignorable_leading_space: }
         {normal_text:second item}
         {ignorable_space_after:\\n}
@@ -140,7 +140,7 @@ $result_tree_text{'table_nested'} = '*document_root C1
        {normal_text:Text without blank line 2\\n}
     *normal_command@end C1 l27:@myvtable
     |text_arg:{table}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:table}
       {ignorable_space_after:\\n}
@@ -150,7 +150,7 @@ $result_tree_text{'table_nested'} = '*document_root C1
     >macro_expansion<end;1><p:12>
    *normal_command@end C1 l28
    |text_arg:{quotation}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation}
      {ignorable_space_after:\\n}
@@ -159,7 +159,7 @@ $result_tree_text{'table_nested'} = '*document_root C1
    {normal_text:Example\\n}
   *normal_command@example C7 l31
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *preformatted
    >SOURCEMARKS
@@ -168,7 +168,7 @@ $result_tree_text{'table_nested'} = '*document_root C1
      >*argument
    *normal_command@vtable C5 l32:@myvtable
     *arguments_line C1
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       *normal_command@asis l32:@myvtable
       {ignorable_space_after:\\n}
@@ -176,13 +176,13 @@ $result_tree_text{'table_nested'} = '*document_root C1
      *table_term C2
       *normal_command@item C1 l32:@myvtable
       |index_entry:I{vr,5}
-       *line_arg C3
+       *argument C3
         {ignorable_leading_space: }
         {normal_text:first item}
         {ignorable_space_after:\\n}
       *normal_command@itemx C1 l32:@myvtable
       |index_entry:I{vr,6}
-       *line_arg C3
+       *argument C3
         {ignorable_leading_space: }
         {normal_text:second itemx}
         {ignorable_space_after:\\n}
@@ -195,7 +195,7 @@ $result_tree_text{'table_nested'} = '*document_root C1
      *table_term C1
       *normal_command@item C1 l32:@myvtable
       |index_entry:I{vr,7}
-       *line_arg C3
+       *argument C3
         {ignorable_leading_space: }
         {normal_text:second item}
         {ignorable_space_after:\\n}
@@ -208,13 +208,13 @@ $result_tree_text{'table_nested'} = '*document_root C1
      *table_term C1
       *normal_command@item C1 l32:@myvtable
       |index_entry:I{vr,8}
-       *line_arg C3
+       *argument C3
         {ignorable_leading_space: }
         {normal_text:last}
         {ignorable_space_after:\\n}
     *normal_command@end C1 l32:@myvtable
     |text_arg:{vtable}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:vtable}
       {ignorable_space_after:\\n}
@@ -223,14 +223,14 @@ $result_tree_text{'table_nested'} = '*document_root C1
     {normal_text:Something.\\n}
    *normal_command@table C4 l32:@myvtable
     *arguments_line C1
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       *normal_command@emph l32:@myvtable
       {ignorable_space_after:\\n}
     *table_entry C2
      *table_term C1
       *normal_command@item C1 l32:@myvtable
-       *line_arg C3
+       *argument C3
         {ignorable_leading_space: }
         {normal_text:in item}
         {ignorable_space_after:\\n}
@@ -240,7 +240,7 @@ $result_tree_text{'table_nested'} = '*document_root C1
     *table_entry C2
      *table_term C1
       *normal_command@item C1 l32:@myvtable
-       *line_arg C3
+       *argument C3
         {ignorable_leading_space: }
         {normal_text:second item}
         {ignorable_space_after:\\n}
@@ -249,7 +249,7 @@ $result_tree_text{'table_nested'} = '*document_root C1
        {normal_text:Text without blank line 2\\n}
     *normal_command@end C1 l32:@myvtable
     |text_arg:{table}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:table}
       {ignorable_space_after:\\n}
@@ -259,7 +259,7 @@ $result_tree_text{'table_nested'} = '*document_root C1
     >macro_expansion<end;2><p:12>
    *normal_command@end C1 l33
    |text_arg:{example}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
@@ -268,11 +268,11 @@ $result_tree_text{'table_nested'} = '*document_root C1
    {normal_text:Double quotation\\n}
   *normal_command@quotation C3 l36
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *normal_command@quotation C7 l37
     *arguments_line C1
-     *line_arg C1
+     *argument C1
      >SOURCEMARKS
      >macro_expansion<start;3>
       >*macro_call@myvtable C1
@@ -280,7 +280,7 @@ $result_tree_text{'table_nested'} = '*document_root C1
       {ignorable_leading_space:\\n}
     *normal_command@vtable C5 l38:@myvtable
      *arguments_line C1
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        *normal_command@asis l38:@myvtable
        {ignorable_space_after:\\n}
@@ -288,13 +288,13 @@ $result_tree_text{'table_nested'} = '*document_root C1
       *table_term C2
        *normal_command@item C1 l38:@myvtable
        |index_entry:I{vr,9}
-        *line_arg C3
+        *argument C3
          {ignorable_leading_space: }
          {normal_text:first item}
          {ignorable_space_after:\\n}
        *normal_command@itemx C1 l38:@myvtable
        |index_entry:I{vr,10}
-        *line_arg C3
+        *argument C3
          {ignorable_leading_space: }
          {normal_text:second itemx}
          {ignorable_space_after:\\n}
@@ -307,7 +307,7 @@ $result_tree_text{'table_nested'} = '*document_root C1
       *table_term C1
        *normal_command@item C1 l38:@myvtable
        |index_entry:I{vr,11}
-        *line_arg C3
+        *argument C3
          {ignorable_leading_space: }
          {normal_text:second item}
          {ignorable_space_after:\\n}
@@ -320,13 +320,13 @@ $result_tree_text{'table_nested'} = '*document_root C1
       *table_term C1
        *normal_command@item C1 l38:@myvtable
        |index_entry:I{vr,12}
-        *line_arg C3
+        *argument C3
          {ignorable_leading_space: }
          {normal_text:last}
          {ignorable_space_after:\\n}
      *normal_command@end C1 l38:@myvtable
      |text_arg:{vtable}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:vtable}
        {ignorable_space_after:\\n}
@@ -335,14 +335,14 @@ $result_tree_text{'table_nested'} = '*document_root C1
      {normal_text:Something.\\n}
     *normal_command@table C4 l38:@myvtable
      *arguments_line C1
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        *normal_command@emph l38:@myvtable
        {ignorable_space_after:\\n}
      *table_entry C2
       *table_term C1
        *normal_command@item C1 l38:@myvtable
-        *line_arg C3
+        *argument C3
          {ignorable_leading_space: }
          {normal_text:in item}
          {ignorable_space_after:\\n}
@@ -352,7 +352,7 @@ $result_tree_text{'table_nested'} = '*document_root C1
      *table_entry C2
       *table_term C1
        *normal_command@item C1 l38:@myvtable
-        *line_arg C3
+        *argument C3
          {ignorable_leading_space: }
          {normal_text:second item}
          {ignorable_space_after:\\n}
@@ -361,7 +361,7 @@ $result_tree_text{'table_nested'} = '*document_root C1
         {normal_text:Text without blank line 2\\n}
      *normal_command@end C1 l38:@myvtable
      |text_arg:{table}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:table}
        {ignorable_space_after:\\n}
@@ -371,13 +371,13 @@ $result_tree_text{'table_nested'} = '*document_root C1
      >macro_expansion<end;3><p:12>
     *normal_command@end C1 l39
     |text_arg:{quotation}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:quotation}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l40
    |text_arg:{quotation}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation}
      {ignorable_space_after:\\n}

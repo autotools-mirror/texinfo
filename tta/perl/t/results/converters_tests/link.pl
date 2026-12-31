@@ -15,7 +15,7 @@ $result_tree_text{'link'} = '*document_root C4
  |node_number:{1}
  |target_identifier:{One}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:One}
     {ignorable_space_after:\\n}
@@ -24,7 +24,7 @@ $result_tree_text{'link'} = '*document_root C4
  |section_level:{1}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:ONEX}
     {ignorable_space_after:\\n}
@@ -36,7 +36,7 @@ $result_tree_text{'link'} = '*document_root C4
  |node_number:{2}
  |target_identifier:{Two}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Two}
     {ignorable_space_after:\\n}
@@ -46,7 +46,7 @@ $result_tree_text{'link'} = '*document_root C4
    *normal_command@xrefautomaticsectiontitle C1 l9
    |global_command_number:{1}
    |misc_args:A{off}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:off}
      {ignorable_space_after:\\n}
@@ -80,7 +80,7 @@ $result_tree_text{'link'} = '*document_root C4
    *normal_command@xrefautomaticsectiontitle C1 l16
    |global_command_number:{2}
    |misc_args:A{on}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:on}
      {ignorable_space_after:\\n}

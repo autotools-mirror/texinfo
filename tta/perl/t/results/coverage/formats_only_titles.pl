@@ -13,35 +13,35 @@ $result_tree_text{'formats_only_titles'} = '*document_root C1
   *preamble
   *normal_command@itemize C3 l1
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *before_item C1
     *paragraph C1
      {normal_text:before first itemize\\n}
    *normal_command@end C1 l3
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C3 l5
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *before_item C1
     *paragraph C1
      {normal_text:before first enumerate\\n}
    *normal_command@end C1 l7
    |text_arg:{enumerate}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:enumerate}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C3 l9
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@emph l9
      {ignorable_space_after:\\n}
@@ -50,14 +50,14 @@ $result_tree_text{'formats_only_titles'} = '*document_root C1
      {normal_text:before first table\\n}
    *normal_command@end C1 l11
    |text_arg:{table}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:table}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@vtable C3 l13
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@asis l13
      {ignorable_space_after:\\n}
@@ -66,7 +66,7 @@ $result_tree_text{'formats_only_titles'} = '*document_root C1
      {normal_text:before first vtable\\n}
    *normal_command@end C1 l15
    |text_arg:{vtable}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:vtable}
      {ignorable_space_after:\\n}
@@ -74,11 +74,11 @@ $result_tree_text{'formats_only_titles'} = '*document_root C1
   *normal_command@multitable C3 l17
   |max_columns:{2}
    *arguments_line C1
-    *line_arg C2
+    *argument C2
      {ignorable_leading_space: }
      *normal_command@columnfractions C1 l17
      |misc_args:A{0.5|0.5}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:0.5 0.5}
        {ignorable_space_after:\\n}
@@ -87,7 +87,7 @@ $result_tree_text{'formats_only_titles'} = '*document_root C1
      {normal_text:before first multitable\\n}
    *normal_command@end C1 l19
    |text_arg:{multitable}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:multitable}
      {ignorable_space_after:\\n}

@@ -62,11 +62,11 @@
 void
 new_block_command (ELEMENT *element)
 {
-  ELEMENT *block_line_arg = new_element (ET_line_arg);
+  ELEMENT *block_line_arg = new_element (ET_argument);
   ELEMENT *arguments_line = new_element (ET_arguments_line);
   ELEMENT *arg_spaces_before = new_text_element (ET_ignorable_leading_space);
   ELEMENT *end = new_command_element (CM_end);
-  ELEMENT *end_args = new_element (ET_line_arg);
+  ELEMENT *end_args = new_element (ET_argument);
   ELEMENT *end_spaces_before = new_text_element (ET_ignorable_leading_space);
   ELEMENT *end_spaces_after = new_text_element (ET_ignorable_space_after);
   ELEMENT *command_name_text = new_text_element (ET_normal_text);
@@ -648,7 +648,7 @@ new_node (ERROR_MESSAGE_LIST *error_messages, ELEMENT *node_tree,
       const ELEMENT *target = 0;
       ELEMENT *appended_text = 0;
       ELEMENT *arguments_line = new_element (ET_arguments_line);
-      ELEMENT *node_line_arg = new_element (ET_line_arg);
+      ELEMENT *node_line_arg = new_element (ET_argument);
       ELEMENT *spaces_before;
       ELEMENT *spaces_after;
 

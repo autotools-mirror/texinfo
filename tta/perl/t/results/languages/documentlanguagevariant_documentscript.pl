@@ -13,14 +13,14 @@ $result_tree_text{'documentlanguagevariant_documentscript'} = '*document_root C1
   *preamble C3
    *normal_command@documentlanguagevariant C1 l1
    |global_command_number:{1}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:1901}
      {ignorable_space_after:\\n}
    *normal_command@documentscript C1 l2
    |global_command_number:{1}
    |text_arg:{Latn}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:Latn}
      {ignorable_space_after:\\n}

@@ -15,7 +15,7 @@ $result_tree_text{'file_name_case_insensitive_conflict_redirections'} = '*docume
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -23,7 +23,7 @@ $result_tree_text{'file_name_case_insensitive_conflict_redirections'} = '*docume
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top section}
     {ignorable_space_after:\\n}
@@ -34,14 +34,14 @@ $result_tree_text{'file_name_case_insensitive_conflict_redirections'} = '*docume
  |section_number:{2}
  |target_identifier:{Chapter}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@table C5 l6
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@samp l6
      {ignorable_space_after:\\n}
@@ -50,7 +50,7 @@ $result_tree_text{'file_name_case_insensitive_conflict_redirections'} = '*docume
    *table_entry C2
     *table_term C1
      *normal_command@item C1 l8
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:foo}
        {ignorable_space_after:\\n}
@@ -74,7 +74,7 @@ $result_tree_text{'file_name_case_insensitive_conflict_redirections'} = '*docume
    *table_entry C2
     *table_term C1
      *normal_command@item C1 l12
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:Foo}
        {ignorable_space_after:\\n}
@@ -97,7 +97,7 @@ $result_tree_text{'file_name_case_insensitive_conflict_redirections'} = '*docume
      {empty_line:\\n}
    *normal_command@end C1 l16
    |text_arg:{table}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:table}
      {ignorable_space_after:\\n}

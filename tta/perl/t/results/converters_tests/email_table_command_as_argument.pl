@@ -13,14 +13,14 @@ $result_tree_text{'email_table_command_as_argument'} = '*document_root C1
   *preamble
   *normal_command@table C3 l1
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@email l1
      {ignorable_space_after:\\n}
    *table_entry C2
     *table_term C1
      *normal_command@item C1 l2
-      *line_arg C5
+      *argument C5
        {ignorable_leading_space: }
        {normal_text:www-discuss}
        *normal_command@@
@@ -31,7 +31,7 @@ $result_tree_text{'email_table_command_as_argument'} = '*document_root C1
       {normal_text:discussion\\n}
    *normal_command@end C1 l4
    |text_arg:{table}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:table}
      {ignorable_space_after:\\n}

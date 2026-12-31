@@ -16,7 +16,7 @@ $result_tree_text{'section_on_def_line'} = '*document_root C2
    |def_command:{deffn}
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
-    *line_arg C5
+    *argument C5
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -32,7 +32,7 @@ $result_tree_text{'section_on_def_line'} = '*document_root C2
  |section_number:{1}
  |target_identifier:{s}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:s}
     {ignorable_space_after:\\n}

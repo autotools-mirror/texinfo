@@ -15,7 +15,7 @@ $result_tree_text{'acronym_in_node_and_section'} = '*document_root C9
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
@@ -23,7 +23,7 @@ $result_tree_text{'acronym_in_node_and_section'} = '*document_root C9
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
@@ -32,7 +32,7 @@ $result_tree_text{'acronym_in_node_and_section'} = '*document_root C9
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
@@ -41,7 +41,7 @@ $result_tree_text{'acronym_in_node_and_section'} = '*document_root C9
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
@@ -50,7 +50,7 @@ $result_tree_text{'acronym_in_node_and_section'} = '*document_root C9
  |node_number:{3}
  |target_identifier:{sec-define}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:sec define}
     {ignorable_space_after:\\n}
@@ -59,7 +59,7 @@ $result_tree_text{'acronym_in_node_and_section'} = '*document_root C9
  |section_level:{2}
  |section_number:{3}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:define}
     {ignorable_space_after:\\n}
@@ -80,7 +80,7 @@ $result_tree_text{'acronym_in_node_and_section'} = '*document_root C9
  |node_number:{4}
  |target_identifier:{sec-here-is-GHJ}
   *arguments_line C1
-   *line_arg C4
+   *argument C4
     {ignorable_leading_space: }
     {normal_text:sec here is }
     *normal_command@acronym C1 l12
@@ -94,7 +94,7 @@ $result_tree_text{'acronym_in_node_and_section'} = '*document_root C9
  |section_level:{2}
  |section_number:{4}
   *arguments_line C1
-   *line_arg C4
+   *argument C4
     {ignorable_leading_space: }
     {normal_text:here is }
     *normal_command@acronym C1 l13

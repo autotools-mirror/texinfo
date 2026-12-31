@@ -13,7 +13,7 @@ $result_tree_text{'incorrect_allowcodebreaks_argument'} = '*document_root C1
   *preamble C1
    *normal_command@allowcodebreaks C1 l1
    |global_command_number:{1}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:_arg}
      {ignorable_space_after:\\n}

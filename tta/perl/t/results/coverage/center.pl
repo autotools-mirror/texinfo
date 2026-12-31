@@ -14,7 +14,7 @@ $result_tree_text{'center'} = '*document_root C1
    {empty_line:\\n}
   *preamble
   *normal_command@center C1 l2
-   *line_arg C4
+   *argument C4
     {ignorable_leading_space:  }
     {normal_text:in center }
     *normal_command@code C1 l2

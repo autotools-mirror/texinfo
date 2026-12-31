@@ -72,7 +72,7 @@ $result_tree_text{'also_not_line'} = '*document_root C1
   *normal_command@subheading C1 l18
   |global_command_number:{1}
   |heading_number:{1}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:special}
     {ignorable_space_after:\\n}
@@ -87,7 +87,7 @@ $result_tree_text{'also_not_line'} = '*document_root C1
   *paragraph C1
    {normal_text:exdent }
   *normal_command@exdent C1 l23
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:line after exdent}
     {ignorable_space_after:\\n}

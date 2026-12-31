@@ -12,7 +12,7 @@ $result_tree_text{'exdent_no_line'} = '*document_root C1
  *before_node_section C2
   *preamble
   *normal_command@exdent C1 l1
-   *line_arg
+   *argument
 ';
 
 

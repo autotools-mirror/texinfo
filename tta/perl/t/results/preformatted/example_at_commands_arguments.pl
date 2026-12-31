@@ -13,7 +13,7 @@ $result_tree_text{'example_at_commands_arguments'} = '*document_root C1
   *preamble
   *normal_command@example C3 l1
    *arguments_line C3
-    *line_arg C14
+    *argument C14
      {ignorable_leading_space: }
      {normal_text:some  thing }
      *normal_command@^ C1 l1
@@ -46,10 +46,10 @@ $result_tree_text{'example_at_commands_arguments'} = '*document_root C1
       *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
-    *line_arg C2
+    *argument C2
      {ignorable_delimiter:,}
      *normal_command@@
-    *line_arg C3
+    *argument C3
      {ignorable_delimiter:,}
      {normal_text:0}
      {ignorable_space_after:\\n}
@@ -59,7 +59,7 @@ $result_tree_text{'example_at_commands_arguments'} = '*document_root C1
     {normal_text:-commands and other special characters\\n}
    *normal_command@end C1 l3
    |text_arg:{example}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}

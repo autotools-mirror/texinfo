@@ -18,12 +18,12 @@ $result_tree_text{'verbatim_in_brace_command'} = '*document_root C1
      {normal_text:\\n}
   *normal_command@verbatim C3 l2
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    {raw:in verbatim\\n}
    *normal_command@end C1 l4
    |text_arg:{verbatim}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:verbatim}
      {ignorable_space_after:\\n}

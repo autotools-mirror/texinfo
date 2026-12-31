@@ -13,17 +13,17 @@ $result_tree_text{'documentlanguagevariant_validity'} = '*document_root C1
   *preamble C9
    *normal_command@documentlanguagevariant C2 l1
    |global_command_number:{1}
-    *line_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {normal_text:a%v}
-    *line_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:1606nict}
      {ignorable_space_after:\\n}
    *normal_command@documentlanguagevariant C1 l2
    |global_command_number:{2}
-    *line_arg C4
+    *argument C4
      {ignorable_leading_space: }
      {normal_text:1901}
      *normal_command@code C1 l2
@@ -34,7 +34,7 @@ $result_tree_text{'documentlanguagevariant_validity'} = '*document_root C1
      {ignorable_space_after:\\n}
    *normal_command@documentlanguagevariant C1 l3
    |global_command_number:{3}
-    *line_arg C4
+    *argument C4
      {ignorable_leading_space: }
      {normal_text:1959acad}
      *normal_command@^ C1 l3
@@ -43,7 +43,7 @@ $result_tree_text{'documentlanguagevariant_validity'} = '*document_root C1
      {ignorable_space_after:\\n}
    *normal_command@documentlanguagevariant C1 l4
    |global_command_number:{4}
-    *line_arg C4
+    *argument C4
      {ignorable_leading_space: }
      {normal_text:unknown}
      *normal_command@TeX C1 l4
@@ -53,28 +53,28 @@ $result_tree_text{'documentlanguagevariant_validity'} = '*document_root C1
      {ignorable_space_after:\\n}
    *normal_command@documentlanguagevariant C2 l5
    |global_command_number:{5}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:1694acad}
      {ignorable_space_after: }
-    *line_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:a b}
      {ignorable_space_after:\\n}
    *normal_command@documentlanguagevariant C2 l6
    |global_command_number:{6}
-    *line_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {normal_text:abl1943 s}
-    *line_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:!l}
      {ignorable_space_after:\\n}
    *normal_command@documentlanguagevariant C1 l7
    |global_command_number:{7}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@TeX C1 l7
       *argument C2
@@ -83,13 +83,13 @@ $result_tree_text{'documentlanguagevariant_validity'} = '*document_root C1
      {ignorable_space_after:\\n}
    *normal_command@documentlanguagevariant C1 l8
    |global_command_number:{8}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:aùbc}
      {ignorable_space_after:\\n}
    *normal_command@documentlanguagevariant C1 l9
    |global_command_number:{9}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:M让}
      {ignorable_space_after:\\n}

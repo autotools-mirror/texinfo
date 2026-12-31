@@ -12,7 +12,7 @@ $result_tree_text{'command_in_heading_footing'} = '*document_root C1
  *before_node_section C4
   *preamble C2
    *normal_command@everyheading C1 l1
-    *line_arg C6
+    *argument C6
      {ignorable_leading_space: }
      {normal_text:something }
      *normal_command@thispage

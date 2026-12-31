@@ -12,7 +12,7 @@ $result_tree_text{'settitle_and_headings'} = '*document_root C2
  *before_node_section C1
   *preamble C4
    *normal_command@settitle C1 l1
-    *line_arg C5
+    *argument C5
      {ignorable_leading_space: }
      {normal_text:Title }
      *normal_command@*
@@ -22,7 +22,7 @@ $result_tree_text{'settitle_and_headings'} = '*document_root C2
    *normal_command@headings C1 l3
    |global_command_number:{1}
    |misc_args:A{double}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:double}
      {ignorable_space_after:\\n}
@@ -33,7 +33,7 @@ $result_tree_text{'settitle_and_headings'} = '*document_root C2
  |section_number:{1}
  |target_identifier:{chap}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}

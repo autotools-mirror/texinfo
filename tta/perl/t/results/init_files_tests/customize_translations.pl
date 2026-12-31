@@ -22,7 +22,7 @@ $result_tree_text{'customize_translations'} = '*document_root C15
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -30,7 +30,7 @@ $result_tree_text{'customize_translations'} = '*document_root C15
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
@@ -39,7 +39,7 @@ $result_tree_text{'customize_translations'} = '*document_root C15
  |node_number:{2}
  |target_identifier:{Chapter}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}
@@ -48,7 +48,7 @@ $result_tree_text{'customize_translations'} = '*document_root C15
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
@@ -63,7 +63,7 @@ $result_tree_text{'customize_translations'} = '*document_root C15
   *normal_command@documentlanguage C1 l12
   |global_command_number:{1}
   |text_arg:{fr}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:fr}
     {ignorable_space_after:\\n}
@@ -71,7 +71,7 @@ $result_tree_text{'customize_translations'} = '*document_root C15
  |node_number:{3}
  |target_identifier:{Chapter-fr}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter fr}
     {ignorable_space_after:\\n}
@@ -80,7 +80,7 @@ $result_tree_text{'customize_translations'} = '*document_root C15
  |section_level:{1}
  |section_number:{3}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chap fr}
     {ignorable_space_after:\\n}
@@ -96,7 +96,7 @@ $result_tree_text{'customize_translations'} = '*document_root C15
  |node_number:{4}
  |target_identifier:{section-fr}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:section fr}
     {ignorable_space_after:\\n}
@@ -105,7 +105,7 @@ $result_tree_text{'customize_translations'} = '*document_root C15
  |section_level:{2}
  |section_number:{4}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:sec fr}
     {ignorable_space_after:\\n}
@@ -113,7 +113,7 @@ $result_tree_text{'customize_translations'} = '*document_root C15
   *normal_command@documentlanguage C1 l21
   |global_command_number:{2}
   |text_arg:{de}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:de}
     {ignorable_space_after:\\n}
@@ -121,7 +121,7 @@ $result_tree_text{'customize_translations'} = '*document_root C15
  |node_number:{5}
  |target_identifier:{Chapter-de}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter de}
     {ignorable_space_after:\\n}
@@ -130,7 +130,7 @@ $result_tree_text{'customize_translations'} = '*document_root C15
  |section_level:{1}
  |section_number:{5}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chap de}
     {ignorable_space_after:\\n}
@@ -145,7 +145,7 @@ $result_tree_text{'customize_translations'} = '*document_root C15
   *normal_command@documentlanguage C1 l27
   |global_command_number:{3}
   |text_arg:{de_AT}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:de_AT}
     {ignorable_space_after:\\n}
@@ -153,7 +153,7 @@ $result_tree_text{'customize_translations'} = '*document_root C15
  |node_number:{6}
  |target_identifier:{Chapter-de_005fAT}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter de_AT}
     {ignorable_space_after:\\n}
@@ -162,7 +162,7 @@ $result_tree_text{'customize_translations'} = '*document_root C15
  |section_level:{1}
  |section_number:{6}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chap de_AT}
     {ignorable_space_after:\\n}
@@ -178,7 +178,7 @@ $result_tree_text{'customize_translations'} = '*document_root C15
  |node_number:{7}
  |target_identifier:{Last-chapter}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Last chapter}
     {ignorable_space_after:\\n}
@@ -187,7 +187,7 @@ $result_tree_text{'customize_translations'} = '*document_root C15
  |section_level:{1}
  |section_number:{7}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Last Chapter}
     {ignorable_space_after:\\n}

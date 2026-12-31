@@ -13,41 +13,41 @@ $result_tree_text{'space_before_end'} = '*document_root C1
   *preamble C2
    *normal_command@tex C3 l1
     *arguments_line C1
-     *line_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     *rawpreformatted C2
      {normal_text:in tex\\n}
      {normal_text:    }
     *normal_command@end C1 l3
     |text_arg:{tex}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space:  }
       {normal_text:tex}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
   *normal_command@verbatim C4 l5
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    {raw:in verbatim\\n}
    {raw:    }
    *normal_command@end C1 l7
    |text_arg:{verbatim}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space:  }
      {normal_text:verbatim}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@html C4 l9
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *elided_rawpreformatted C1
     {raw:in html\\n}
    {normal_text:   }
    *normal_command@end C1 l11
    |text_arg:{html}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:html}
      {ignorable_space_after:\\n}

@@ -16,7 +16,7 @@ $result_tree_text{'part_section_part'} = '*document_root C4
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Part1}
     {ignorable_space_after:\\n}
@@ -27,7 +27,7 @@ $result_tree_text{'part_section_part'} = '*document_root C4
  |section_number:{2}
  |target_identifier:{section-1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:section 1}
     {ignorable_space_after:\\n}
@@ -37,7 +37,7 @@ $result_tree_text{'part_section_part'} = '*document_root C4
  |section_level:{0}
  |section_number:{3}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Part 2}
     {ignorable_space_after:\\n}

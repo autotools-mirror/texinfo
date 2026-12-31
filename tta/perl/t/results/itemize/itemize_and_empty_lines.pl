@@ -13,7 +13,7 @@ $result_tree_text{'itemize_and_empty_lines'} = '*document_root C1
   *preamble
   *normal_command@itemize C7 l1
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:youhou}
      {ignorable_space_after:\\n}
@@ -27,7 +27,7 @@ $result_tree_text{'itemize_and_empty_lines'} = '*document_root C1
     {ignorable_leading_space:\\n}
     *normal_command@example C3 l4
      *arguments_line C1
-      *line_arg C1
+      *argument C1
        {ignorable_leading_space:\\n}
      *preformatted C3
       {normal_text:In example\\n}
@@ -35,7 +35,7 @@ $result_tree_text{'itemize_and_empty_lines'} = '*document_root C1
       {normal_text:end example.\\n}
      *normal_command@end C1 l8
      |text_arg:{example}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:example}
        {ignorable_space_after:\\n}
@@ -51,25 +51,25 @@ $result_tree_text{'itemize_and_empty_lines'} = '*document_root C1
     {empty_line:\\n}
     *normal_command@example C3 l14
      *arguments_line C1
-      *line_arg C1
+      *argument C1
        {ignorable_leading_space:\\n}
      *preformatted C1
       {normal_text:In second example\\n}
      *normal_command@end C1 l16
      |text_arg:{example}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:example}
        {ignorable_space_after:\\n}
     *normal_command@quotation C3 l17
      *arguments_line C1
-      *line_arg C1
+      *argument C1
        {ignorable_leading_space:\\n}
      *paragraph C1
       {normal_text:Quotation\\n}
      *normal_command@end C1 l19
      |text_arg:{quotation}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:quotation}
        {ignorable_space_after:\\n}
@@ -80,26 +80,26 @@ $result_tree_text{'itemize_and_empty_lines'} = '*document_root C1
     {empty_line:\\n}
     *normal_command@quotation C3 l23
      *arguments_line C1
-      *line_arg C1
+      *argument C1
        {ignorable_leading_space:\\n}
      *paragraph C1
       {normal_text:quotation after a blank line\\n}
      *normal_command@end C1 l25
      |text_arg:{quotation}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:quotation}
        {ignorable_space_after:\\n}
    *normal_command@end C1 l26
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C8 l28
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *normal_command@item C2 l29
    |item_number:{1}
@@ -111,7 +111,7 @@ $result_tree_text{'itemize_and_empty_lines'} = '*document_root C1
     {ignorable_leading_space:\\n}
     *normal_command@example C3 l31
      *arguments_line C1
-      *line_arg C1
+      *argument C1
        {ignorable_leading_space:\\n}
      *preformatted C3
       {normal_text:In example\\n}
@@ -119,7 +119,7 @@ $result_tree_text{'itemize_and_empty_lines'} = '*document_root C1
       {normal_text:end example.\\n}
      *normal_command@end C1 l35
      |text_arg:{example}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:example}
        {ignorable_space_after:\\n}
@@ -135,13 +135,13 @@ $result_tree_text{'itemize_and_empty_lines'} = '*document_root C1
     {empty_line:\\n}
     *normal_command@example C3 l41
      *arguments_line C1
-      *line_arg C1
+      *argument C1
        {ignorable_leading_space:\\n}
      *preformatted C1
       {normal_text:In second example\\n}
      *normal_command@end C1 l43
      |text_arg:{example}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:example}
        {ignorable_space_after:\\n}
@@ -150,13 +150,13 @@ $result_tree_text{'itemize_and_empty_lines'} = '*document_root C1
     {ignorable_leading_space:\\n}
     *normal_command@quotation C3 l45
      *arguments_line C1
-      *line_arg C1
+      *argument C1
        {ignorable_leading_space:\\n}
      *paragraph C1
       {normal_text:Quotation\\n}
      *normal_command@end C1 l47
      |text_arg:{quotation}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:quotation}
        {ignorable_space_after:\\n}
@@ -167,19 +167,19 @@ $result_tree_text{'itemize_and_empty_lines'} = '*document_root C1
     {empty_line:\\n}
     *normal_command@quotation C3 l51
      *arguments_line C1
-      *line_arg C1
+      *argument C1
        {ignorable_leading_space:\\n}
      *paragraph C1
       {normal_text:quotation after a blank line\\n}
      *normal_command@end C1 l53
      |text_arg:{quotation}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:quotation}
        {ignorable_space_after:\\n}
    *normal_command@end C1 l54
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
@@ -188,7 +188,7 @@ $result_tree_text{'itemize_and_empty_lines'} = '*document_root C1
    {normal_text:An itemize\\n}
   *normal_command@itemize C3 l57
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@minus l57
      {ignorable_space_after:\\n}
@@ -200,7 +200,7 @@ $result_tree_text{'itemize_and_empty_lines'} = '*document_root C1
      {normal_text:line\\n}
    *normal_command@end C1 l60
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
@@ -212,7 +212,7 @@ $result_tree_text{'itemize_and_empty_lines'} = '*document_root C1
    {normal_text:A nested itemize\\n}
   *normal_command@itemize C3 l65
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@minus l65
      {ignorable_space_after:\\n}
@@ -224,7 +224,7 @@ $result_tree_text{'itemize_and_empty_lines'} = '*document_root C1
      {normal_text:line\\n}
     *normal_command@itemize C3 l68
      *arguments_line C1
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        *normal_command@bullet l68
        {ignorable_space_after:\\n}
@@ -235,7 +235,7 @@ $result_tree_text{'itemize_and_empty_lines'} = '*document_root C1
        {normal_text:in nested itemize\\n}
      *normal_command@end C1 l70
      |text_arg:{itemize}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:itemize}
        {ignorable_space_after:\\n}
@@ -243,7 +243,7 @@ $result_tree_text{'itemize_and_empty_lines'} = '*document_root C1
      {normal_text:After inside nested itemize.\\n}
    *normal_command@end C1 l72
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
@@ -252,7 +252,7 @@ $result_tree_text{'itemize_and_empty_lines'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@itemize C5 l75
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@bullet l75
      {ignorable_space_after:\\n}
@@ -274,7 +274,7 @@ $result_tree_text{'itemize_and_empty_lines'} = '*document_root C1
      {normal_text:b b bbbbbbbbbbbbbbbbbbbbbbb.\\n}
    *normal_command@end C1 l80
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}

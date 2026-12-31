@@ -13,20 +13,20 @@ $result_tree_text{'text_on_display_command_line'} = '*document_root C1
   *preamble
   *normal_command@display C2 l1
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:text on line}
      {ignorable_space_after:\\n}
    *normal_command@end C1 l2
    |text_arg:{display}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:display}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@display C3 l4
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:text on line followed by text}
      {ignorable_space_after:\\n}
@@ -34,41 +34,41 @@ $result_tree_text{'text_on_display_command_line'} = '*document_root C1
     {normal_text:normal text\\n}
    *normal_command@end C1 l6
    |text_arg:{display}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:display}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@display C3 l8
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *preformatted C1
     {normal_text:in display\\n}
    *normal_command@end C1 l10
    |text_arg:{display text after end}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:display text after end}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@display C3 l12
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *normal_command@display C2 l13
     *arguments_line C1
-     *line_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     *normal_command@end C1 l14
     |text_arg:{display text after end display nested in display}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:display text after end display nested in display}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l15
    |text_arg:{display}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:display}
      {ignorable_space_after:\\n}

@@ -12,7 +12,7 @@ $result_tree_text{'item_tab_outside_of_table_lists'} = '*document_root C1
  *before_node_section C6
   *preamble
   *normal_command@itemx C1 l1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:itemx outside.}
     {ignorable_space_after:\\n}

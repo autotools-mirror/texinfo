@@ -13,7 +13,7 @@ $result_tree_text{'no_titlepage_and_setchapternewpage_odd'} = '*document_root C1
   *preamble C1
    *normal_command@setchapternewpage C1 l1
    |misc_args:A{odd}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:odd}
      {ignorable_space_after:\\n}

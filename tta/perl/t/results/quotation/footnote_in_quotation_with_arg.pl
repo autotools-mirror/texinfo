@@ -13,7 +13,7 @@ $result_tree_text{'footnote_in_quotation_with_arg'} = '*document_root C1
   *preamble
   *normal_command@quotation C3 l1
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:lean}
      {ignorable_space_after:\\n}
@@ -29,7 +29,7 @@ $result_tree_text{'footnote_in_quotation_with_arg'} = '*document_root C1
     {normal_text: b.\\n}
    *normal_command@end C1 l3
    |text_arg:{quotation}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation}
      {ignorable_space_after:\\n}

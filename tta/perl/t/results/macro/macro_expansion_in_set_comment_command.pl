@@ -27,7 +27,7 @@ $result_tree_text{'macro_expansion_in_set_comment_command'} = '*document_root C1
     {raw:@set flag \\a\\ @com\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}

@@ -15,7 +15,7 @@ $result_tree_text{'empty_string_index_entry'} = '*document_root C3
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -24,7 +24,7 @@ $result_tree_text{'empty_string_index_entry'} = '*document_root C3
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
@@ -32,7 +32,7 @@ $result_tree_text{'empty_string_index_entry'} = '*document_root C3
   *index_entry_command@findex C1 l4
   |element_node:{chap}
   |index_entry:I{fn,1}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     *normal_command@w C1 l4
      *argument C2
@@ -42,7 +42,7 @@ $result_tree_text{'empty_string_index_entry'} = '*document_root C3
   {empty_line:\\n}
   *normal_command@ftable C3 l6
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@code l6
      {ignorable_space_after:\\n}
@@ -51,7 +51,7 @@ $result_tree_text{'empty_string_index_entry'} = '*document_root C3
      *normal_command@item C1 l7
      |element_node:{chap}
      |index_entry:I{fn,2}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        *normal_command@w C1 l7
         *argument C2
@@ -60,7 +60,7 @@ $result_tree_text{'empty_string_index_entry'} = '*document_root C3
        {ignorable_space_after:\\n}
    *normal_command@end C1 l8
    |text_arg:{ftable}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:ftable}
      {ignorable_space_after:\\n}
@@ -71,7 +71,7 @@ $result_tree_text{'empty_string_index_entry'} = '*document_root C3
    |element_node:{chap}
    |index_entry:I{fn,3}
    |original_def_cmdname:{defun}
-    *line_arg C9
+    *argument C9
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -96,7 +96,7 @@ $result_tree_text{'empty_string_index_entry'} = '*document_root C3
    |element_node:{chap}
    |index_entry:I{fn,4}
    |original_def_cmdname:{defunx}
-    *line_arg C9
+    *argument C9
      (a){ignorable_leading_space: }
      *def_category C1
      |added_for_definition:{1}
@@ -118,7 +118,7 @@ $result_tree_text{'empty_string_index_entry'} = '*document_root C3
      {ignorable_space_after:\\n}
    *normal_command@end C1 l12
    |text_arg:{defun}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:defun}
      {ignorable_space_after:\\n}
@@ -126,7 +126,7 @@ $result_tree_text{'empty_string_index_entry'} = '*document_root C3
   *normal_command@printindex C1 l14
   |global_command_number:{1}
   |misc_args:A{fn}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:fn}
     {ignorable_space_after:\\n}

@@ -17,23 +17,23 @@ $result_tree_text{'check_htmlxref'} = '*document_root C6
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C4
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {normal_text:Top}
-   *line_arg C5
+   *argument C5
    |manual_content:A{3|3}
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:../there/no_existing_no_manual_direction}
     {normal_text:)}
-   *line_arg C3
+   *argument C3
    |node_content:A{2|2}
    |normalized_target:{first}
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:first}
-   *line_arg C6
+   *argument C6
    |manual_content:A{3|3}
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
@@ -45,7 +45,7 @@ $result_tree_text{'check_htmlxref'} = '*document_root C6
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
@@ -92,7 +92,7 @@ $result_tree_text{'check_htmlxref'} = '*document_root C6
   {empty_line:\\n}
   *normal_command@menu C5 l8
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 l9
     {normal_text:* }
@@ -127,7 +127,7 @@ $result_tree_text{'check_htmlxref'} = '*document_root C6
       {normal_text:\\n}
    *normal_command@end C1 l12
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -136,10 +136,10 @@ $result_tree_text{'check_htmlxref'} = '*document_root C6
  |node_number:{2}
  |target_identifier:{first}
   *arguments_line C2
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {normal_text:first}
-   *line_arg C6
+   *argument C6
    |manual_content:A{3|3}
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
@@ -152,17 +152,17 @@ $result_tree_text{'check_htmlxref'} = '*document_root C6
  |node_number:{3}
  |target_identifier:{chapter}
   *arguments_line C3
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     {normal_text:chapter}
-   *line_arg C5
+   *argument C5
    |manual_content:A{3|3}
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:(}
     {normal_text:chap_not_existing}
     {normal_text:)}
-   *line_arg C7
+   *argument C7
    |manual_content:A{3|3}
    |node_content:A{5|5}
    |normalized_target:{node-in-dir}
@@ -178,7 +178,7 @@ $result_tree_text{'check_htmlxref'} = '*document_root C6
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}

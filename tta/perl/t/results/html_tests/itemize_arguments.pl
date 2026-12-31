@@ -15,7 +15,7 @@ $result_tree_text{'itemize_arguments'} = '*document_root C1
   *preamble
   *normal_command@itemize C3 l2
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:---}
      {ignorable_space_after:\\n}
@@ -26,14 +26,14 @@ $result_tree_text{'itemize_arguments'} = '*document_root C1
      {normal_text:item ---\\n}
    *normal_command@end C1 l4
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l6
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:a\'\'b\'c}
      {ignorable_space_after:\\n}
@@ -44,14 +44,14 @@ $result_tree_text{'itemize_arguments'} = '*document_root C1
      {normal_text:item a\'\'b\'c\\n}
    *normal_command@end C1 l8
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l10
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@code C1 l10
       *argument C3
@@ -72,14 +72,14 @@ $result_tree_text{'itemize_arguments'} = '*document_root C1
      {normal_text:\\n}
    *normal_command@end C1 l12
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l14
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:a``b`c}
      {ignorable_space_after:\\n}
@@ -90,14 +90,14 @@ $result_tree_text{'itemize_arguments'} = '*document_root C1
      {normal_text:item a``b`c\\n}
    *normal_command@end C1 l16
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l18
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:a\'"}
      {ignorable_space_after:\\n}
@@ -108,14 +108,14 @@ $result_tree_text{'itemize_arguments'} = '*document_root C1
      {normal_text:item a\'"\\n}
    *normal_command@end C1 l20
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l22
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:b\\<&}
      {ignorable_space_after:\\n}
@@ -126,14 +126,14 @@ $result_tree_text{'itemize_arguments'} = '*document_root C1
      {normal_text:item b\\<&\\n}
    *normal_command@end C1 l24
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l26
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@today l26
      {ignorable_space_after:\\n}
@@ -149,14 +149,14 @@ $result_tree_text{'itemize_arguments'} = '*document_root C1
      {normal_text:\\n}
    *normal_command@end C1 l28
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l30
    *arguments_line C1
-    *line_arg C5
+    *argument C5
      {ignorable_leading_space: }
      *normal_command@aa C1 l30
       *argument C2
@@ -193,14 +193,14 @@ $result_tree_text{'itemize_arguments'} = '*document_root C1
      {normal_text:\\n}
    *normal_command@end C1 l32
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l34
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@tie C1 l34
       *argument C2
@@ -219,14 +219,14 @@ $result_tree_text{'itemize_arguments'} = '*document_root C1
      {normal_text:\\n}
    *normal_command@end C1 l36
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l38
    *arguments_line C1
-    *line_arg C4
+    *argument C4
      {ignorable_leading_space: }
      *normal_command@tie C1 l38
       *argument C2
@@ -246,14 +246,14 @@ $result_tree_text{'itemize_arguments'} = '*document_root C1
      {normal_text: a\\n}
    *normal_command@end C1 l40
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l42
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@atchar l42
      {ignorable_space_after:\\n}
@@ -264,14 +264,14 @@ $result_tree_text{'itemize_arguments'} = '*document_root C1
      {normal_text:item atchar\\n}
    *normal_command@end C1 l44
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l46
    *arguments_line C1
-    *line_arg C4
+    *argument C4
      {ignorable_leading_space: }
      *normal_command@atchar C1 l46
       *argument C2
@@ -291,14 +291,14 @@ $result_tree_text{'itemize_arguments'} = '*document_root C1
      {normal_text: a\\n}
    *normal_command@end C1 l48
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l50
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@*
      {ignorable_space_after:\\n}
@@ -311,14 +311,14 @@ $result_tree_text{'itemize_arguments'} = '*document_root C1
      {normal_text:\\n}
    *normal_command@end C1 l52
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l54
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@{
      {ignorable_space_after:\\n}
@@ -331,14 +331,14 @@ $result_tree_text{'itemize_arguments'} = '*document_root C1
      {normal_text:\\n}
    *normal_command@end C1 l56
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l58
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@&
      {ignorable_space_after:\\n}
@@ -351,14 +351,14 @@ $result_tree_text{'itemize_arguments'} = '*document_root C1
      {normal_text:\\n}
    *normal_command@end C1 l60
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l62
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@ampchar l62
      {ignorable_space_after:\\n}
@@ -374,14 +374,14 @@ $result_tree_text{'itemize_arguments'} = '*document_root C1
      {normal_text:\\n}
    *normal_command@end C1 l64
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l66
    *arguments_line C1
-    *line_arg C4
+    *argument C4
      {ignorable_leading_space: }
      *normal_command@&
      {normal_text: a}
@@ -395,14 +395,14 @@ $result_tree_text{'itemize_arguments'} = '*document_root C1
      {normal_text: a\\n}
    *normal_command@end C1 l68
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l70
    *arguments_line C1
-    *line_arg C4
+    *argument C4
      {ignorable_leading_space: }
      *normal_command@ampchar C1 l70
       *argument C2
@@ -422,14 +422,14 @@ $result_tree_text{'itemize_arguments'} = '*document_root C1
      {normal_text: a\\n}
    *normal_command@end C1 l72
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l74
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@registeredsymbol C1 l74
       *argument C2
@@ -448,14 +448,14 @@ $result_tree_text{'itemize_arguments'} = '*document_root C1
      {normal_text:\\n}
    *normal_command@end C1 l76
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l78
    *arguments_line C1
-    *line_arg C4
+    *argument C4
      {ignorable_leading_space: }
      *normal_command@registeredsymbol C1 l78
       *argument C2
@@ -475,14 +475,14 @@ $result_tree_text{'itemize_arguments'} = '*document_root C1
      {normal_text: a\\n}
    *normal_command@end C1 l80
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l82
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@enddots C1 l82
       *argument C2
@@ -501,14 +501,14 @@ $result_tree_text{'itemize_arguments'} = '*document_root C1
      {normal_text:\\n}
    *normal_command@end C1 l84
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l86
    *arguments_line C1
-    *line_arg C4
+    *argument C4
      {ignorable_leading_space: }
      *normal_command@enddots C1 l86
       *argument C2
@@ -528,14 +528,14 @@ $result_tree_text{'itemize_arguments'} = '*document_root C1
      {normal_text: a\\n}
    *normal_command@end C1 l88
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l90
    *arguments_line C1
-    *line_arg C5
+    *argument C5
      {ignorable_leading_space: }
      *normal_command@^ C1 l90
       *following_arg C1
@@ -568,14 +568,14 @@ $result_tree_text{'itemize_arguments'} = '*document_root C1
      {normal_text:\\n}
    *normal_command@end C1 l92
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l94
    *arguments_line C1
-    *line_arg C5
+    *argument C5
      {ignorable_leading_space: }
      *normal_command@^ C1 l94
       *following_arg C1
@@ -608,14 +608,14 @@ $result_tree_text{'itemize_arguments'} = '*document_root C1
      {normal_text:\\n}
    *normal_command@end C1 l96
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l98
    *arguments_line C1
-    *line_arg C7
+    *argument C7
      {ignorable_leading_space: }
      *normal_command@~ C1 l98
       *argument C3
@@ -696,14 +696,14 @@ $result_tree_text{'itemize_arguments'} = '*document_root C1
      {normal_text:\\n}
    *normal_command@end C1 l100
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l102
    *arguments_line C1
-    *line_arg C7
+    *argument C7
      {ignorable_leading_space: }
      *normal_command@udotaccent C1 l102
       *argument C3
@@ -784,14 +784,14 @@ $result_tree_text{'itemize_arguments'} = '*document_root C1
      {normal_text:\\n}
    *normal_command@end C1 l104
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l106
    *arguments_line C1
-    *line_arg C5
+    *argument C5
      {ignorable_leading_space: }
      *normal_command@= C1 l106
       *argument C3
@@ -866,14 +866,14 @@ $result_tree_text{'itemize_arguments'} = '*document_root C1
      {normal_text:\\n}
    *normal_command@end C1 l108
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l110
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@asis l110
      {ignorable_space_after:\\n}
@@ -889,14 +889,14 @@ $result_tree_text{'itemize_arguments'} = '*document_root C1
      {normal_text:\\n}
    *normal_command@end C1 l112
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l114
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@click C1 l114
       *argument C2
@@ -915,14 +915,14 @@ $result_tree_text{'itemize_arguments'} = '*document_root C1
      {normal_text:\\n}
    *normal_command@end C1 l116
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l118
    *arguments_line C1
-    *line_arg C4
+    *argument C4
      {ignorable_leading_space: }
      *normal_command@click C1 l118
       *argument C2
@@ -942,14 +942,14 @@ $result_tree_text{'itemize_arguments'} = '*document_root C1
      {normal_text: a\\n}
    *normal_command@end C1 l120
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l122
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@error C1 l122
       *argument C2
@@ -968,14 +968,14 @@ $result_tree_text{'itemize_arguments'} = '*document_root C1
      {normal_text:\\n}
    *normal_command@end C1 l124
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l126
    *arguments_line C1
-    *line_arg C4
+    *argument C4
      {ignorable_leading_space: }
      *normal_command@error C1 l126
       *argument C2
@@ -995,7 +995,7 @@ $result_tree_text{'itemize_arguments'} = '*document_root C1
      {normal_text: a\\n}
    *normal_command@end C1 l128
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
@@ -1003,13 +1003,13 @@ $result_tree_text{'itemize_arguments'} = '*document_root C1
   *normal_command@documentlanguage C1 l130
   |global_command_number:{1}
   |text_arg:{fr}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:fr}
     {ignorable_space_after:\\n}
   *normal_command@itemize C3 l131
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@error C1 l131
       *argument C2
@@ -1028,14 +1028,14 @@ $result_tree_text{'itemize_arguments'} = '*document_root C1
      {normal_text:\\n}
    *normal_command@end C1 l133
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l135
    *arguments_line C1
-    *line_arg C4
+    *argument C4
      {ignorable_leading_space: }
      *normal_command@error C1 l135
       *argument C2
@@ -1055,7 +1055,7 @@ $result_tree_text{'itemize_arguments'} = '*document_root C1
      {normal_text: a\\n}
    *normal_command@end C1 l137
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}

@@ -35,7 +35,7 @@ $result_tree_text{'verb_not_closed'} = '*document_root C1
     {raw:\\a\\, \\b\\ \\c\\\\n}
     *normal_command@end C1 l3
     |text_arg:{linemacro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:linemacro}
       {ignorable_space_after:\\n}

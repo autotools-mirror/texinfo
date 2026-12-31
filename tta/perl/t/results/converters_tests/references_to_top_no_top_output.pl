@@ -15,14 +15,14 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
   *preamble C4
    *normal_command@setfilename C1 l2
    |text_arg:{references_to_top_no_top_output.info}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:references_to_top_no_top_output.info}
      {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@copying C3 l4
     *arguments_line C1
-     *line_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     *paragraph C3
      {normal_text:Copying\\n}
@@ -36,7 +36,7 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
      {ignorable_leading_space:\\n}
     *normal_command@end C1 l7
     |text_arg:{copying}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:copying}
       {ignorable_space_after:\\n}
@@ -45,7 +45,7 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -53,7 +53,7 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
@@ -106,10 +106,10 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
   |global_command_number:{1}
   |target_identifier:{My-Flist}
    *arguments_line C2
-    *line_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {normal_text:list}
-    *line_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:My Flist}
@@ -138,7 +138,7 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
    {ignorable_leading_space:\\n}
    *normal_command@end C1 l26
    |text_arg:{float}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
@@ -146,7 +146,7 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
   *index_entry_command@cindex C1 l28
   |element_node:{Top}
   |index_entry:I{cp,1}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:index in Top}
     {ignorable_space_after:\\n}
@@ -159,7 +159,7 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
  |node_number:{2}
  |target_identifier:{chapter}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
@@ -168,7 +168,7 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chap}
     {ignorable_space_after:\\n}
@@ -226,7 +226,7 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
   *index_entry_command@cindex C1 l42
   |element_node:{chapter}
   |index_entry:I{cp,2}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chap index}
     {ignorable_space_after:\\n}
@@ -234,7 +234,7 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
   *normal_command@printindex C1 l44
   |global_command_number:{1}
   |misc_args:A{cp}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:cp}
     {ignorable_space_after:\\n}
@@ -245,10 +245,10 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
   |global_command_number:{2}
   |target_identifier:{Main-Flist}
    *arguments_line C2
-    *line_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {normal_text:list}
-    *line_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:Main Flist}
@@ -264,7 +264,7 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
    {ignorable_leading_space:\\n}
    *normal_command@end C1 l49
    |text_arg:{float}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
@@ -272,7 +272,7 @@ $result_tree_text{'references_to_top_no_top_output'} = '*document_root C5
   *normal_command@listoffloats C1 l51
   |float_type:{list}
   |global_command_number:{1}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:list}
     {ignorable_space_after:\\n}

@@ -13,7 +13,7 @@ $result_tree_text{'definfoenclose_replaced_by_macro'} = '*document_root C1
   *preamble C4
    *normal_command@definfoenclose C1 l1
    |misc_args:A{phoo|;|:}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:phoo,;,:}
      {ignorable_space_after:\\n}
@@ -34,7 +34,7 @@ $result_tree_text{'definfoenclose_replaced_by_macro'} = '*document_root C1
     {raw:||\\arg\\||\\n}
     *normal_command@end C1 l5
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}

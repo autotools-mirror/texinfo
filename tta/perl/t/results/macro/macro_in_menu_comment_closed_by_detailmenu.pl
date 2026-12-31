@@ -22,14 +22,14 @@ $result_tree_text{'macro_in_menu_comment_closed_by_detailmenu'} = '*document_roo
     {raw:\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
   *normal_command@menu C4 l5
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_comment
    >SOURCEMARKS
@@ -40,7 +40,7 @@ $result_tree_text{'macro_in_menu_comment_closed_by_detailmenu'} = '*document_roo
    *normal_command@detailmenu C3 l6
    |global_command_number:{1}
     *arguments_line C1
-     *line_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     *menu_entry C4 l7
      {normal_text:* }
@@ -54,13 +54,13 @@ $result_tree_text{'macro_in_menu_comment_closed_by_detailmenu'} = '*document_roo
        {normal_text:\\n}
     *normal_command@end C1 l8
     |text_arg:{detailmenu}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:detailmenu}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l9
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}

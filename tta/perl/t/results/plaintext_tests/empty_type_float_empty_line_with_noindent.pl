@@ -15,13 +15,13 @@ $result_tree_text{'empty_type_float_empty_line_with_noindent'} = '*document_root
   |float_type:{}
   |global_command_number:{1}
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:toto\\n}
    *normal_command@end C1 l3
    |text_arg:{float}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}

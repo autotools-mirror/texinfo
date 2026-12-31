@@ -24,7 +24,7 @@ $result_tree_text{'macro_expansion_end_in_ignored_nested_conditional'} = '*docum
     {raw:GG\\n}
     *normal_command@end C1 l5
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
@@ -36,7 +36,7 @@ $result_tree_text{'macro_expansion_end_in_ignored_nested_conditional'} = '*docum
    >ignored_conditional_block<1><p:1>
     >*normal_command@ifset C6 l7:@beginnestedcond
      >*arguments_line C1
-      >*line_arg C3
+      >*argument C3
        >{ignorable_leading_space: }
        >{normal_text:a}
        >{ignorable_space_after:\\n}
@@ -48,7 +48,7 @@ $result_tree_text{'macro_expansion_end_in_ignored_nested_conditional'} = '*docum
      >{raw:@end ifset\\n}
      >*normal_command@end C1 l9
      >|text_arg:{ifset}
-      >*line_arg C3
+      >*argument C3
        >{ignorable_leading_space: }
        >{normal_text:ifset}
        >{ignorable_space_after:\\n}

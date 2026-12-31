@@ -119,7 +119,7 @@ element_builtin_data_cmd (const ELEMENT *e)
 {
   if (e->e.c->cmd == CM_item
       && e->e.c->contents.number > 0
-      && e->e.c->contents.list[0]->type == ET_line_arg)
+      && e->e.c->contents.list[0]->type == ET_argument)
     return CM_item_LINE;
 
   return element_builtin_cmd (e);

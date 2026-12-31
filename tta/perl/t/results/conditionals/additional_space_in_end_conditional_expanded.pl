@@ -16,7 +16,7 @@ $result_tree_text{'additional_space_in_end_conditional_expanded'} = '*document_r
    >expanded_conditional_command<start;1>
     >*normal_command@ifnothtml C1 l1
      >*arguments_line C1
-      >*line_arg C1
+      >*argument C1
        >{ignorable_leading_space:\\n}
   *paragraph C1
    {normal_text:not html\\n}
@@ -24,7 +24,7 @@ $result_tree_text{'additional_space_in_end_conditional_expanded'} = '*document_r
    >expanded_conditional_command<end;1><p:9>
     >*normal_command@end C1 l3
     >|text_arg:{ifnothtml}
-     >*line_arg C3
+     >*argument C3
       >{ignorable_leading_space:  }
       >{normal_text:ifnothtml}
       >{ignorable_space_after:\\n}

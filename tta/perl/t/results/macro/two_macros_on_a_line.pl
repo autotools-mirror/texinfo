@@ -22,7 +22,7 @@ $result_tree_text{'two_macros_on_a_line'} = '*document_root C1
     {raw:in mymacro\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
@@ -44,7 +44,7 @@ $result_tree_text{'two_macros_on_a_line'} = '*document_root C1
     {raw:after\\n}
     *normal_command@end C1 l9
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}

@@ -14,7 +14,7 @@ $result_tree_text{'tab_in_index'} = '*document_root C1
   *normal_command@multitable C3 l1
   |max_columns:{2}
    *arguments_line C1
-    *line_arg C5
+    *argument C5
      {ignorable_leading_space: }
      *bracketed_arg C1 l1
       {normal_text:one nonlettered character}
@@ -37,7 +37,7 @@ $result_tree_text{'tab_in_index'} = '*document_root C1
        {normal_text:aaa\\n}
        *index_entry_command@vindex C1 l3
        |index_entry:I{vr,1}
-        *line_arg C5
+        *argument C5
          {ignorable_leading_space: }
          {normal_text:in index entry }
          {ignorable_leading_space: }
@@ -45,7 +45,7 @@ $result_tree_text{'tab_in_index'} = '*document_root C1
          {ignorable_space_after:\\n}
    *normal_command@end C1 l4
    |text_arg:{multitable}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:multitable}
      {ignorable_space_after:\\n}

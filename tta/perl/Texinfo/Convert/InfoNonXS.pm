@@ -679,7 +679,7 @@ sub format_footnotes($;$) {
       $self->_add_lines_count(2);
     } else {
       my $footnotes_node_arg
-        = Texinfo::TreeElement::new({'type' => 'line_arg',
+        = Texinfo::TreeElement::new({'type' => 'argument',
                              'contents' => [$label_element,
                         Texinfo::TreeElement::new({'text' => '-Footnotes',
                                                    'type' => 'normal_text'})]});

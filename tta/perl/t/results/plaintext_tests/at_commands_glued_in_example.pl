@@ -13,7 +13,7 @@ $result_tree_text{'at_commands_glued_in_example'} = '*document_root C1
   *preamble
   *normal_command@example C3 l1
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *preformatted C41
     {normal_text:at}
@@ -100,7 +100,7 @@ $result_tree_text{'at_commands_glued_in_example'} = '*document_root C1
     {normal_text:sp}
     *normal_command@sp C1 l13
     |misc_args:A{4}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:4}
       {ignorable_space_after:\\n}
@@ -115,13 +115,13 @@ $result_tree_text{'at_commands_glued_in_example'} = '*document_root C1
     {normal_text:index}
     *index_entry_command@cindex C1 l15
     |index_entry:I{cp,1}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:index}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l16
    |text_arg:{example}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}

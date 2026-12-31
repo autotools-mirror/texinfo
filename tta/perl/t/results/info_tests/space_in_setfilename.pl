@@ -12,7 +12,7 @@ $result_tree_text{'space_in_setfilename'} = '*document_root C2
  *before_node_section C1
   *preamble C2
    *normal_command@setfilename C1 l1
-    *line_arg C5
+    *argument C5
      {ignorable_leading_space: }
      *normal_command@ 
      *normal_command@verb C1 l1
@@ -29,7 +29,7 @@ $result_tree_text{'space_in_setfilename'} = '*document_root C2
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}

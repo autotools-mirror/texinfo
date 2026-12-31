@@ -36,7 +36,7 @@ $result_tree_text{'defcondx_Dbar'} = '*document_root C3
  |section_number:{1}
  |target_identifier:{deffnx-inside-conditional}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:deffnx inside conditional}
     {ignorable_space_after:\\n}
@@ -45,7 +45,7 @@ $result_tree_text{'defcondx_Dbar'} = '*document_root C3
    *arguments_line C1 defxcond.texi:l10
    |def_command:{deffn}
    |original_def_cmdname:{deffn}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -57,7 +57,7 @@ $result_tree_text{'defcondx_Dbar'} = '*document_root C3
     >expanded_conditional_command<start;1><p:1>
      >*normal_command@ifset C1 defxcond.texi:l12
       >*arguments_line C1
-       >*line_arg C3
+       >*argument C3
         >{ignorable_leading_space: }
         >{normal_text:bar}
         >{ignorable_space_after:\\n}
@@ -68,11 +68,11 @@ $result_tree_text{'defcondx_Dbar'} = '*document_root C3
    >expanded_conditional_command<end;1>
     >*normal_command@end C1 defxcond.texi:l14
     >|text_arg:{ifset}
-     >*line_arg C3
+     >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:ifset}
       >{ignorable_space_after:\\n}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -85,7 +85,7 @@ $result_tree_text{'defcondx_Dbar'} = '*document_root C3
     {empty_line:\\n}
    *normal_command@end C1 defxcond.texi:l18
    |text_arg:{deffn}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deffn}
      {ignorable_space_after:\\n}

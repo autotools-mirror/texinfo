@@ -15,7 +15,7 @@ $result_tree_text{'empty_nodes_with_commands'} = '*document_root C5
   *preamble
  *normal_command@node C2 l2
   *arguments_line C1
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     *normal_command@c C1
      *line_following_arg C3
@@ -26,18 +26,18 @@ $result_tree_text{'empty_nodes_with_commands'} = '*document_root C5
  *normal_command@node C1 l4 {@
 }
   *arguments_line C1
-   *line_arg C2
+   *argument C2
     {ignorable_leading_space: }
     *normal_command@\\n
  *normal_command@node C1 l5 {@:}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     *normal_command@:
     {ignorable_space_after:\\n}
  *normal_command@node C1 l6 {@asis{ }}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     *normal_command@asis C1 l6
      *argument C3

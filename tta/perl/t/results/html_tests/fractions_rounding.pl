@@ -14,11 +14,11 @@ $result_tree_text{'fractions_rounding'} = '*document_root C1
   *normal_command@multitable C3 l1
   |max_columns:{4}
    *arguments_line C1
-    *line_arg C2
+    *argument C2
      {ignorable_leading_space: }
      *normal_command@columnfractions C1 l1
      |misc_args:A{.19|.30|.29|.22}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:.19 .30 .29 .22}
        {ignorable_space_after:\\n}
@@ -93,7 +93,7 @@ $result_tree_text{'fractions_rounding'} = '*document_root C1
        {normal_text:\\n}
    *normal_command@end C1 l4
    |text_arg:{multitable}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:multitable}
      {ignorable_space_after:\\n}

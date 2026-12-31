@@ -991,7 +991,7 @@ info_format_footnotes (CONVERTER *self, const OUTPUT_UNIT *output_unit)
         }
       else
         {
-          ELEMENT *footnotes_node_arg = new_element (ET_line_arg);
+          ELEMENT *footnotes_node_arg = new_element (ET_argument);
           ELEMENT *footnotes_suffix = new_text_element (ET_normal_text);
           footnotes_node = new_command_element (CM_node);
           ELEMENT *footnote_arguments_line

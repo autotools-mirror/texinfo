@@ -13,19 +13,19 @@ $result_tree_text{'table_on_item_line'} = '*document_root C1
   *preamble
   *normal_command@table C4 l1
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@asis l1
      {ignorable_space_after:\\n}
    *table_entry C2
     *table_term C1
      *normal_command@item C1 l2
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:item }
        *normal_command@table C1 l2
         *arguments_line C1
-         *line_arg C3
+         *argument C3
           {ignorable_leading_space: }
           *normal_command@asis l2
           {ignorable_space_after:\\n}
@@ -34,7 +34,7 @@ $result_tree_text{'table_on_item_line'} = '*document_root C1
    *table_entry C2
     *table_term C1
      *normal_command@item C1 l3
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:in nested table item}
        {ignorable_space_after:\\n}
@@ -45,7 +45,7 @@ $result_tree_text{'table_on_item_line'} = '*document_root C1
       {normal_text:   }
    *normal_command@end C1 l5
    |text_arg:{table}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:table}
      {ignorable_space_after:\\n}

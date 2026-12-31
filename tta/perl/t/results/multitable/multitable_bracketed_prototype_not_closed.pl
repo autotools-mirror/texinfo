@@ -16,7 +16,7 @@ $result_tree_text{'multitable_bracketed_prototype_not_closed'} = '*document_root
   *normal_command@multitable C2 l2
   |max_columns:{1}
    *arguments_line C1
-    *line_arg C2
+    *argument C2
      {ignorable_leading_space: }
      *bracketed_arg C3 l2
       {ignorable_leading_space: }
@@ -24,7 +24,7 @@ $result_tree_text{'multitable_bracketed_prototype_not_closed'} = '*document_root
       {ignorable_space_after:\\n}
    *normal_command@end C1 l3
    |text_arg:{multitable}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:multitable}
      {ignorable_space_after:\\n}

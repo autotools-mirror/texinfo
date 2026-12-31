@@ -13,7 +13,7 @@ $result_tree_text{'inline_in_example'} = '*document_root C1
   *preamble
   *normal_command@example C3 l1
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *preformatted C9
     {normal_text:A }
@@ -68,7 +68,7 @@ $result_tree_text{'inline_in_example'} = '*document_root C1
     {normal_text:.\\n}
    *normal_command@end C1 l11
    |text_arg:{example}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}

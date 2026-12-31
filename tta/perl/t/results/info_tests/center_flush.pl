@@ -12,14 +12,14 @@ $result_tree_text{'center_flush'} = '*document_root C1
  *before_node_section C6
   *preamble
   *normal_command@center C1 l1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:centered}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@flushleft C10 l3
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *paragraph C2
     {normal_text:left and\\n}
@@ -45,14 +45,14 @@ $result_tree_text{'center_flush'} = '*document_root C1
     {normal_text:after anchor\\n}
    *normal_command@end C1 l16
    |text_arg:{flushleft}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:flushleft}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@flushright C10 l18
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *paragraph C2
     {normal_text:right and\\n}
@@ -87,7 +87,7 @@ $result_tree_text{'center_flush'} = '*document_root C1
     {normal_text:after anchor.\\n}
    *normal_command@end C1 l32
    |text_arg:{flushright}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:flushright}
      {ignorable_space_after:\\n}

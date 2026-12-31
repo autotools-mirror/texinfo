@@ -13,25 +13,25 @@ $result_tree_text{'definfoenclose_texinfo_commands'} = '*document_root C1
   *preamble C5
    *normal_command@definfoenclose C1 l1
    |misc_args:A{verb|;;|!!}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:verb,;;,!!}
      {ignorable_space_after:\\n}
    *normal_command@definfoenclose C1 l2
    |misc_args:A{TeX|aa|bb}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:TeX,aa,bb}
      {ignorable_space_after:\\n}
    *normal_command@definfoenclose C1 l3
    |misc_args:A{strong|(|)}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:strong,(,)}
      {ignorable_space_after:\\n}
    *normal_command@definfoenclose C1 l4
    |misc_args:A{quotation|q|e}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation,q,e}
      {ignorable_space_after:\\n}
@@ -63,7 +63,7 @@ $result_tree_text{'definfoenclose_texinfo_commands'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@quotation C3 l10
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:important}
      {ignorable_space_after:\\n}
@@ -71,7 +71,7 @@ $result_tree_text{'definfoenclose_texinfo_commands'} = '*document_root C1
     {normal_text:in quotation\\n}
    *normal_command@end C1 l12
    |text_arg:{quotation}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation}
      {ignorable_space_after:\\n}

@@ -339,7 +339,7 @@ sub new_block_command($) {
   my $arguments_line
     = Texinfo::TreeElement::new({'type' => 'arguments_line',
                                  'parent' => $element});
-  my $block_line_arg = Texinfo::TreeElement::new({'type' => 'line_arg',
+  my $block_line_arg = Texinfo::TreeElement::new({'type' => 'argument',
                                   'parent' => $arguments_line});
   $block_line_arg->{'contents'} = [
                    Texinfo::TreeElement::new({'text' => "\n",
@@ -353,7 +353,7 @@ sub new_block_command($) {
                                        'parent' => $element,
                                'extra' => {'text_arg' => $command_name}});
   my $end_args
-   = Texinfo::TreeElement::new({'type' => 'line_arg', 'parent' => $end,
+   = Texinfo::TreeElement::new({'type' => 'argument', 'parent' => $end,
                                 'contents' => [],});
   $end->{'contents'} = [$end_args];
 

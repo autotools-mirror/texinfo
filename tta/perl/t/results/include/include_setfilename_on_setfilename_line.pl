@@ -13,17 +13,17 @@ $result_tree_text{'include_setfilename_on_setfilename_line'} = '*document_root C
   *preamble C1
    *normal_command@setfilename C1 l1
    |text_arg:{file }
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:file }
      *normal_command@setfilename C1 l1
      |text_arg:{other file }
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:other file }
        *normal_command@include C1 l1
        |text_arg:{are you joking!}
-        *line_arg C3
+        *argument C3
          {ignorable_leading_space: }
          {normal_text:are you joking!}
          {ignorable_space_after:\\n}

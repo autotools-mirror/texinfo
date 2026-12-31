@@ -24,7 +24,7 @@ $result_tree_text{'macro_in_macro_arg'} = '*document_root C1
     {raw:a, @macrotwo\\n}
     *normal_command@end C1 l4
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
@@ -44,7 +44,7 @@ $result_tree_text{'macro_in_macro_arg'} = '*document_root C1
     {raw:hello \\arg\\ after arg\\n}
     *normal_command@end C1 l8
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
@@ -69,7 +69,7 @@ $result_tree_text{'macro_in_macro_arg'} = '*document_root C1
     {raw:&&&& \\arg\\\\n}
     *normal_command@end C1 l13
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
@@ -86,7 +86,7 @@ $result_tree_text{'macro_in_macro_arg'} = '*document_root C1
      >*argument
    >macro_expansion<start;3><p:3>
     >*macro_call_line@macrotwo C1
-     >*line_arg C1
+     >*argument C1
       >{normal_text:text for macro2}
       >>SOURCEMARKS
       >>macro_expansion<end;2>

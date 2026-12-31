@@ -22,7 +22,7 @@ FastForward: [U1]
  |section_number:{1}
  |target_identifier:{chapter}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
@@ -38,7 +38,7 @@ FastBack: [U0]
  |section_level:{0}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:part}
     {ignorable_space_after:\\n}
@@ -49,7 +49,7 @@ FastBack: [U0]
  |section_number:{3}
  |target_identifier:{chapter-2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter 2}
     {ignorable_space_after:\\n}

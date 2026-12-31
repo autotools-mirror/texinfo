@@ -13,14 +13,14 @@ $result_tree_text{'section_in_nested_block_commands'} = '*document_root C2
   *preamble
   *normal_command@table C2 l1
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@strong l1
      {ignorable_space_after:\\n}
    *table_entry C2
     *table_term C1
      *normal_command@item C1 l2
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:item}
        {ignorable_space_after:\\n}
@@ -30,7 +30,7 @@ $result_tree_text{'section_in_nested_block_commands'} = '*document_root C2
      {empty_line:\\n}
      *normal_command@quotation C4 l5
       *arguments_line C1
-       *line_arg C1
+       *argument C1
         {ignorable_leading_space:\\n}
       {empty_line:\\n}
       *paragraph C1
@@ -42,7 +42,7 @@ $result_tree_text{'section_in_nested_block_commands'} = '*document_root C2
  |section_number:{1}
  |target_identifier:{a-section}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:a section}
     {ignorable_space_after:\\n}

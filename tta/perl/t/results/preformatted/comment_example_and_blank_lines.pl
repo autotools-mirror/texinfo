@@ -16,7 +16,7 @@ $result_tree_text{'comment_example_and_blank_lines'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@example C3 l3
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *preformatted C2
     {normal_text:comment, blank after }
@@ -27,7 +27,7 @@ $result_tree_text{'comment_example_and_blank_lines'} = '*document_root C1
       {ignorable_space_after:\\n}
    *normal_command@end C1 l5
    |text_arg:{example}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
@@ -37,7 +37,7 @@ $result_tree_text{'comment_example_and_blank_lines'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@example C3 l9
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *preformatted C2
     {normal_text:comment, no blank after }
@@ -48,7 +48,7 @@ $result_tree_text{'comment_example_and_blank_lines'} = '*document_root C1
       {ignorable_space_after:\\n}
    *normal_command@end C1 l11
    |text_arg:{example}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
@@ -57,13 +57,13 @@ $result_tree_text{'comment_example_and_blank_lines'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@example C3 l14
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *preformatted C1
     {normal_text:no comment, blank after\\n}
    *normal_command@end C1 l16
    |text_arg:{example}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
@@ -73,13 +73,13 @@ $result_tree_text{'comment_example_and_blank_lines'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@example C3 l20
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *preformatted C1
     {normal_text:no comment, no blank after\\n}
    *normal_command@end C1 l22
    |text_arg:{example}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}

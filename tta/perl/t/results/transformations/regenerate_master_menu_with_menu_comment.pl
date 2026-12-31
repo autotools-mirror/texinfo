@@ -15,7 +15,7 @@ $result_tree_text{'regenerate_master_menu_with_menu_comment'} = '*document_root 
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -23,14 +23,14 @@ $result_tree_text{'regenerate_master_menu_with_menu_comment'} = '*document_root 
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 l4
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 l5
     {normal_text:* }
@@ -49,7 +49,7 @@ $result_tree_text{'regenerate_master_menu_with_menu_comment'} = '*document_root 
      {empty_line:\\n}
    *normal_command@detailmenu C4
     *arguments_line C1
-     *line_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     *menu_comment C1
      *preformatted C6
@@ -71,13 +71,13 @@ $result_tree_text{'regenerate_master_menu_with_menu_comment'} = '*document_root 
        {normal_text:\\n}
     *normal_command@end C1
     |text_arg:{detailmenu}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:detailmenu}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l8
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -86,7 +86,7 @@ $result_tree_text{'regenerate_master_menu_with_menu_comment'} = '*document_root 
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
@@ -95,7 +95,7 @@ $result_tree_text{'regenerate_master_menu_with_menu_comment'} = '*document_root 
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}
@@ -104,7 +104,7 @@ $result_tree_text{'regenerate_master_menu_with_menu_comment'} = '*document_root 
  |node_number:{3}
  |target_identifier:{sec}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:sec}
     {ignorable_space_after:\\n}
@@ -113,7 +113,7 @@ $result_tree_text{'regenerate_master_menu_with_menu_comment'} = '*document_root 
  |section_level:{2}
  |section_number:{3}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Sec}
     {ignorable_space_after:\\n}

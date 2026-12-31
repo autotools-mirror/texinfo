@@ -1025,7 +1025,7 @@ handle_macro (ELEMENT *current, const char **line_inout,
       else
         {
           static char *alloc_line;
-          ELEMENT *arg_elt = new_element (ET_line_arg);
+          ELEMENT *arg_elt = new_element (ET_argument);
           if (macro->e.c->cmd == CM_macro)
             macro_call_element = new_command_type_element (ET_macro_call_line,
                                             type_data[ET_macro_call_line].cmd,

@@ -13,12 +13,12 @@ $result_tree_text{'verbatim_and_verbatiminclude'} = '*document_root C1
   *preamble
   *normal_command@verbatim C3 l1
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    {raw:In verbatim                @@                        aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa       bbbbbbbbbbbbbb\\n}
    *normal_command@end C1 l3
    |text_arg:{verbatim}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:verbatim}
      {ignorable_space_after:\\n}
@@ -27,12 +27,12 @@ $result_tree_text{'verbatim_and_verbatiminclude'} = '*document_root C1
    {normal_text:Text before\\n}
   *normal_command@verbatim C3 l6
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    {raw:in verbatime\\n}
    *normal_command@end C1 l8
    |text_arg:{verbatim}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:verbatim}
      {ignorable_space_after:\\n}
@@ -41,25 +41,25 @@ $result_tree_text{'verbatim_and_verbatiminclude'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@quotation C4 l11
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:In quotation\\n}
    *normal_command@verbatim C4 l13
     *arguments_line C1
-     *line_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     {raw:In verbatim in quotation\\n}
     {raw:In verbatim                @@                        aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa       bbbbbbbbbbbbbb\\n}
     *normal_command@end C1 l16
     |text_arg:{verbatim}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:verbatim}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l17
    |text_arg:{quotation}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation}
      {ignorable_space_after:\\n}
@@ -68,12 +68,12 @@ $result_tree_text{'verbatim_and_verbatiminclude'} = '*document_root C1
    {normal_text:Before\\n}
   *normal_command@verbatim C3 l20
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    {raw:In verbatim test text\\n}
    *normal_command@end C1 l22
    |text_arg:{verbatim}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:verbatim}
      {ignorable_space_after:\\n}
@@ -83,27 +83,27 @@ $result_tree_text{'verbatim_and_verbatiminclude'} = '*document_root C1
   *normal_command@verbatiminclude C1 l25
   |input_encoding_name:{utf-8}
   |text_arg:{verb.txt}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:verb.txt}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@quotation C4 l27
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:In quotation include \\n}
    *normal_command@verbatiminclude C1 l29
    |input_encoding_name:{utf-8}
    |text_arg:{verb.txt}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:verb.txt}
      {ignorable_space_after:\\n}
    *normal_command@end C1 l30
    |text_arg:{quotation}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation}
      {ignorable_space_after:\\n}
@@ -113,7 +113,7 @@ $result_tree_text{'verbatim_and_verbatiminclude'} = '*document_root C1
   *normal_command@verbatiminclude C1 l33
   |input_encoding_name:{utf-8}
   |text_arg:{verb.txt}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:verb.txt}
     {ignorable_space_after:\\n}
@@ -122,20 +122,20 @@ $result_tree_text{'verbatim_and_verbatiminclude'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@example C5 l36
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *preformatted C2
     {normal_text:In example\\n}
     {empty_line:\\n}
    *normal_command@verbatim C4 l39
     *arguments_line C1
-     *line_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     {raw:In verbatim in example\\n}
     {raw:In verbatim                @@                        aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa       bbbbbbbbbbbbbb\\n}
     *normal_command@end C1 l42
     |text_arg:{verbatim}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:verbatim}
       {ignorable_space_after:\\n}
@@ -143,53 +143,53 @@ $result_tree_text{'verbatim_and_verbatiminclude'} = '*document_root C1
     {empty_line:\\n}
    *normal_command@end C1 l44
    |text_arg:{example}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@quotation C6 l46
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:In quotation with spaces\\n}
    {empty_line:\\n}
    *normal_command@verbatim C4 l49
     *arguments_line C1
-     *line_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     {raw:In verbatim in quotation with spaces\\n}
     {raw:In verbatim                @@                        aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa       bbbbbbbbbbbbbb\\n}
     *normal_command@end C1 l52
     |text_arg:{verbatim}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:verbatim}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@end C1 l54
    |text_arg:{quotation}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@quotation C6 l56
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:In quotation \\n}
    {empty_line:\\n}
    *normal_command@verbatim C3 l59
     *arguments_line C1
-     *line_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     {raw:In verbatim in quotation\\n}
     *normal_command@end C1 l61
     |text_arg:{verbatim}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:verbatim}
       {ignorable_space_after:\\n}
@@ -197,7 +197,7 @@ $result_tree_text{'verbatim_and_verbatiminclude'} = '*document_root C1
     {normal_text:in quotation after end verbaatim\\n}
    *normal_command@end C1 l63
    |text_arg:{quotation}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation}
      {ignorable_space_after:\\n}

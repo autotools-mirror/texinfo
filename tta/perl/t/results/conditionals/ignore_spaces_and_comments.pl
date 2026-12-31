@@ -13,31 +13,31 @@ $result_tree_text{'ignore_spaces_and_comments'} = '*document_root C1
   *preamble C9
    *normal_command@ignore C3 l1
     *arguments_line C1
-     *line_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     {raw:No space no comment\\n}
     *normal_command@end C1 l3
     |text_arg:{ignore}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:ignore}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@ignore C3 l5
     *arguments_line C1
-     *line_arg C1
+     *argument C1
       {ignorable_leading_space:  \\n}
     {raw:Spaces no comment\\n}
     *normal_command@end C1 l7
     |text_arg:{ignore}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:ignore}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@ignore C3 l9
     *arguments_line C1
-     *line_arg C1
+     *argument C1
       *normal_command@c C1
        *line_following_arg C3
         {ignorable_leading_space: }
@@ -46,14 +46,14 @@ $result_tree_text{'ignore_spaces_and_comments'} = '*document_root C1
     {raw:Comment\\n}
     *normal_command@end C1 l11
     |text_arg:{ignore}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:ignore}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@ignore C3 l13
     *arguments_line C1
-     *line_arg C2
+     *argument C2
       {ignorable_leading_space:  }
       *normal_command@comment C1
        *line_following_arg C3
@@ -63,14 +63,14 @@ $result_tree_text{'ignore_spaces_and_comments'} = '*document_root C1
     {raw:Space Comment\\n}
     *normal_command@end C1 l15
     |text_arg:{ignore}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:ignore}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@ignore C3 l17
     *arguments_line C1
-     *line_arg C2
+     *argument C2
       {ignorable_leading_space: }
       *normal_command@c C1
        *line_following_arg C1
@@ -78,7 +78,7 @@ $result_tree_text{'ignore_spaces_and_comments'} = '*document_root C1
     {raw:Space Comment no argument\\n}
     *normal_command@end C1 l19
     |text_arg:{ignore}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:ignore}
       {ignorable_space_after:\\n}

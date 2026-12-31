@@ -15,12 +15,12 @@ $result_tree_text{'raw_in_para'} = '*document_root C1
    {normal_text:para\\n}
   *normal_command@verbatim C3 l2
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    {raw:in verbatim\\n}
    *normal_command@end C1 l4
    |text_arg:{verbatim}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:verbatim}
      {ignorable_space_after:\\n}
@@ -29,13 +29,13 @@ $result_tree_text{'raw_in_para'} = '*document_root C1
    {normal_text:para b html\\n}
    *normal_command@html C3 l7
     *arguments_line C1
-     *line_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     *rawpreformatted C1
      {normal_text:in html\\n}
     *normal_command@end C1 l9
     |text_arg:{html}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:html}
       {ignorable_space_after:\\n}
@@ -45,7 +45,7 @@ $result_tree_text{'raw_in_para'} = '*document_root C1
    {normal_text:para b tex\\n}
    *normal_command@tex C3 l13
     *arguments_line C1
-     *line_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     *rawpreformatted C3
      {normal_text:in tex1\\n}
@@ -53,7 +53,7 @@ $result_tree_text{'raw_in_para'} = '*document_root C1
      {normal_text:in tex2\\n}
     *normal_command@end C1 l17
     |text_arg:{tex}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:tex}
       {ignorable_space_after:\\n}

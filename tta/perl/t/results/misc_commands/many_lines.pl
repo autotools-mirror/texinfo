@@ -14,7 +14,7 @@ $result_tree_text{'many_lines'} = '*document_root C1
   *paragraph C21
    {normal_text:pagesizes }
    *normal_command@pagesizes C1 l1
-    *line_arg C5
+    *argument C5
      {ignorable_leading_space: }
      {normal_text:200mm,150mm following }
      *normal_command@@
@@ -35,49 +35,49 @@ $result_tree_text{'many_lines'} = '*document_root C1
    {normal_text:headings }
    *normal_command@headings C1 l4
    |global_command_number:{1}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:on line following headings}
      {ignorable_space_after:\\n}
    {normal_text:oddfooting }
    *normal_command@oddfooting C1 l5
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:on line following oddfooting}
      {ignorable_space_after:\\n}
    {normal_text:everyheading }
    *normal_command@everyheading C1 l6
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:on line following everyheading}
      {ignorable_space_after:\\n}
    {normal_text:everyfooting }
    *normal_command@everyfooting C1 l7
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:on line following everyfooting}
      {ignorable_space_after:\\n}
    {normal_text:evenheading }
    *normal_command@evenheading C1 l8
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:on line following evenheading}
      {ignorable_space_after:\\n}
    {normal_text:evenfooting }
    *normal_command@evenfooting C1 l9
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:on line following evenfooting}
      {ignorable_space_after:\\n}
    {normal_text:oddheading }
    *normal_command@oddheading C1 l10
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:on line following}
      {ignorable_space_after:\\n}
    {normal_text:need }
   *normal_command@need C1 l11
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:0.1 on line following}
     {ignorable_space_after:\\n}
@@ -85,14 +85,14 @@ $result_tree_text{'many_lines'} = '*document_root C1
    {normal_text:need }
   *normal_command@need C1 l12
   |misc_args:A{0.1}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:0.1}
     {ignorable_space_after:\\n}
   *paragraph C47
    {normal_text:setchapternewpage }
    *normal_command@setchapternewpage C1 l13
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:on line following setchapternewpage}
      {ignorable_space_after:\\n}
@@ -111,7 +111,7 @@ $result_tree_text{'many_lines'} = '*document_root C1
    {normal_text:kbdinputstyle code }
    *normal_command@kbdinputstyle C1 l16
    |global_command_number:{1}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:code something}
      {ignorable_space_after:\\n}
@@ -137,7 +137,7 @@ $result_tree_text{'many_lines'} = '*document_root C1
    *normal_command@paragraphindent C1 l20
    |global_command_number:{1}
    |misc_args:A{asis}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:asis}
      {ignorable_space_after:\\n}
@@ -145,7 +145,7 @@ $result_tree_text{'many_lines'} = '*document_root C1
    *normal_command@paragraphindent C1 l21
    |global_command_number:{2}
    |misc_args:A{0}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:0}
      {ignorable_space_after:\\n}
@@ -153,7 +153,7 @@ $result_tree_text{'many_lines'} = '*document_root C1
    *normal_command@paragraphindent C1 l22
    |global_command_number:{3}
    |misc_args:A{none}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:none}
      {ignorable_space_after:\\n}
@@ -161,7 +161,7 @@ $result_tree_text{'many_lines'} = '*document_root C1
    *normal_command@paragraphindent C1 l23
    |global_command_number:{4}
    |misc_args:A{4}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:4}
      {ignorable_space_after:\\n}
@@ -169,21 +169,21 @@ $result_tree_text{'many_lines'} = '*document_root C1
    *normal_command@firstparagraphindent C1 l24
    |global_command_number:{1}
    |misc_args:A{insert}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:insert}
      {ignorable_space_after:\\n}
    {normal_text:firstparagraphindent 3 }
    *normal_command@firstparagraphindent C1 l25
    |global_command_number:{2}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:3}
      {ignorable_space_after:\\n}
    {normal_text:exampleindent 6 }
    *normal_command@exampleindent C1 l26
    |global_command_number:{1}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:6 on line following exampleindent}
      {ignorable_space_after:\\n}
@@ -191,21 +191,21 @@ $result_tree_text{'many_lines'} = '*document_root C1
    *normal_command@exampleindent C1 l27
    |global_command_number:{2}
    |misc_args:A{6}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:6}
      {ignorable_space_after:\\n}
    {normal_text:footnotestyle }
    *normal_command@footnotestyle C1 l28
    |misc_args:A{end}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:end}
      {ignorable_space_after: \\n}
    {normal_text:footnotestyle }
    *normal_command@footnotestyle C1 l29
    |misc_args:A{separate}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:separate}
      {ignorable_space_after: \\n}
@@ -213,7 +213,7 @@ $result_tree_text{'many_lines'} = '*document_root C1
    *normal_command@documentencoding C1 l30
    |global_command_number:{1}
    |text_arg:{US-ascii encoding name}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:US-ascii encoding name}
      {ignorable_space_after:\\n}
@@ -221,7 +221,7 @@ $result_tree_text{'many_lines'} = '*document_root C1
    |global_command_number:{2}
    |input_encoding_name:{iso-8859-1}
    |text_arg:{ISO-8859-1}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:ISO-8859-1}
      {ignorable_space_after:\\n}
@@ -229,7 +229,7 @@ $result_tree_text{'many_lines'} = '*document_root C1
    *normal_command@frenchspacing C1 l32
    |global_command_number:{1}
    |misc_args:A{on}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:on}
      {ignorable_space_after:\\n}
@@ -237,34 +237,34 @@ $result_tree_text{'many_lines'} = '*document_root C1
    *normal_command@frenchspacing C1 l33
    |global_command_number:{2}
    |misc_args:A{off}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:off}
      {ignorable_space_after:\\n}
    {normal_text:fonttextsize }
    *normal_command@fonttextsize C1 l34
    |misc_args:A{10}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:10}
      {ignorable_space_after:\\n}
    {normal_text:everyheadingmarks }
    *normal_command@everyheadingmarks C1 l35
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:bottom on line following everyheadingmarks}
      {ignorable_space_after:\\n}
    *normal_command@allowcodebreaks C1 l36
    |global_command_number:{1}
    |misc_args:A{false}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:false}
      {ignorable_space_after:\\n}
    *normal_command@allowcodebreaks C1 l37
    |global_command_number:{2}
    |misc_args:A{true}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:true}
      {ignorable_space_after:\\n}

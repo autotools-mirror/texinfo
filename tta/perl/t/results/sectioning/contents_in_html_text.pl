@@ -16,7 +16,7 @@ $result_tree_text{'contents_in_html_text'} = '*document_root C5
  |section_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
@@ -27,7 +27,7 @@ $result_tree_text{'contents_in_html_text'} = '*document_root C5
  |section_number:{2}
  |target_identifier:{Chap1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chap1}
     {ignorable_space_after:\\n}
@@ -38,7 +38,7 @@ $result_tree_text{'contents_in_html_text'} = '*document_root C5
  |section_number:{3}
  |target_identifier:{Sec-1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Sec 1}
     {ignorable_space_after:\\n}
@@ -49,7 +49,7 @@ $result_tree_text{'contents_in_html_text'} = '*document_root C5
  |section_number:{4}
  |target_identifier:{Chap2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chap2}
     {ignorable_space_after:\\n}

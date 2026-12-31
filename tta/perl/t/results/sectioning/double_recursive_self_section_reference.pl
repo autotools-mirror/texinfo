@@ -15,7 +15,7 @@ $result_tree_text{'double_recursive_self_section_reference'} = '*document_root C
  |node_number:{1}
  |target_identifier:{n1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:n1}
     {ignorable_space_after:\\n}
@@ -24,7 +24,7 @@ $result_tree_text{'double_recursive_self_section_reference'} = '*document_root C
  |section_level:{1}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     *normal_command@ref C1 l2
      *argument C3
@@ -39,7 +39,7 @@ $result_tree_text{'double_recursive_self_section_reference'} = '*document_root C
  |node_number:{2}
  |target_identifier:{n2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:n2}
     {ignorable_space_after:\\n}
@@ -48,7 +48,7 @@ $result_tree_text{'double_recursive_self_section_reference'} = '*document_root C
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     *normal_command@ref C1 l5
      *argument C3

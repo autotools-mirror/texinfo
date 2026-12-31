@@ -15,7 +15,7 @@ $result_tree_text{'footnote_in_caption'} = '*document_root C3
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -23,7 +23,7 @@ $result_tree_text{'footnote_in_caption'} = '*document_root C3
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
@@ -31,7 +31,7 @@ $result_tree_text{'footnote_in_caption'} = '*document_root C3
   *normal_command@listoffloats C1 l4
   |float_type:{fl}
   |global_command_number:{1}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:fl}
     {ignorable_space_after:\\n}
@@ -42,10 +42,10 @@ $result_tree_text{'footnote_in_caption'} = '*document_root C3
   |global_command_number:{1}
   |target_identifier:{label}
    *arguments_line C2
-    *line_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {normal_text:fl}
-    *line_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:label}
@@ -68,7 +68,7 @@ $result_tree_text{'footnote_in_caption'} = '*document_root C3
    {ignorable_leading_space:\\n}
    *normal_command@end C1 l9
    |text_arg:{float}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}

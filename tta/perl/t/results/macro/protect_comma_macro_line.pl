@@ -32,7 +32,7 @@ $result_tree_text{'protect_comma_macro_line'} = '*document_root C1
     {raw:and a last in another paragraph\\n}
     *normal_command@end C1 l6
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
@@ -42,7 +42,7 @@ $result_tree_text{'protect_comma_macro_line'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*macro_call_line@macrotwo C1
-     >*line_arg C2
+     >*argument C2
       >{ignorable_leading_space:  }
       >{normal_text:arg,  comma \\,}
    {normal_text:and another one on another line arg,  comma \\,\\n}

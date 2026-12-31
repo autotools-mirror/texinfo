@@ -14,7 +14,7 @@ $result_tree_text{'prototype_brace_no_brace_comment'} = '*document_root C1
   *normal_command@multitable C2 l1
   |max_columns:{1}
    *arguments_line C1
-    *line_arg C4
+    *argument C4
      {ignorable_leading_space: }
      *bracketed_arg C1 l1
       {normal_text:aa}
@@ -26,7 +26,7 @@ $result_tree_text{'prototype_brace_no_brace_comment'} = '*document_root C1
        {ignorable_space_after:\\n}
    *normal_command@end C1 l2
    |text_arg:{multitable}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:multitable}
      {ignorable_space_after:\\n}

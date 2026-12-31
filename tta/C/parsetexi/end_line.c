@@ -2034,12 +2034,15 @@ end_line (ELEMENT *current)
       current = end_line_menu_entry (current);
     }
   /* End of a line or block command. */
-  else if (current->type == ET_line_arg)
+  else if (current->type == ET_argument)
     {
-      enum command_id cmd = line_arg_cmd (current);
+      const ELEMENT *command = argument_command (current);
+      enum command_id cmd = command->e.c->cmd;
       if (parsed_command_data(cmd).flags & CF_block)
         current = end_line_starting_block (current);
-      else
+      else if (parsed_command_data(cmd).flags & CF_line
+               || cmd == CM_item
+               || command->type == ET_index_entry_command)
         current = end_line_misc_line (current);
     }
 
@@ -2074,9 +2077,18 @@ end_line (ELEMENT *current)
         }
       else
         {
-          while (current->e.c->parent
-                 && current->type != ET_line_arg)
+          while (current->e.c->parent)
             {
+              if (current->type == ET_argument)
+                {
+                  const ELEMENT *command = argument_command (current);
+                  enum command_id cmd = command->e.c->cmd;
+                  if (parsed_command_data(cmd).flags & CF_block
+                      || parsed_command_data(cmd).flags & CF_line
+                      || cmd == CM_item
+                      || command->type == ET_index_entry_command)
+                    break;
+                }
               current = close_current (current, 0, 0);
             }
         }

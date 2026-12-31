@@ -16,7 +16,7 @@ $result_tree_text{'include_space_comment'} = '*document_root C1
    >include<start;1>
     >*normal_command@include C1 l1
     >|text_arg:{inc_file.texi}
-     >*line_arg C4
+     >*argument C4
       >{ignorable_leading_space: }
       >{normal_text:inc_file.texi}
       >{ignorable_space_after: }

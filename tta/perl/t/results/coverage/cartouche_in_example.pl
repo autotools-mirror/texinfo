@@ -13,19 +13,19 @@ $result_tree_text{'cartouche_in_example'} = '*document_root C1
   *preamble
   *normal_command@example C5 l1
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *preformatted C1
     {normal_text:In example\\n}
    *normal_command@cartouche C3 l3
     *arguments_line C1
-     *line_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     *preformatted C1
      {normal_text:In cartouche in example\\n}
     *normal_command@end C1 l5
     |text_arg:{cartouche}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:cartouche}
       {ignorable_space_after:\\n}
@@ -33,7 +33,7 @@ $result_tree_text{'cartouche_in_example'} = '*document_root C1
     {normal_text:end example\\n}
    *normal_command@end C1 l7
    |text_arg:{example}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}

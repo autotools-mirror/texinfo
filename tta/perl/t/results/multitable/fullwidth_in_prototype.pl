@@ -14,7 +14,7 @@ $result_tree_text{'fullwidth_in_prototype'} = '*document_root C1
   *normal_command@multitable C3 l1
   |max_columns:{3}
    *arguments_line C1
-    *line_arg C7
+    *argument C7
      {ignorable_leading_space: }
      *bracketed_arg C1 l1
       {normal_text:éééé éééé éééé éééé}
@@ -60,7 +60,7 @@ $result_tree_text{'fullwidth_in_prototype'} = '*document_root C1
        {normal_text:aaa aà aaa aa aaa aa\\n}
    *normal_command@end C1 l23
    |text_arg:{multitable}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:multitable}
      {ignorable_space_after:\\n}

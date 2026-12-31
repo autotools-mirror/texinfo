@@ -15,7 +15,7 @@ $result_tree_text{'ref_in_ref'} = '*document_root C2
  |node_number:{1}
  |target_identifier:{first}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:first}
     {ignorable_space_after:\\n}

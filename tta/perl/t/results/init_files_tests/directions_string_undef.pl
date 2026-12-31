@@ -15,7 +15,7 @@ $result_tree_text{'directions_string_undef'} = '*document_root C13
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -23,7 +23,7 @@ $result_tree_text{'directions_string_undef'} = '*document_root C13
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
@@ -32,7 +32,7 @@ $result_tree_text{'directions_string_undef'} = '*document_root C13
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
@@ -41,7 +41,7 @@ $result_tree_text{'directions_string_undef'} = '*document_root C13
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chap}
     {ignorable_space_after:\\n}
@@ -50,7 +50,7 @@ $result_tree_text{'directions_string_undef'} = '*document_root C13
  |node_number:{3}
  |target_identifier:{chap2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chap2}
     {ignorable_space_after:\\n}
@@ -59,7 +59,7 @@ $result_tree_text{'directions_string_undef'} = '*document_root C13
  |section_level:{1}
  |section_number:{3}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chap 2}
     {ignorable_space_after:\\n}
@@ -68,7 +68,7 @@ $result_tree_text{'directions_string_undef'} = '*document_root C13
  |node_number:{4}
  |target_identifier:{sec1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:sec1}
     {ignorable_space_after:\\n}
@@ -77,7 +77,7 @@ $result_tree_text{'directions_string_undef'} = '*document_root C13
  |section_level:{2}
  |section_number:{4}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Sec 1}
     {ignorable_space_after:\\n}
@@ -86,7 +86,7 @@ $result_tree_text{'directions_string_undef'} = '*document_root C13
  |node_number:{5}
  |target_identifier:{sec2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:sec2}
     {ignorable_space_after:\\n}
@@ -95,7 +95,7 @@ $result_tree_text{'directions_string_undef'} = '*document_root C13
  |section_level:{2}
  |section_number:{5}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Sec 2}
     {ignorable_space_after:\\n}
@@ -104,7 +104,7 @@ $result_tree_text{'directions_string_undef'} = '*document_root C13
  |node_number:{6}
  |target_identifier:{sec3}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:sec3}
     {ignorable_space_after:\\n}
@@ -113,7 +113,7 @@ $result_tree_text{'directions_string_undef'} = '*document_root C13
  |section_level:{2}
  |section_number:{6}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Sec 3}
     {ignorable_space_after:\\n}

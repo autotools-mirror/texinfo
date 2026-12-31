@@ -85,7 +85,7 @@ $result_tree_text{'commands'} = '*document_root C1
   {empty_line:\\n}
   *index_entry_command@cindex C1 l8
   |index_entry:I{cp,1}
-   *line_arg C4
+   *argument C4
     {ignorable_leading_space: }
     {normal_text:index entry ``in text\'\' }
     *normal_command@LaTeX C1 l8
@@ -97,7 +97,7 @@ $result_tree_text{'commands'} = '*document_root C1
   *normal_command@majorheading C1 l10
   |global_command_number:{1}
   |heading_number:{1}
-   *line_arg C4
+   *argument C4
     {ignorable_leading_space: }
     {normal_text:majorheading }
     *normal_command@b C1 l10

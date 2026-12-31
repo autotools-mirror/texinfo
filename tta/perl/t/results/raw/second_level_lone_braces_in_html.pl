@@ -13,7 +13,7 @@ $result_tree_text{'second_level_lone_braces_in_html'} = '*document_root C1
   *preamble C3
    *normal_command@html C3 l1
     *arguments_line C1
-     *line_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     *rawpreformatted C3
      {normal_text:{a}
@@ -27,14 +27,14 @@ $result_tree_text{'second_level_lone_braces_in_html'} = '*document_root C1
      {normal_text:\\n}
     *normal_command@end C1 l4
     |text_arg:{html}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:html}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@html C3 l6
     *arguments_line C1
-     *line_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     *rawpreformatted C3
      {normal_text:{b}
@@ -49,7 +49,7 @@ $result_tree_text{'second_level_lone_braces_in_html'} = '*document_root C1
      {normal_text:\\n}
     *normal_command@end C1 l10
     |text_arg:{html}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:html}
       {ignorable_space_after:\\n}

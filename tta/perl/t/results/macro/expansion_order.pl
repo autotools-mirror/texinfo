@@ -26,7 +26,7 @@ $result_tree_text{'expansion_order'} = '*document_root C1
     {raw:@machin{}\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
@@ -43,7 +43,7 @@ $result_tree_text{'expansion_order'} = '*document_root C1
     {raw:\\n}
     *normal_command@end C1 l8
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}

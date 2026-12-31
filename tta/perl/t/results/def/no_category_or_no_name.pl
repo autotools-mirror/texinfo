@@ -15,14 +15,14 @@ $result_tree_text{'no_category_or_no_name'} = '*document_root C1
    *arguments_line C1 l1
    |def_command:{deffn}
    |original_def_cmdname:{deffn}
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:no category no name\\n}
    *normal_command@end C1 l3
    |text_arg:{deffn}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deffn}
      {ignorable_space_after:\\n}
@@ -31,7 +31,7 @@ $result_tree_text{'no_category_or_no_name'} = '*document_root C1
    *arguments_line C1 l5
    |def_command:{deffn}
    |original_def_cmdname:{deffn}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *def_category C1
       *bracketed_arg C1 l5
@@ -42,7 +42,7 @@ $result_tree_text{'no_category_or_no_name'} = '*document_root C1
      {normal_text:no name\\n}
    *normal_command@end C1 l7
    |text_arg:{deffn}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deffn}
      {ignorable_space_after:\\n}
@@ -52,7 +52,7 @@ $result_tree_text{'no_category_or_no_name'} = '*document_root C1
    |def_command:{deffn}
    |index_entry:I{fn,1}
    |original_def_cmdname:{deffn}
-    *line_arg C9
+    *argument C9
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -73,7 +73,7 @@ $result_tree_text{'no_category_or_no_name'} = '*document_root C1
    *normal_command@deffnx C1 l10
    |def_command:{deffn}
    |original_def_cmdname:{deffnx}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
@@ -82,14 +82,14 @@ $result_tree_text{'no_category_or_no_name'} = '*document_root C1
    *normal_command@deffnx C1 l11
    |def_command:{deffn}
    |original_def_cmdname:{deffnx}
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space: \\n}
    *def_item C1
     *paragraph C1
      {normal_text:with deffnx missing category or name\\n}
    *normal_command@end C1 l13
    |text_arg:{deffn}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deffn}
      {ignorable_space_after:\\n}

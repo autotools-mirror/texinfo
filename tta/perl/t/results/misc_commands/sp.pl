@@ -17,13 +17,13 @@ $result_tree_text{'sp'} = '*document_root C1
    {normal_text:Text line followed on the same line and another below }
   *normal_command@sp C1 l2
   |misc_args:A{1}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:1}
     {ignorable_space_after:\\n}
   *normal_command@sp C1 l3
   |misc_args:A{2}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:2}
     {ignorable_space_after:\\n}
@@ -31,7 +31,7 @@ $result_tree_text{'sp'} = '*document_root C1
    {normal_text:Text line after the sp followed by a sp }
   *normal_command@sp C1 l4
   |misc_args:A{1}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:1}
     {ignorable_space_after:\\n}
@@ -41,18 +41,18 @@ $result_tree_text{'sp'} = '*document_root C1
    >expanded_conditional_command<start;1><p:50>
     >*normal_command@ifnottex C1 l6
      >*arguments_line C1
-      >*line_arg C1
+      >*argument C1
        >{ignorable_leading_space:\\n}
   *normal_command@sp C1 l7
   >SOURCEMARKS
   >expanded_conditional_command<end;1>
    >*normal_command@end C1 l8
    >|text_arg:{ifnottex}
-    >*line_arg C3
+    >*argument C3
      >{ignorable_leading_space: }
      >{normal_text:ifnottex}
      >{ignorable_space_after:\\n}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:2 a number after sp}
     {ignorable_space_after:\\n}

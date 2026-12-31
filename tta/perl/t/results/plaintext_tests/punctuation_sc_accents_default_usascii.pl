@@ -18,7 +18,7 @@ $result_tree_text{'punctuation_sc_accents_default_usascii'} = '*document_root C5
    |global_command_number:{1}
    |input_encoding_name:{us-ascii}
    |text_arg:{US-ASCII}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:US-ASCII}
      {ignorable_space_after:\\n}
@@ -27,7 +27,7 @@ $result_tree_text{'punctuation_sc_accents_default_usascii'} = '*document_root C5
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
@@ -35,7 +35,7 @@ $result_tree_text{'punctuation_sc_accents_default_usascii'} = '*document_root C5
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top section}
     {ignorable_space_after:\\n}
@@ -44,7 +44,7 @@ $result_tree_text{'punctuation_sc_accents_default_usascii'} = '*document_root C5
  |node_number:{2}
  |target_identifier:{node-chap}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:node chap}
     {ignorable_space_after:\\n}
@@ -53,7 +53,7 @@ $result_tree_text{'punctuation_sc_accents_default_usascii'} = '*document_root C5
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}

@@ -13,13 +13,13 @@ $result_tree_text{'command_in_end_ignored_raw_command_after'} = '*document_root 
   *preamble C1
    *normal_command@html C3 l1
     *arguments_line C1
-     *line_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     *elided_rawpreformatted C1
      {raw:In html\\n}
     *normal_command@end C1 l3
     |text_arg:{html}
-     *line_arg C4
+     *argument C4
       {ignorable_leading_space: }
       {normal_text:html}
       *normal_command@asis C1 l3

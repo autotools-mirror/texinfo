@@ -15,7 +15,7 @@ $result_tree_text{'index_entry_before_item_with_subentry'} = '*document_root C7
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -23,7 +23,7 @@ $result_tree_text{'index_entry_before_item_with_subentry'} = '*document_root C7
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
@@ -32,7 +32,7 @@ $result_tree_text{'index_entry_before_item_with_subentry'} = '*document_root C7
  |node_number:{2}
  |target_identifier:{Chap}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chap}
     {ignorable_space_after:\\n}
@@ -41,14 +41,14 @@ $result_tree_text{'index_entry_before_item_with_subentry'} = '*document_root C7
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C4 l7
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *normal_command@item C3 l8
    |item_number:{1}
@@ -62,12 +62,12 @@ $result_tree_text{'index_entry_before_item_with_subentry'} = '*document_root C7
     *index_entry_command@cindex C1 l10
     |element_node:{Chap}
     |index_entry:I{cp,1}
-     *line_arg C4
+     *argument C4
       {ignorable_leading_space: }
       {normal_text:entry}
       {ignorable_space_after: }
       *normal_command@subentry C1 l10
-       *line_arg C3
+       *argument C3
         {ignorable_leading_space: }
         {normal_text:subentry}
         {ignorable_space_after:\\n}
@@ -75,7 +75,7 @@ $result_tree_text{'index_entry_before_item_with_subentry'} = '*document_root C7
      {normal_text:second item\\n}
    *normal_command@end C1 l12
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
@@ -85,7 +85,7 @@ $result_tree_text{'index_entry_before_item_with_subentry'} = '*document_root C7
  |node_number:{3}
  |target_identifier:{Node-index}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Node index}
     {ignorable_space_after:\\n}
@@ -94,7 +94,7 @@ $result_tree_text{'index_entry_before_item_with_subentry'} = '*document_root C7
  |section_level:{1}
  |section_number:{3}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chap printindex}
     {ignorable_space_after:\\n}
@@ -102,7 +102,7 @@ $result_tree_text{'index_entry_before_item_with_subentry'} = '*document_root C7
   *normal_command@printindex C1 l17
   |global_command_number:{1}
   |misc_args:A{cp}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:cp}
     {ignorable_space_after:\\n}

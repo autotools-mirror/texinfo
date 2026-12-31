@@ -14,11 +14,11 @@ $result_tree_text{'empty_item_tab'} = '*document_root C1
   *normal_command@multitable C3 l1
   |max_columns:{1}
    *arguments_line C1
-    *line_arg C2
+    *argument C2
      {ignorable_leading_space: }
      *normal_command@columnfractions C1 l1
      |misc_args:A{1.0}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:1.0}
        {ignorable_space_after:\\n}
@@ -48,7 +48,7 @@ $result_tree_text{'empty_item_tab'} = '*document_root C1
       {ignorable_leading_space:\\n}
    *normal_command@end C1 l7
    |text_arg:{multitable}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:multitable}
      {ignorable_space_after:\\n}
@@ -56,11 +56,11 @@ $result_tree_text{'empty_item_tab'} = '*document_root C1
   *normal_command@multitable C3 l9
   |max_columns:{2}
    *arguments_line C1
-    *line_arg C2
+    *argument C2
      {ignorable_leading_space: }
      *normal_command@columnfractions C1 l9
      |misc_args:A{0.5|0.5}
-      *line_arg C3
+      *argument C3
        {ignorable_leading_space: }
        {normal_text:0.5 0.5}
        {ignorable_space_after:\\n}
@@ -136,7 +136,7 @@ $result_tree_text{'empty_item_tab'} = '*document_root C1
        {normal_text:tab not empty\\n}
    *normal_command@end C1 l24
    |text_arg:{multitable}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:multitable}
      {ignorable_space_after:\\n}

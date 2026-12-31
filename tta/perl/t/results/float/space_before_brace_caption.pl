@@ -15,7 +15,7 @@ $result_tree_text{'space_before_brace_caption'} = '*document_root C5
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -23,7 +23,7 @@ $result_tree_text{'space_before_brace_caption'} = '*document_root C5
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
@@ -32,7 +32,7 @@ $result_tree_text{'space_before_brace_caption'} = '*document_root C5
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
@@ -41,7 +41,7 @@ $result_tree_text{'space_before_brace_caption'} = '*document_root C5
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chap}
     {ignorable_space_after:\\n}
@@ -52,10 +52,10 @@ $result_tree_text{'space_before_brace_caption'} = '*document_root C5
   |global_command_number:{1}
   |target_identifier:{b}
    *arguments_line C2
-    *line_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {normal_text:a}
-    *line_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:b}
@@ -72,7 +72,7 @@ $result_tree_text{'space_before_brace_caption'} = '*document_root C5
    {ignorable_leading_space:\\n}
    *normal_command@end C1 l10
    |text_arg:{float}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
@@ -81,7 +81,7 @@ $result_tree_text{'space_before_brace_caption'} = '*document_root C5
   |float_type:{a}
   |global_command_number:{2}
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:a}
      {ignorable_space_after:\\n}
@@ -97,7 +97,7 @@ $result_tree_text{'space_before_brace_caption'} = '*document_root C5
    {ignorable_leading_space:\\n}
    *normal_command@end C1 l15
    |text_arg:{float}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
@@ -108,9 +108,9 @@ $result_tree_text{'space_before_brace_caption'} = '*document_root C5
   |global_command_number:{3}
   |target_identifier:{clab}
    *arguments_line C2
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space: }
-    *line_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:clab}
@@ -127,7 +127,7 @@ $result_tree_text{'space_before_brace_caption'} = '*document_root C5
    {ignorable_leading_space:\\n}
    *normal_command@end C1 l20
    |text_arg:{float}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
@@ -136,7 +136,7 @@ $result_tree_text{'space_before_brace_caption'} = '*document_root C5
   |float_type:{}
   |global_command_number:{4}
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space: \\n}
    *paragraph C1
     {normal_text:JJ\\n}
@@ -150,7 +150,7 @@ $result_tree_text{'space_before_brace_caption'} = '*document_root C5
    {ignorable_leading_space:\\n}
    *normal_command@end C1 l25
    |text_arg:{float}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
@@ -158,7 +158,7 @@ $result_tree_text{'space_before_brace_caption'} = '*document_root C5
   *normal_command@listoffloats C1 l27
   |float_type:{a}
   |global_command_number:{1}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:a}
     {ignorable_space_after:\\n}
@@ -166,7 +166,7 @@ $result_tree_text{'space_before_brace_caption'} = '*document_root C5
   *normal_command@listoffloats C1 l29
   |float_type:{}
   |global_command_number:{2}
-   *line_arg C1
+   *argument C1
     {ignorable_leading_space:\\n}
 ';
 

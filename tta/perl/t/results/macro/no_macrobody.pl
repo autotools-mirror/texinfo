@@ -26,7 +26,7 @@ $result_tree_text{'no_macrobody'} = '*document_root C1
       {ignorable_space_after:\\n}
     *normal_command@end C1 l2
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
@@ -35,7 +35,7 @@ $result_tree_text{'no_macrobody'} = '*document_root C1
    >SOURCEMARKS
    >macro_expansion<start;1>
     >*macro_call_line@nomacrobody C1
-     >*line_arg C2
+     >*argument C2
       >{ignorable_leading_space: }
       >{normal_text:line arg}
    >macro_expansion<end;1>

@@ -18,7 +18,7 @@ $result_tree_text{'no_monolithic'} = '*document_root C6
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -26,7 +26,7 @@ $result_tree_text{'no_monolithic'} = '*document_root C6
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Not monolithic}
     {ignorable_space_after:\\n}
@@ -45,14 +45,14 @@ $result_tree_text{'no_monolithic'} = '*document_root C6
   *index_entry_command@cindex C1 no_monolithic.texi:l8
   |element_node:{Top}
   |index_entry:I{cp,1}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 no_monolithic.texi:l10
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 no_monolithic.texi:l11
     {normal_text:* }
@@ -66,7 +66,7 @@ $result_tree_text{'no_monolithic'} = '*document_root C6
       {normal_text:\\n}
    *normal_command@end C1 no_monolithic.texi:l12
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -76,7 +76,7 @@ $result_tree_text{'no_monolithic'} = '*document_root C6
  |node_number:{2}
  |target_identifier:{chapter}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
@@ -85,7 +85,7 @@ $result_tree_text{'no_monolithic'} = '*document_root C6
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}
@@ -105,7 +105,7 @@ $result_tree_text{'no_monolithic'} = '*document_root C6
   *normal_command@printindex C1 no_monolithic.texi:l22
   |global_command_number:{1}
   |misc_args:A{cp}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:cp}
     {ignorable_space_after:\\n}

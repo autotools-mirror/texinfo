@@ -17,7 +17,7 @@ $result_tree_text{'definfoenclose'} = '*document_root C1
    {normal_text:definfoenclose phoo,//,\\  }
    *normal_command@definfoenclose C1 l2
    |misc_args:A{phoo|//|\\}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:phoo,//,\\}
      {ignorable_space_after:\\n}
@@ -36,7 +36,7 @@ $result_tree_text{'definfoenclose'} = '*document_root C1
    {normal_text:definfoenclose phi,:,:  }
    *normal_command@definfoenclose C1 l6
    |misc_args:A{phi|:|:}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:phi,:,:}
      {ignorable_space_after:\\n}
@@ -61,7 +61,7 @@ $result_tree_text{'definfoenclose'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@definfoenclose C1 l12
   |misc_args:A{strong|(strong:|:)}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:strong,(strong:,:)}
     {ignorable_space_after:\\n}

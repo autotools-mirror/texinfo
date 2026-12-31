@@ -15,7 +15,7 @@ $result_tree_text{'empty_deftypeop_name'} = '*document_root C1
    *arguments_line C1 l1
    |def_command:{deftypeop}
    |original_def_cmdname:{deftypeop}
-    *line_arg C7
+    *argument C7
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C2
@@ -46,7 +46,7 @@ $result_tree_text{'empty_deftypeop_name'} = '*document_root C1
      {ignorable_space_after:\\n}
    *normal_command@end C1 l2
    |text_arg:{deftypeop}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypeop}
      {ignorable_space_after:\\n}

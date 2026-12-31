@@ -24,14 +24,14 @@ $result_tree_text{'test_image'} = '*document_root C3
     {raw:In text @image{f@@i--le@/.@.  a@@<"%@@@verb{:  < & @ % " :} ,1in, 1cm, alt @b{@^{@dotless{i}}--le@/.@.}  a@*<"%@@@verb{:  < & @ % " :}  ,.ext@@i--le@/.@.  a@@<"%@@@verb{:  < & @ % " :}}.\\n}
     *normal_command@end C1 l5
     |text_arg:{macro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
       {ignorable_space_after:\\n}
    {empty_line:\\n}
    *normal_command@copying C5 l7
     *arguments_line C1
-     *line_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     *paragraph C3
      {normal_text:Text in copying.\\n}
@@ -178,7 +178,7 @@ $result_tree_text{'test_image'} = '*document_root C3
      >macro_expansion<end;1><p:1>
     *normal_command@end C1 l10
     |text_arg:{copying}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:copying}
       {ignorable_space_after:\\n}
@@ -187,7 +187,7 @@ $result_tree_text{'test_image'} = '*document_root C3
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -195,7 +195,7 @@ $result_tree_text{'test_image'} = '*document_root C3
  |node_number:{2}
  |target_identifier:{chapter}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
@@ -351,7 +351,7 @@ $result_tree_text{'test_image'} = '*document_root C3
   {empty_line:\\n}
   *normal_command@example C3 l20
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *preformatted C7
     {normal_text:}
@@ -497,7 +497,7 @@ $result_tree_text{'test_image'} = '*document_root C3
     >macro_expansion<end;3><p:1>
    *normal_command@end C1 l22
    |text_arg:{example}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
      {ignorable_space_after:\\n}
@@ -508,10 +508,10 @@ $result_tree_text{'test_image'} = '*document_root C3
   |global_command_number:{1}
   |target_identifier:{Image-with-commands}
    *arguments_line C2
-    *line_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {normal_text:Image}
-    *line_arg C4
+    *argument C4
     >SOURCEMARKS
     >macro_expansion<start;4>
      >*macro_call@files-char C1
@@ -806,7 +806,7 @@ $result_tree_text{'test_image'} = '*document_root C3
    {ignorable_leading_space:\\n}
    *normal_command@end C1 l28
    |text_arg:{float}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
@@ -814,7 +814,7 @@ $result_tree_text{'test_image'} = '*document_root C3
   *normal_command@listoffloats C1 l30
   |float_type:{Image}
   |global_command_number:{1}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Image}
     {ignorable_space_after:\\n}

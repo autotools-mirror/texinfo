@@ -15,7 +15,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -23,7 +23,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
@@ -32,7 +32,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
  |node_number:{2}
  |target_identifier:{chapter}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
@@ -41,7 +41,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
@@ -52,9 +52,9 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
   |global_command_number:{1}
   |target_identifier:{no-type}
    *arguments_line C2
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space: }
-    *line_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:no type}
@@ -77,7 +77,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
    {ignorable_leading_space:\\n}
    *normal_command@end C1 l11
    |text_arg:{float}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
@@ -88,10 +88,10 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
   |global_command_number:{2}
   |target_identifier:{with-type}
    *arguments_line C2
-    *line_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {normal_text:Thing}
-    *line_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:with type}
@@ -114,7 +114,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
    {ignorable_leading_space:\\n}
    *normal_command@end C1 l17
    |text_arg:{float}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
@@ -125,10 +125,10 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
   |global_command_number:{3}
   |target_identifier:{my-figure}
    *arguments_line C2
-    *line_arg C2
+    *argument C2
      {ignorable_leading_space: }
      {normal_text:Figure}
-    *line_arg C4
+    *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:my figure}
@@ -151,7 +151,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
    {ignorable_leading_space:\\n}
    *normal_command@end C1 l23
    |text_arg:{float}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:float}
      {ignorable_space_after:\\n}
@@ -162,7 +162,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
  |section_number:{3}
  |target_identifier:{refs}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:refs}
     {ignorable_space_after:\\n}
@@ -413,7 +413,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
  |section_number:{4}
  |target_identifier:{lists}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:lists}
     {ignorable_space_after:\\n}
@@ -421,19 +421,19 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
   *normal_command@listoffloats C1 l47
   |float_type:{}
   |global_command_number:{1}
-   *line_arg C1
+   *argument C1
     {ignorable_leading_space: \\n}
   *normal_command@listoffloats C1 l48
   |float_type:{Figure}
   |global_command_number:{2}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Figure}
     {ignorable_space_after:\\n}
   *normal_command@listoffloats C1 l49
   |float_type:{Thing}
   |global_command_number:{3}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Thing}
     {ignorable_space_after:\\n}

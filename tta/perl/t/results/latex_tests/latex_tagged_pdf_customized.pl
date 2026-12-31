@@ -14,14 +14,14 @@ $result_tree_text{'latex_tagged_pdf_customized'} = '*document_root C5
    *normal_command@documentlanguage C1 l1
    |global_command_number:{1}
    |text_arg:{sr}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:sr}
      {ignorable_space_after:\\n}
    *normal_command@documentscript C1 l2
    |global_command_number:{1}
    |text_arg:{Latn}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:Latn}
      {ignorable_space_after:\\n}
@@ -30,7 +30,7 @@ $result_tree_text{'latex_tagged_pdf_customized'} = '*document_root C5
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -38,7 +38,7 @@ $result_tree_text{'latex_tagged_pdf_customized'} = '*document_root C5
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
@@ -47,7 +47,7 @@ $result_tree_text{'latex_tagged_pdf_customized'} = '*document_root C5
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
@@ -56,7 +56,7 @@ $result_tree_text{'latex_tagged_pdf_customized'} = '*document_root C5
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chap}
     {ignorable_space_after:\\n}

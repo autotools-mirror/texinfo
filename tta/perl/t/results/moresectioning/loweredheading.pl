@@ -21,7 +21,7 @@ $result_tree_text{'loweredheading'} = '*document_root C3
  |section_number:{1}
  |target_identifier:{Foo}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Foo}
     {ignorable_space_after:\\n}
@@ -29,7 +29,7 @@ $result_tree_text{'loweredheading'} = '*document_root C3
   |global_command_number:{1}
   |heading_number:{1}
   |level_modifier:{-1}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Bar}
     {ignorable_space_after:\\n}

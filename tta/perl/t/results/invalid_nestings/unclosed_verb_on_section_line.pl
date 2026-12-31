@@ -20,7 +20,7 @@ T}
  |section_number:{1}
  |target_identifier:{in-section-ruc-Now-text_002e-}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:in section }
     *normal_command@verb C1 l1

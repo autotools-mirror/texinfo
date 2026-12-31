@@ -625,7 +625,7 @@ sub _new_node($$;$$) {
     $node->{'contents'} = [$arguments_line];
 
     my $node_line_arg
-      = Texinfo::TreeElement::new({'type' => 'line_arg',
+      = Texinfo::TreeElement::new({'type' => 'argument',
                                    'parent' => $arguments_line});
     $arguments_line->{'contents'} = [$node_line_arg];
 

@@ -15,7 +15,7 @@ $result_tree_text{'cartouche_and_paragraph_indentation'} = '*document_root C7
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
@@ -23,7 +23,7 @@ $result_tree_text{'cartouche_and_paragraph_indentation'} = '*document_root C7
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
@@ -32,7 +32,7 @@ $result_tree_text{'cartouche_and_paragraph_indentation'} = '*document_root C7
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
@@ -41,7 +41,7 @@ $result_tree_text{'cartouche_and_paragraph_indentation'} = '*document_root C7
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
@@ -54,7 +54,7 @@ $result_tree_text{'cartouche_and_paragraph_indentation'} = '*document_root C7
   {empty_line:\\n}
   *normal_command@cartouche C7 l11
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:toto}
      {ignorable_space_after:\\n}
@@ -67,7 +67,7 @@ $result_tree_text{'cartouche_and_paragraph_indentation'} = '*document_root C7
    {empty_line:\\n}
    *normal_command@end C1 l17
    |text_arg:{cartouche}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:cartouche}
      {ignorable_space_after:\\n}
@@ -76,7 +76,7 @@ $result_tree_text{'cartouche_and_paragraph_indentation'} = '*document_root C7
  |node_number:{3}
  |target_identifier:{chap2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chap2}
     {ignorable_space_after:\\n}
@@ -85,14 +85,14 @@ $result_tree_text{'cartouche_and_paragraph_indentation'} = '*document_root C7
  |section_level:{1}
  |section_number:{3}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:c2}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@cartouche C7 l22
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:titi}
      {ignorable_space_after:\\n}
@@ -105,7 +105,7 @@ $result_tree_text{'cartouche_and_paragraph_indentation'} = '*document_root C7
    {empty_line:\\n}
    *normal_command@end C1 l28
    |text_arg:{cartouche}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:cartouche}
      {ignorable_space_after:\\n}

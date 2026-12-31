@@ -17,7 +17,7 @@ $result_tree_text{'test_two_include'} = '*document_root C1
    >include<start;1><p:16>
     >*normal_command@include C1 l2
     >|text_arg:{version.texi}
-     >*line_arg C3
+     >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:version.texi}
       >{ignorable_space_after:\\n}
@@ -87,7 +87,7 @@ $result_tree_text{'test_two_include'} = '*document_root C1
    >include<start;2><p:17>
     >*normal_command@include C1 l5
     >|text_arg:{inc_file.texi}
-     >*line_arg C3
+     >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:inc_file.texi}
       >{ignorable_space_after:\\n}

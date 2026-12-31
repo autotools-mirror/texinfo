@@ -14,7 +14,7 @@ $result_tree_text{'paragraph_indent_asis'} = '*document_root C1
    *normal_command@paragraphindent C1 l1
    |global_command_number:{1}
    |misc_args:A{asis}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:asis}
      {ignorable_space_after:\\n}
@@ -26,14 +26,14 @@ $result_tree_text{'paragraph_indent_asis'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@quotation C4 l6
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    {spaces_before_paragraph:  }
    *paragraph C1
     {normal_text:in quotation\\n}
    *normal_command@end C1 l8
    |text_arg:{quotation}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation}
      {ignorable_space_after:\\n}

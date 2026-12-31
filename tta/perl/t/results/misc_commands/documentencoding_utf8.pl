@@ -15,7 +15,7 @@ $result_tree_text{'documentencoding_utf8'} = '*document_root C1
    |global_command_number:{1}
    |input_encoding_name:{utf-8}
    |text_arg:{utf8}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:utf8}
      {ignorable_space_after:\\n}

@@ -2014,8 +2014,8 @@ sub is_content_empty($;$) {
 }
 
 # if in this container, we are 'inline', within a running text
-my @inline_types = ('paragraph', 'preformatted',
-  'line_arg', 'menu_entry_name', 'menu_entry_node');
+my @inline_types = ('paragraph', 'preformatted', 'menu_entry_name',
+                    'menu_entry_node');
 
 my %inline_types;
 foreach my $type (@inline_types) {
@@ -2039,6 +2039,19 @@ sub element_inline_or_block($) {
 
   if ($inline_types{$current->{'type'}}) {
     return 1;
+  } elsif ($current->{'type'} eq 'argument') {
+    if (# no parent should never happen
+        !exists($current->{'parent'})
+        # not line or block command with arguments_line
+        or not exists($current->{'parent'}->{'cmdname'})
+        # non-brace commands
+        or not exists($Texinfo::Commands::brace_commands{
+                                  $current->{'parent'}->{'cmdname'}})
+        # not context brace command
+        or $Texinfo::Commands::brace_commands{
+                      $current->{'parent'}->{'cmdname'}} ne 'context') {
+      return 1;
+    }
   } else {
     my $cmdname = $current->{'cmdname'};
     if (exists($current->{'cmdname'})

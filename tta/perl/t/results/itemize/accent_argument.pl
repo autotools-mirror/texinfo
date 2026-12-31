@@ -13,7 +13,7 @@ $result_tree_text{'accent_argument'} = '*document_root C1
   *preamble
   *normal_command@itemize C3 l1
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@~ C1 l1
       *following_arg C1
@@ -26,14 +26,14 @@ $result_tree_text{'accent_argument'} = '*document_root C1
      {normal_text:item\\n}
    *normal_command@end C1 l3
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l5
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@~ C1 l5
       *argument C3
@@ -48,14 +48,14 @@ $result_tree_text{'accent_argument'} = '*document_root C1
      {normal_text:item\\n}
    *normal_command@end C1 l7
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l9
    *arguments_line C1
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      *normal_command@ringaccent C2 l9
       {space_after_cmd_before_arg: }
@@ -69,7 +69,7 @@ $result_tree_text{'accent_argument'} = '*document_root C1
      {normal_text:item\\n}
    *normal_command@end C1 l11
    |text_arg:{itemize}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
      {ignorable_space_after:\\n}

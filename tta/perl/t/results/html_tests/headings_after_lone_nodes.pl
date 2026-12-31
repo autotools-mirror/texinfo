@@ -15,7 +15,7 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -23,7 +23,7 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
@@ -32,7 +32,7 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
@@ -41,7 +41,7 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chap}
     {ignorable_space_after:\\n}
@@ -50,14 +50,14 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
  |node_number:{3}
  |target_identifier:{Qt}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Qt}
     {ignorable_space_after:\\n}
   *normal_command@subheading C1 l8
   |global_command_number:{1}
   |heading_number:{1}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:heading Qt}
     {ignorable_space_after:\\n}
@@ -69,7 +69,7 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
  |node_number:{4}
  |target_identifier:{Other}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Other}
     {ignorable_space_after:\\n}
@@ -83,7 +83,7 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
   {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@nodedescription C1 l16
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Describe Other}
     {ignorable_space_after:\\n}
@@ -102,32 +102,32 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
   *normal_command@frenchspacing C1 l22
   |global_command_number:{1}
   |misc_args:A{on}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:on}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@tex C3 l24
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *elided_rawpreformatted C1
     {raw:tex format raw\\n}
    *normal_command@end C1 l26
    |text_arg:{tex}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:tex}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@ignore C3 l28
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    {raw:in ignore\\n}
    *normal_command@end C1 l30
    |text_arg:{ignore}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:ignore}
      {ignorable_space_after:\\n}
@@ -136,12 +136,12 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
   >ignored_conditional_block<1><p:1>
    >*normal_command@iftex C3 l32
     >*arguments_line C1
-     >*line_arg C1
+     >*argument C1
       >{ignorable_leading_space:\\n}
     >{raw:in iftex\\n}
     >*normal_command@end C1 l34
     >|text_arg:{iftex}
-     >*line_arg C3
+     >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:iftex}
       >{ignorable_space_after:\\n}
@@ -149,7 +149,7 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
   *normal_command@subsubheading C1 l36
   |global_command_number:{1}
   |heading_number:{2}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Finally!}
     {ignorable_space_after:\\n}
@@ -158,7 +158,7 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
  |node_number:{5}
  |target_identifier:{Not-associated}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Not associated}
     {ignorable_space_after:\\n}
@@ -169,7 +169,7 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
   *normal_command@heading C1 l42
   |global_command_number:{1}
   |heading_number:{3}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:should not be associated}
     {ignorable_space_after:\\n}
@@ -178,20 +178,20 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
  |node_number:{6}
  |target_identifier:{2-not}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:2 not}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@quotation C3 l46
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:in quotation\\n}
    *normal_command@end C1 l48
    |text_arg:{quotation}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation}
      {ignorable_space_after:\\n}
@@ -199,7 +199,7 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
   *normal_command@heading C1 l50
   |global_command_number:{2}
   |heading_number:{4}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:should not be associated}
     {ignorable_space_after:\\n}
@@ -208,20 +208,20 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
  |node_number:{7}
  |target_identifier:{3-not}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:3 not}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@html C3 l54
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *rawpreformatted C1
     {normal_text:in html\\n}
    *normal_command@end C1 l56
    |text_arg:{html}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:html}
      {ignorable_space_after:\\n}
@@ -229,7 +229,7 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
   *normal_command@heading C1 l58
   |global_command_number:{3}
   |heading_number:{5}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:should not be associated}
     {ignorable_space_after:\\n}
@@ -238,14 +238,14 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
  |node_number:{8}
  |target_identifier:{4-not}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:4 not}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@sp C1 l62
   |misc_args:A{2}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:2}
     {ignorable_space_after:\\n}
@@ -253,7 +253,7 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
   *normal_command@heading C1 l64
   |global_command_number:{4}
   |heading_number:{6}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:should not be associated}
     {ignorable_space_after:\\n}
@@ -262,14 +262,14 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
  |node_number:{9}
  |target_identifier:{5-not}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:5 not}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l68
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *menu_entry C4 l69
     {normal_text:* }
@@ -283,7 +283,7 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
       {normal_text:\\n}
    *normal_command@end C1 l70
    |text_arg:{menu}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
      {ignorable_space_after:\\n}
@@ -291,7 +291,7 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
   *normal_command@heading C1 l72
   |global_command_number:{5}
   |heading_number:{7}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:should not be associated}
     {ignorable_space_after:\\n}
@@ -300,7 +300,7 @@ $result_tree_text{'headings_after_lone_nodes'} = '*document_root C13
  |node_number:{10}
  |target_identifier:{subnode}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:subnode}
     {ignorable_space_after:\\n}

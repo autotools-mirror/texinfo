@@ -15,7 +15,7 @@ $result_tree_text{'U_in_contain_plain_text'} = '*document_root C5
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -23,7 +23,7 @@ $result_tree_text{'U_in_contain_plain_text'} = '*document_root C5
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
@@ -33,7 +33,7 @@ $result_tree_text{'U_in_contain_plain_text'} = '*document_root C5
  |node_number:{2}
  |target_identifier:{chap}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
@@ -42,7 +42,7 @@ $result_tree_text{'U_in_contain_plain_text'} = '*document_root C5
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
     {ignorable_space_after:\\n}
@@ -75,7 +75,7 @@ $result_tree_text{'U_in_contain_plain_text'} = '*document_root C5
   |element_node:{chap}
   |index_entry:I{fn,1}
   |sortas:{ ab }
-   *line_arg C5
+   *argument C5
     {ignorable_leading_space: }
     {normal_text:aa}
     {ignorable_space_after: }
@@ -108,7 +108,7 @@ $result_tree_text{'U_in_contain_plain_text'} = '*document_root C5
   *normal_command@printindex C1 l11
   |global_command_number:{1}
   |misc_args:A{fn}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:fn}
     {ignorable_space_after:\\n}

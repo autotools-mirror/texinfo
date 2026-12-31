@@ -14,7 +14,7 @@ $result_tree_text{'documentation_examples'} = '*document_root C11
    {empty_line:\\n}
   *preamble C4
    *normal_command@settitle C1 l2
-    *line_arg C9
+    *argument C9
      {ignorable_leading_space: }
      *normal_command@email C2 l2
       *argument C4
@@ -54,7 +54,7 @@ $result_tree_text{'documentation_examples'} = '*document_root C11
  |node_number:{1}
  |target_identifier:{Top}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
     {ignorable_space_after:\\n}
@@ -62,7 +62,7 @@ $result_tree_text{'documentation_examples'} = '*document_root C11
  |section_level:{0}
  |section_number:{1}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
     {ignorable_space_after:\\n}
@@ -71,7 +71,7 @@ $result_tree_text{'documentation_examples'} = '*document_root C11
  |node_number:{2}
  |target_identifier:{chapter}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
     {ignorable_space_after:\\n}
@@ -80,7 +80,7 @@ $result_tree_text{'documentation_examples'} = '*document_root C11
  |section_level:{1}
  |section_number:{2}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter}
     {ignorable_space_after:\\n}
@@ -189,11 +189,11 @@ $result_tree_text{'documentation_examples'} = '*document_root C11
   {empty_line:\\n}
   *normal_command@indentedblock C3 l22
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *normal_command@example C3 l23
     *arguments_line C1
-     *line_arg C1
+     *argument C1
       {ignorable_leading_space:\\n}
     *preformatted C10
      *normal_command@sansserif C1 l24
@@ -224,20 +224,20 @@ $result_tree_text{'documentation_examples'} = '*document_root C11
      {normal_text:\\n}
     *normal_command@end C1 l26
     |text_arg:{example}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:example}
       {ignorable_space_after:\\n}
    *normal_command@end C1 l27
    |text_arg:{indentedblock}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:indentedblock}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@display C3 l29
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    *preformatted C2
     *normal_command@email C1 l30
@@ -250,14 +250,14 @@ $result_tree_text{'documentation_examples'} = '*document_root C11
     {normal_text:\\n}
    *normal_command@end C1 l31
    |text_arg:{display}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:display}
      {ignorable_space_after:\\n}
   {empty_line:\\n}
   *normal_command@displaymath C9 l33
    *arguments_line C1
-    *line_arg C1
+    *argument C1
      {ignorable_leading_space:\\n}
    {normal_text:\\frac}
    *balanced_braces C1 l34
@@ -278,7 +278,7 @@ $result_tree_text{'documentation_examples'} = '*document_root C11
    {normal_text:\\n}
    *normal_command@end C1 l35
    |text_arg:{displaymath}
-    *line_arg C3
+    *argument C3
      {ignorable_leading_space: }
      {normal_text:displaymath}
      {ignorable_space_after:\\n}
@@ -286,7 +286,7 @@ $result_tree_text{'documentation_examples'} = '*document_root C11
   *index_entry_command@cindex C1 l37
   |element_node:{chapter}
   |index_entry:I{cp,1}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     *normal_command@file C1 l37
      *argument C3
@@ -297,19 +297,19 @@ $result_tree_text{'documentation_examples'} = '*document_root C11
   *index_entry_command@cindex C1 l38
   |element_node:{chapter}
   |index_entry:I{cp,2}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:i2}
     {ignorable_space_after:\\n}
   {empty_line:\\n}
   *index_entry_command@vindex C1 l40
-   *line_arg C1
+   *argument C1
     {ignorable_leading_space:    \\n}
   {empty_line:\\n}
   *normal_command@documentlanguage C1 l42
   |global_command_number:{1}
   |text_arg:{fr}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:fr}
     {ignorable_space_after:\\n}
@@ -337,7 +337,7 @@ $result_tree_text{'documentation_examples'} = '*document_root C11
  |node_number:{3}
  |target_identifier:{my-node}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:my node}
     {ignorable_space_after:\\n}
@@ -346,7 +346,7 @@ $result_tree_text{'documentation_examples'} = '*document_root C11
  |section_level:{1}
  |section_number:{3}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:New node}
     {ignorable_space_after:\\n}
@@ -354,7 +354,7 @@ $result_tree_text{'documentation_examples'} = '*document_root C11
   *normal_command@documentlanguage C1 l53
   |global_command_number:{2}
   |text_arg:{pl}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:pl}
     {ignorable_space_after:\\n}
@@ -378,7 +378,7 @@ $result_tree_text{'documentation_examples'} = '*document_root C11
  |node_number:{4}
  |target_identifier:{Index}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Index}
     {ignorable_space_after:\\n}
@@ -387,7 +387,7 @@ $result_tree_text{'documentation_examples'} = '*document_root C11
  |section_level:{1}
  |section_number:{4}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Index}
     {ignorable_space_after:\\n}
@@ -395,7 +395,7 @@ $result_tree_text{'documentation_examples'} = '*document_root C11
   *normal_command@printindex C1 l62
   |global_command_number:{1}
   |misc_args:A{cp}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:cp}
     {ignorable_space_after:\\n}
@@ -404,7 +404,7 @@ $result_tree_text{'documentation_examples'} = '*document_root C11
  |node_number:{5}
  |target_identifier:{Second-appendix}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Second appendix}
     {ignorable_space_after:\\n}
@@ -413,7 +413,7 @@ $result_tree_text{'documentation_examples'} = '*document_root C11
  |section_level:{1}
  |section_number:{5}
   *arguments_line C1
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:Second appendix}
     {ignorable_space_after:\\n}

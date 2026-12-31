@@ -27,7 +27,7 @@ $result_tree_text{'comment_in_one_argument_linemacro_call'} = '*document_root C1
     {raw:c \\a\\ d\\n}
     *normal_command@end C1 l3
     |text_arg:{linemacro}
-     *line_arg C3
+     *argument C3
       {ignorable_leading_space: }
       {normal_text:linemacro}
       {ignorable_space_after:\\n}

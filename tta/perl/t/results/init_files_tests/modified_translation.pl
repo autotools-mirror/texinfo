@@ -21,7 +21,7 @@ $result_tree_text{'modified_translation'} = '*document_root C1
   *normal_command@documentlanguage C1 l3
   |global_command_number:{1}
   |text_arg:{fr}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:fr}
     {ignorable_space_after:\\n}
@@ -37,7 +37,7 @@ $result_tree_text{'modified_translation'} = '*document_root C1
   *normal_command@documentlanguage C1 l7
   |global_command_number:{2}
   |text_arg:{pt}
-   *line_arg C3
+   *argument C3
     {ignorable_leading_space: }
     {normal_text:pt}
     {ignorable_space_after:\\n}
