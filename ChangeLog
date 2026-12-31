@@ -1,3 +1,14 @@
+2026-12-31  Gavin Smith <gavinsmith0123@gmail.com>
+
+	* info/session-cmd.c (filename_for_xref) [follow-strategy="remain"]:
+	Try to load Info file in same directory with info_find_file.  This
+	prevents a non-Info file with no file extension blocking loading of
+	a manual.  For example, a reference to the "libtool" manual wouldn't
+	be blocked by a "libtool" shell script existing in the same directory
+	as the currently viewed Info file.
+	
+	Report from Vincent Lefèvre 2026-02-23.
+
 2026-12-31  Patrice Dumas  <pertusus@free.fr>
 
 	* tta/C/parsetexi/handle_commands.c (parse_rawline_command),
