@@ -278,9 +278,7 @@ sub l2h_process($$) {
         $tree = Texinfo::TreeElement::new({'type' => 'generic_container',
                                 'contents' => [@{$element->{'contents'}}]});
         while (scalar(@{$tree->{'contents'}})
-               and $tree->{'contents'}->[0]->{'type'}
-               and ($tree->{'contents'}->[0]->{'type'} eq 'empty_line_after_command'
-                   or $tree->{'contents'}->[0]->{'type'} eq 'elided_rawpreformatted'
+               and ($tree->{'contents'}->[0]->{'type'} eq 'elided_rawpreformatted'
                    or $tree->{'contents'}->[0]->{'type'} eq 'arguments_line')) {
           shift @{$tree->{'contents'}};
         }

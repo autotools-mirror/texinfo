@@ -5036,8 +5036,7 @@ sub convert_math_to_images($$$;$) {
       # remove the arguments_line element
       shift @{$tree->{'contents'}};
       if (scalar(@{$tree->{'contents'}})
-          and ($tree->{'contents'}->[0]->{'type'} eq 'elided_brace_command_arg'
-               or $tree->{'contents'}->[0]->{'type'} eq 'elided_rawpreformatted')) {
+          and $tree->{'contents'}->[0]->{'type'} eq 'elided_rawpreformatted') {
         shift @{$tree->{'contents'}};
       }
       if (exists($tree->{'contents'}->[-1]->{'cmdname'})

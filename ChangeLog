@@ -1,5 +1,15 @@
 2026-12-31  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/perl/Texinfo/Convert/LaTeX.pm (convert_math_to_images),
+	tta/perl/ext/tex4ht.pm (tex4ht_prepare): do not try to remove
+	elided_brace_command_arg from the block commands contents, as it
+	should never be there.
+
+	* tta/perl/ext/latex2html.pm (l2h_process): remove conditional on type
+	not existing anymore.
+
+2026-12-31  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/convert/convert_to_plaintext.c
 	(convert_to_plaintext_internal), tta/C/main/convert_to_text.c
 	(convert_to_text_internal), tta/C/parsetexi/separator.c

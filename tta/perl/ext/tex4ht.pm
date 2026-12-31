@@ -203,8 +203,7 @@ sub tex4ht_prepare($$) {
           $tree = Texinfo::TreeElement::new({'type' => 'generic_container',
                                 'contents' => [@{$element->{'contents'}}]});
           while (scalar(@{$tree->{'contents'}})
-              and ($tree->{'contents'}->[0]->{'type'} eq 'elided_brace_command_arg'
-                   or $tree->{'contents'}->[0]->{'type'} eq 'elided_rawpreformatted'
+              and ($tree->{'contents'}->[0]->{'type'} eq 'elided_rawpreformatted'
                    or $tree->{'contents'}->[0]->{'type'} eq 'arguments_line')) {
             shift @{$tree->{'contents'}};
           }
