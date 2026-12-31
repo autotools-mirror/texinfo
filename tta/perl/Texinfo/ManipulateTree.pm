@@ -930,14 +930,15 @@ sub _reference_to_arg($$$) {
         if (!Texinfo::Common::is_content_empty($arg)) {
           my $new = Texinfo::TreeElement::new({'type' => 'generic_container',
                                           'parent' => $current->{'parent'}});
-          # FIXME use a function, in C non_leading_trailing_indices is used
-          foreach my $content (@{$arg->{'contents'}}) {
-            if ($content->{'type'} ne 'ignorable_leading_space'
-                and $content->{'type'} ne 'ignorable_space_after'
-                and $content->{'type'} ne 'ignorable_delimiter') {
-              $content->{'parent'} = $new if (exists($content->{'parent'}));
-              push @{$new->{'contents'}}, $content;
-            }
+          my ($first_idx, $end_idx)
+            = Texinfo::Common::non_leading_trailing_indices($arg);
+          if (!defined($first_idx)) {
+            die("BUG: reference_to_arg_internal arg empty");
+          }
+          for (my $i = $first_idx; $i < $end_idx +1; $i++) {
+            my $content = $arg->{'contents'}->[$i];
+            $content->{'parent'} = $new if (exists($content->{'parent'}));
+            push @{$new->{'contents'}}, $content;
           }
           $arg->{'contents'} = undef;
           $current->{'contents'} = undef;
