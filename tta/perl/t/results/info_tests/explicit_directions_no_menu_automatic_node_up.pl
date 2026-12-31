@@ -18,7 +18,7 @@ $result_tree_text{'explicit_directions_no_menu_automatic_node_up'} = '*document_
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C4 l2 {The doc}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'explicit_directions_no_menu_automatic_node_up'} = '*document_
    *argument C3
     {ignorable_leading_space: }
     {normal_text:The doc}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:This is the documentation.\\n}
@@ -39,7 +39,7 @@ $result_tree_text{'explicit_directions_no_menu_automatic_node_up'} = '*document_
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Introduction}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@unnumbered C6 l6 {Introduction}
  |section_level:{1}
  |section_number:{2}
@@ -47,7 +47,7 @@ $result_tree_text{'explicit_directions_no_menu_automatic_node_up'} = '*document_
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Introduction}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *paragraph C1
    {normal_text:A collection of tools\\n}
   {empty_line:\\n}
@@ -70,7 +70,7 @@ $result_tree_text{'explicit_directions_no_menu_automatic_node_up'} = '*document_
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l14 {Location}
@@ -94,7 +94,7 @@ $result_tree_text{'explicit_directions_no_menu_automatic_node_up'} = '*document_
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C3 l15 {Where to get}
  |section_heading_number:{1}
  |section_level:{1}
@@ -103,7 +103,7 @@ $result_tree_text{'explicit_directions_no_menu_automatic_node_up'} = '*document_
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Where to get}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Here.\\n}

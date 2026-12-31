@@ -32,7 +32,7 @@ $result_tree_text{'menu_entry_node_comments'} = '*document_root C1
        *argument C3
         {ignorable_leading_space: }
         {raw:c}
-        {ignorable_space_after:\\n}
+        {ignorable_leading_space:\\n}
    *menu_entry C4 l3
     {normal_text:* }
     *menu_entry_node C4
@@ -50,7 +50,7 @@ $result_tree_text{'menu_entry_node_comments'} = '*document_root C1
        *argument C3
         {ignorable_leading_space: }
         {raw:c}
-        {ignorable_space_after:\\n}
+        {ignorable_leading_space:\\n}
    *menu_entry C4 l4
     {normal_text:* }
     *menu_entry_node C4
@@ -69,7 +69,7 @@ $result_tree_text{'menu_entry_node_comments'} = '*document_root C1
        *argument C3
         {ignorable_leading_space: }
         {raw:c}
-        {ignorable_space_after:\\n}
+        {ignorable_leading_space:\\n}
    *menu_entry C4 l5
     {normal_text:* }
     *menu_entry_node C5
@@ -88,13 +88,13 @@ $result_tree_text{'menu_entry_node_comments'} = '*document_root C1
        *argument C3
         {ignorable_leading_space: }
         {raw:c}
-        {ignorable_space_after:\\n}
+        {ignorable_leading_space:\\n}
    *normal_command@end C1 l6
    |text_arg:{menu}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

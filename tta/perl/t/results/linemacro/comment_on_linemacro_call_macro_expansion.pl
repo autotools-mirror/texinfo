@@ -18,7 +18,7 @@ $result_tree_text{'comment_on_linemacro_call_macro_expansion'} = '*document_root
      *argument C3
       {ignorable_leading_space: }
       {raw:lm}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
      *argument C2
       {ignorable_delimiter:{}
       {raw:a}
@@ -27,7 +27,7 @@ $result_tree_text{'comment_on_linemacro_call_macro_expansion'} = '*document_root
       {ignorable_leading_space: }
       {raw:b}
       {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:first |\\a\\|\\n}
     {raw:second |\\b\\|\\n}
     *normal_command@end C1 l4
@@ -35,7 +35,7 @@ $result_tree_text{'comment_on_linemacro_call_macro_expansion'} = '*document_root
      *argument C3
       {ignorable_leading_space: }
       {normal_text:linemacro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C4 l6
    |formal_args:A{a}
@@ -44,12 +44,12 @@ $result_tree_text{'comment_on_linemacro_call_macro_expansion'} = '*document_root
      *argument C3
       {ignorable_leading_space: }
       {raw:mymacro}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
      *argument C4
       {ignorable_delimiter:{}
       {raw:a}
       {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:macro \\a\\ text\\n}
     {raw:after arg\\n}
     *normal_command@end C1 l9
@@ -57,7 +57,7 @@ $result_tree_text{'comment_on_linemacro_call_macro_expansion'} = '*document_root
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *paragraph C4
    {normal_text:macro first |a|\\n}
@@ -87,7 +87,7 @@ $result_tree_text{'comment_on_linemacro_call_macro_expansion'} = '*document_root
     *argument C3
      {ignorable_leading_space: }
      {raw:in comment text}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {normal_text:after arg\\n}
    >SOURCEMARKS
    >macro_expansion<end;1><p:9>

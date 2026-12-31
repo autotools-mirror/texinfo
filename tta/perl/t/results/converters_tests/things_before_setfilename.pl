@@ -84,7 +84,7 @@ $result_tree_text{'things_before_setfilename'} = '*document_root C5
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:float anchor}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     *paragraph C1
      {normal_text:In float\\n}
     *normal_command@end C1 things_before_setfilename.texi:l21
@@ -92,7 +92,7 @@ $result_tree_text{'things_before_setfilename'} = '*document_root C5
      *argument C3
       {ignorable_leading_space: }
       {normal_text:float}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *paragraph C3
     {normal_text:Ref to float\\n}
@@ -118,7 +118,7 @@ $result_tree_text{'things_before_setfilename'} = '*document_root C5
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:ta}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     *paragraph C1
      {normal_text:In float\\n}
     {empty_line:\\n}
@@ -134,7 +134,7 @@ $result_tree_text{'things_before_setfilename'} = '*document_root C5
      *argument C3
       {ignorable_leading_space: }
       {normal_text:float}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@contents C1 things_before_setfilename.texi:l32
    |global_command_number:{1}
@@ -160,14 +160,14 @@ $result_tree_text{'things_before_setfilename'} = '*document_root C5
      *argument C3
       {ignorable_leading_space: }
       {normal_text:menu}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *index_entry_command@cindex C1 things_before_setfilename.texi:l38
    |index_entry:I{cp,1}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:index entry}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@printindex C1 things_before_setfilename.texi:l40
    |global_command_number:{1}
@@ -175,7 +175,7 @@ $result_tree_text{'things_before_setfilename'} = '*document_root C5
     *argument C3
      {ignorable_leading_space: }
      {normal_text:cp}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@listoffloats C1 things_before_setfilename.texi:l42
    |float_type:{Text}
@@ -183,7 +183,7 @@ $result_tree_text{'things_before_setfilename'} = '*document_root C5
     *argument C3
      {ignorable_leading_space: }
      {normal_text:Text}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *preamble C2
    *normal_command@setfilename C1 things_before_setfilename.texi:l44
@@ -191,7 +191,7 @@ $result_tree_text{'things_before_setfilename'} = '*document_root C5
     *argument C3
      {ignorable_leading_space: }
      {normal_text:things_before_setfilename.info}
-     {ignorable_space_after: \\n}
+     {ignorable_leading_space: \\n}
    {empty_line:\\n}
  *normal_command@node C1 things_before_setfilename.texi:l46 {Top}
  |node_number:{1}
@@ -200,7 +200,7 @@ $result_tree_text{'things_before_setfilename'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C2 things_before_setfilename.texi:l47 {top section}
  |section_level:{0}
  |section_number:{1}
@@ -208,7 +208,7 @@ $result_tree_text{'things_before_setfilename'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top section}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 things_before_setfilename.texi:l49 {chap}
  |node_number:{2}
@@ -217,7 +217,7 @@ $result_tree_text{'things_before_setfilename'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C6 things_before_setfilename.texi:l50 {Chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -226,7 +226,7 @@ $result_tree_text{'things_before_setfilename'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Ref to anchor\\n}

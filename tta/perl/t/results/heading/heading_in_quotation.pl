@@ -29,14 +29,14 @@ $result_tree_text{'heading_in_quotation'} = '*document_root C1
        {ignorable_delimiter:{}
        {normal_text:heading}
        {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@end C1 l5
    |text_arg:{quotation}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

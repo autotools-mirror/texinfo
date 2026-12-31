@@ -22,7 +22,7 @@ $result_tree_text{'cartouche'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:cartouche}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@cartouche C3 l5
    *arguments_line C1
@@ -33,7 +33,7 @@ $result_tree_text{'cartouche'} = '*document_root C1
        {ignorable_delimiter:{}
        {normal_text:Title of box}
        {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:Out of main text\\n}
    *normal_command@end C1 l7
@@ -41,7 +41,7 @@ $result_tree_text{'cartouche'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:cartouche}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

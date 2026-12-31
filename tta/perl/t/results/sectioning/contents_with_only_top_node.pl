@@ -20,7 +20,7 @@ $result_tree_text{'contents_with_only_top_node'} = '*document_root C2
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@contents C1 l4
   |global_command_number:{1}

@@ -21,7 +21,7 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
      {normal_text: }
      *bracketed_arg C1 l1
       {normal_text:bbbbbbbbbbbbbbbbbbbbbbb}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *multitable_body C2
     *row C2
     |row_number:{1}
@@ -42,7 +42,7 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
            {ignorable_delimiter:{}
            {normal_text:figure}
            {ignorable_delimiter:}}
-         {ignorable_space_after:\\n}
+         {ignorable_leading_space:\\n}
        {empty_line:\\n}
        *paragraph C6
         {normal_text:AAA\\n}
@@ -110,7 +110,7 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
         *argument C3
          {ignorable_leading_space: }
          {normal_text:flushright}
-         {ignorable_space_after:\\n}
+         {ignorable_leading_space:\\n}
       {empty_line:\\n}
      *normal_command@tab C8 l13
      |cell_number:{2}
@@ -125,7 +125,7 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
           {ignorable_delimiter:{}
           {normal_text:figure}
           {ignorable_delimiter:}}
-        {ignorable_space_after:\\n}
+        {ignorable_leading_space:\\n}
       {empty_line:\\n}
       *paragraph C6
        {normal_text:AAA\\n}
@@ -237,7 +237,7 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
         *argument C3
          {ignorable_leading_space: }
          {normal_text:flushright}
-         {ignorable_space_after:\\n}
+         {ignorable_leading_space:\\n}
      *normal_command@tab C2 l30
      |cell_number:{2}
       {ignorable_leading_space:\\n}
@@ -284,13 +284,13 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
         *argument C3
          {ignorable_leading_space: }
          {normal_text:flushleft}
-         {ignorable_space_after:\\n}
+         {ignorable_leading_space:\\n}
    *normal_command@end C1 l38
    |text_arg:{multitable}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:multitable}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

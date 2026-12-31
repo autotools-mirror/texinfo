@@ -23,7 +23,7 @@ $result_tree_text{'directions_buttons'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C2 l4 {top}
  |section_level:{0}
  |section_number:{1}
@@ -31,7 +31,7 @@ $result_tree_text{'directions_buttons'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l6 {chapter}
  |node_isindex:{1}
@@ -41,7 +41,7 @@ $result_tree_text{'directions_buttons'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C4 l7 {chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -50,7 +50,7 @@ $result_tree_text{'directions_buttons'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 l9
   |global_command_number:{1}
@@ -58,7 +58,7 @@ $result_tree_text{'directions_buttons'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:cp}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l11 {@code{append}ix}
  |node_number:{3}
@@ -72,7 +72,7 @@ $result_tree_text{'directions_buttons'} = '*document_root C7
       {normal_text:append}
       {ignorable_delimiter:}}
     {normal_text:ix}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@appendix C3 l12 {App}
  |section_heading_number:{A}
  |section_level:{1}
@@ -81,7 +81,7 @@ $result_tree_text{'directions_buttons'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:App}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 l14
   |element_node:{appendix}
@@ -89,7 +89,7 @@ $result_tree_text{'directions_buttons'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Here}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

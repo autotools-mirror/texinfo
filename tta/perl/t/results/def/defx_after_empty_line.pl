@@ -37,7 +37,7 @@ $result_tree_text{'defx_after_empty_line'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:g}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *inter_def_item C1
     {empty_line:\\n}
    *normal_command@deffnx C1 l3
@@ -57,7 +57,7 @@ $result_tree_text{'defx_after_empty_line'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:machin...}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l4
    |text_arg:{deffn}
     *argument C2

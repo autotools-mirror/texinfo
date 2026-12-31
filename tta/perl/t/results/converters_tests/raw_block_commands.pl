@@ -24,7 +24,7 @@ $result_tree_text{'raw_block_commands'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:html}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@xml C3 l6
     *arguments_line C1
@@ -37,7 +37,7 @@ $result_tree_text{'raw_block_commands'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:xml}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@docbook C3 l10
     *arguments_line C1
@@ -50,7 +50,7 @@ $result_tree_text{'raw_block_commands'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:docbook}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@tex C3 l14
     *arguments_line C1
@@ -71,7 +71,7 @@ $result_tree_text{'raw_block_commands'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:tex}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@latex C3 l18
     *arguments_line C1
@@ -92,7 +92,7 @@ $result_tree_text{'raw_block_commands'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:latex}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
 ';
 
 

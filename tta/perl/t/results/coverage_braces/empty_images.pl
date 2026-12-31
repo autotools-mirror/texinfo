@@ -32,7 +32,7 @@ $result_tree_text{'empty_images'} = '*document_root C1
    *argument C3
     {ignorable_delimiter:,}
     {normal_text:cc}
-    {ignorable_space_after: }
+    {ignorable_leading_space: }
    *argument C3
     {ignorable_delimiter:,}
     {normal_text:dd}

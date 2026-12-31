@@ -19,7 +19,7 @@ $result_tree_text{'test_fill_gaps_in_sectioning'} = '*document_root C6
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@chapter C2 l3 {Chap}
  |section_heading_number:{1}
@@ -30,7 +30,7 @@ $result_tree_text{'test_fill_gaps_in_sectioning'} = '*document_root C6
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@section C2 l5 {Section}
  |section_heading_number:{1.1}
@@ -41,7 +41,7 @@ $result_tree_text{'test_fill_gaps_in_sectioning'} = '*document_root C6
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Section}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@unnumberedsubsec C2 {@asis{}}
  |section_level:{3}
@@ -53,7 +53,7 @@ $result_tree_text{'test_fill_gaps_in_sectioning'} = '*document_root C6
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@subsubsection C1 l7 {There}
  |section_level:{4}
@@ -63,7 +63,7 @@ $result_tree_text{'test_fill_gaps_in_sectioning'} = '*document_root C6
    *argument C3
     {ignorable_leading_space: }
     {normal_text:There}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

@@ -18,7 +18,7 @@ $result_tree_text{'filenameconflictwithspecialelement'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C4 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'filenameconflictwithspecialelement'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@footnote C1 l4
@@ -45,7 +45,7 @@ $result_tree_text{'filenameconflictwithspecialelement'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C7 l7 {chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -54,7 +54,7 @@ $result_tree_text{'filenameconflictwithspecialelement'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Need 2 elements for separate footnotes.\\n}

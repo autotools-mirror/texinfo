@@ -19,7 +19,7 @@ $result_tree_text{'auto_top_section'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C4 l1 {Test manual}
  |section_level:{0}
  |section_number:{1}
@@ -27,7 +27,7 @@ $result_tree_text{'auto_top_section'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Test manual}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:In top node\\n}

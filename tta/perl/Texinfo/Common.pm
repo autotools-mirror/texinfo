@@ -786,8 +786,7 @@ sub non_leading_trailing_indices($) {
     my $end_idx = scalar(@{$tree->{'contents'}}) - 1;
     while ($end_idx > 0) {
       my $content = $tree->{'contents'}->[$end_idx];
-      if ($content->{'type'} eq 'ignorable_space_after'
-          or $content->{'type'} eq 'ignorable_leading_space'
+      if ($content->{'type'} eq 'ignorable_leading_space'
           or $content->{'type'} eq 'ignorable_delimiter') {
         $end_idx--;
       } elsif (exists($content->{'cmdname'})
@@ -1060,7 +1059,6 @@ sub simple_arg_text($) {
     foreach my $content (@{$element->{'contents'}}) {
       if (exists($content->{'text'})) {
         if ($content->{'type'} eq 'ignorable_leading_space'
-            or $content->{'type'} eq 'ignorable_space_after'
             or $content->{'type'} eq 'ignorable_delimiter') {
           next;
         } elsif (!defined($result)) {

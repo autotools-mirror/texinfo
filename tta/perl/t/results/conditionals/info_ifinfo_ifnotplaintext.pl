@@ -32,14 +32,14 @@ $result_tree_text{'info_ifinfo_ifnotplaintext'} = '*document_root C1
      >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:ifnotplaintext}
-      >{ignorable_space_after:\\n}
+      >{ignorable_leading_space:\\n}
    >expanded_conditional_command<end;1><p:42>
     >*normal_command@end C1 l5
     >|text_arg:{ifinfo}
      >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:ifinfo}
-      >{ignorable_space_after:\\n}
+      >{ignorable_leading_space:\\n}
 ';
 
 

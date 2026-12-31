@@ -17,7 +17,7 @@ $result_tree_text{'macro_in_ifset_set'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {raw:a}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l4
    |formal_args:A{}
@@ -26,18 +26,18 @@ $result_tree_text{'macro_in_ifset_set'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:truc}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
      *argument C3
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:truc\\n}
     *normal_command@end C1 l6
     |text_arg:{macro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >expanded_conditional_command<start;1><p:1>
@@ -46,12 +46,12 @@ $result_tree_text{'macro_in_ifset_set'} = '*document_root C1
       >*argument C3
        >{ignorable_leading_space: }
        >{normal_text:a}
-       >{ignorable_space_after:\\n}
+       >{ignorable_leading_space:\\n}
    *normal_command@unmacro C1
     *argument C3
      {ignorable_leading_space: }
      {raw:truc}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@macro C3 l10
    |formal_args:A{}
    |macro_name:{truc}
@@ -62,7 +62,7 @@ $result_tree_text{'macro_in_ifset_set'} = '*document_root C1
      >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:ifset}
-      >{ignorable_space_after:\\n}
+      >{ignorable_leading_space:\\n}
     *arguments_line C2
      *argument C2
       {ignorable_leading_space: }
@@ -70,14 +70,14 @@ $result_tree_text{'macro_in_ifset_set'} = '*document_root C1
      *argument C3
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:in ifset\\n}
     *normal_command@end C1 l12
     |text_arg:{macro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:in ifset\\n}

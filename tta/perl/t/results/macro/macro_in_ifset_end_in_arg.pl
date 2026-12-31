@@ -18,19 +18,19 @@ $result_tree_text{'macro_in_ifset_end_in_arg'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:macroone}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
      *argument C4
       {ignorable_delimiter:{}
       {raw:arg}
       {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:@end ifset\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >ignored_conditional_block<1><p:1>
@@ -39,14 +39,14 @@ $result_tree_text{'macro_in_ifset_end_in_arg'} = '*document_root C1
       >*argument C3
        >{ignorable_leading_space: }
        >{normal_text:a}
-       >{ignorable_space_after:\\n}
+       >{ignorable_leading_space:\\n}
      >{raw:@macroone{\\n}
      >*normal_command@end C1 l7
      >|text_arg:{ifset}
       >*argument C3
        >{ignorable_leading_space: }
        >{normal_text:ifset}
-       >{ignorable_space_after:\\n}
+       >{ignorable_leading_space:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:in ifset\\n}

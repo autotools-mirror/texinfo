@@ -36,7 +36,7 @@ $result_tree_text{'enumerate_and_empty_lines'} = '*document_root C1
       *argument C3
        {ignorable_leading_space: }
        {normal_text:example}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
    *normal_command@item C3 l9
    |item_number:{3}
     {ignorable_leading_space: \\n}
@@ -58,7 +58,7 @@ $result_tree_text{'enumerate_and_empty_lines'} = '*document_root C1
       *argument C3
        {ignorable_leading_space: }
        {normal_text:example}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
    *normal_command@item C3 l17
    |item_number:{5}
     {ignorable_leading_space: \\n}
@@ -73,7 +73,7 @@ $result_tree_text{'enumerate_and_empty_lines'} = '*document_root C1
       *argument C3
        {ignorable_leading_space: }
        {normal_text:quotation}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
     {empty_line:\\n}
    *normal_command@item C3 l22
    |item_number:{6}
@@ -90,13 +90,13 @@ $result_tree_text{'enumerate_and_empty_lines'} = '*document_root C1
       *argument C3
        {ignorable_leading_space: }
        {normal_text:quotation}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
    *normal_command@end C1 l27
    |text_arg:{enumerate}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:enumerate}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C3 l29
    *arguments_line C1
@@ -112,7 +112,7 @@ $result_tree_text{'enumerate_and_empty_lines'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:enumerate}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

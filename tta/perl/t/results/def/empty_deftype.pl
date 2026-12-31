@@ -43,7 +43,7 @@ $result_tree_text{'empty_deftype'} = '*document_root C1
       *def_line_arg C1
        {normal_text:x}
      {delimiter:)}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:Deftypefun.\\n}
@@ -52,7 +52,7 @@ $result_tree_text{'empty_deftype'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypefun}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@defun C3 l5
    *arguments_line C1 l5
@@ -83,7 +83,7 @@ $result_tree_text{'empty_deftype'} = '*document_root C1
       *def_line_arg C1
        {normal_text:x}
      {delimiter:)}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:Defun.\\n}
@@ -92,7 +92,7 @@ $result_tree_text{'empty_deftype'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:defun}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypemethod C3 l9
    *arguments_line C1 l9
@@ -130,7 +130,7 @@ $result_tree_text{'empty_deftype'} = '*document_root C1
       *def_line_arg C1
        {normal_text:x}
      {delimiter:)}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:Deftypemethod.\\n}
@@ -139,7 +139,7 @@ $result_tree_text{'empty_deftype'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypemethod}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@defmethod C3 l13
    *arguments_line C1 l13
@@ -174,7 +174,7 @@ $result_tree_text{'empty_deftype'} = '*document_root C1
       *def_line_arg C1
        {normal_text:x}
      {delimiter:)}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:Defmethod.\\n}
@@ -183,7 +183,7 @@ $result_tree_text{'empty_deftype'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:defmethod}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

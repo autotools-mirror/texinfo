@@ -18,14 +18,14 @@ $result_tree_text{'macro_in_brace_command'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:foo}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:foo-expansion\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l5
    |formal_args:A{}
@@ -34,21 +34,21 @@ $result_tree_text{'macro_in_brace_command'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:abar}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:bar-expansion\\n}
     *normal_command@end C1 l7
     |text_arg:{macro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *normal_command@itemize C3 l9
    *arguments_line C1
     *argument C3
      {ignorable_leading_space: }
      *normal_command@bullet l9
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@item C2 l10
    |item_number:{1}
     {ignorable_leading_space: }
@@ -83,7 +83,7 @@ $result_tree_text{'macro_in_brace_command'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

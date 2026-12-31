@@ -51,7 +51,6 @@ spaces                                    text
 
 # after @-command arguments, also after @-command opening if interrupted by
 # an @-command on an index line.
-ignorable_space_after                     text,ignorable_text
 # after opening brace, comma or @-command line, @-command without argument
 # with spaces skipped after the @-command, and after a closing brace for
 # commands with ignorable spaces after closing brace

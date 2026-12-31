@@ -21,7 +21,7 @@ $result_tree_text{'enumerate_in_style_command'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:1}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@item C2 l3
    |item_number:{1}
     {ignorable_leading_space: }
@@ -32,7 +32,7 @@ $result_tree_text{'enumerate_in_style_command'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:enumerate}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

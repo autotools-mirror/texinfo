@@ -20,7 +20,7 @@ $result_tree_text{'braces_for_line_command'} = '*document_root C1
        {normal_text:my string}
        {ignorable_delimiter:}}
      {normal_text: NEXT}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

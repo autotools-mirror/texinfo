@@ -23,7 +23,7 @@ $result_tree_text{'text_before_top_and_summarycontents_after_title'} = '*documen
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C4 l5 {top}
  |section_level:{0}
  |section_number:{1}
@@ -31,7 +31,7 @@ $result_tree_text{'text_before_top_and_summarycontents_after_title'} = '*documen
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:In top.\\n}
@@ -45,7 +45,7 @@ $result_tree_text{'text_before_top_and_summarycontents_after_title'} = '*documen
    *argument C3
     {ignorable_leading_space: }
     {normal_text:the chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@summarycontents C1 l11
   |global_command_number:{1}

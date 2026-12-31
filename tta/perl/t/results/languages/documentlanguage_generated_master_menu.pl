@@ -17,7 +17,7 @@ $result_tree_text{'documentlanguage_generated_master_menu'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:pt}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@documentlanguage C1 l3
    |global_command_number:{2}
@@ -25,7 +25,7 @@ $result_tree_text{'documentlanguage_generated_master_menu'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:de}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l5 {Top}
  |node_number:{1}
@@ -34,7 +34,7 @@ $result_tree_text{'documentlanguage_generated_master_menu'} = '*document_root C1
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C2 l6 {top}
  |section_level:{0}
  |section_number:{1}
@@ -42,7 +42,7 @@ $result_tree_text{'documentlanguage_generated_master_menu'} = '*document_root C1
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@part C2 l8 {Part I}
  |global_command_number:{1}
@@ -52,7 +52,7 @@ $result_tree_text{'documentlanguage_generated_master_menu'} = '*document_root C1
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Part I}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l10 {chapter}
  |node_number:{2}
@@ -61,7 +61,7 @@ $result_tree_text{'documentlanguage_generated_master_menu'} = '*document_root C1
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C4 l11 {Chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -70,7 +70,7 @@ $result_tree_text{'documentlanguage_generated_master_menu'} = '*document_root C1
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@documentlanguage C1 l13
   |global_command_number:{3}
@@ -78,7 +78,7 @@ $result_tree_text{'documentlanguage_generated_master_menu'} = '*document_root C1
    *argument C3
     {ignorable_leading_space: }
     {normal_text:fr}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@part C2 l15 {Part II}
  |global_command_number:{2}
@@ -88,7 +88,7 @@ $result_tree_text{'documentlanguage_generated_master_menu'} = '*document_root C1
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Part II}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l17 {other chap}
  |node_number:{3}
@@ -97,7 +97,7 @@ $result_tree_text{'documentlanguage_generated_master_menu'} = '*document_root C1
    *argument C3
     {ignorable_leading_space: }
     {normal_text:other chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C4 l18 {Other chap}
  |section_heading_number:{2}
  |section_level:{1}
@@ -106,7 +106,7 @@ $result_tree_text{'documentlanguage_generated_master_menu'} = '*document_root C1
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Other chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@documentlanguage C1 l20
   |global_command_number:{4}
@@ -114,7 +114,7 @@ $result_tree_text{'documentlanguage_generated_master_menu'} = '*document_root C1
    *argument C3
     {ignorable_leading_space:  }
     {normal_text:hr}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l22 {appendix}
  |node_number:{4}
@@ -123,7 +123,7 @@ $result_tree_text{'documentlanguage_generated_master_menu'} = '*document_root C1
    *argument C3
     {ignorable_leading_space: }
     {normal_text:appendix}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@appendix C1 l23 {App}
  |section_heading_number:{A}
  |section_level:{1}
@@ -132,7 +132,7 @@ $result_tree_text{'documentlanguage_generated_master_menu'} = '*document_root C1
    *argument C3
     {ignorable_leading_space: }
     {normal_text:App}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

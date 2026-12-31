@@ -18,7 +18,7 @@ $result_tree_text{'macro_end_call_in_ignored_raw'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:startraw}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:@tex\\n}
     {raw:inT\\n}
     *normal_command@end C1 l4
@@ -26,7 +26,7 @@ $result_tree_text{'macro_end_call_in_ignored_raw'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >macro_expansion<start;1><p:1>
@@ -48,7 +48,7 @@ $result_tree_text{'macro_end_call_in_ignored_raw'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:tex}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
 ';
 
 

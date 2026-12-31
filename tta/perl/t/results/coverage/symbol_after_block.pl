@@ -22,7 +22,7 @@ $result_tree_text{'symbol_after_block'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:html. On the line.}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@html C3 l5
     *arguments_line C1
@@ -37,7 +37,7 @@ $result_tree_text{'symbol_after_block'} = '*document_root C1
       {normal_text:html}
       *normal_command@@
       {normal_text: On the line.}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:Verbatim:\\n}
@@ -52,7 +52,7 @@ $result_tree_text{'symbol_after_block'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:verbatim;}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@verbatim C3 l15
    *arguments_line C1
@@ -65,7 +65,7 @@ $result_tree_text{'symbol_after_block'} = '*document_root C1
      {ignorable_leading_space: }
      {normal_text:verbatim}
      *normal_command@@
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Table:\\n}
@@ -75,14 +75,14 @@ $result_tree_text{'symbol_after_block'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      *normal_command@emph l21
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *table_entry C2
     *table_term C1
      *normal_command@item C1 l22
       *argument C3
        {ignorable_leading_space: }
        {normal_text:a}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
     *table_definition C1
      *paragraph C1
       {normal_text:l--ine\\n}
@@ -91,21 +91,21 @@ $result_tree_text{'symbol_after_block'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:table+}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@table C3 l26
    *arguments_line C1
     *argument C3
      {ignorable_leading_space: }
      *normal_command@emph l26
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *table_entry C2
     *table_term C1
      *normal_command@item C1 l27
       *argument C3
        {ignorable_leading_space: }
        {normal_text:a}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
     *table_definition C1
      *paragraph C1
       {normal_text:l--ine\\n}
@@ -115,7 +115,7 @@ $result_tree_text{'symbol_after_block'} = '*document_root C1
      {ignorable_leading_space: }
      {normal_text:table}
      *normal_command@@
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Itemize:\\n}
@@ -125,7 +125,7 @@ $result_tree_text{'symbol_after_block'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      *normal_command@bullet l33
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@item C2 l34
    |item_number:{1}
     {ignorable_leading_space: }
@@ -136,14 +136,14 @@ $result_tree_text{'symbol_after_block'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize\'\'}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l37
    *arguments_line C1
     *argument C3
      {ignorable_leading_space: }
      *normal_command@bullet l37
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@item C2 l38
    |item_number:{1}
     {ignorable_leading_space: }
@@ -155,7 +155,7 @@ $result_tree_text{'symbol_after_block'} = '*document_root C1
      {ignorable_leading_space: }
      {normal_text:itemize}
      *normal_command@@
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Multitable:\\n}
@@ -170,7 +170,7 @@ $result_tree_text{'symbol_after_block'} = '*document_root C1
       *argument C3
        {ignorable_leading_space: }
        {normal_text:6 7}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
    *multitable_head C1
     *row C2
     |row_number:{1}
@@ -202,7 +202,7 @@ $result_tree_text{'symbol_after_block'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:multitable^}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@multitable C4 l48
   |max_columns:{2}
@@ -214,7 +214,7 @@ $result_tree_text{'symbol_after_block'} = '*document_root C1
       *argument C3
        {ignorable_leading_space: }
        {normal_text:6 7}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
    *multitable_head C1
     *row C2
     |row_number:{1}
@@ -247,7 +247,7 @@ $result_tree_text{'symbol_after_block'} = '*document_root C1
      {ignorable_leading_space: }
      {normal_text:multitable}
      *normal_command@{
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Flushleft:\\n}
@@ -263,7 +263,7 @@ $result_tree_text{'symbol_after_block'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:flushleft!}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@flushleft C3 l59
    *arguments_line C1
@@ -277,7 +277,7 @@ $result_tree_text{'symbol_after_block'} = '*document_root C1
      {ignorable_leading_space: }
      {normal_text:flushleft}
      *normal_command@@
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Copying:\\n}
@@ -293,7 +293,7 @@ $result_tree_text{'symbol_after_block'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:copying*}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@copying C3 l69
    *arguments_line C1
@@ -307,7 +307,7 @@ $result_tree_text{'symbol_after_block'} = '*document_root C1
      {ignorable_leading_space: }
      {normal_text:copying}
      *normal_command@@
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

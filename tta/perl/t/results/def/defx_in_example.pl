@@ -41,7 +41,7 @@ $result_tree_text{'defx_in_example'} = '*document_root C1
       *def_arg C1
        *def_line_arg C1
         {normal_text:g}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     *normal_command@deffnx C1 l3
     |def_command:{deffn}
     |index_entry:I{fn,2}
@@ -59,19 +59,19 @@ $result_tree_text{'defx_in_example'} = '*document_root C1
       *def_arg C1
        *def_line_arg C1
         {normal_text:machin...}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     *normal_command@end C1 l4
     |text_arg:{deffn}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:deffn}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *normal_command@end C1 l5
    |text_arg:{example}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

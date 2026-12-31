@@ -20,7 +20,7 @@ $result_tree_text{'ref_to_top'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:ToP}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C3 l3 {top}
  |section_level:{0}
  |section_number:{1}
@@ -28,7 +28,7 @@ $result_tree_text{'ref_to_top'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l5

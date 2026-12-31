@@ -28,7 +28,7 @@ $result_tree_text{'float_in_block_commands'} = '*document_root C1
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:in example}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     *normal_command@caption C1 l3
      *argument C3
       {ignorable_delimiter:{}
@@ -43,13 +43,13 @@ $result_tree_text{'float_in_block_commands'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:float}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *normal_command@end C1 l5
    |text_arg:{example}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@quotation C3 l7
    *arguments_line C1
@@ -68,7 +68,7 @@ $result_tree_text{'float_in_block_commands'} = '*document_root C1
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:in quotation}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     *normal_command@caption C1 l9
      *argument C3
       {ignorable_delimiter:{}
@@ -81,13 +81,13 @@ $result_tree_text{'float_in_block_commands'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:float}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *normal_command@end C1 l11
    |text_arg:{quotation}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@cartouche C3 l13
    *arguments_line C1
@@ -106,7 +106,7 @@ $result_tree_text{'float_in_block_commands'} = '*document_root C1
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:in cartouche}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     *normal_command@caption C1 l15
      *argument C3
       {ignorable_delimiter:{}
@@ -119,13 +119,13 @@ $result_tree_text{'float_in_block_commands'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:float}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *normal_command@end C1 l17
    |text_arg:{cartouche}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:cartouche}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
 ';
 

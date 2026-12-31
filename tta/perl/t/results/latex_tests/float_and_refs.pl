@@ -18,7 +18,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C2 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {chapter}
  |node_number:{2}
@@ -35,7 +35,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C8 l5 {chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -44,7 +44,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@float C7 l7
   |float_number:{1.1}
@@ -58,7 +58,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:no type}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:no type\\n}
    *normal_command@caption C1 l9
@@ -80,7 +80,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     *argument C3
      {ignorable_leading_space: }
      {normal_text:float}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@float C7 l13
   |float_number:{1.1}
@@ -95,7 +95,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:with type}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:Something with\\n}
    *normal_command@caption C1 l15
@@ -117,7 +117,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     *argument C3
      {ignorable_leading_space: }
      {normal_text:float}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@float C7 l19
   |float_number:{1.1}
@@ -132,7 +132,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:my figure}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:In figure\\n}
    *normal_command@caption C1 l21
@@ -154,7 +154,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
     *argument C3
      {ignorable_leading_space: }
      {normal_text:float}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@chapter C8 l25 {refs}
  |section_heading_number:{2}
@@ -165,7 +165,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:refs}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C10
    *normal_command@xref C1 l27
@@ -416,7 +416,7 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:lists}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@listoffloats C1 l47
   |float_type:{}
@@ -429,14 +429,14 @@ $result_tree_text{'float_and_refs'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Figure}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *normal_command@listoffloats C1 l49
   |float_type:{Thing}
   |global_command_number:{3}
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Thing}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
 ';
 

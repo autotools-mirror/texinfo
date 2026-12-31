@@ -25,7 +25,7 @@ $result_tree_text{'listoffloats_with_commands'} = '*document_root C1
      *argument C1
       {normal_text:e}
     {normal_text:me}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

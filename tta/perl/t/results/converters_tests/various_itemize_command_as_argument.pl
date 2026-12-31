@@ -18,7 +18,7 @@ $result_tree_text{'various_itemize_command_as_argument'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C2 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'various_itemize_command_as_argument'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {chap}
  |node_number:{2}
@@ -35,7 +35,7 @@ $result_tree_text{'various_itemize_command_as_argument'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C16 l5 {Chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -44,14 +44,14 @@ $result_tree_text{'various_itemize_command_as_argument'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l7
    *arguments_line C1
     *argument C3
      {ignorable_leading_space: }
      *normal_command@inlineraw l7
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@item C2 l8
    |item_number:{1}
     {ignorable_leading_space: }
@@ -62,14 +62,14 @@ $result_tree_text{'various_itemize_command_as_argument'} = '*document_root C5
     *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@itemize C4 l11
    *arguments_line C1
     *argument C3
      {ignorable_leading_space: }
      *normal_command@image l11
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@item C2 l12
    |item_number:{1}
     {ignorable_leading_space: }
@@ -85,14 +85,14 @@ $result_tree_text{'various_itemize_command_as_argument'} = '*document_root C5
     *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@itemize C4 l16
    *arguments_line C1
     *argument C3
      {ignorable_leading_space: }
      *normal_command@footnote l16
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@item C2 l17
    |item_number:{1}
     {ignorable_leading_space: }
@@ -113,14 +113,14 @@ $result_tree_text{'various_itemize_command_as_argument'} = '*document_root C5
     *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l25
    *arguments_line C1
     *argument C3
      {ignorable_leading_space: }
      *normal_command@caption l25
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@item C2 l26
    |item_number:{1}
     {ignorable_leading_space: }
@@ -131,14 +131,14 @@ $result_tree_text{'various_itemize_command_as_argument'} = '*document_root C5
     *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@itemize C4 l29
    *arguments_line C1
     *argument C3
      {ignorable_leading_space: }
      *normal_command@math l29
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@item C2 l30
    |item_number:{1}
     {ignorable_leading_space: }
@@ -164,14 +164,14 @@ $result_tree_text{'various_itemize_command_as_argument'} = '*document_root C5
     *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@itemize C4 l37
    *arguments_line C1
     *argument C3
      {ignorable_leading_space: }
      *normal_command@anchor l37
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@item C2 l38
    |item_number:{1}
     {ignorable_leading_space: }
@@ -187,14 +187,14 @@ $result_tree_text{'various_itemize_command_as_argument'} = '*document_root C5
     *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l42
    *arguments_line C1
     *argument C3
      {ignorable_leading_space: }
      *normal_command@verb l42
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@item C2 l43
    |item_number:{1}
     {ignorable_leading_space: }
@@ -205,7 +205,7 @@ $result_tree_text{'various_itemize_command_as_argument'} = '*document_root C5
     *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
 ';
 

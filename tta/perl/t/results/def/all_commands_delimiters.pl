@@ -108,13 +108,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:last}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l3
    |text_arg:{deffn}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deffn}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@defvr C2 l5
    *arguments_line C1 l5
@@ -201,13 +201,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:last}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l7
    |text_arg:{defvr}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:defvr}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypefn C2 l9
    *arguments_line C1 l9
@@ -254,13 +254,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
          {normal_text:bar}
          {ignorable_delimiter:}}
      {delimiter:)}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l10
    |text_arg:{deftypefn}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypefn}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypefn C2 l12
    *arguments_line C1 l12
@@ -379,13 +379,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_typearg C1
       *def_line_arg C1
        {normal_text:last}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l14
    |text_arg:{deftypefn}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypefn}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypefn C2 l16
    *arguments_line C1 l16
@@ -409,13 +409,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_typearg C1
       *bracketed_arg C1 l16
        {normal_text:[something}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l17
    |text_arg:{deftypefn}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypefn}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypefn C2 l19
    *arguments_line C1 l19
@@ -493,13 +493,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_typearg C1
       *def_line_arg C1
        {normal_text:end}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l21
    |text_arg:{deftypefn}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypefn}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypevr C2 l23
    *arguments_line C1 l23
@@ -582,13 +582,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:last}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l25
    |text_arg:{deftypevr}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypevr}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftp C2 l27
    *arguments_line C1 l27
@@ -675,13 +675,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_typearg C1
       *def_line_arg C1
        {normal_text:last}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l29
    |text_arg:{deftp}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftp}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@defcv C2 l31
    *arguments_line C1 l31
@@ -764,13 +764,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:last}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l33
    |text_arg:{defcv}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:defcv}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypecv C2 l35
    *arguments_line C1 l35
@@ -861,13 +861,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:last}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l37
    |text_arg:{deftypecv}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypecv}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@defop C2 l39
    *arguments_line C1 l39
@@ -950,13 +950,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:last}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l41
    |text_arg:{defop}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:defop}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypeop C2 l43
    *arguments_line C1 l43
@@ -1047,13 +1047,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_typearg C1
       *def_line_arg C1
        {normal_text:last}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l45
    |text_arg:{deftypeop}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypeop}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypeop C2 l47
    *arguments_line C1 l47
@@ -1089,13 +1089,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:arg}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l48
    |text_arg:{deftypeop}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypeop}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypeop C2 l50
    *arguments_line C1 l50
@@ -1131,13 +1131,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:arg}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l51
    |text_arg:{deftypeop}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypeop}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypeop C2 l53
    *arguments_line C1 l53
@@ -1173,13 +1173,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:arg}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l54
    |text_arg:{deftypeop}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypeop}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypeop C2 l56
    *arguments_line C1 l56
@@ -1215,13 +1215,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:arg}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l57
    |text_arg:{deftypeop}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypeop}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypeop C2 l59
    *arguments_line C1 l59
@@ -1257,13 +1257,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:arg}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l60
    |text_arg:{deftypeop}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypeop}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypeop C2 l62
    *arguments_line C1 l62
@@ -1299,13 +1299,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:arg}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l63
    |text_arg:{deftypeop}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypeop}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypeop C2 l65
    *arguments_line C1 l65
@@ -1341,13 +1341,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:arg}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l66
    |text_arg:{deftypeop}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypeop}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypeop C2 l68
    *arguments_line C1 l68
@@ -1383,13 +1383,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:arg}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l69
    |text_arg:{deftypeop}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypeop}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypeop C2 l71
    *arguments_line C1 l71
@@ -1425,13 +1425,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:arg}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l72
    |text_arg:{deftypeop}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypeop}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypeop C2 l74
    *arguments_line C1 l74
@@ -1467,13 +1467,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:arg}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l75
    |text_arg:{deftypeop}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypeop}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypeop C2 l77
    *arguments_line C1 l77
@@ -1509,13 +1509,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:arg}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l78
    |text_arg:{deftypeop}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypeop}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypeop C2 l80
    *arguments_line C1 l80
@@ -1551,13 +1551,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:arg}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l81
    |text_arg:{deftypeop}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypeop}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypeop C2 l83
    *arguments_line C1 l83
@@ -1593,13 +1593,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:arg}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l84
    |text_arg:{deftypeop}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypeop}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypeop C2 l86
    *arguments_line C1 l86
@@ -1638,13 +1638,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_name C1
       *def_line_arg C1
        {normal_text:name}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l87
    |text_arg:{deftypeop}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypeop}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@defun C2 l89
    *arguments_line C1 l89
@@ -1673,13 +1673,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:arguments}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l90
    |text_arg:{defun}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:defun}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deffn C2 l92
    *arguments_line C1 l92
@@ -1719,13 +1719,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
          {ignorable_delimiter:{}
          {normal_text:A4}
          {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l93
    |text_arg:{deffn}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deffn}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deffn C2 l95
    *arguments_line C1 l95
@@ -1765,13 +1765,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
          {ignorable_delimiter:{}
          {normal_text:A4}
          {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l96
    |text_arg:{deffn}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deffn}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@defvr C2 l98
    *arguments_line C1 l98
@@ -1811,13 +1811,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
          {ignorable_delimiter:{}
          {normal_text:A4}
          {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l99
    |text_arg:{defvr}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:defvr}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@defvr C2 l101
    *arguments_line C1 l101
@@ -1857,13 +1857,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
          {ignorable_delimiter:{}
          {normal_text:A4}
          {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l102
    |text_arg:{defvr}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:defvr}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypefn C2 l104
    *arguments_line C1 l104
@@ -1911,13 +1911,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
          {ignorable_delimiter:{}
          {normal_text:A5}
          {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l105
    |text_arg:{deftypefn}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypefn}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypefn C2 l107
    *arguments_line C1 l107
@@ -1965,13 +1965,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
          {ignorable_delimiter:{}
          {normal_text:A5}
          {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l108
    |text_arg:{deftypefn}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypefn}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypevr C2 l110
    *arguments_line C1 l110
@@ -2019,13 +2019,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
          {ignorable_delimiter:{}
          {normal_text:A5}
          {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l111
    |text_arg:{deftypevr}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypevr}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypevr C2 l113
    *arguments_line C1 l113
@@ -2073,13 +2073,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
          {ignorable_delimiter:{}
          {normal_text:A5}
          {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l114
    |text_arg:{deftypevr}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypevr}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftp C2 l116
    *arguments_line C1 l116
@@ -2119,13 +2119,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
          {ignorable_delimiter:{}
          {normal_text:A4}
          {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l117
    |text_arg:{deftp}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftp}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftp C2 l119
    *arguments_line C1 l119
@@ -2165,13 +2165,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
          {ignorable_delimiter:{}
          {normal_text:A4}
          {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l120
    |text_arg:{deftp}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftp}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@defcv C2 l122
    *arguments_line C1 l122
@@ -2219,13 +2219,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
          {ignorable_delimiter:{}
          {normal_text:A5}
          {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l123
    |text_arg:{defcv}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:defcv}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftp C2 l125
    *arguments_line C1 l125
@@ -2273,13 +2273,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
          {ignorable_delimiter:{}
          {normal_text:A5}
          {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l126
    |text_arg:{deftp}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftp}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypecv C2 l128
    *arguments_line C1 l128
@@ -2335,13 +2335,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
          {ignorable_delimiter:{}
          {normal_text:A6}
          {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l129
    |text_arg:{deftypecv}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypecv}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypecv C2 l131
    *arguments_line C1 l131
@@ -2397,13 +2397,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
          {ignorable_delimiter:{}
          {normal_text:A6}
          {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l132
    |text_arg:{deftypecv}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypecv}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@defop C2 l134
    *arguments_line C1 l134
@@ -2451,13 +2451,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
          {ignorable_delimiter:{}
          {normal_text:A5}
          {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l135
    |text_arg:{defop}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:defop}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@defop C2 l137
    *arguments_line C1 l137
@@ -2505,13 +2505,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
          {ignorable_delimiter:{}
          {normal_text:A5}
          {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l138
    |text_arg:{defop}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:defop}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypeop C2 l140
    *arguments_line C1 l140
@@ -2567,13 +2567,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
          {ignorable_delimiter:{}
          {normal_text:A6}
          {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l141
    |text_arg:{deftypeop}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypeop}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypeop C2 l143
    *arguments_line C1 l143
@@ -2629,13 +2629,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
          {ignorable_delimiter:{}
          {normal_text:A6}
          {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l144
    |text_arg:{deftypeop}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypeop}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypefn C2 l146
    *arguments_line C1 l146
@@ -2687,13 +2687,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
          {ignorable_delimiter:{}
          {normal_text:A4}
          {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l147
    |text_arg:{deftypefn}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypefn}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypefn C2 l149
    *arguments_line C1 l149
@@ -2745,13 +2745,13 @@ $result_tree_text{'all_commands_delimiters'} = '*document_root C1
          {ignorable_delimiter:{}
          {normal_text:A4}
          {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l150
    |text_arg:{deftypefn}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypefn}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

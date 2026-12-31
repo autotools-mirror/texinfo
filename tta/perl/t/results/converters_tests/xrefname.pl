@@ -18,7 +18,7 @@ $result_tree_text{'xrefname'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C3 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'xrefname'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   {empty_line:\\n}
  *normal_command@node C3 l5 {ntiti}
@@ -36,14 +36,14 @@ $result_tree_text{'xrefname'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:ntiti}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *normal_command@xrefname C1 l6
   |global_command_number:{1}
   |heading_number:{1}
    *argument C3
     {ignorable_leading_space: }
     {normal_text:titi}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@chapter C2 l8 {chap}
  |section_heading_number:{1}
@@ -53,7 +53,7 @@ $result_tree_text{'xrefname'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l10 {chip}
  |node_number:{3}
@@ -62,7 +62,7 @@ $result_tree_text{'xrefname'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chip}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@appendix C9 l11 {app}
  |section_heading_number:{A}
  |section_level:{1}
@@ -71,7 +71,7 @@ $result_tree_text{'xrefname'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:app}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@xrefautomaticsectiontitle C1 l13
   |global_command_number:{1}
@@ -79,7 +79,7 @@ $result_tree_text{'xrefname'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:off}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l15
@@ -97,7 +97,7 @@ $result_tree_text{'xrefname'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:on}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:xrefautomaticsectiontitle on }

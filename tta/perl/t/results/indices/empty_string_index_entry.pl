@@ -18,7 +18,7 @@ $result_tree_text{'empty_string_index_entry'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@node C9 l2 {chap}
  |node_isindex:{1}
  |node_number:{2}
@@ -27,7 +27,7 @@ $result_tree_text{'empty_string_index_entry'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *index_entry_command@findex C1 l4
   |element_node:{chap}
@@ -38,14 +38,14 @@ $result_tree_text{'empty_string_index_entry'} = '*document_root C3
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@ftable C3 l6
    *arguments_line C1
     *argument C3
      {ignorable_leading_space: }
      *normal_command@code l6
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l7
@@ -57,13 +57,13 @@ $result_tree_text{'empty_string_index_entry'} = '*document_root C3
         *argument C2
          {ignorable_delimiter:{}
          {ignorable_delimiter:}}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
    *normal_command@end C1 l8
    |text_arg:{ftable}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:ftable}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@defun C3 l10
    *arguments_line C1 l10
@@ -90,7 +90,7 @@ $result_tree_text{'empty_string_index_entry'} = '*document_root C3
      {spaces: }
      *def_arg C1
       *bracketed_arg l10
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@defunx C1 l11
    |def_command:{defun}
    |element_node:{chap}
@@ -115,13 +115,13 @@ $result_tree_text{'empty_string_index_entry'} = '*document_root C3
      {spaces: }
      *def_arg C1
       *bracketed_arg l11
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l12
    |text_arg:{defun}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:defun}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 l14
   |global_command_number:{1}
@@ -129,7 +129,7 @@ $result_tree_text{'empty_string_index_entry'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:fn}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

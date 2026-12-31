@@ -20,18 +20,18 @@ $result_tree_text{'multitable_bracketed_prototype_not_closed_space_comment'} = '
      {ignorable_leading_space: }
      *bracketed_arg C3 l2
       {normal_text:a}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
       *normal_command@c C1
        *argument C3
         {ignorable_leading_space: }
         {raw:comment}
-        {ignorable_space_after:\\n}
+        {ignorable_leading_space:\\n}
    *normal_command@end C1 l3
    |text_arg:{multitable}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:multitable}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

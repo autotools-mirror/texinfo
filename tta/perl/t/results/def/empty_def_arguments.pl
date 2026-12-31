@@ -37,7 +37,7 @@ $result_tree_text{'empty_def_arguments'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:g}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@deffnx C1 l2
    |def_command:{deffn}
    |original_def_cmdname:{deffnx}
@@ -56,7 +56,7 @@ $result_tree_text{'empty_def_arguments'} = '*document_root C1
            {ignorable_delimiter:}}
          {normal_text: ule}
          {ignorable_delimiter:}}
-     {ignorable_space_after:    \\n}
+     {ignorable_leading_space:    \\n}
    *normal_command@deffnx C1 l3
    |def_command:{deffn}
    |original_def_cmdname:{deffnx}
@@ -70,7 +70,7 @@ $result_tree_text{'empty_def_arguments'} = '*document_root C1
      *def_category C1
       *def_line_arg C1
        {normal_text:aaa}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@deffnx C1 l5
    |def_command:{deffn}
    |original_def_cmdname:{deffnx}
@@ -81,14 +81,14 @@ $result_tree_text{'empty_def_arguments'} = '*document_root C1
      {spaces: }
      *def_name C1
       *bracketed_arg l5
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@deffnx C1 l6
    |def_command:{deffn}
    |original_def_cmdname:{deffnx}
     *argument C2
      *def_category C1
       *bracketed_arg l6
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@deffnx C1 l7
    |def_command:{deffn}
    |original_def_cmdname:{deffnx}
@@ -100,7 +100,7 @@ $result_tree_text{'empty_def_arguments'} = '*document_root C1
      *def_name C1
       *bracketed_arg C1 l7
        {ignorable_leading_space: }
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@deffnx C1 l8
    |def_command:{deffn}
    |original_def_cmdname:{deffnx}
@@ -108,7 +108,7 @@ $result_tree_text{'empty_def_arguments'} = '*document_root C1
      *def_category C1
       *bracketed_arg C1 l8
        {normal_text:truc}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@deffnx C1 l9
    |def_command:{deffn}
    |original_def_cmdname:{deffnx}
@@ -118,13 +118,13 @@ $result_tree_text{'empty_def_arguments'} = '*document_root C1
      {spaces: }
      *def_name C1
       *bracketed_arg l9
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l10
    |text_arg:{deffn}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deffn}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

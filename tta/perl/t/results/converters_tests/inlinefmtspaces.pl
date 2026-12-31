@@ -20,7 +20,7 @@ $result_tree_text{'inlinefmtspaces'} = '*document_root C1
      {ignorable_delimiter:{}
      {ignorable_leading_space: }
      {normal_text:plaintext}
-     {ignorable_space_after: }
+     {ignorable_leading_space: }
     *argument C6
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
@@ -38,7 +38,7 @@ $result_tree_text{'inlinefmtspaces'} = '*document_root C1
      {ignorable_delimiter:{}
      {ignorable_leading_space: }
      {normal_text:html}
-     {ignorable_space_after: }
+     {ignorable_leading_space: }
     *argument C6
      {ignorable_delimiter:,}
      {ignorable_leading_space: }

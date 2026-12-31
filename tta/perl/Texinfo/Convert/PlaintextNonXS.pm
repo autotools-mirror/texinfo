@@ -282,7 +282,6 @@ my %upper_case_commands = (
 my %ignorable_space_types;
 foreach my $type (
             'ignorable_leading_space',
-            'ignorable_space_after',
             'ignorable_delimiter',
     ) {
   $ignorable_space_types{$type} = 1;
@@ -387,6 +386,12 @@ sub pop_top_formatter($) {
   my $self = shift;
 
   my $old_command_context = pop @{$self->{'context'}};
+  # to see the text accumulated in the paragaph container that
+  # was never output:
+  #my ($result_text, undef)
+  #  = Texinfo::Convert::Paragraph::end(
+  #                   $self->{'formatters'}->[-1]->{'container'});
+  #print STDERR "REMAINING in para: '$result_text'\n";
   destroy_formatter(pop @{$self->{'formatters'}});
   pop @{$self->{'format_context'}};
   pop @{$self->{'text_element_context'}};
@@ -2900,11 +2905,12 @@ sub _convert($$) {
         _add_newline_if_needed($self);
       }
       return;
-    # ignoreable spaces
+    # ignorable spaces
     } elsif (exists($ignorable_space_types{$type})) {
       if ($type eq 'ignorable_leading_space'
           and $element->{'text'} =~ /\f/) {
         my $result = _get_form_feeds($element->{'text'});
+        #_stream_output_add_next($self, $result);
         _stream_output($self, $result);
       }
       return;

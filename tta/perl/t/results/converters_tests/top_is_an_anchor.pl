@@ -16,7 +16,7 @@ $result_tree_text{'top_is_an_anchor'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:top_is_an_anchor.info}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *normal_command@anchor C1 l3
   |target_identifier:{Top}

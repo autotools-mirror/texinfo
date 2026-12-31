@@ -20,7 +20,7 @@ $result_tree_text{'menu'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C3 l3
  |section_level:{0}
  |section_number:{1}
@@ -57,7 +57,7 @@ $result_tree_text{'menu'} = '*document_root C3
        *argument C3
         {ignorable_leading_space: }
         {normal_text:itemize}
-        {ignorable_space_after:\\n}
+        {ignorable_leading_space:\\n}
      *preformatted C2
       *normal_command@html C3 l10
        *arguments_line C1
@@ -70,7 +70,7 @@ $result_tree_text{'menu'} = '*document_root C3
         *argument C3
          {ignorable_leading_space: }
          {normal_text:html}
-         {ignorable_space_after:\\n}
+         {ignorable_leading_space:\\n}
       {normal_text:AAA\\n}
    *menu_comment C4
     *preformatted C3
@@ -91,7 +91,7 @@ $result_tree_text{'menu'} = '*document_root C3
       *argument C3
        {ignorable_leading_space: }
        {normal_text:itemize}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
     *preformatted C5
      {empty_line:\\n}
      *normal_command@html C3 l21
@@ -105,7 +105,7 @@ $result_tree_text{'menu'} = '*document_root C3
        *argument C3
         {ignorable_leading_space: }
         {normal_text:html}
-        {ignorable_space_after:\\n}
+        {ignorable_leading_space:\\n}
      {empty_line:\\n}
      {normal_text:BBB\\n}
      {empty_line:\\n}
@@ -123,7 +123,7 @@ $result_tree_text{'menu'} = '*document_root C3
       *argument C3
        {ignorable_leading_space: }
        {normal_text:itemize}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
    *menu_entry C4 l30
     {normal_text:* }
     *menu_entry_node C3
@@ -196,7 +196,7 @@ $result_tree_text{'menu'} = '*document_root C3
         *argument C3
          {ignorable_leading_space: }
          {normal_text:itemize}
-         {ignorable_space_after:\\n}
+         {ignorable_leading_space:\\n}
       *preformatted C2
        *normal_command@html C3 l43
         *arguments_line C1
@@ -209,7 +209,7 @@ $result_tree_text{'menu'} = '*document_root C3
          *argument C3
           {ignorable_leading_space: }
           {normal_text:html}
-          {ignorable_space_after:\\n}
+          {ignorable_leading_space:\\n}
        {normal_text:detailAAA\\n}
     *menu_comment C4
      *preformatted C3
@@ -230,7 +230,7 @@ $result_tree_text{'menu'} = '*document_root C3
        *argument C3
         {ignorable_leading_space: }
         {normal_text:itemize}
-        {ignorable_space_after:\\n}
+        {ignorable_leading_space:\\n}
      *preformatted C5
       {empty_line:\\n}
       *normal_command@html C3 l54
@@ -244,7 +244,7 @@ $result_tree_text{'menu'} = '*document_root C3
         *argument C3
          {ignorable_leading_space: }
          {normal_text:html}
-         {ignorable_space_after:\\n}
+         {ignorable_leading_space:\\n}
       {empty_line:\\n}
       {normal_text:detailBBB\\n}
       {empty_line:\\n}
@@ -262,7 +262,7 @@ $result_tree_text{'menu'} = '*document_root C3
        *argument C3
         {ignorable_leading_space: }
         {normal_text:itemize}
-        {ignorable_space_after:\\n}
+        {ignorable_leading_space:\\n}
     *menu_entry C4 l63
      {normal_text:* }
      *menu_entry_node C3
@@ -310,13 +310,13 @@ $result_tree_text{'menu'} = '*document_root C3
      *argument C3
       {ignorable_leading_space: }
       {normal_text:detailmenu}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *normal_command@end C1 l72
    |text_arg:{menu}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

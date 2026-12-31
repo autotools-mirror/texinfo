@@ -18,7 +18,7 @@ $result_tree_text{'kbdinputstyle'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:codekbdmacro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:@code{in code out of example @code{in nested code}}.\\n}
     {raw:@kbd{kbd out of example}.\\n}
     {raw:@code{kbd @kbd{in code}}.\\n}
@@ -36,7 +36,7 @@ $result_tree_text{'kbdinputstyle'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *paragraph C2
    *normal_command@@
@@ -48,7 +48,7 @@ $result_tree_text{'kbdinputstyle'} = '*document_root C1
    *argument C3
     {ignorable_leading_space: }
     {normal_text:code}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >macro_expansion<start;1><p:1>
@@ -167,7 +167,7 @@ $result_tree_text{'kbdinputstyle'} = '*document_root C1
      {normal_text:example}
      >SOURCEMARKS
      >macro_expansion<end;1><p:7>
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@@
@@ -179,7 +179,7 @@ $result_tree_text{'kbdinputstyle'} = '*document_root C1
    *argument C3
     {ignorable_leading_space: }
     {normal_text:example}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >macro_expansion<start;2><p:1>
@@ -295,7 +295,7 @@ $result_tree_text{'kbdinputstyle'} = '*document_root C1
      {normal_text:example}
      >SOURCEMARKS
      >macro_expansion<end;2><p:7>
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@@
@@ -307,7 +307,7 @@ $result_tree_text{'kbdinputstyle'} = '*document_root C1
    *argument C3
     {ignorable_leading_space: }
     {normal_text:distinct}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >macro_expansion<start;3><p:1>
@@ -420,7 +420,7 @@ $result_tree_text{'kbdinputstyle'} = '*document_root C1
      {normal_text:example}
      >SOURCEMARKS
      >macro_expansion<end;3><p:7>
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

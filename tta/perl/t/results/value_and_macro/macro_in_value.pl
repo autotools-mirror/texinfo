@@ -18,7 +18,7 @@ $result_tree_text{'macro_in_value'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:ab}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:a\\n}
     {raw:\\n}
     {raw:b\\n}
@@ -27,7 +27,7 @@ $result_tree_text{'macro_in_value'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@set C2
     *argument C2
@@ -36,7 +36,7 @@ $result_tree_text{'macro_in_value'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {raw:@ab}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:flagab: a\\n}

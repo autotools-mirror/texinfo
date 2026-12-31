@@ -23,38 +23,38 @@ $result_tree_text{'bad_syntax'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {raw:?}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@set C1
     *argument C3
      {ignorable_leading_space: }
      {raw::-/ hey!}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@set C1
     *argument C3
      {ignorable_leading_space: }
      {raw:a@b}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@set C1
     *argument C3
      {ignorable_leading_space: }
      {raw::-" bad}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@set C1
     *argument C3
      {ignorable_leading_space: }
      {raw:} no}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@clear C1
     *argument C3
      {ignorable_leading_space: }
      {raw:aaa ggg}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@clear C1
     *argument C3
      {ignorable_leading_space: }
      {raw:and{other}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:gurgl\\n}

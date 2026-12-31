@@ -19,7 +19,7 @@ $result_tree_text{'raw_and_comments'} = '*document_root C1
        *argument C3
         {ignorable_leading_space: }
         {raw:comment}
-        {ignorable_space_after:\\n}
+        {ignorable_leading_space:\\n}
     *rawpreformatted C1
      {normal_text:in <tex>\\n}
     *normal_command@end C1 l3
@@ -27,12 +27,12 @@ $result_tree_text{'raw_and_comments'} = '*document_root C1
      *argument C4
       {ignorable_leading_space: }
       {normal_text:tex}
-      {ignorable_space_after:  }
+      {ignorable_leading_space:  }
       *normal_command@comment C1
        *argument C3
         {ignorable_leading_space: }
         {raw:other comment}
-        {ignorable_space_after:\\n}
+        {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *paragraph C2
    {normal_text:Para\\n}
@@ -44,7 +44,7 @@ $result_tree_text{'raw_and_comments'} = '*document_root C1
        *argument C3
         {ignorable_leading_space: }
         {raw:in xml comment}
-        {ignorable_space_after:\\n}
+        {ignorable_leading_space:\\n}
     *rawpreformatted C1
      {normal_text:<in />\\n}
     *normal_command@end C1 l8
@@ -52,12 +52,12 @@ $result_tree_text{'raw_and_comments'} = '*document_root C1
      *argument C4
       {ignorable_leading_space: }
       {normal_text:xml}
-      {ignorable_space_after:  }
+      {ignorable_leading_space:  }
       *normal_command@comment C1
        *argument C3
         {ignorable_leading_space: }
         {raw:end xml comment}
-        {ignorable_space_after:\\n}
+        {ignorable_leading_space:\\n}
 ';
 
 

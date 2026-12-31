@@ -23,7 +23,7 @@ $result_tree_text{'formats_only_titles'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@enumerate C3 l5
    *arguments_line C1
@@ -37,14 +37,14 @@ $result_tree_text{'formats_only_titles'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:enumerate}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@table C3 l9
    *arguments_line C1
     *argument C3
      {ignorable_leading_space: }
      *normal_command@emph l9
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *before_item C1
     *paragraph C1
      {normal_text:before first table\\n}
@@ -53,14 +53,14 @@ $result_tree_text{'formats_only_titles'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:table}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@vtable C3 l13
    *arguments_line C1
     *argument C3
      {ignorable_leading_space: }
      *normal_command@asis l13
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *before_item C1
     *paragraph C1
      {normal_text:before first vtable\\n}
@@ -69,7 +69,7 @@ $result_tree_text{'formats_only_titles'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:vtable}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@multitable C3 l17
   |max_columns:{2}
@@ -81,7 +81,7 @@ $result_tree_text{'formats_only_titles'} = '*document_root C1
       *argument C3
        {ignorable_leading_space: }
        {normal_text:0.5 0.5}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
    *before_item C1
     *paragraph C1
      {normal_text:before first multitable\\n}
@@ -90,7 +90,7 @@ $result_tree_text{'formats_only_titles'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:multitable}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

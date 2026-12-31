@@ -18,33 +18,33 @@ $result_tree_text{'texinfo_command_alias_indirect_before'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:mystrong}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
      *argument C4
       {ignorable_delimiter:{}
       {raw:arg}
       {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:!!\\arg\\!!\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@alias C1 l5
    |misc_args:A{new|strong}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:new = strong}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@alias C1 l7
    |misc_args:A{strong|mystrong}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:strong = mystrong}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *paragraph C2
    *normal_command@strong C1 l9

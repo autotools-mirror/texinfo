@@ -16,19 +16,19 @@ $result_tree_text{'long_item'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      *normal_command@emph l1
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *table_entry C2
     *table_term C2
      *normal_command@item C1 l2
       *argument C3
        {ignorable_leading_space: }
        {normal_text:first item      aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaa}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
      *normal_command@itemx C1 l3
       *argument C3
        {ignorable_leading_space: }
        {normal_text:second itemx bbbbbbbbbbbbbbbbbbbbbbbbbbbbb b b b b b b b b b b b b b}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
     *table_definition C2
      {empty_line:\\n}
      *paragraph C1
@@ -38,7 +38,7 @@ $result_tree_text{'long_item'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:table}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

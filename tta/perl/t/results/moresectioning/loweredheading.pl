@@ -24,7 +24,7 @@ $result_tree_text{'loweredheading'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Foo}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *normal_command@heading C1 l3
   |global_command_number:{1}
   |heading_number:{1}
@@ -32,7 +32,7 @@ $result_tree_text{'loweredheading'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Bar}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@bye C1
   *argument C1
    {ignorable_leading_space:\\n}

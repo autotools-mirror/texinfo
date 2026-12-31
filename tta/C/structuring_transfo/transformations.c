@@ -182,7 +182,7 @@ fill_gaps_in_sectioning_in_document (DOCUMENT *document,
               ELEMENT *line_arg = new_element (ET_argument);
               ELEMENT *arguments_line = new_element (ET_arguments_line);
               ELEMENT *ignorable_space_after
-                = new_text_element (ET_ignorable_space_after);
+                = new_text_element (ET_ignorable_leading_space);
               ELEMENT *empty_line = new_text_element (ET_empty_line);
 
               current_section_level++;

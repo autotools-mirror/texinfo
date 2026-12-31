@@ -21,7 +21,7 @@ $result_tree_text{'no_monolithic_only_toc_out'} = '*document_root C6
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C8 no_monolithic.texi:l4 {Not monolithic}
  |section_level:{0}
  |section_number:{1}
@@ -29,7 +29,7 @@ $result_tree_text{'no_monolithic_only_toc_out'} = '*document_root C6
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Not monolithic}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Not monolitic manual}
@@ -48,7 +48,7 @@ $result_tree_text{'no_monolithic_only_toc_out'} = '*document_root C6
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 no_monolithic.texi:l10
    *arguments_line C1
@@ -69,7 +69,7 @@ $result_tree_text{'no_monolithic_only_toc_out'} = '*document_root C6
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 no_monolithic.texi:l14 {chapter}
  |node_isindex:{1}
@@ -79,7 +79,7 @@ $result_tree_text{'no_monolithic_only_toc_out'} = '*document_root C6
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C8 no_monolithic.texi:l15 {Chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -88,7 +88,7 @@ $result_tree_text{'no_monolithic_only_toc_out'} = '*document_root C6
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Chapter.\\n}
@@ -108,7 +108,7 @@ $result_tree_text{'no_monolithic_only_toc_out'} = '*document_root C6
    *argument C3
     {ignorable_leading_space: }
     {normal_text:cp}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@bye C1
   *argument C1
    {ignorable_leading_space:\\n}

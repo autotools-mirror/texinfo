@@ -18,7 +18,7 @@ $result_tree_text{'shadow_links_to_sections'} = '*document_root C12
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C2 l2 {Shadow}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'shadow_links_to_sections'} = '*document_root C12
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Shadow}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {first}
  |node_number:{2}
@@ -35,7 +35,7 @@ $result_tree_text{'shadow_links_to_sections'} = '*document_root C12
    *argument C3
     {ignorable_leading_space: }
     {normal_text:first}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C4 l5 {First chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -44,7 +44,7 @@ $result_tree_text{'shadow_links_to_sections'} = '*document_root C12
    *argument C3
     {ignorable_leading_space: }
     {normal_text:First chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l7
@@ -64,7 +64,7 @@ $result_tree_text{'shadow_links_to_sections'} = '*document_root C12
    *argument C3
     {ignorable_leading_space: }
     {normal_text:foo}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Aaaaaaaaaa.  }
@@ -86,7 +86,7 @@ $result_tree_text{'shadow_links_to_sections'} = '*document_root C12
    *argument C3
     {ignorable_leading_space: }
     {normal_text:bar}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Bbbbbbbbbbb.  }
@@ -108,7 +108,7 @@ $result_tree_text{'shadow_links_to_sections'} = '*document_root C12
    *argument C3
     {ignorable_leading_space: }
     {normal_text:two}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:CCCCCCC.\\n}
@@ -130,7 +130,7 @@ $result_tree_text{'shadow_links_to_sections'} = '*document_root C12
    *argument C3
     {ignorable_leading_space: }
     {normal_text:foo}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C4 l24 {baz}
  |section_heading_number:{4}
  |section_level:{1}
@@ -139,7 +139,7 @@ $result_tree_text{'shadow_links_to_sections'} = '*document_root C12
    *argument C3
     {ignorable_leading_space: }
     {normal_text:baz}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:LLLLLLLLLLL.\\n}
@@ -152,7 +152,7 @@ $result_tree_text{'shadow_links_to_sections'} = '*document_root C12
    *argument C3
     {ignorable_leading_space: }
     {normal_text:two}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:DDDDDDDDD.\\n}
@@ -178,7 +178,7 @@ $result_tree_text{'shadow_links_to_sections'} = '*document_root C12
       {normal_text:b}
       {ignorable_delimiter:}}
     {normal_text: after}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C4
    *normal_command@xref C1 l34

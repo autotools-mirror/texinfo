@@ -20,7 +20,7 @@ $result_tree_text{'character_and_spaces_in_node'} = '*document_root C6
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@node C1 l3 {chap nodes}
  |node_number:{2}
  |target_identifier:{chap-nodes}
@@ -46,7 +46,7 @@ $result_tree_text{'character_and_spaces_in_node'} = '*document_root C6
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@node C1 l4 {!_"#$%&\'()*+-.}
  |node_number:{3}
  |target_identifier:{_0021_005f_0022_0023_0024_0025_0026_0027_0028_0029_002a_002b_002d_002e}
@@ -72,7 +72,7 @@ $result_tree_text{'character_and_spaces_in_node'} = '*document_root C6
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:chap nodes}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@node C1 l5 {/;<=>?[\\]^_`|~}
  |node_number:{4}
  |target_identifier:{_002f_003b_003c_003d_003e_003f_005b_005c_005d_005e_005f_0060_007c_007e}
@@ -96,7 +96,7 @@ $result_tree_text{'character_and_spaces_in_node'} = '*document_root C6
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:chap nodes}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@node C1 l6 {local   node}
  |node_number:{5}
  |target_identifier:{local-node}
@@ -116,7 +116,7 @@ $result_tree_text{'character_and_spaces_in_node'} = '*document_root C6
    |normalized_target:{chap-nodes}
     {ignorable_delimiter:,}
     {normal_text:chap nodes}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

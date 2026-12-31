@@ -18,14 +18,14 @@ $result_tree_text{'macro_name_with_digit'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:macro1}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:macro1\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l5
    |formal_args:A{arg}
@@ -34,19 +34,19 @@ $result_tree_text{'macro_name_with_digit'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:macro11}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
      *argument C4
       {ignorable_delimiter:{}
       {raw:arg}
       {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:expand \\arg\\\\n}
     *normal_command@end C1 l7
     |text_arg:{macro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:expand some thing macro1\\n}

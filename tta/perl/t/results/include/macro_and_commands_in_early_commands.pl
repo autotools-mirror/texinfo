@@ -18,14 +18,14 @@ $result_tree_text{'macro_and_commands_in_early_commands'} = '*document_root C4
      *argument C3
       {ignorable_leading_space: }
       {raw:begin-file}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:macro_i--n_pass@@\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *preamble C8
    *normal_command@setfilename C1 l5
@@ -43,7 +43,7 @@ $result_tree_text{'macro_and_commands_in_early_commands'} = '*document_root C4
      >SOURCEMARKS
      >macro_expansion<end;1>
      {normal_text:texi_commands.info}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l7
    |formal_args:A{}
@@ -52,14 +52,14 @@ $result_tree_text{'macro_and_commands_in_early_commands'} = '*document_root C4
      *argument C3
       {ignorable_leading_space: }
       {raw:latin1}
-      {ignorable_space_after: \\n}
+      {ignorable_leading_space: \\n}
     {raw:ISO-8859-1@@\\n}
     *normal_command@end C1 l9
     |text_arg:{macro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@documentencoding C1 l11
    |global_command_number:{1}
@@ -77,7 +77,7 @@ $result_tree_text{'macro_and_commands_in_early_commands'} = '*document_root C4
      *normal_command@@
      >SOURCEMARKS
      >macro_expansion<end;2>
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C4 l13
    |formal_args:A{}
@@ -86,7 +86,7 @@ $result_tree_text{'macro_and_commands_in_early_commands'} = '*document_root C4
      *argument C3
       {ignorable_leading_space: }
       {raw:multiinclude}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:macro_included.texi\\n}
     {raw:@include inc_@@f--ile.texi\\n}
     *normal_command@end C1 l16
@@ -94,7 +94,7 @@ $result_tree_text{'macro_and_commands_in_early_commands'} = '*document_root C4
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l18 {Top}
  |node_number:{1}
@@ -103,7 +103,7 @@ $result_tree_text{'macro_and_commands_in_early_commands'} = '*document_root C4
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C2 l19 {top}
  |section_level:{0}
  |section_number:{1}
@@ -111,7 +111,7 @@ $result_tree_text{'macro_and_commands_in_early_commands'} = '*document_root C4
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C8 l21 {chap}
  |node_number:{2}
@@ -120,7 +120,7 @@ $result_tree_text{'macro_and_commands_in_early_commands'} = '*document_root C4
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >include<start;1><p:1>
@@ -132,7 +132,7 @@ $result_tree_text{'macro_and_commands_in_early_commands'} = '*document_root C4
      >>macro_expansion<start;3><p:1>
       >>*macro_call@multiinclude
      >{normal_text:macro_included.texi}
-     >{ignorable_space_after:\\n}
+     >{ignorable_leading_space:\\n}
   *normal_command@macro C3 macro_included.texi:l1
   |formal_args:A{}
   |macro_name:{themacro}
@@ -148,19 +148,19 @@ $result_tree_text{'macro_and_commands_in_early_commands'} = '*document_root C4
      >{normal_text:f--ile.texi}
      >>SOURCEMARKS
      >>macro_expansion<end;3><p:11>
-     >{ignorable_space_after:\\n}
+     >{ignorable_leading_space:\\n}
    *arguments_line C1
     *argument C3
      {ignorable_leading_space: }
      {raw:themacro}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {raw:in themacro\\n}
    *normal_command@end C1 macro_included.texi:l3
    |text_arg:{macro}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   *paragraph C1
    {normal_text:In included file.\\n}
    >SOURCEMARKS
@@ -184,7 +184,7 @@ $result_tree_text{'macro_and_commands_in_early_commands'} = '*document_root C4
     {normal_text:inc_}
     *normal_command@@
     {normal_text:f--ile.texi}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

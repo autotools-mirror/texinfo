@@ -21,14 +21,14 @@ $result_tree_text{'empty_macro_argument'} = '*document_root C1
      *argument C3
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:text\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:text text text text\\n}
@@ -73,14 +73,14 @@ $result_tree_text{'empty_macro_argument'} = '*document_root C1
      {ignorable_delimiter:{}
      {raw:arg}
      {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {raw:X\\arg\\X\\n}
    *normal_command@end C1 l9
    |text_arg:{macro}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:XX XX XX XxX}

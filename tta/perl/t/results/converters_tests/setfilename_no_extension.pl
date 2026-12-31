@@ -16,7 +16,7 @@ $result_tree_text{'setfilename_no_extension'} = '*document_root C4
     *argument C3
      {ignorable_leading_space: }
      {normal_text:setfilename_no_extension}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {Top}
  |node_number:{1}
@@ -25,7 +25,7 @@ $result_tree_text{'setfilename_no_extension'} = '*document_root C4
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C2 l4 {top}
  |section_level:{0}
  |section_number:{1}
@@ -33,7 +33,7 @@ $result_tree_text{'setfilename_no_extension'} = '*document_root C4
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C3 l6 {chap}
  |node_number:{2}
@@ -42,7 +42,7 @@ $result_tree_text{'setfilename_no_extension'} = '*document_root C4
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Text.\\n}

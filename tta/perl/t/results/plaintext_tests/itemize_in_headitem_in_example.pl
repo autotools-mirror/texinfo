@@ -28,7 +28,7 @@ $result_tree_text{'itemize_in_headitem_in_example'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:itemize}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *preformatted C1
     {empty_line:\\n}
    *normal_command@itemize C3 l6
@@ -48,7 +48,7 @@ $result_tree_text{'itemize_in_headitem_in_example'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:itemize}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *preformatted C1
     {empty_line:\\n}
    *normal_command@itemize C4 l11
@@ -69,7 +69,7 @@ $result_tree_text{'itemize_in_headitem_in_example'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:itemize}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *preformatted C1
     {empty_line:\\n}
    *normal_command@itemize C4 l16
@@ -94,7 +94,7 @@ $result_tree_text{'itemize_in_headitem_in_example'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:itemize}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *preformatted C1
     {empty_line:\\n}
    *normal_command@end C1 l22
@@ -102,7 +102,7 @@ $result_tree_text{'itemize_in_headitem_in_example'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

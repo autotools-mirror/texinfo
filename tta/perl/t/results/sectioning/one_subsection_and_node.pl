@@ -18,7 +18,7 @@ $result_tree_text{'one_subsection_and_node'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:one node}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@subsection C1 l2 {The subsection}
  |section_heading_number:{1}
  |section_level:{3}
@@ -27,7 +27,7 @@ $result_tree_text{'one_subsection_and_node'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:The subsection}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

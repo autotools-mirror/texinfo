@@ -21,7 +21,7 @@ $result_tree_text{'test_accents_sc_default'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C2 punctuation_small_case_accents_utf8.texi:l4 {top section}
  |section_level:{0}
  |section_number:{1}
@@ -29,7 +29,7 @@ $result_tree_text{'test_accents_sc_default'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top section}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 punctuation_small_case_accents_utf8.texi:l6 {node chap}
  |node_number:{2}
@@ -38,7 +38,7 @@ $result_tree_text{'test_accents_sc_default'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:node chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C11 punctuation_small_case_accents_utf8.texi:l7 {chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -47,7 +47,7 @@ $result_tree_text{'test_accents_sc_default'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:``in double q\'\'. `in simple q\'.\\n}

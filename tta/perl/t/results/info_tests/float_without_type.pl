@@ -20,7 +20,7 @@ $result_tree_text{'float_without_type'} = '*document_root C2
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@float C3 l4
   |float_type:{a}
@@ -39,7 +39,7 @@ $result_tree_text{'float_without_type'} = '*document_root C2
     *argument C3
      {ignorable_leading_space: }
      {normal_text:float}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@listoffloats C1 l8
   |float_type:{a}
@@ -47,7 +47,7 @@ $result_tree_text{'float_without_type'} = '*document_root C2
    *argument C3
     {ignorable_leading_space: }
     {normal_text:a}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

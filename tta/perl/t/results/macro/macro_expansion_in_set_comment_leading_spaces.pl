@@ -18,19 +18,19 @@ $result_tree_text{'macro_expansion_in_set_comment_leading_spaces'} = '*document_
      *argument C3
       {ignorable_leading_space: }
       {raw:mymac}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
      *argument C4
       {ignorable_delimiter:{}
       {raw:a}
       {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:@set flag \\a\\ @comment \\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >macro_expansion<start;1><p:1>
@@ -46,14 +46,14 @@ $result_tree_text{'macro_expansion_in_set_comment_leading_spaces'} = '*document_
     *argument C4
      {ignorable_leading_space: }
      {raw:v}
-     {ignorable_space_after: }
+     {ignorable_leading_space: }
      *normal_command@comment C1
       *argument C3
        {ignorable_leading_space:  }
        >SOURCEMARKS
        >macro_expansion<end;1><p:1>
        {raw:here}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
    {empty_line:\\n}
 ';
 

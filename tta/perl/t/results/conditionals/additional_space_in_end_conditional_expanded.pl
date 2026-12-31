@@ -27,7 +27,7 @@ $result_tree_text{'additional_space_in_end_conditional_expanded'} = '*document_r
      >*argument C3
       >{ignorable_leading_space:  }
       >{normal_text:ifnothtml}
-      >{ignorable_space_after:\\n}
+      >{ignorable_leading_space:\\n}
 ';
 
 

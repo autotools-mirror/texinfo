@@ -18,7 +18,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C2 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {@atchar {} @TeX {} @exclamdown {} @today {} @AE {} @~ {e} @ringaccent e}
  |node_number:{2}
@@ -75,7 +75,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
      {space_after_cmd_before_arg: }
      *argument C1
       {normal_text:e}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 l5 {@atchar {} @TeX {} @exclamdown {} @today {} @AE {} @~ {e} @ringaccent e}
  |section_heading_number:{1}
  |section_level:{1}
@@ -124,7 +124,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
      {space_after_cmd_before_arg: }
      *argument C1
       {normal_text:e}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l7 {s @atchar {} @TeX {} @exclamdown {} @today {} @AE {} @~ {e} @ringaccent e}
  |added_element:{1}
@@ -175,7 +175,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
      {space_after_cmd_before_arg: }
      *argument C1
       {normal_text:e}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@section C2 l7 {s @atchar {} @TeX {} @exclamdown {} @today {} @AE {} @~ {e} @ringaccent e}
  |section_heading_number:{1.1}
  |section_level:{2}
@@ -225,7 +225,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
      {space_after_cmd_before_arg: }
      *argument C1
       {normal_text:e}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l9 {@acronym {AAA, fff} @verb {. @ {} . .} @code {code} @r {r} 8.27@dmn {in}}
  |node_number:{4}
@@ -273,7 +273,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
       {ignorable_delimiter:{}
       {normal_text:in}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 l10 {@acronym {AAA, fff} @verb {. @ {} . .} @code {code} @r {r} 8.27@dmn {in}}
  |section_heading_number:{2}
  |section_level:{1}
@@ -321,7 +321,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
       {ignorable_delimiter:{}
       {normal_text:in}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l12 {s @acronym {AAA, fff} @verb {. @ {} . .} @code {code} @r {r} 8@asis{.}27@dmn {in}}
  |added_element:{1}
@@ -377,7 +377,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
       {ignorable_delimiter:{}
       {normal_text:in}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@section C2 l12 {s @acronym {AAA, fff} @verb {. @ {} . .} @code {code} @r {r} 8.27@dmn {in}}
  |section_heading_number:{2.1}
  |section_level:{2}
@@ -426,7 +426,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
       {ignorable_delimiter:{}
       {normal_text:in}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l14 {@link {@atchar {} @TeX {} @exclamdown {} @today {} @AE {} @~ {e} @ringaccent e} @ref {@acronym {AAA, fff} @verb {. @ {} . .} @code {code} @r {r} 8.27@dmn {in}}}
  |node_number:{6}
@@ -530,7 +530,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
         {normal_text:in}
         {ignorable_delimiter:}}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 l15 {@link {@atchar {} @TeX {} @exclamdown {} @today {} @AE {} @~ {e} @ringaccent e} @ref {@acronym {AAA, fff} @verb {. @ {} . .} @code {code} @r {r} 8.27@dmn {in}}}
  |section_heading_number:{3}
  |section_level:{1}
@@ -634,7 +634,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
         {normal_text:in}
         {ignorable_delimiter:}}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l17 {s @atchar {} @TeX {} @exclamdown {} @today {} @AE {} @~ {e} @ringaccent e @acronym {AAA, fff} @verb {. @ {} . .} @code {code} @r {r} 8@asis{.}27@dmn {in}}
  |added_element:{1}
@@ -734,7 +734,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
        {ignorable_delimiter:{}
        {normal_text:in}
        {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@section C2 l17 {s @link {@atchar {} @TeX {} @exclamdown {} @today {} @AE {} @~ {e} @ringaccent e} @ref {@acronym {AAA, fff} @verb {. @ {} . .} @code {code} @r {r} 8.27@dmn {in}}}
  |section_heading_number:{3.1}
  |section_level:{2}
@@ -839,7 +839,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
         {normal_text:in}
         {ignorable_delimiter:}}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l19 {@link {external, , manuuuu} @ref {,,,, This} @link {, , lman}}
  |node_number:{8}
@@ -890,7 +890,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
       {ignorable_leading_space: }
       {normal_text:lman}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 l20 {@link {external, , manuuuu} @ref {,,,, This} @link {, , lman}}
  |section_heading_number:{4}
  |section_level:{1}
@@ -941,7 +941,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
       {ignorable_leading_space: }
       {normal_text:lman}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l22 {s external This lman}
  |added_element:{1}
@@ -959,7 +959,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
     {normal_text: }
     *generic_container C1
      {normal_text:lman}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@section C3 l22 {s @link {external, , manuuuu} @ref {,,,, This} @link {, , lman}}
  |section_heading_number:{4.1}
  |section_level:{2}
@@ -1011,14 +1011,14 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
       {ignorable_leading_space: }
       {normal_text:lman}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@definfoenclose C1 l24
   |misc_args:A{phoo|;|:}
    *argument C3
     {ignorable_leading_space: }
     {normal_text:phoo,;,:}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@node C1 l25 {@phoo {aphb}}
  |node_number:{10}
  |target_identifier:{aphb}
@@ -1033,7 +1033,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
       {ignorable_delimiter:{}
       {normal_text:aphb}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 l26 {@phoo {aphb}}
  |section_heading_number:{5}
  |section_level:{1}
@@ -1049,7 +1049,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
       {ignorable_delimiter:{}
       {normal_text:aphb}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l28 {s @phoo {aphb}}
  |added_element:{1}
@@ -1067,7 +1067,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
       {ignorable_delimiter:{}
       {normal_text:aphb}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@section C2 l28 {s @phoo {aphb}}
  |section_heading_number:{5.1}
  |section_level:{2}
@@ -1084,7 +1084,7 @@ $result_tree_text{'brace_command_space_before_brace_in_node'} = '*document_root 
       {ignorable_delimiter:{}
       {normal_text:aphb}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
 ';
 

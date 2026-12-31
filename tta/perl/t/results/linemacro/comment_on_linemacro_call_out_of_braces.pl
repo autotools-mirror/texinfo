@@ -18,7 +18,7 @@ $result_tree_text{'comment_on_linemacro_call_out_of_braces'} = '*document_root C
      *argument C3
       {ignorable_leading_space: }
       {raw:lm}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
      *argument C2
       {ignorable_delimiter:{}
       {raw:a}
@@ -31,7 +31,7 @@ $result_tree_text{'comment_on_linemacro_call_out_of_braces'} = '*document_root C
       {ignorable_leading_space: }
       {raw:c}
       {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:first |\\a\\|\\n}
     {raw:second |\\b\\|\\n}
     {raw:third |\\c\\|\\n}
@@ -40,7 +40,7 @@ $result_tree_text{'comment_on_linemacro_call_out_of_braces'} = '*document_root C
      *argument C3
       {ignorable_leading_space: }
       {normal_text:linemacro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *paragraph C4
    {normal_text:first |something protected|\\n}
@@ -63,7 +63,7 @@ $result_tree_text{'comment_on_linemacro_call_out_of_braces'} = '*document_root C
     *argument C3
      {ignorable_leading_space: }
      {raw:comment {in braces}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C4
    {normal_text:first ||\\n}
@@ -80,7 +80,7 @@ $result_tree_text{'comment_on_linemacro_call_out_of_braces'} = '*document_root C
     *argument C3
      {ignorable_leading_space: }
      {raw:comment early n l m}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C5
    {normal_text:first |aaa\\n}
@@ -107,7 +107,7 @@ $result_tree_text{'comment_on_linemacro_call_out_of_braces'} = '*document_root C
     *argument C3
      {ignorable_leading_space: }
      {raw:on second {line comment}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

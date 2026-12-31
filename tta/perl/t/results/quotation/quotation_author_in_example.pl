@@ -25,20 +25,20 @@ $result_tree_text{'quotation_author_in_example'} = '*document_root C1
       *argument C3
        {ignorable_leading_space: }
        {normal_text:Some One}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
      {normal_text:A quot---ation\\n}
     *normal_command@end C1 l5
     |text_arg:{quotation}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:quotation}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *normal_command@end C1 l6
    |text_arg:{example}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

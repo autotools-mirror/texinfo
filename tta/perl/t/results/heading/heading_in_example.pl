@@ -28,13 +28,13 @@ $result_tree_text{'heading_in_example'} = '*document_root C1
        {ignorable_delimiter:{}
        {normal_text:heading}
        {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l3
    |text_arg:{example}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

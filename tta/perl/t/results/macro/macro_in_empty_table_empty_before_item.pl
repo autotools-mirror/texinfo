@@ -18,20 +18,20 @@ $result_tree_text{'macro_in_empty_table_empty_before_item'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:emptymacro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     *normal_command@end C1 l2
     |text_arg:{macro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *normal_command@table C3 l4
    *arguments_line C1
     *argument C3
      {ignorable_leading_space: }
      *normal_command@code l4
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *before_item
    >SOURCEMARKS
    >macro_expansion<start;1>
@@ -45,7 +45,7 @@ $result_tree_text{'macro_in_empty_table_empty_before_item'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:table}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

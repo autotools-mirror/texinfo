@@ -29,14 +29,14 @@ $result_tree_text{'heading_in_copying'} = '*document_root C3
         {ignorable_delimiter:{}
         {normal_text:heading}
         {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     *index_entry_command@cindex C1 l4
     |element_region:{copying}
     |index_entry:I{cp,1}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:cindex copying}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {empty_line:\\n}
     *normal_command@subheading C1 l6
     |global_command_number:{1}
@@ -51,13 +51,13 @@ $result_tree_text{'heading_in_copying'} = '*document_root C3
         {ignorable_delimiter:{}
         {normal_text:subheading}
         {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     *normal_command@end C1 l7
     |text_arg:{copying}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:copying}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l9 {Top}
  |node_number:{1}
@@ -66,7 +66,7 @@ $result_tree_text{'heading_in_copying'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@node C3 l10 {chap}
  |node_number:{2}
  |target_identifier:{chap}
@@ -74,7 +74,7 @@ $result_tree_text{'heading_in_copying'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@insertcopying C1 l12
   |global_command_number:{1}

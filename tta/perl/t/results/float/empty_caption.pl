@@ -24,7 +24,7 @@ $result_tree_text{'empty_caption'} = '*document_root C1
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:b}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:In float A, B\\n}
    *normal_command@caption C1 l3
@@ -37,7 +37,7 @@ $result_tree_text{'empty_caption'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:float}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@float C5 l6
   |float_number:{1}
@@ -51,7 +51,7 @@ $result_tree_text{'empty_caption'} = '*document_root C1
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:c}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:In float , C\\n}
    *normal_command@shortcaption C1 l8
@@ -64,7 +64,7 @@ $result_tree_text{'empty_caption'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:float}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@float C7 l11
   |float_type:{}
@@ -89,7 +89,7 @@ $result_tree_text{'empty_caption'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:float}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

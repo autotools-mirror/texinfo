@@ -16,7 +16,7 @@ $result_tree_text{'spaces_info_lost'} = '*document_root C1
     *argument C3
      {ignorable_leading_space:  }
      {normal_text:text on display line}
-     {ignorable_space_after: \\n}
+     {ignorable_leading_space: \\n}
    *preformatted C1
     {normal_text:in bad display\\n}
    *normal_command@end C1 l3
@@ -24,7 +24,7 @@ $result_tree_text{'spaces_info_lost'} = '*document_root C1
     *argument C3
      {ignorable_leading_space:  }
      {normal_text:display}
-     {ignorable_space_after: \\n}
+     {ignorable_leading_space: \\n}
   {empty_line:\\n}
   *normal_command@verbatim C3 l5
    *arguments_line C1
@@ -36,7 +36,7 @@ $result_tree_text{'spaces_info_lost'} = '*document_root C1
     *argument C3
      {ignorable_leading_space:  }
      {normal_text:verbatim}
-     {ignorable_space_after: \\n}
+     {ignorable_leading_space: \\n}
 ';
 
 

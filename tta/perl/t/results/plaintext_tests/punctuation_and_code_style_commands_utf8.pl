@@ -18,7 +18,7 @@ $result_tree_text{'punctuation_and_code_style_commands_utf8'} = '*document_root 
     *argument C3
      {ignorable_leading_space: }
      {normal_text:utf-8}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   *paragraph C18
    *normal_command@command C1 l2
     *argument C3

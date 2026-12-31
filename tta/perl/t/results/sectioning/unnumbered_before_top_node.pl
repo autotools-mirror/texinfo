@@ -21,7 +21,7 @@ This: [U0]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:before nodes}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C5 l3 {Top}
  |node_number:{1}
@@ -30,7 +30,7 @@ This: [U0]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *paragraph C1
    {normal_text:Top node\\n}
   {empty_line:\\n}

@@ -18,7 +18,7 @@ $result_tree_text{'float_long_captions'} = '*document_root C2
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@float C4 l3
   |float_number:{1}
@@ -33,7 +33,7 @@ $result_tree_text{'float_long_captions'} = '*document_root C2
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:text1}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@caption C1 l4
     *argument C3
      {ignorable_delimiter:{}
@@ -46,7 +46,7 @@ $result_tree_text{'float_long_captions'} = '*document_root C2
     *argument C3
      {ignorable_leading_space: }
      {normal_text:float}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@float C4 l7
   |float_number:{2}
@@ -61,7 +61,7 @@ $result_tree_text{'float_long_captions'} = '*document_root C2
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:text2}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@caption C1 l8
     *argument C3
      {ignorable_delimiter:{}
@@ -74,7 +74,7 @@ $result_tree_text{'float_long_captions'} = '*document_root C2
     *argument C3
      {ignorable_leading_space: }
      {normal_text:float}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@listoffloats C1 l11
   |float_type:{Text}
@@ -82,7 +82,7 @@ $result_tree_text{'float_long_captions'} = '*document_root C2
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Text}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

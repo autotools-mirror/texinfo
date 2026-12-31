@@ -18,7 +18,7 @@ $result_tree_text{'top_node_up_implicit_no_nodes'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C6 l2 {The top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'top_node_up_implicit_no_nodes'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:The top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Just a top node.\\n}
@@ -50,7 +50,7 @@ $result_tree_text{'top_node_up_implicit_no_nodes'} = '*document_root C5
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l10 {Chap}
  |node_number:{2}
@@ -59,7 +59,7 @@ $result_tree_text{'top_node_up_implicit_no_nodes'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C3 l11 {A chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -68,7 +68,7 @@ $result_tree_text{'top_node_up_implicit_no_nodes'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:A chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Without the chapter, no up node from top is generated.\\n}

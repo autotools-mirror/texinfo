@@ -26,7 +26,7 @@ NodeForward: [U1]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C4 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -34,7 +34,7 @@ NodeForward: [U1]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 l4
    *arguments_line C1
@@ -65,7 +65,7 @@ NodeForward: [U1]
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
 U1 unit{C4}{S:@chapter 1 chapter}{n:chapter}
 unit_directions:D[prev->[U0]]
@@ -85,7 +85,7 @@ NodeBack: [U0]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:part}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C3 l11 {a node after part}
  |node_number:{2}
@@ -112,7 +112,7 @@ NodeBack: [U0]
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *paragraph C1
    {normal_text:After a node after part\\n}
   {empty_line:\\n}
@@ -137,7 +137,7 @@ NodeBack: [U0]
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C1 l15 {chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -146,7 +146,7 @@ NodeBack: [U0]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
-    {ignorable_space_after: \\n}
+    {ignorable_leading_space: \\n}
 ';
 
 

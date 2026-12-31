@@ -24,7 +24,7 @@ NodeForward: [U1]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l3
    *arguments_line C1
@@ -45,7 +45,7 @@ NodeForward: [U1]
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
 U1 unit{C1}{N:chap first}
 unit_directions:D[prev->[U0]]
@@ -78,7 +78,7 @@ NodeBack: [U0]
     {normal_text:(}
     {normal_text:manual2}
     {normal_text:)}
-    {ignorable_space_after: }
+    {ignorable_leading_space: }
    *argument C6
    |manual_content:A{3|3}
     {ignorable_delimiter:,}
@@ -86,7 +86,7 @@ NodeBack: [U0]
     {normal_text:(}
     {normal_text:manual3}
     {normal_text:)}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

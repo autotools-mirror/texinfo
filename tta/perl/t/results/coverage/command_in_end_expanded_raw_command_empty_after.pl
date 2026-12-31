@@ -26,7 +26,7 @@ $result_tree_text{'command_in_end_expanded_raw_command_empty_after'} = '*documen
        *argument C2
         {ignorable_delimiter:{}
         {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
 ';
 
 

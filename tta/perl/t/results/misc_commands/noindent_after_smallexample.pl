@@ -25,7 +25,7 @@ $result_tree_text{'noindent_after_smallexample'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:smallexample}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   *normal_command@noindent l6
   {ignorable_leading_space:\\n}
   *paragraph C1

@@ -21,7 +21,7 @@ $result_tree_text{'paragraph_in_cells'} = '*document_root C1
      {normal_text:  }
      *bracketed_arg C1 l1
       {normal_text:BBB}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *multitable_body C2
     *row C2
     |row_number:{1}

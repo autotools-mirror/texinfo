@@ -92,7 +92,7 @@ $result_tree_text{'commands'} = '*document_root C1
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@majorheading C1 l10
   |global_command_number:{1}
@@ -105,7 +105,7 @@ $result_tree_text{'commands'} = '*document_root C1
       {ignorable_delimiter:{}
       {normal_text:in b}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

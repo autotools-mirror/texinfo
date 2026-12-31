@@ -28,7 +28,7 @@ $result_tree_text{'one_node_explicit_directions_anchor'} = '*document_root C2
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *paragraph C1
    {normal_text:Top node\\n}
   {empty_line:\\n}

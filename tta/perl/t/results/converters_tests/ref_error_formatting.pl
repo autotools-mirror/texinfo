@@ -753,7 +753,7 @@ $result_tree_text{'ref_error_formatting'} = '*document_root C1
     *argument C4
      {ignorable_delimiter:,}
      {normal_text:cross ref name}
-     {ignorable_space_after: }
+     {ignorable_leading_space: }
      {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@code C1 l34

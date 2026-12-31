@@ -31,7 +31,7 @@ $result_tree_text{'node_up_direction_for_top_with_manual'} = '*document_root C2
     {normal_text:dir}
     {normal_text:)}
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

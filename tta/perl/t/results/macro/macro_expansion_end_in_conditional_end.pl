@@ -18,7 +18,7 @@ $result_tree_text{'macro_expansion_end_in_conditional_end'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:beginendcond}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:@ifset flag\\n}
     {raw:Defined\\n}
     {raw:@end if\\n}
@@ -27,7 +27,7 @@ $result_tree_text{'macro_expansion_end_in_conditional_end'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@set C2
     *argument C2
@@ -36,7 +36,7 @@ $result_tree_text{'macro_expansion_end_in_conditional_end'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {raw:1}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >macro_expansion<start;1><p:1>
@@ -50,7 +50,7 @@ $result_tree_text{'macro_expansion_end_in_conditional_end'} = '*document_root C1
       >*argument C3
        >{ignorable_leading_space: }
        >{normal_text:flag}
-       >{ignorable_space_after:\\n}
+       >{ignorable_leading_space:\\n}
   *paragraph C1
    {normal_text:Defined\\n}
    >SOURCEMARKS
@@ -62,7 +62,7 @@ $result_tree_text{'macro_expansion_end_in_conditional_end'} = '*document_root C1
       >{normal_text:ifset}
       >>SOURCEMARKS
       >>macro_expansion<end;1><p:2>
-      >{ignorable_space_after:\\n}
+      >{ignorable_leading_space:\\n}
 ';
 
 

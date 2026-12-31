@@ -18,7 +18,7 @@ $result_tree_text{'nodes_after_top_before_section_texi2html_chapter'} = '*docume
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *paragraph C1
    {normal_text:Top node\\n}
   *normal_command@menu C4 l3
@@ -50,7 +50,7 @@ $result_tree_text{'nodes_after_top_before_section_texi2html_chapter'} = '*docume
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C4 l8 {chap node}
  |node_number:{2}
@@ -75,7 +75,7 @@ $result_tree_text{'nodes_after_top_before_section_texi2html_chapter'} = '*docume
    |normalized_target:{Top}
     {ignorable_delimiter:,}
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:second node\\n}
@@ -99,7 +99,7 @@ $result_tree_text{'nodes_after_top_before_section_texi2html_chapter'} = '*docume
    |normalized_target:{Top}
     {ignorable_delimiter:,}
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@subsection C1 l13 {subsection}
  |section_heading_number:{1}
  |section_level:{3}
@@ -108,7 +108,7 @@ $result_tree_text{'nodes_after_top_before_section_texi2html_chapter'} = '*docume
    *argument C3
     {ignorable_leading_space: }
     {normal_text:subsection}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

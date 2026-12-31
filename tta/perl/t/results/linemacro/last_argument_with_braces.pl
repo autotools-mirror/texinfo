@@ -18,7 +18,7 @@ $result_tree_text{'last_argument_with_braces'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:defbuiltin}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
      *argument C2
       {ignorable_delimiter:{}
       {raw:symbol}
@@ -27,7 +27,7 @@ $result_tree_text{'last_argument_with_braces'} = '*document_root C1
       {ignorable_leading_space: }
       {raw:rest}
       {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:@defline \\symbol\\ f r\\n}
     {raw:@defline expand Builtin and \\rest\\\\n}
     *normal_command@end C1 l4
@@ -35,7 +35,7 @@ $result_tree_text{'last_argument_with_braces'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:linemacro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *normal_command@defblock C10 l6
    *arguments_line C1
@@ -72,7 +72,7 @@ $result_tree_text{'last_argument_with_braces'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:r}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@defline C1 l7:@defbuiltin
    |def_command:{defline}
    |original_def_cmdname:{defline}
@@ -109,7 +109,7 @@ $result_tree_text{'last_argument_with_braces'} = '*document_root C1
       >SOURCEMARKS
       >linemacro_expansion<end;1>
        {normal_text:ument}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *def_item C1
     {empty_line:\\n}
     >SOURCEMARKS
@@ -143,7 +143,7 @@ $result_tree_text{'last_argument_with_braces'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:r}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@defline C1 l9:@defbuiltin
    |def_command:{defline}
    |original_def_cmdname:{defline}
@@ -168,7 +168,7 @@ $result_tree_text{'last_argument_with_braces'} = '*document_root C1
       *bracketed_arg l9:@defbuiltin
       >SOURCEMARKS
       >linemacro_expansion<end;2>
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *def_item C1
     {empty_line:\\n}
     >SOURCEMARKS
@@ -202,7 +202,7 @@ $result_tree_text{'last_argument_with_braces'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:r}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@defline C1 l11:@defbuiltin
    |def_command:{defline}
    |original_def_cmdname:{defline}
@@ -237,13 +237,13 @@ $result_tree_text{'last_argument_with_braces'} = '*document_root C1
       >SOURCEMARKS
       >linemacro_expansion<end;3>
        {normal_text:line}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l12
    |text_arg:{defblock}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:defblock}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

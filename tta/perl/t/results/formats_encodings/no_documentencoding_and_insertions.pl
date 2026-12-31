@@ -47,7 +47,7 @@ $result_tree_text{'no_documentencoding_and_insertions'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

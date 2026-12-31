@@ -18,14 +18,14 @@ $result_tree_text{'macro_for_ignored_line_command'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:pagemacro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:@page\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >macro_expansion<start;1><p:1>
@@ -39,7 +39,7 @@ $result_tree_text{'macro_for_ignored_line_command'} = '*document_root C1
     >SOURCEMARKS
     >macro_expansion<end;1>
     {raw:on the line}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

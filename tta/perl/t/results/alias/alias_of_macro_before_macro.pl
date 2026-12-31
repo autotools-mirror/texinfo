@@ -16,7 +16,7 @@ $result_tree_text{'alias_of_macro_before_macro'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:new = mymacro}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l3
    |formal_args:A{thearg}
@@ -25,19 +25,19 @@ $result_tree_text{'alias_of_macro_before_macro'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:mymacro}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
      *argument C4
       {ignorable_delimiter:{}
       {raw:thearg}
       {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:||\\thearg||\\n}
     *normal_command@end C1 l5
     |text_arg:{macro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:||thearg||\\n}

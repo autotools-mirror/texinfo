@@ -18,7 +18,7 @@ $result_tree_text{'verb_in_linemacro_call'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:mycommand}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
      *argument C2
       {ignorable_delimiter:{}
       {raw:a}
@@ -35,7 +35,7 @@ $result_tree_text{'verb_in_linemacro_call'} = '*document_root C1
       {ignorable_leading_space: }
       {raw:d}
       {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:first \\a\\\\n}
     {raw:second \\b\\\\n}
     {raw:third \\c\\\\n}
@@ -45,7 +45,7 @@ $result_tree_text{'verb_in_linemacro_call'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:linemacro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *normal_command@defblock C4 l8
    *arguments_line C1
@@ -109,13 +109,13 @@ $result_tree_text{'verb_in_linemacro_call'} = '*document_root C1
       >SOURCEMARKS
       >linemacro_expansion<end;1>
        {normal_text:j}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l10
    |text_arg:{defblock}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:defblock}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

@@ -18,7 +18,7 @@ $result_tree_text{'form_feeds'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C40 l3 {chapnode}
  |node_number:{2}
@@ -27,7 +27,7 @@ $result_tree_text{'form_feeds'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap\\fnode}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   {empty_line:\\f \\f\\n}
   {empty_line:\\n}
@@ -132,18 +132,18 @@ $result_tree_text{'form_feeds'} = '*document_root C3
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@center C1 l26
    *argument C3
     {ignorable_leading_space: \\f }
     {normal_text:around center}
-    {ignorable_space_after: \\f\\n}
+    {ignorable_leading_space: \\f\\n}
   *normal_command@center C1 l27
    *argument C3
     {ignorable_leading_space: }
     {normal_text:in \\fcenter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@indicateurl C1 l29
@@ -165,32 +165,32 @@ $result_tree_text{'form_feeds'} = '*document_root C3
       *bracketed_arg C3 l31
        {ignorable_leading_space: \\f}
        {normal_text:truc}
-       {ignorable_space_after: }
+       {ignorable_leading_space: }
      {spaces: }
      *def_name C1
       *bracketed_arg C3 l31
        {ignorable_leading_space: }
        {normal_text:machin}
-       {ignorable_space_after: }
+       {ignorable_leading_space: }
      {spaces:  }
      *def_arg C1
       *bracketed_arg C3 l31
        {ignorable_leading_space: }
        {normal_text:bidule}
-       {ignorable_space_after: }
+       {ignorable_leading_space: }
      {spaces:  }
      *def_arg C1
       *bracketed_arg C3 l31
        {ignorable_leading_space: \\f }
        {normal_text:chose}
-       {ignorable_space_after: \\f}
+       {ignorable_leading_space: \\f}
      {spaces: }
      *def_arg C1
       *bracketed_arg C3 l31
        {ignorable_leading_space:  }
        {normal_text:arg}
-       {ignorable_space_after:\\f }
-     {ignorable_space_after: \\f\\n}
+       {ignorable_leading_space:\\f }
+     {ignorable_leading_space: \\f\\n}
    *normal_command@deffnx C1 l32
    |def_command:{deffn}
    |element_node:{chap-node}
@@ -202,32 +202,32 @@ $result_tree_text{'form_feeds'} = '*document_root C3
       *bracketed_arg C3 l32
        {ignorable_leading_space: \\f}
        {normal_text:xtruc}
-       {ignorable_space_after: }
+       {ignorable_leading_space: }
      {spaces: }
      *def_name C1
       *bracketed_arg C3 l32
        {ignorable_leading_space: }
        {normal_text:xmachin}
-       {ignorable_space_after: }
+       {ignorable_leading_space: }
      {spaces:  }
      *def_arg C1
       *bracketed_arg C3 l32
        {ignorable_leading_space: }
        {normal_text:xbidule}
-       {ignorable_space_after: }
+       {ignorable_leading_space: }
      {spaces:  }
      *def_arg C1
       *bracketed_arg C3 l32
        {ignorable_leading_space: \\f }
        {normal_text:xchose}
-       {ignorable_space_after: \\f}
+       {ignorable_leading_space: \\f}
      {spaces: }
      *def_arg C1
       *bracketed_arg C3 l32
        {ignorable_leading_space:  }
        {normal_text:xarg}
-       {ignorable_space_after:\\f }
-     {ignorable_space_after: \\f\\n}
+       {ignorable_leading_space:\\f }
+     {ignorable_leading_space: \\f\\n}
    *def_item C1
     *paragraph C1
      {normal_text:T\\n}
@@ -236,7 +236,7 @@ $result_tree_text{'form_feeds'} = '*document_root C3
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deffn}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@float C9 l36
   |float_type:{}
@@ -281,7 +281,7 @@ $result_tree_text{'form_feeds'} = '*document_root C3
     *argument C3
      {ignorable_leading_space: }
      {normal_text:float}
-     {ignorable_space_after: \\f\\n}
+     {ignorable_leading_space: \\f\\n}
   {empty_line:\\n}
   *normal_command@float C3 l42
   |float_number:{1}
@@ -292,12 +292,12 @@ $result_tree_text{'form_feeds'} = '*document_root C3
     *argument C3
      {ignorable_leading_space: }
      {normal_text:type}
-     {ignorable_space_after: \\f}
+     {ignorable_leading_space: \\f}
     *argument C4
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:fl}
-     {ignorable_space_after: \\f\\n}
+     {ignorable_leading_space: \\f\\n}
    *paragraph C1
     {normal_text:in float\\n}
    *normal_command@end C1 l44
@@ -305,7 +305,7 @@ $result_tree_text{'form_feeds'} = '*document_root C3
     *argument C3
      {ignorable_leading_space: }
      {normal_text:float}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@listoffloats C1 l46
   |float_type:{type}
@@ -313,7 +313,7 @@ $result_tree_text{'form_feeds'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:type}
-    {ignorable_space_after: \\f\\n}
+    {ignorable_leading_space: \\f\\n}
   {empty_line:\\n}
 ';
 
@@ -462,13 +462,13 @@ aa
 
      in example
 
-                             around center
+                             around center
                                in center
 
    ‘ in indicateurl’
 
- -- truc: machin bidule chose arg
- -- xtruc: xmachin xbidule xchose xarg
+ -- truc: machin bidule chose arg
+ -- xtruc: xmachin xbidule xchose xarg
      T
 
 a float
@@ -482,11 +482,11 @@ cation
 
 in float
 
-type 1
+type 1
 
 * Menu:
 
-* type 1: fl.                            
+* type 1: fl.                            
 
    ---------- Footnotes ----------
 
@@ -687,7 +687,7 @@ See \\hyperref[anchor:chap-node]{[chapnode], page~\\pageref*{anchor:chap-node}}
 \\end{Texinfoindented}
 
 \\begin{center}
-\\par{}around center
+\\par{}around center\\par{}
 \\end{center}
 \\begin{center}
 in center
@@ -699,7 +699,7 @@ in center
 \\smallbreak
 \\noindent\\begin{tabularx}{\\linewidth}{@{}Xr}
 \\rightskip=5em plus 1 fill \\hangindent=2em \\hyphenpenalty=10000
-\\texttt{machin \\EmbracOn{}\\textnormal{\\textsl{bidule  \\par{}chose arg}}\\EmbracOff{}}& [\\par{}truc]
+\\texttt{machin \\EmbracOn{}\\textnormal{\\textsl{bidule  \\par{}chose\\par{} arg\\par{}\\par{}}}\\EmbracOff{}}& [\\par{}truc]
 \\end{tabularx}
 
 \\index[fn]{machin@\\texttt{machin}}%
@@ -707,7 +707,7 @@ in center
 \\smallbreak
 \\noindent\\begin{tabularx}{\\linewidth}{@{}Xr}
 \\rightskip=5em plus 1 fill \\hangindent=2em \\hyphenpenalty=10000
-\\texttt{xmachin \\EmbracOn{}\\textnormal{\\textsl{xbidule  \\par{}xchose xarg}}\\EmbracOff{}}& [\\par{}xtruc]
+\\texttt{xmachin \\EmbracOn{}\\textnormal{\\textsl{xbidule  \\par{}xchose\\par{} xarg\\par{}\\par{}}}\\EmbracOff{}}& [\\par{}xtruc]
 \\end{tabularx}
 
 \\index[fn]{xmachin@\\texttt{xmachin}}%

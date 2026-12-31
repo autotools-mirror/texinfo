@@ -18,7 +18,7 @@ $result_tree_text{'two_nodes_between_chapters_texi2html'} = '*document_root C8
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C4 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'two_nodes_between_chapters_texi2html'} = '*document_root C8
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 l4
    *arguments_line C1
@@ -67,7 +67,7 @@ $result_tree_text{'two_nodes_between_chapters_texi2html'} = '*document_root C8
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l10 {chapter 1}
  |node_number:{2}
@@ -94,7 +94,7 @@ $result_tree_text{'two_nodes_between_chapters_texi2html'} = '*document_root C8
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 l11 {chapter c1}
  |section_heading_number:{1}
  |section_level:{1}
@@ -103,7 +103,7 @@ $result_tree_text{'two_nodes_between_chapters_texi2html'} = '*document_root C8
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter c1}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C2 l13 {node between chapters}
  |node_number:{3}
@@ -112,7 +112,7 @@ $result_tree_text{'two_nodes_between_chapters_texi2html'} = '*document_root C8
    *argument C3
     {ignorable_leading_space: }
     {normal_text:node between chapters}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l15 {chapter 2}
  |node_number:{4}
@@ -121,7 +121,7 @@ $result_tree_text{'two_nodes_between_chapters_texi2html'} = '*document_root C8
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter 2}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C1 l16 {chapter c2}
  |section_heading_number:{2}
  |section_level:{1}
@@ -130,7 +130,7 @@ $result_tree_text{'two_nodes_between_chapters_texi2html'} = '*document_root C8
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter c2}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

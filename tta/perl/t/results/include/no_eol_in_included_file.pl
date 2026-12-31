@@ -20,7 +20,7 @@ $result_tree_text{'no_eol_in_included_file'} = '*document_root C1
      >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:include_noeol.texi}
-      >{ignorable_space_after:\\n}
+      >{ignorable_leading_space:\\n}
    {normal_text:AA\\n}
    >SOURCEMARKS
    >include<end;1><p:3>

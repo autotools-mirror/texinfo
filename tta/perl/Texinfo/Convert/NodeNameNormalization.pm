@@ -90,7 +90,6 @@ my %ignored_text_types;
 foreach my $type (
             'spaces_before_paragraph',
             'ignorable_leading_space',
-            'ignorable_space_after',
             'ignorable_delimiter',
     ) {
   $ignored_text_types{$type} = 1;

@@ -19,7 +19,7 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C2 l1 {otp}
  |section_level:{0}
  |section_number:{1}
@@ -27,7 +27,7 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
    *argument C3
     {ignorable_leading_space: }
     {normal_text:otp}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l3 {a node [+1+]}
  |added_element:{1}
@@ -38,7 +38,7 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
     {ignorable_leading_space: }
     {normal_text:a node}
     {normal_text: [+1+]}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 l3 {a node}
  |section_heading_number:{1}
  |section_level:{1}
@@ -47,7 +47,7 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
    *argument C3
     {ignorable_leading_space: }
     {normal_text:a node}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l5 {a node @code{in code}}
  |added_element:{1}
@@ -62,7 +62,7 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
       {ignorable_delimiter:{}
       {normal_text:in code}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 l5 {a node @code{in code}}
  |section_heading_number:{2}
  |section_level:{1}
@@ -76,12 +76,12 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
       {ignorable_delimiter:{}
       {normal_text:in code}
       {ignorable_delimiter:}}
-    {ignorable_space_after: }
+    {ignorable_leading_space: }
     *normal_command@c C1
      *argument C3
       {ignorable_leading_space: }
       {raw:comment}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l7 {a @comma{}@comma{} node @code{a@comma{}b@comma{}}}
  |added_element:{1}
@@ -114,7 +114,7 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
         {ignorable_delimiter:{}
         {ignorable_delimiter:}}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@section C2 l7 {a ,, node @code{a,b,}}
  |section_heading_number:{2.1}
  |section_level:{2}
@@ -128,7 +128,7 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
       {ignorable_delimiter:{}
       {normal_text:a,b,}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l9 {@asis{(}in paren(too  aaa}
  |added_element:{1}
@@ -143,7 +143,7 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
       {normal_text:(}
       {ignorable_delimiter:}}
     {normal_text:in paren(too  aaa}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@section C2 l9 {(in paren(too  aaa}
  |section_heading_number:{2.2}
  |section_level:{2}
@@ -152,7 +152,7 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
    *argument C3
     {ignorable_leading_space: }
     {normal_text:(in paren(too  aaa}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l11 {changed @code{node} and (@samp{file})}
  |added_element:{1}
@@ -176,7 +176,7 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
        {normal_text:file}
        {ignorable_delimiter:}}
     {normal_text:)}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@subsection C2 l11 {changed @ref{ @code{node}} and (@pxref{ ,, , @samp{file}})}
  |section_heading_number:{2.2.1}
  |section_level:{3}
@@ -217,7 +217,7 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
         {ignorable_delimiter:}}
       {ignorable_delimiter:}}
     {normal_text:)}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l13 {@asis{} [+1+]}
  |added_element:{1}
@@ -231,7 +231,7 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
     {normal_text: [+1+]}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@subsection C2 l13 {@asis{}}
  |section_heading_number:{2.2.2}
  |section_level:{3}
@@ -243,7 +243,7 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l15 {a@asis{::}b@asis{	} c}
  |added_element:{1}
@@ -265,7 +265,7 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
       {normal_text:\\t}
       {ignorable_delimiter:}}
     {normal_text: c}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 l15 {a::b	 c}
  |section_heading_number:{3}
  |section_level:{1}
@@ -274,7 +274,7 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
    *argument C3
     {ignorable_leading_space: }
     {normal_text:a::b\\t c}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l17 {a node [+2+]}
  |added_element:{1}
@@ -285,7 +285,7 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
     {ignorable_leading_space: }
     {normal_text:a node}
     {normal_text: [+2+]}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@section C6 l17 {a node}
  |section_heading_number:{3.1}
  |section_level:{2}
@@ -294,7 +294,7 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
    *argument C3
     {ignorable_leading_space: }
     {normal_text:a node}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   {empty_line:\\n}
   *paragraph C14
@@ -317,12 +317,12 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
        {ignorable_delimiter:{}
        {normal_text:in code}
        {ignorable_delimiter:}}
-     {ignorable_space_after: }
+     {ignorable_leading_space: }
      *normal_command@c C1
       *argument C3
        {ignorable_leading_space: }
        {raw:comment}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
      {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@ref C3 l23
@@ -331,7 +331,7 @@ $result_tree_text{'various_added_nodes_and_refs'} = '*document_root C19
     |normalized_target:{a}
      {ignorable_delimiter:{}
      {normal_text:a}
-     {ignorable_space_after: }
+     {ignorable_leading_space: }
     *argument C1
      {ignorable_delimiter:,}
     *argument C5

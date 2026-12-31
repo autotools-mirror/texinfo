@@ -18,7 +18,7 @@ $result_tree_text{'empty_center_with_arg'} = '*document_root C1
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

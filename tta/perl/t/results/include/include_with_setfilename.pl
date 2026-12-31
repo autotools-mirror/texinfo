@@ -19,14 +19,14 @@ $result_tree_text{'include_with_setfilename'} = '*document_root C1
      >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:included_file_with_setfilename.texi}
-      >{ignorable_space_after: \\n}
+      >{ignorable_leading_space: \\n}
    >setfilename<1>
     >*normal_command@setfilename C1 included_file_with_setfilename.texi:l1
     >|text_arg:{included_file.info}
      >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:included_file.info}
-      >{ignorable_space_after:\\n}
+      >{ignorable_leading_space:\\n}
    {empty_line:\\n}
    *paragraph C1
     {normal_text:In included file.\\n}
@@ -38,7 +38,7 @@ $result_tree_text{'include_with_setfilename'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:include_with_setfilename.info}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

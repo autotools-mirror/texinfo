@@ -18,7 +18,7 @@ $result_tree_text{'titlepage_in_top_node'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C6 l2 {top sectionning}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'titlepage_in_top_node'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top sectionning}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:In top\\n}
@@ -39,13 +39,13 @@ $result_tree_text{'titlepage_in_top_node'} = '*document_root C5
     *argument C3
      {ignorable_leading_space: }
      {normal_text:the TTitle}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l8
    |text_arg:{titlepage}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:titlepage}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l10 {chap}
  |node_number:{2}
@@ -54,7 +54,7 @@ $result_tree_text{'titlepage_in_top_node'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C3 l11 {chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -63,7 +63,7 @@ $result_tree_text{'titlepage_in_top_node'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:in chap\\n}

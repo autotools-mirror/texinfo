@@ -25,7 +25,7 @@ $result_tree_text{'multitable_bracketed_prototype_empty_spaces_not_closed'} = '*
     *argument C3
      {ignorable_leading_space: }
      {normal_text:multitable}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

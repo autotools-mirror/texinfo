@@ -18,7 +18,7 @@ $result_tree_text{'text_block_before_defline'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C2 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'text_block_before_defline'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {chapt}
  |node_number:{2}
@@ -35,7 +35,7 @@ $result_tree_text{'text_block_before_defline'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chapt}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C3 l5 {Chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -44,7 +44,7 @@ $result_tree_text{'text_block_before_defline'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@defblock C4 l7
    *arguments_line C1
@@ -73,7 +73,7 @@ $result_tree_text{'text_block_before_defline'} = '*document_root C5
       *argument C3
        {ignorable_leading_space: }
        {normal_text:example}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
     {empty_line:\\n}
     *normal_command@menu C3 l14
      *arguments_line C1
@@ -95,7 +95,7 @@ $result_tree_text{'text_block_before_defline'} = '*document_root C5
       *argument C3
        {ignorable_leading_space: }
        {normal_text:menu}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
     {empty_line:\\n}
    *normal_command@defline C1 l18
    |def_command:{defline}
@@ -117,13 +117,13 @@ $result_tree_text{'text_block_before_defline'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        {normal_text:d}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l19
    |text_arg:{defblock}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:defblock}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

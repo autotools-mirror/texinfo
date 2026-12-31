@@ -19,7 +19,7 @@ $result_tree_text{'setfilename_in_paragraph'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:setfilename_in_paragraph.info}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

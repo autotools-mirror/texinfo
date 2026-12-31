@@ -15,7 +15,7 @@ $result_tree_text{'heading_between'} = '*document_root C5
     *argument C3
      {ignorable_leading_space: }
      {normal_text:heading between}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
  *normal_command@node C1 l2 {Chapter}
  |node_number:{1}
  |target_identifier:{Chapter}
@@ -23,7 +23,7 @@ $result_tree_text{'heading_between'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C4 l3 {Chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -32,7 +32,7 @@ $result_tree_text{'heading_between'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@subsubheading C1 l5
   |global_command_number:{1}
@@ -40,7 +40,7 @@ $result_tree_text{'heading_between'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Topic}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l7 {Section}
  |node_number:{2}
@@ -49,7 +49,7 @@ $result_tree_text{'heading_between'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Section}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@section C2 l8 {Section}
  |section_heading_number:{1.1}
  |section_level:{2}
@@ -58,7 +58,7 @@ $result_tree_text{'heading_between'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Section}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
 ';
 

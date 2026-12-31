@@ -27,7 +27,7 @@ $result_tree_text{'command_in_end_ignored_raw_command_after'} = '*document_root 
         {ignorable_delimiter:{}
         {normal_text:asis}
         {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
 ';
 
 

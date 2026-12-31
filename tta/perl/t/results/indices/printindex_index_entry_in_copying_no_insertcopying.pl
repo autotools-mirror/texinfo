@@ -22,7 +22,7 @@ $result_tree_text{'printindex_index_entry_in_copying_no_insertcopying'} = '*docu
      *argument C3
       {ignorable_leading_space: }
       {normal_text:Copying this document}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {empty_line:\\n}
     *normal_command@defun C4 l5
      *arguments_line C1 l5
@@ -44,7 +44,7 @@ $result_tree_text{'printindex_index_entry_in_copying_no_insertcopying'} = '*docu
        *def_arg C1
         *def_line_arg C1
          {normal_text:arg}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
      *normal_command@defunx C1 l6
      |def_command:{defun}
      |element_region:{copying}
@@ -64,7 +64,7 @@ $result_tree_text{'printindex_index_entry_in_copying_no_insertcopying'} = '*docu
        *def_arg C1
         *def_line_arg C1
          {normal_text:arg}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
      *def_item C1
       *paragraph C1
        {normal_text:Defun\\n}
@@ -73,14 +73,14 @@ $result_tree_text{'printindex_index_entry_in_copying_no_insertcopying'} = '*docu
       *argument C3
        {ignorable_leading_space: }
        {normal_text:defun}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
     {empty_line:\\n}
     *normal_command@ftable C3 l10
      *arguments_line C1
       *argument C3
        {ignorable_leading_space: }
        *normal_command@asis l10
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
      *table_entry C1
       *table_term C2
        *normal_command@item C1 l11
@@ -89,20 +89,20 @@ $result_tree_text{'printindex_index_entry_in_copying_no_insertcopying'} = '*docu
         *argument C3
          {ignorable_leading_space: }
          {normal_text:ftable item}
-         {ignorable_space_after:\\n}
+         {ignorable_leading_space:\\n}
        *normal_command@itemx C1 l12
        |element_region:{copying}
        |index_entry:I{fn,5}
         *argument C3
          {ignorable_leading_space: }
          {normal_text:xftable xitem}
-         {ignorable_space_after:\\n}
+         {ignorable_leading_space:\\n}
      *normal_command@end C1 l13
      |text_arg:{ftable}
       *argument C3
        {ignorable_leading_space: }
        {normal_text:ftable}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
     {empty_line:\\n}
     *normal_command@printindex C1 l15
     |global_command_number:{1}
@@ -110,14 +110,14 @@ $result_tree_text{'printindex_index_entry_in_copying_no_insertcopying'} = '*docu
      *argument C3
       {ignorable_leading_space: }
       {normal_text:fn}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {empty_line:\\n}
     *normal_command@end C1 l17
     |text_arg:{copying}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:copying}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l19 {Top}
  |node_number:{1}
@@ -126,7 +126,7 @@ $result_tree_text{'printindex_index_entry_in_copying_no_insertcopying'} = '*docu
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C6 l20 {top}
  |section_level:{0}
  |section_number:{1}
@@ -134,7 +134,7 @@ $result_tree_text{'printindex_index_entry_in_copying_no_insertcopying'} = '*docu
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Top.\\n}
@@ -158,7 +158,7 @@ $result_tree_text{'printindex_index_entry_in_copying_no_insertcopying'} = '*docu
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l28 {chapter}
  |node_number:{2}
@@ -167,7 +167,7 @@ $result_tree_text{'printindex_index_entry_in_copying_no_insertcopying'} = '*docu
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C4 l29 {Chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -176,7 +176,7 @@ $result_tree_text{'printindex_index_entry_in_copying_no_insertcopying'} = '*docu
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   {empty_line:\\n}
   {empty_line:\\n}

@@ -16,14 +16,14 @@ $result_tree_text{'accent_on_table_line'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      *normal_command@~ l1
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l2
       *argument C3
        {ignorable_leading_space: }
        {normal_text:first item}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l3
@@ -35,13 +35,13 @@ $result_tree_text{'accent_on_table_line'} = '*document_root C1
          {ignorable_delimiter:{}
          {normal_text:code}
          {ignorable_delimiter:}}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
    *normal_command@end C1 l4
    |text_arg:{table}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:table}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@table C4 l6
    *arguments_line C1
@@ -51,14 +51,14 @@ $result_tree_text{'accent_on_table_line'} = '*document_root C1
       *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l7
       *argument C3
        {ignorable_leading_space: }
        {normal_text:acc brace first item}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l8
@@ -70,13 +70,13 @@ $result_tree_text{'accent_on_table_line'} = '*document_root C1
          {ignorable_delimiter:{}
          {normal_text:code acc brace}
          {ignorable_delimiter:}}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
    *normal_command@end C1 l9
    |text_arg:{table}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:table}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@table C3 l11
    *arguments_line C1
@@ -92,53 +92,53 @@ $result_tree_text{'accent_on_table_line'} = '*document_root C1
       *argument C3
        {ignorable_leading_space: }
        {normal_text:acc comment first item}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
    *normal_command@end C1 l13
    |text_arg:{table}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:table}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@table C3 l15
    *arguments_line C1
     *argument C3
      {ignorable_leading_space: }
      *normal_command@~ l15
-     {ignorable_space_after: \\n}
+     {ignorable_leading_space: \\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l16
       *argument C3
        {ignorable_leading_space: }
        {normal_text:acc space first item}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
    *normal_command@end C1 l17
    |text_arg:{table}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:table}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@table C3 l19
    *arguments_line C1
     *argument C3
      {ignorable_leading_space: }
      *normal_command@ringaccent l19
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l20
       *argument C3
        {ignorable_leading_space: }
        {normal_text:cmdacc first item}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
    *normal_command@end C1 l21
    |text_arg:{table}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:table}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@table C3 l23
    *arguments_line C1
@@ -148,20 +148,20 @@ $result_tree_text{'accent_on_table_line'} = '*document_root C1
       *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l24
       *argument C3
        {ignorable_leading_space: }
        {normal_text:cmdacc braces first item}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
    *normal_command@end C1 l25
    |text_arg:{table}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:table}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@table C3 l27
    *arguments_line C1
@@ -172,20 +172,20 @@ $result_tree_text{'accent_on_table_line'} = '*document_root C1
        {ignorable_delimiter:{}
        {normal_text:a}
        {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l28
       *argument C3
        {ignorable_leading_space: }
        {normal_text:cmdacc braces arg first item}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
    *normal_command@end C1 l29
    |text_arg:{table}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:table}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

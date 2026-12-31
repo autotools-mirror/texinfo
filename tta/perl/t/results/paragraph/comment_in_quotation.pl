@@ -27,7 +27,7 @@ $result_tree_text{'comment_in_quotation'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation}
-     {ignorable_space_after: \\n}
+     {ignorable_leading_space: \\n}
   {empty_line:\\n}
   *normal_command@quotation C3 l6
    *arguments_line C1
@@ -43,7 +43,7 @@ $result_tree_text{'comment_in_quotation'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation}
-     {ignorable_space_after: \\n}
+     {ignorable_leading_space: \\n}
 ';
 
 

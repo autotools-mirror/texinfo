@@ -20,18 +20,18 @@ $result_tree_text{'protect_hashchar_at_line_beginning_source_mark'} = '*document
      *argument C3
       {ignorable_leading_space: }
       {raw:vvv}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
      *argument C3
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:#line 30 "toto"\\n}
     *normal_command@end C1 cpp_directives_line_value_macro.texi:l4
     |text_arg:{macro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *paragraph C3
    {normal_text:}
@@ -56,18 +56,18 @@ $result_tree_text{'protect_hashchar_at_line_beginning_source_mark'} = '*document
     *argument C3
      {ignorable_leading_space: }
      {raw:machash}
-     {ignorable_space_after: }
+     {ignorable_leading_space: }
     *argument C3
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {raw:#\\n}
    *normal_command@end C1 cpp_directives_line_value_macro.texi:l10
    |text_arg:{macro}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:}
@@ -92,19 +92,19 @@ $result_tree_text{'protect_hashchar_at_line_beginning_source_mark'} = '*document
     *argument C3
      {ignorable_leading_space: }
      {raw:numberfileflag}
-     {ignorable_space_after: }
+     {ignorable_leading_space: }
     *argument C4
      {ignorable_delimiter:{}
      {raw:arg}
      {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {raw:\\arg\\ "titi" 3\\arg\\\\n}
    *normal_command@end C1 cpp_directives_line_value_macro.texi:l16
    |text_arg:{macro}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@hashchar C1
@@ -128,7 +128,7 @@ $result_tree_text{'protect_hashchar_at_line_beginning_source_mark'} = '*document
    *argument C3
     {ignorable_leading_space: }
     {raw:#}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:}

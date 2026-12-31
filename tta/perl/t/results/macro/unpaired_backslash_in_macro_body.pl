@@ -18,12 +18,12 @@ $result_tree_text{'unpaired_backslash_in_macro_body'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:mymacro}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
      *argument C4
       {ignorable_delimiter:{}
       {raw:arg}
       {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:In macro \\not arg\\n}
     {raw:not paired\\n}
     *normal_command@end C1 l4
@@ -31,7 +31,7 @@ $result_tree_text{'unpaired_backslash_in_macro_body'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *paragraph C2
    {normal_text:In macro not arg\\n}

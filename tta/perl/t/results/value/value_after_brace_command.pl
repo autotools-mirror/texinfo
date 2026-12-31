@@ -18,7 +18,7 @@ $result_tree_text{'value_after_brace_command'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {raw:{a}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@set C2
     *argument C2
      {ignorable_leading_space: }
@@ -26,7 +26,7 @@ $result_tree_text{'value_after_brace_command'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {raw:@unknown}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *paragraph C12
    *normal_command@ringaccent C2 l4

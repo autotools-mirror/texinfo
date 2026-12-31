@@ -18,7 +18,7 @@ $result_tree_text{'index_string_in_node_no_index'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C2 l2 {t}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'index_string_in_node_no_index'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:t}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {chap indeXaa}
  |node_number:{2}
@@ -35,7 +35,7 @@ $result_tree_text{'index_string_in_node_no_index'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap indeXaa}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 l5 {chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -44,7 +44,7 @@ $result_tree_text{'index_string_in_node_no_index'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
 ';
 

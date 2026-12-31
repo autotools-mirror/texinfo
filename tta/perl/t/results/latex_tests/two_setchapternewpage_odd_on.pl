@@ -16,14 +16,14 @@ $result_tree_text{'two_setchapternewpage_odd_on'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:odd}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@setchapternewpage C1 l3
    |misc_args:A{on}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:on}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

@@ -17,7 +17,7 @@ $result_tree_text{'bad_line'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:garbage-on-line =cmd garbage}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@alias C1 l4
     *argument C4
@@ -28,7 +28,7 @@ $result_tree_text{'bad_line'} = '*document_root C1
        {ignorable_delimiter:{}
        {normal_text:in code}
        {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

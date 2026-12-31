@@ -22,7 +22,7 @@ $result_tree_text{'raw_html'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:html}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
 ';
 
 

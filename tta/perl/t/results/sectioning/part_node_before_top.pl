@@ -36,7 +36,7 @@ NodeBack: [U0]
    |normalized_target:{Top}
     {ignorable_delimiter:,}
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@part C2 l2 {part}
  |global_command_number:{1}
  |section_level:{0}
@@ -45,7 +45,7 @@ NodeBack: [U0]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:part}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {Top}
  |node_number:{2}
@@ -54,7 +54,7 @@ NodeBack: [U0]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C3 l5 {top}
  |section_level:{0}
  |section_number:{2}
@@ -62,7 +62,7 @@ NodeBack: [U0]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l7
    *arguments_line C1
@@ -83,7 +83,7 @@ NodeBack: [U0]
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

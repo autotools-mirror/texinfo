@@ -18,7 +18,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C7 l3 {chap refs node}
  |node_number:{2}
@@ -27,7 +27,7 @@ $result_tree_text{'top_in_ref'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap refs node}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C56
    *normal_command@code C1 l5

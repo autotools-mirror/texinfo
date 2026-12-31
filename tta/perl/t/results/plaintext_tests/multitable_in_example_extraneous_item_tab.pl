@@ -21,7 +21,7 @@ $result_tree_text{'multitable_in_example_extraneous_item_tab'} = '*document_root
      *argument C3
       {ignorable_leading_space: }
       {normal_text:a}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     *before_item C4
      *preformatted C2
       {ignorable_leading_space: }
@@ -39,13 +39,13 @@ $result_tree_text{'multitable_in_example_extraneous_item_tab'} = '*document_root
      *argument C3
       {ignorable_leading_space: }
       {normal_text:multitable}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *normal_command@end C1 l6
    |text_arg:{example}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

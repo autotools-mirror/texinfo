@@ -16,13 +16,13 @@ $result_tree_text{'empty_quotation_with_arg_followed_by_quotation'} = '*document
     *argument C3
      {ignorable_leading_space: }
      {normal_text:something}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l2
    |text_arg:{quotation}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@quotation C3 l4
    *arguments_line C1
@@ -35,7 +35,7 @@ $result_tree_text{'empty_quotation_with_arg_followed_by_quotation'} = '*document
     *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

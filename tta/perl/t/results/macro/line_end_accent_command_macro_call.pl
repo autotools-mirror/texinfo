@@ -18,18 +18,18 @@ $result_tree_text{'line_end_accent_command_macro_call'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:expand}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
      *argument C3
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:@center A @ringaccent \\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >macro_expansion<start;1><p:1>
@@ -45,7 +45,7 @@ $result_tree_text{'line_end_accent_command_macro_call'} = '*document_root C1
      {space_after_cmd_before_arg: }
      >SOURCEMARKS
      >macro_expansion<end;1><p:1>
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {spaces_before_paragraph: }
   *paragraph C1
    {normal_text:a\\n}
@@ -57,18 +57,18 @@ $result_tree_text{'line_end_accent_command_macro_call'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {raw:nospace}
-     {ignorable_space_after: }
+     {ignorable_leading_space: }
     *argument C3
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {raw:@center B @ringaccent\\n}
    *normal_command@end C1 l10
    |text_arg:{macro}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >macro_expansion<start;2><p:1>
@@ -84,7 +84,7 @@ $result_tree_text{'line_end_accent_command_macro_call'} = '*document_root C1
      {space_after_cmd_before_arg:}
      >SOURCEMARKS
      >macro_expansion<end;2>
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {spaces_before_paragraph: }
   *paragraph C1
    {normal_text:A\\n}

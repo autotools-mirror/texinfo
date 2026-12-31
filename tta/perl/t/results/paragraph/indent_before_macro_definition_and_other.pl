@@ -20,7 +20,7 @@ $result_tree_text{'indent_before_macro_definition_and_other'} = '*document_root 
    *argument C3
     {ignorable_leading_space: }
     {normal_text:someone}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *normal_command@image C1 l4
   |input_encoding_name:{utf-8}
    *argument C3
@@ -32,7 +32,7 @@ $result_tree_text{'indent_before_macro_definition_and_other'} = '*document_root 
    *argument C3
     {ignorable_leading_space: }
     {raw:0pt plus 1filll}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *normal_command@html C3 l6
   >SOURCEMARKS
   >ignored_conditional_block<1>
@@ -46,7 +46,7 @@ $result_tree_text{'indent_before_macro_definition_and_other'} = '*document_root 
      >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:ifnothtml}
-      >{ignorable_space_after:\\n}
+      >{ignorable_leading_space:\\n}
    *arguments_line C1
     *argument C1
      {ignorable_leading_space:\\n}
@@ -57,13 +57,13 @@ $result_tree_text{'indent_before_macro_definition_and_other'} = '*document_root 
     *argument C3
      {ignorable_leading_space: }
      {normal_text:html}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   *normal_command@setchapternewpage C1 l12
   |misc_args:A{on}
    *argument C3
     {ignorable_leading_space: }
     {normal_text:on}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *normal_command@anchor C1 l13
   |target_identifier:{spot}
    *argument C3
@@ -76,7 +76,7 @@ $result_tree_text{'indent_before_macro_definition_and_other'} = '*document_root 
    *argument C3
     {ignorable_leading_space: }
     {normal_text:ei}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *normal_command@macro C3 l15
   |formal_args:A{g}
   |macro_name:{aaa}
@@ -84,19 +84,19 @@ $result_tree_text{'indent_before_macro_definition_and_other'} = '*document_root 
     *argument C3
      {ignorable_leading_space: }
      {raw:aaa}
-     {ignorable_space_after: }
+     {ignorable_leading_space: }
     *argument C4
      {ignorable_delimiter:{}
      {raw:g}
      {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {raw:ll /g/\\n}
    *normal_command@end C1 l17
    |text_arg:{macro}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   *paragraph C1
   |paragraph_indent:{1}
    {normal_text:HHERE\\n}

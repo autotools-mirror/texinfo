@@ -43,7 +43,7 @@ $result_tree_text{'also_not_line'} = '*document_root C1
    *argument C3
     {ignorable_leading_space:         }
     {raw:page at beginning of line}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *normal_command@page C1
    *argument C1
     {ignorable_leading_space:\\n}
@@ -67,7 +67,7 @@ $result_tree_text{'also_not_line'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {raw:something}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@subheading C1 l18
   |global_command_number:{1}
@@ -75,7 +75,7 @@ $result_tree_text{'also_not_line'} = '*document_root C1
    *argument C3
     {ignorable_leading_space: }
     {normal_text:special}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Only valid between iftex:\\n}
@@ -90,7 +90,7 @@ $result_tree_text{'also_not_line'} = '*document_root C1
    *argument C3
     {ignorable_leading_space: }
     {normal_text:line after exdent}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

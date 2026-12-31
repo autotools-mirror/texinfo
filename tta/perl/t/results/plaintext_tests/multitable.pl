@@ -21,7 +21,7 @@ $result_tree_text{'multitable'} = '*document_root C1
      {normal_text:    }
      *bracketed_arg C1 l1
       {normal_text:bidule}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *multitable_body C2
     *row C2
     |row_number:{1}
@@ -52,7 +52,7 @@ $result_tree_text{'multitable'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:multitable}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@multitable C4 l6
   |max_columns:{2}
@@ -64,7 +64,7 @@ $result_tree_text{'multitable'} = '*document_root C1
      {normal_text:    }
      *bracketed_arg C1 l6
       {normal_text:b}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *multitable_body C13
     *row C2
     |row_number:{1}
@@ -240,7 +240,7 @@ $result_tree_text{'multitable'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:multitable}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@multitable C3 l23
   |max_columns:{2}
@@ -252,7 +252,7 @@ $result_tree_text{'multitable'} = '*document_root C1
      {normal_text: }
      *bracketed_arg C1 l23
       {normal_text:BB}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *multitable_body C3
     *row C2
     |row_number:{1}
@@ -295,7 +295,7 @@ $result_tree_text{'multitable'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:multitable}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@multitable C3 l29
   |max_columns:{1}
@@ -304,7 +304,7 @@ $result_tree_text{'multitable'} = '*document_root C1
      {ignorable_leading_space: }
      *bracketed_arg C1 l29
       {normal_text:A}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *multitable_body C2
     *row C1
     |row_number:{1}
@@ -326,7 +326,7 @@ $result_tree_text{'multitable'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:multitable}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@multitable C3 l35
   |max_columns:{2}
@@ -338,7 +338,7 @@ $result_tree_text{'multitable'} = '*document_root C1
      {normal_text: }
      *bracketed_arg C1 l35
       {normal_text:B}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *multitable_body C2
     *row C2
     |row_number:{1}
@@ -371,7 +371,7 @@ $result_tree_text{'multitable'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:multitable}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

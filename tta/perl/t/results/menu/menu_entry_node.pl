@@ -78,7 +78,7 @@ $result_tree_text{'menu_entry_node'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

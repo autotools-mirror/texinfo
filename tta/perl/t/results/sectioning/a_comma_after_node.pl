@@ -30,7 +30,7 @@ $result_tree_text{'a_comma_after_node'} = '*document_root C2
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:Nodes and Menus}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:A comma in text, end.\\n}

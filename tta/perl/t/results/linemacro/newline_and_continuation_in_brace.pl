@@ -20,7 +20,7 @@ $result_tree_text{'newline_and_continuation_in_brace'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:mylinecommand}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
      *argument C2
       {ignorable_delimiter:{}
       {raw:first}
@@ -33,14 +33,14 @@ $result_tree_text{'newline_and_continuation_in_brace'} = '*document_root C1
       {ignorable_leading_space: }
       {raw:rest}
       {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:@defline category \\first\\ \\second\\ \\rest\\\\n}
     *normal_command@end C1 l4
     |text_arg:{linemacro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:linemacro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *normal_command@defblock C3 l6
    *arguments_line C1
@@ -104,13 +104,13 @@ $result_tree_text{'newline_and_continuation_in_brace'} = '*document_root C1
        {normal_text:line}
        >SOURCEMARKS
        >linemacro_expansion<end;1><p:4>
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l10
    |text_arg:{defblock}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:defblock}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

@@ -29,7 +29,7 @@ $result_tree_text{'flushleft_flushright_in_quotation'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:flushleft}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@flushright C4 l7
     *arguments_line C1
@@ -43,13 +43,13 @@ $result_tree_text{'flushleft_flushright_in_quotation'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:flushright}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *normal_command@end C1 l10
    |text_arg:{quotation}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

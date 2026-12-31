@@ -18,7 +18,7 @@ $result_tree_text{'prepend_number_redirection_file_names'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C2 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'prepend_number_redirection_file_names'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {Chap}
  |node_number:{2}
@@ -35,7 +35,7 @@ $result_tree_text{'prepend_number_redirection_file_names'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C5 l5 {The chapt}
  |section_heading_number:{1}
  |section_level:{1}
@@ -44,7 +44,7 @@ $result_tree_text{'prepend_number_redirection_file_names'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:The chapt}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l7
   |target_identifier:{Up-and-Down}
@@ -61,7 +61,7 @@ $result_tree_text{'prepend_number_redirection_file_names'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:4 section}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@section C6 l10 {Sect}
  |section_heading_number:{1.1}
  |section_level:{2}
@@ -70,7 +70,7 @@ $result_tree_text{'prepend_number_redirection_file_names'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Sect}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l12
   |target_identifier:{12-lowerc}

@@ -18,14 +18,14 @@ $result_tree_text{'two_macros_on_a_line'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:mymacro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:in mymacro\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C5 l5
    |formal_args:A{arg}
@@ -38,7 +38,7 @@ $result_tree_text{'two_macros_on_a_line'} = '*document_root C1
       {ignorable_delimiter:{}
       {raw:arg}
       {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:in with args\\n}
     {raw:now the arg \\arg\\\\n}
     {raw:after\\n}
@@ -47,7 +47,7 @@ $result_tree_text{'two_macros_on_a_line'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    {empty_line:\\n}
   *paragraph C11

@@ -24,7 +24,7 @@ FastForward: [U1]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
 U1 unit{C1}{S:@chapter 1 chap}
 unit_directions:D[next->[U2]|prev->[U0]]
@@ -43,7 +43,7 @@ Up: [U0]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
 U2 unit{C1}{S:@section 1.1 sec}
 unit_directions:D[prev->[U1]]
@@ -61,21 +61,21 @@ Up: [U1]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:sec}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 l7
   |index_entry:I{cp,1}
    *argument C3
     {ignorable_leading_space: }
     {normal_text:entry}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *normal_command@printindex C1 l8
   |global_command_number:{1}
   |misc_args:A{cp}
    *argument C3
     {ignorable_leading_space: }
     {normal_text:cp}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

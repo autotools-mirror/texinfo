@@ -20,7 +20,7 @@ $result_tree_text{'in_table'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@node C11 l3 {chap}
  |node_isindex:{1}
  |node_number:{2}
@@ -29,27 +29,27 @@ $result_tree_text{'in_table'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@table C2 l5
    *arguments_line C1
     *argument C3
      {ignorable_leading_space: }
      *normal_command@xref l5
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l6
    |text_arg:{table}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:table}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@table C6 l8
    *arguments_line C1
     *argument C3
      {ignorable_leading_space: }
      *normal_command@code l8
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *table_entry C2
     *table_term C1
      *normal_command@item C1 l9
@@ -82,7 +82,7 @@ $result_tree_text{'in_table'} = '*document_root C3
         *argument C3
          {ignorable_leading_space: }
          {normal_text:exdent}
-         {ignorable_space_after:\\n}
+         {ignorable_leading_space:\\n}
     *table_definition C1
      *paragraph C3
       {normal_text:in item}
@@ -120,7 +120,7 @@ $result_tree_text{'in_table'} = '*document_root C3
         *argument C3
          {ignorable_leading_space: }
          {normal_text:centered text in item}
-         {ignorable_space_after:\\n}
+         {ignorable_leading_space:\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l14
@@ -132,20 +132,20 @@ $result_tree_text{'in_table'} = '*document_root C3
         *argument C3
          {ignorable_leading_space: }
          {normal_text:index}
-         {ignorable_space_after:\\n}
+         {ignorable_leading_space:\\n}
    *normal_command@end C1 l15
    |text_arg:{table}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:table}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@vtable C4 l17
    *arguments_line C1
     *argument C3
      {ignorable_leading_space: }
      *normal_command@asis l17
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *table_entry C2
     *table_term C1
      *normal_command@item C1 l18
@@ -159,7 +159,7 @@ $result_tree_text{'in_table'} = '*document_root C3
         *argument C3
          {ignorable_leading_space: }
          {normal_text:index}
-         {ignorable_space_after:\\n}
+         {ignorable_leading_space:\\n}
     *table_definition C1
      *paragraph C3
       *normal_command@option C1 l19
@@ -182,7 +182,7 @@ $result_tree_text{'in_table'} = '*document_root C3
         *argument C3
          {ignorable_leading_space: }
          {normal_text:2 index}
-         {ignorable_space_after:\\n}
+         {ignorable_leading_space:\\n}
     *table_definition C1
      *paragraph C3
       *normal_command@option C1 l22
@@ -197,7 +197,7 @@ $result_tree_text{'in_table'} = '*document_root C3
     *argument C3
      {ignorable_leading_space: }
      {normal_text:vtable}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 l26
   |global_command_number:{1}
@@ -205,7 +205,7 @@ $result_tree_text{'in_table'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:fn}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 l28
   |global_command_number:{2}
@@ -213,7 +213,7 @@ $result_tree_text{'in_table'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:cp}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

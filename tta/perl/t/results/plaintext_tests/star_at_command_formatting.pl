@@ -18,7 +18,7 @@ $result_tree_text{'star_at_command_formatting'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:mymacro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:Some text @*\\n}
     {raw:more text. @\\n}
     {raw:Even more text. @* not at eol.\\n}
@@ -36,7 +36,7 @@ $result_tree_text{'star_at_command_formatting'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *paragraph C8
    {normal_text:Some text }
@@ -194,7 +194,7 @@ $result_tree_text{'star_at_command_formatting'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@quotation C5 l23
    *arguments_line C1
@@ -279,7 +279,7 @@ $result_tree_text{'star_at_command_formatting'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
 ';
 

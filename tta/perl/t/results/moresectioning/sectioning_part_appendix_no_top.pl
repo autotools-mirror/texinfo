@@ -25,7 +25,7 @@ FastForward: [U4]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
 U1 unit{C1}{S:@section 1.1 section}
 unit_directions:D[next->[U2]|prev->[U0]]
@@ -45,7 +45,7 @@ Up: [U0]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:section}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
 U2 unit{C1}{S:@subsection 1.1.1 subsection}
 unit_directions:D[next->[U3]|prev->[U1]]
@@ -65,7 +65,7 @@ Up: [U1]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:subsection}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
 U3 unit{C1}{S:@subsubsection 1.1.1.1 subsubsection}
 unit_directions:D[next->[U4]|prev->[U2]]
@@ -85,7 +85,7 @@ Up: [U2]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:subsubsection}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
 U4 unit{C2}{S:@chapter 2 chapter in part}
 unit_directions:D[next->[U5]|prev->[U3]]
@@ -104,7 +104,7 @@ Next: [U5]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:part}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@chapter C2 l11 {chapter in part}
  |section_heading_number:{2}
@@ -115,7 +115,7 @@ Next: [U5]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter in part}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
 U5 unit{C1}{S:@chapter 3 second chapter in part}
 unit_directions:D[next->[U6]|prev->[U4]]
@@ -137,7 +137,7 @@ Up: [U4]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:second chapter in part}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
 U6 unit{C1}{S:@unnumbered unnumbered}
 unit_directions:D[next->[U7]|prev->[U5]]
@@ -157,7 +157,7 @@ Up: [U4]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:unnumbered}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
 U7 unit{C1}{S:@appendix A appendix}
 unit_directions:D[next->[U8]|prev->[U6]]
@@ -176,7 +176,7 @@ Prev: [U4]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:appendix}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
 U8 unit{C1}{S:@appendixsec A.1 appendixsec}
 unit_directions:D[prev->[U7]]
@@ -194,7 +194,7 @@ Up: [U7]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:appendixsec}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

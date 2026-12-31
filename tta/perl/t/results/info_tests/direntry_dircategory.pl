@@ -19,7 +19,7 @@ $result_tree_text{'direntry_dircategory'} = '*document_root C6
     *argument C3
      {ignorable_leading_space: }
      {normal_text:direntry_dircategory.info}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@dircategory C1 direntry_dircategory.texi:l5
     *argument C5
@@ -31,7 +31,7 @@ $result_tree_text{'direntry_dircategory'} = '*document_root C6
        {normal_text:th  ere}
        {ignorable_delimiter:}}
      {normal_text:?\'\'}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@direntry C3 direntry_dircategory.texi:l6
     *arguments_line C1
      *argument C1
@@ -61,13 +61,13 @@ $result_tree_text{'direntry_dircategory'} = '*document_root C6
      *argument C3
       {ignorable_leading_space: }
       {normal_text:direntry}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@dircategory C1 direntry_dircategory.texi:l10
     *argument C3
      {ignorable_leading_space: }
      {normal_text:cat2}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@direntry C4 direntry_dircategory.texi:l11
     *arguments_line C1
      *argument C1
@@ -92,7 +92,7 @@ $result_tree_text{'direntry_dircategory'} = '*document_root C6
      *argument C3
       {ignorable_leading_space: }
       {normal_text:direntry}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    {empty_line:\\n}
  *normal_command@node C1 direntry_dircategory.texi:l19 {Top}
@@ -102,7 +102,7 @@ $result_tree_text{'direntry_dircategory'} = '*document_root C6
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C8 direntry_dircategory.texi:l20 {Test dircategory and direntry}
  |section_level:{0}
  |section_number:{1}
@@ -110,7 +110,7 @@ $result_tree_text{'direntry_dircategory'} = '*document_root C6
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Test dircategory and direntry}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Text\\n}
@@ -118,7 +118,7 @@ $result_tree_text{'direntry_dircategory'} = '*document_root C6
    *argument C3
     {ignorable_leading_space: }
     {normal_text:in text}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *normal_command@direntry C3 direntry_dircategory.texi:l24
    *arguments_line C1
     *argument C1
@@ -142,7 +142,7 @@ $result_tree_text{'direntry_dircategory'} = '*document_root C6
     *argument C3
      {ignorable_leading_space: }
      {normal_text:direntry}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 direntry_dircategory.texi:l28
    *arguments_line C1
@@ -163,7 +163,7 @@ $result_tree_text{'direntry_dircategory'} = '*document_root C6
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 direntry_dircategory.texi:l32 {chapter}
  |node_number:{2}
@@ -172,7 +172,7 @@ $result_tree_text{'direntry_dircategory'} = '*document_root C6
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C4 direntry_dircategory.texi:l33 {chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -181,7 +181,7 @@ $result_tree_text{'direntry_dircategory'} = '*document_root C6
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:In chapter\\n}

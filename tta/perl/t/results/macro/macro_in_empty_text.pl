@@ -18,14 +18,14 @@ $result_tree_text{'macro_in_empty_text'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:emptystring}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *normal_command@indentedblock C3 l5
    *arguments_line C1
@@ -46,7 +46,7 @@ $result_tree_text{'macro_in_empty_text'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:indentedblock}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

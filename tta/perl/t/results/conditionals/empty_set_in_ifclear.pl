@@ -15,7 +15,7 @@ $result_tree_text{'empty_set_in_ifclear'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {raw:a}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >ignored_conditional_block<1><p:1>
@@ -24,7 +24,7 @@ $result_tree_text{'empty_set_in_ifclear'} = '*document_root C1
       >*argument C3
        >{ignorable_leading_space: }
        >{normal_text:a}
-       >{ignorable_space_after:\\n}
+       >{ignorable_leading_space:\\n}
      >{raw:a is set to:|@value{a}|.\\n}
      >*normal_command@end C1 l5
      >|text_arg:{ifclear}

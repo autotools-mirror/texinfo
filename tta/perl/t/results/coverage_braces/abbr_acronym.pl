@@ -76,7 +76,7 @@ $result_tree_text{'abbr_acronym'} = '*document_root C1
        {ignorable_delimiter:{}
        {normal_text:Autonome}
        {ignorable_delimiter:}}
-     {ignorable_space_after: }
+     {ignorable_leading_space: }
      {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@abbr C1 l6

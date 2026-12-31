@@ -19,7 +19,7 @@ $result_tree_text{'hole_in_sectioning'} = '*document_root C6
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@chapter C2 l3 {Chapter}
  |section_heading_number:{1}
@@ -30,7 +30,7 @@ $result_tree_text{'hole_in_sectioning'} = '*document_root C6
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@section C2 l5 {section}
  |section_heading_number:{1.1}
@@ -41,7 +41,7 @@ $result_tree_text{'hole_in_sectioning'} = '*document_root C6
    *argument C3
     {ignorable_leading_space: }
     {normal_text:section}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@subsubsection C2 l7 {subsubsection with no subsection above}
  |section_heading_number:{1.1.1}
@@ -52,7 +52,7 @@ $result_tree_text{'hole_in_sectioning'} = '*document_root C6
    *argument C3
     {ignorable_leading_space: }
     {normal_text:subsubsection with no subsection above}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@subsection C1 l9 {the subsection}
  |section_heading_number:{1.1.2}
@@ -63,7 +63,7 @@ $result_tree_text{'hole_in_sectioning'} = '*document_root C6
    *argument C3
     {ignorable_leading_space: }
     {normal_text:the subsection}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

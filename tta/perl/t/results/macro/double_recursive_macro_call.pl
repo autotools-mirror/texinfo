@@ -20,19 +20,19 @@ $result_tree_text{'double_recursive_macro_call'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:macone}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
      *argument C4
       {ignorable_delimiter:{}
       {raw:arg}
       {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:@mactwo{}\\n}
     *normal_command@end C1 l4
     |text_arg:{macro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l6
    |formal_args:A{arg}
@@ -45,14 +45,14 @@ $result_tree_text{'double_recursive_macro_call'} = '*document_root C1
       {ignorable_delimiter:{}
       {raw:arg}
       {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:@macone{}\\n}
     *normal_command@end C1 l8
     |text_arg:{macro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    {empty_line:\\n}
    >SOURCEMARKS

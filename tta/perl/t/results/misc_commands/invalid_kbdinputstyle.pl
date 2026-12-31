@@ -18,7 +18,7 @@ $result_tree_text{'invalid_kbdinputstyle'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:wrong arg on line following kbdinputstyle}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

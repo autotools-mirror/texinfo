@@ -18,7 +18,7 @@ $result_tree_text{'too_much_args'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:twoargs}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
      *argument C2
       {ignorable_delimiter:{}
       {raw:first}
@@ -27,7 +27,7 @@ $result_tree_text{'too_much_args'} = '*document_root C1
       {ignorable_leading_space: }
       {raw:second}
       {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:first arg: \\first\\\\n}
     {raw:second arg: \\second\\\\n}
     *normal_command@end C1 l4
@@ -35,7 +35,7 @@ $result_tree_text{'too_much_args'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *paragraph C2
    {normal_text:first arg: one\\n}

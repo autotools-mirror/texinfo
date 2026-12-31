@@ -18,7 +18,7 @@ $result_tree_text{'empty_leading_menu_comment'} = '*document_root C2
    *argument C3
     {ignorable_leading_space: }
     {normal_text:first}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 l3
    *arguments_line C1
@@ -46,7 +46,7 @@ $result_tree_text{'empty_leading_menu_comment'} = '*document_root C2
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

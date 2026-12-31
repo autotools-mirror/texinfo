@@ -21,7 +21,7 @@ $result_tree_text{'undef_split_and_big_rule'} = '*document_root C6
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {chap}
  |node_number:{1}
@@ -30,7 +30,7 @@ $result_tree_text{'undef_split_and_big_rule'} = '*document_root C6
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 l5 {Chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -39,7 +39,7 @@ $result_tree_text{'undef_split_and_big_rule'} = '*document_root C6
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l7 {sec}
  |node_number:{2}
@@ -48,7 +48,7 @@ $result_tree_text{'undef_split_and_big_rule'} = '*document_root C6
    *argument C3
     {ignorable_leading_space: }
     {normal_text:sec}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@section C1 l8 {Sec}
  |section_heading_number:{1.1}
  |section_level:{2}
@@ -57,7 +57,7 @@ $result_tree_text{'undef_split_and_big_rule'} = '*document_root C6
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Sec}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

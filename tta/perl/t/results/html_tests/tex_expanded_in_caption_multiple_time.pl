@@ -24,7 +24,7 @@ $result_tree_text{'tex_expanded_in_caption_multiple_time'} = '*document_root C1
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:B}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:My float.\\n}
    *normal_command@caption C1 l3
@@ -42,7 +42,7 @@ $result_tree_text{'tex_expanded_in_caption_multiple_time'} = '*document_root C1
        *argument C3
         {ignorable_leading_space: }
         {normal_text:tex}
-        {ignorable_space_after:\\n}
+        {ignorable_leading_space:\\n}
      {ignorable_delimiter:}}
    {ignorable_leading_space:\\n}
    *normal_command@end C1 l8
@@ -50,7 +50,7 @@ $result_tree_text{'tex_expanded_in_caption_multiple_time'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:float}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@listoffloats C1 l10
   |float_type:{A}
@@ -58,7 +58,7 @@ $result_tree_text{'tex_expanded_in_caption_multiple_time'} = '*document_root C1
    *argument C3
     {ignorable_leading_space: }
     {normal_text:A}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

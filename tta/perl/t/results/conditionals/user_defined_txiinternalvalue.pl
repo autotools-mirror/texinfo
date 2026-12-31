@@ -18,14 +18,14 @@ $result_tree_text{'user_defined_txiinternalvalue'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:txiinternalvalue}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:user internalvalue\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:user internalvalue\\n}

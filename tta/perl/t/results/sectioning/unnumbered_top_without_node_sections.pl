@@ -35,7 +35,7 @@ NodeUp: (dir)
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@unnumbered C4 l2 {unnumbered}
  |section_level:{1}
  |section_number:{1}
@@ -43,7 +43,7 @@ NodeUp: (dir)
    *argument C3
     {ignorable_leading_space: }
     {normal_text:unnumbered}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:in unnumbered\\n}
@@ -66,7 +66,7 @@ Prev: [U0]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top section}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *paragraph C1
    {normal_text:Top section\\n}
   {empty_line:\\n}
@@ -95,7 +95,7 @@ NodeUp: (dir)
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C3 l10 {Chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -104,7 +104,7 @@ NodeUp: (dir)
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Text of chapter\\n}

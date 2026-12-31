@@ -30,7 +30,7 @@ $result_tree_text{'empty_line_in_command_in_expanded_not_expanded'} = '*document
      *argument C3
       {ignorable_leading_space: }
       {normal_text:tex}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@html C3 l12
     *arguments_line C1
@@ -60,7 +60,7 @@ $result_tree_text{'empty_line_in_command_in_expanded_not_expanded'} = '*document
      *argument C3
       {ignorable_leading_space: }
       {normal_text:html}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
 ';
 
 

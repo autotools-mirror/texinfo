@@ -28,7 +28,7 @@ $result_tree_text{'unknown_node_direction_novalidate'} = '*document_root C2
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:two arg}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

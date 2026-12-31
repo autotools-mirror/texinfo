@@ -16,35 +16,35 @@ $result_tree_text{'comments_on_misc_command_line'} = '*document_root C1
     *argument C4
      {ignorable_leading_space:  }
      {normal_text:comments_on_misc_command_line.info}
-     {ignorable_space_after:  }
+     {ignorable_leading_space:  }
      *normal_command@c C1
       *argument C3
        {ignorable_leading_space: }
        {raw:setfilename (text)}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
    *normal_command@definfoenclose C1 l2
    |misc_args:A{phoo|;|:}
     *argument C4
      {ignorable_leading_space: }
      {normal_text:phoo,;,:}
-     {ignorable_space_after:  }
+     {ignorable_leading_space:  }
      *normal_command@c C1
       *argument C3
        {ignorable_leading_space: }
        {raw:definfoenclose (number)}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
    *normal_command@firstparagraphindent C1 l3
    |global_command_number:{1}
    |misc_args:A{none}
     *argument C4
      {ignorable_leading_space: }
      {normal_text:none}
-     {ignorable_space_after: }
+     {ignorable_leading_space: }
      *normal_command@c C1
       *argument C3
        {ignorable_leading_space: }
        {raw:c (number)}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
    *normal_command@raisesections C1
     *argument C2
      {ignorable_leading_space: }
@@ -52,7 +52,7 @@ $result_tree_text{'comments_on_misc_command_line'} = '*document_root C1
       *argument C3
        {ignorable_leading_space: }
        {raw:raisesections (skipline)}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
   *normal_command@insertcopying C1 l5
   |global_command_number:{1}
    *argument C2
@@ -61,17 +61,17 @@ $result_tree_text{'comments_on_misc_command_line'} = '*document_root C1
      *argument C3
       {ignorable_leading_space:  }
       {raw:(noarg)}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
   *normal_command@pagesizes C1 l6
    *argument C4
     {ignorable_leading_space: }
     {normal_text:200mm}
-    {ignorable_space_after: }
+    {ignorable_leading_space: }
     *normal_command@c C1
      *argument C3
       {ignorable_leading_space: }
       {raw:pagesizes  (line)}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
   *normal_command@everyheading C1 l7
    *argument C7
     {ignorable_leading_space: }
@@ -79,12 +79,12 @@ $result_tree_text{'comments_on_misc_command_line'} = '*document_root C1
     {normal_text: }
     *normal_command@|
     {normal_text: aaa}
-    {ignorable_space_after: }
+    {ignorable_leading_space: }
     *normal_command@c C1
      *argument C3
       {ignorable_leading_space: }
       {raw:everyheading (lineraw)}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@indent l9
   {ignorable_leading_space: }
@@ -92,7 +92,7 @@ $result_tree_text{'comments_on_misc_command_line'} = '*document_root C1
    *argument C3
     {ignorable_leading_space: }
     {raw:indent (skipspace)}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *paragraph C1
   |paragraph_indent:{1}
    {normal_text:Para.\\n}

@@ -18,7 +18,7 @@ $result_tree_text{'file_name_case_insensitive_conflict_redirections'} = '*docume
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C2 l2 {top section}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'file_name_case_insensitive_conflict_redirections'} = '*docume
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top section}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@chapter C7 l4 {Chapter}
  |section_heading_number:{1}
@@ -37,14 +37,14 @@ $result_tree_text{'file_name_case_insensitive_conflict_redirections'} = '*docume
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@table C5 l6
    *arguments_line C1
     *argument C3
      {ignorable_leading_space: }
      *normal_command@samp l6
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *before_item C1
     {empty_line:\\n}
    *table_entry C2
@@ -53,7 +53,7 @@ $result_tree_text{'file_name_case_insensitive_conflict_redirections'} = '*docume
       *argument C3
        {ignorable_leading_space: }
        {normal_text:foo}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
     *table_definition C4
      *normal_command@anchor C1 l9
      |target_identifier:{foo}
@@ -77,7 +77,7 @@ $result_tree_text{'file_name_case_insensitive_conflict_redirections'} = '*docume
       *argument C3
        {ignorable_leading_space: }
        {normal_text:Foo}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
     *table_definition C4
      *normal_command@anchor C1 l13
      |target_identifier:{Foo}
@@ -100,7 +100,7 @@ $result_tree_text{'file_name_case_insensitive_conflict_redirections'} = '*docume
     *argument C3
      {ignorable_leading_space: }
      {normal_text:table}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l18

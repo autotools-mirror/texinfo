@@ -25,7 +25,7 @@ $result_tree_text{'section_on_def_line'} = '*document_root C2
      *def_name C1
       *def_line_arg C1
        {normal_text:b}
-     {ignorable_space_after: }
+     {ignorable_leading_space: }
  *normal_command@section C4 l1 {s}
  |section_heading_number:{1}
  |section_level:{2}
@@ -35,7 +35,7 @@ $result_tree_text{'section_on_def_line'} = '*document_root C2
    *argument C3
     {ignorable_leading_space: }
     {normal_text:s}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Something\\n}

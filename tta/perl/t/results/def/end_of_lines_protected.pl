@@ -63,7 +63,7 @@ $result_tree_text{'end_of_lines_protected'} = '*document_root C1
      *def_arg C1
       *bracketed_arg C1 l4
        {normal_text:one last arg}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:deffn\\n}
@@ -72,7 +72,7 @@ $result_tree_text{'end_of_lines_protected'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deffn}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

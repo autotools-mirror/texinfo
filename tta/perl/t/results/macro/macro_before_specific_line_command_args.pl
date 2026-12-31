@@ -18,14 +18,14 @@ $result_tree_text{'macro_before_specific_line_command_args'} = '*document_root C
      *argument C3
       {ignorable_leading_space: }
       {raw:cpfn}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw: cp fn\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@syncodeindex C1 l5
    |misc_args:A{cp|fn}
@@ -40,7 +40,7 @@ $result_tree_text{'macro_before_specific_line_command_args'} = '*document_root C
      {normal_text:cp fn}
      >SOURCEMARKS
      >macro_expansion<end;1><p:5>
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

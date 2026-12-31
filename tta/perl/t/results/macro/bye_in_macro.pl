@@ -18,7 +18,7 @@ $result_tree_text{'bye_in_macro'} = '*document_root C3
      *argument C3
       {ignorable_leading_space: }
       {raw:byeinmacro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:Text\\n}
     {raw:@bye\\n}
     {raw:\\n}
@@ -28,7 +28,7 @@ $result_tree_text{'bye_in_macro'} = '*document_root C3
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:Text\\n}

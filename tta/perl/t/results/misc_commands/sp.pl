@@ -20,13 +20,13 @@ $result_tree_text{'sp'} = '*document_root C1
    *argument C3
     {ignorable_leading_space: }
     {normal_text:1}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *normal_command@sp C1 l3
   |misc_args:A{2}
    *argument C3
     {ignorable_leading_space: }
     {normal_text:2}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *paragraph C1
    {normal_text:Text line after the sp followed by a sp }
   *normal_command@sp C1 l4
@@ -34,7 +34,7 @@ $result_tree_text{'sp'} = '*document_root C1
    *argument C3
     {ignorable_leading_space: }
     {normal_text:1}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *paragraph C1
    {normal_text:Text line after the text line followed by the sp.\\n}
    >SOURCEMARKS
@@ -51,11 +51,11 @@ $result_tree_text{'sp'} = '*document_root C1
     >*argument C3
      >{ignorable_leading_space: }
      >{normal_text:ifnottex}
-     >{ignorable_space_after:\\n}
+     >{ignorable_leading_space:\\n}
    *argument C3
     {ignorable_leading_space: }
     {normal_text:2 a number after sp}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

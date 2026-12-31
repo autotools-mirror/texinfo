@@ -22,14 +22,14 @@ $result_tree_text{'email_in_node'} = '*document_root C2
       {ignorable_delimiter:{}
       {ignorable_leading_space: }
       {normal_text:a}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
       {ignorable_delimiter:}}
     {normal_text: }
     *normal_command@email C2 l1
      *argument C3
       {ignorable_delimiter:{}
       {normal_text:c}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
      *argument C4
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
@@ -45,7 +45,7 @@ $result_tree_text{'email_in_node'} = '*document_root C2
       {ignorable_leading_space: }
       {normal_text:e}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

@@ -27,7 +27,7 @@ $result_tree_text{'ifnot_format_conditional'} = '*document_root C1
      >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:ifnottex}
-      >{ignorable_space_after:\\n}
+      >{ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:After.}

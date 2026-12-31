@@ -18,14 +18,14 @@ $result_tree_text{'macro_end_call_in_ignored_inlineraw'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:startraw}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:Para @inlineraw{tex, in@something\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *paragraph C3
    {normal_text:Para }

@@ -22,7 +22,7 @@ $result_tree_text{'heading_command_in_commands'} = '*document_root C1
       *argument C3
        {ignorable_leading_space: }
        {normal_text:in code}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
      {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -35,13 +35,13 @@ $result_tree_text{'heading_command_in_commands'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:in example}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *normal_command@end C1 l8
    |text_arg:{example}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@quotation C3 l10
    *arguments_line C1
@@ -51,13 +51,13 @@ $result_tree_text{'heading_command_in_commands'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:in quotation}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l12
    |text_arg:{quotation}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

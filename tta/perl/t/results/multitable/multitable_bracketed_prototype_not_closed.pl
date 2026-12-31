@@ -21,13 +21,13 @@ $result_tree_text{'multitable_bracketed_prototype_not_closed'} = '*document_root
      *bracketed_arg C3 l2
       {ignorable_leading_space: }
       {normal_text:a}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *normal_command@end C1 l3
    |text_arg:{multitable}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:multitable}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

@@ -21,7 +21,7 @@ $result_tree_text{'no_content_separate_element'} = '*document_root C6
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C6 no_content.texi:l4 {No ccontent}
  |section_level:{0}
  |section_number:{1}
@@ -29,7 +29,7 @@ $result_tree_text{'no_content_separate_element'} = '*document_root C6
    *argument C3
     {ignorable_leading_space: }
     {normal_text:No ccontent}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:No content.\\n}
@@ -53,7 +53,7 @@ $result_tree_text{'no_content_separate_element'} = '*document_root C6
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 no_content.texi:l12 {chapter}
  |node_number:{2}
@@ -62,7 +62,7 @@ $result_tree_text{'no_content_separate_element'} = '*document_root C6
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C4 no_content.texi:l13 {Chapter 1}
  |section_heading_number:{1}
  |section_level:{1}
@@ -71,7 +71,7 @@ $result_tree_text{'no_content_separate_element'} = '*document_root C6
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter 1}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:The chapter\\n}

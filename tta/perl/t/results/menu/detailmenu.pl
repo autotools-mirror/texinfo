@@ -50,13 +50,13 @@ $result_tree_text{'detailmenu'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:detailmenu}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *normal_command@end C1 l8
    |text_arg:{menu}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

@@ -20,7 +20,7 @@ $result_tree_text{'tab_in_table_in_example'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       *normal_command@code l2
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     *before_item C1
      *preformatted C2
       {ignorable_leading_space: }
@@ -31,7 +31,7 @@ $result_tree_text{'tab_in_table_in_example'} = '*document_root C1
        *argument C3
         {ignorable_leading_space: }
         {normal_text:table item}
-        {ignorable_space_after:\\n}
+        {ignorable_leading_space:\\n}
      *table_definition C2
       *preformatted C1
        {normal_text:T\\n}
@@ -43,13 +43,13 @@ $result_tree_text{'tab_in_table_in_example'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:table}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *normal_command@end C1 l8
    |text_arg:{example}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

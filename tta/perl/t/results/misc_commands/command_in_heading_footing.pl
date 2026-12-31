@@ -18,7 +18,7 @@ $result_tree_text{'command_in_heading_footing'} = '*document_root C1
      *normal_command@thispage
      {normal_text: }
      *normal_command@thischapternum
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *paragraph C5
    {normal_text:In text }

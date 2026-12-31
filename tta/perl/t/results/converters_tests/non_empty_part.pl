@@ -19,7 +19,7 @@ $result_tree_text{'non_empty_part'} = '*document_root C16
    *argument C3
     {ignorable_leading_space: }
     {normal_text:part before}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Content before\\n}
@@ -31,7 +31,7 @@ $result_tree_text{'non_empty_part'} = '*document_root C16
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C4 l6 {top}
  |section_level:{0}
  |section_number:{2}
@@ -39,7 +39,7 @@ $result_tree_text{'non_empty_part'} = '*document_root C16
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 l8
    *arguments_line C1
@@ -70,7 +70,7 @@ $result_tree_text{'non_empty_part'} = '*document_root C16
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@part C4 l13 {part I}
  |global_command_number:{2}
@@ -80,7 +80,7 @@ $result_tree_text{'non_empty_part'} = '*document_root C16
    *argument C3
     {ignorable_leading_space: }
     {normal_text:part I}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Content I\\n}
@@ -94,7 +94,7 @@ $result_tree_text{'non_empty_part'} = '*document_root C16
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap in Top node}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@part C4 l19 {Part II}
  |global_command_number:{3}
@@ -104,7 +104,7 @@ $result_tree_text{'non_empty_part'} = '*document_root C16
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Part II}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Content II\\n}
@@ -116,7 +116,7 @@ $result_tree_text{'non_empty_part'} = '*document_root C16
    *argument C3
     {ignorable_leading_space: }
     {normal_text:part chapter node}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@part C4 l24 {part III}
  |global_command_number:{4}
  |section_level:{0}
@@ -125,7 +125,7 @@ $result_tree_text{'non_empty_part'} = '*document_root C16
    *argument C3
     {ignorable_leading_space: }
     {normal_text:part III}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Content III\\n}
@@ -138,7 +138,7 @@ $result_tree_text{'non_empty_part'} = '*document_root C16
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter with part node}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@part C4 l30 {Part IV}
  |global_command_number:{5}
@@ -148,7 +148,7 @@ $result_tree_text{'non_empty_part'} = '*document_root C16
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Part IV}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Content IV\\n}
@@ -161,7 +161,7 @@ $result_tree_text{'non_empty_part'} = '*document_root C16
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Part V}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Content V\\n}
@@ -175,7 +175,7 @@ $result_tree_text{'non_empty_part'} = '*document_root C16
    *argument C3
     {ignorable_leading_space: }
     {normal_text:with part no node}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@part C4 l40 {Part VI}
  |global_command_number:{7}
@@ -185,7 +185,7 @@ $result_tree_text{'non_empty_part'} = '*document_root C16
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Part VI}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Content VI\\n}
@@ -197,7 +197,7 @@ $result_tree_text{'non_empty_part'} = '*document_root C16
    *argument C3
     {ignorable_leading_space: }
     {normal_text:node between part and chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@chapter C2 l46 {chapter after part node}
  |section_heading_number:{4}
@@ -207,7 +207,7 @@ $result_tree_text{'non_empty_part'} = '*document_root C16
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter after part node}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
 ';
 

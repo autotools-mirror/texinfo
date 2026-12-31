@@ -47,11 +47,11 @@ $result_tree_text{'root_command_in_conditional'} = '*document_root C2
      >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:ifnottex}
-      >{ignorable_space_after:\\n}
+      >{ignorable_leading_space:\\n}
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

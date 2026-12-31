@@ -18,7 +18,7 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C4 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 l4
    *arguments_line C1
@@ -61,7 +61,7 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l9 {chap @* f     nl Something? @* After punct}
  |node_isindex:{1}
@@ -75,7 +75,7 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
     {normal_text: f     nl Something? }
     *normal_command@*
     {normal_text: After punct}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C11 l10 {Chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -84,7 +84,7 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l12
   |target_identifier:{ankh-p}
@@ -111,7 +111,7 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
     {normal_text:a }
     *normal_command@*
     {normal_text: b}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 l18
   |global_command_number:{1}
@@ -119,7 +119,7 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:cp}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l20 {new n}
  |node_number:{3}
@@ -128,7 +128,7 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:new n}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C9 l21 {Ochap}
  |section_heading_number:{2}
  |section_level:{1}
@@ -137,7 +137,7 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Ochap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l23
@@ -236,7 +236,7 @@ $result_tree_text{'end_of_line_command_in_node_lines'} = '*document_root C7
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

@@ -18,7 +18,7 @@ $result_tree_text{'footnote_in_caption'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@node C5 l2 {chap}
  |node_number:{2}
  |target_identifier:{chap}
@@ -26,7 +26,7 @@ $result_tree_text{'footnote_in_caption'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@listoffloats C1 l4
   |float_type:{fl}
@@ -34,7 +34,7 @@ $result_tree_text{'footnote_in_caption'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:fl}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@float C5 l6
   |float_number:{1}
@@ -49,7 +49,7 @@ $result_tree_text{'footnote_in_caption'} = '*document_root C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:label}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:In float.\\n}
    *normal_command@caption C1 l8
@@ -71,7 +71,7 @@ $result_tree_text{'footnote_in_caption'} = '*document_root C3
     *argument C3
      {ignorable_leading_space: }
      {normal_text:float}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

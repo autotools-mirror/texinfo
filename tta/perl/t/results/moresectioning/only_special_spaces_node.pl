@@ -20,7 +20,7 @@ $result_tree_text{'only_special_spaces_node'} = '*document_root C16
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C2 only_special_spaces_node.texi:l3 {top}
  |section_level:{0}
  |section_number:{1}
@@ -28,7 +28,7 @@ $result_tree_text{'only_special_spaces_node'} = '*document_root C16
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 only_special_spaces_node.texi:l5 {   }
  |node_number:{2}
@@ -37,7 +37,7 @@ $result_tree_text{'only_special_spaces_node'} = '*document_root C16
    *argument C3
     {ignorable_leading_space: }
     {normal_text:   }
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 only_special_spaces_node.texi:l6 {EN QUAD| | EM QUAD| | EN SPACE| |}
  |section_heading_number:{1}
  |section_level:{1}
@@ -46,7 +46,7 @@ $result_tree_text{'only_special_spaces_node'} = '*document_root C16
    *argument C3
     {ignorable_leading_space: }
     {normal_text:EN QUAD| | EM QUAD| | EN SPACE| |}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 only_special_spaces_node.texi:l8
   *arguments_line C1
@@ -61,7 +61,7 @@ $result_tree_text{'only_special_spaces_node'} = '*document_root C16
    *argument C3
     {ignorable_leading_space: }
     {normal_text:CHARACTER TABULATION|\\t| FORM FEED|\\f| LINE TABULATION||}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 only_special_spaces_node.texi:l11
   *arguments_line C1
@@ -76,7 +76,7 @@ $result_tree_text{'only_special_spaces_node'} = '*document_root C16
    *argument C3
     {ignorable_leading_space: }
     {normal_text:CARRIAGE RETURN|\\r|}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 only_special_spaces_node.texi:l14 {  }
  |node_number:{3}
@@ -85,7 +85,7 @@ $result_tree_text{'only_special_spaces_node'} = '*document_root C16
    *argument C3
     {ignorable_leading_space: }
     {normal_text:  }
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C4 only_special_spaces_node.texi:l15 {NO-BREAK SPACE| |}
  |section_heading_number:{4}
  |section_level:{1}
@@ -94,17 +94,17 @@ $result_tree_text{'only_special_spaces_node'} = '*document_root C16
    *argument C3
     {ignorable_leading_space: }
     {normal_text:NO-BREAK SPACE| |}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *normal_command@c C1
    *argument C3
     {ignorable_leading_space: }
     {raw:different transliteration in Perl and C}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *normal_command@c C1
    *argument C3
     {ignorable_leading_space: }
     {raw:NEXT LINE (NEL)|| OGHAM SPACE MARK| |}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 only_special_spaces_node.texi:l19 {᠎ }
  |node_number:{4}
@@ -113,7 +113,7 @@ $result_tree_text{'only_special_spaces_node'} = '*document_root C16
    *argument C3
     {ignorable_leading_space: }
     {normal_text:᠎ }
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C4 only_special_spaces_node.texi:l20 {EM SPACE| |}
  |section_heading_number:{5}
  |section_level:{1}
@@ -122,17 +122,17 @@ $result_tree_text{'only_special_spaces_node'} = '*document_root C16
    *argument C3
     {ignorable_leading_space: }
     {normal_text:EM SPACE| |}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *normal_command@c C1
    *argument C3
     {ignorable_leading_space: }
     {raw:different transliteration in Perl and C}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *normal_command@c C1
    *argument C3
     {ignorable_leading_space: }
     {raw:MONGOLIAN VOWEL SEPARATOR|᠎| }
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 only_special_spaces_node.texi:l24 {         　}
  |node_number:{5}
@@ -141,7 +141,7 @@ $result_tree_text{'only_special_spaces_node'} = '*document_root C16
    *argument C3
     {ignorable_leading_space: }
     {normal_text:         　}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C8 only_special_spaces_node.texi:l25 {THREE-PER-EM SPACE| | FOUR-PER-EM SPACE| | SIX-PER-EM SPACE| | PUNCTUATION SPACE| | THIN SPACE| | HAIR SPACE| | NARROW NO-BREAK SPACE| | IDEOGRAPHIC SPACE|　|}
  |section_heading_number:{6}
  |section_level:{1}
@@ -150,33 +150,33 @@ $result_tree_text{'only_special_spaces_node'} = '*document_root C16
    *argument C3
     {ignorable_leading_space: }
     {normal_text:THREE-PER-EM SPACE| | FOUR-PER-EM SPACE| | SIX-PER-EM SPACE| | PUNCTUATION SPACE| | THIN SPACE| | HAIR SPACE| | NARROW NO-BREAK SPACE| | IDEOGRAPHIC SPACE|　|}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *normal_command@c C1
    *argument C3
     {ignorable_leading_space: }
     {raw:different transliteration in Perl and C}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *normal_command@c C1
    *argument C3
     {ignorable_leading_space: }
     {raw:FIGURE SPACE| | MEDIUM MATHEMATICAL SPACE| |}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@c C1
    *argument C3
     {ignorable_leading_space: }
     {raw:Perl and C code give different width.}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *normal_command@c C1
    *argument C3
     {ignorable_leading_space: }
     {raw:@node   }
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *normal_command@c C1
    *argument C3
     {ignorable_leading_space: }
     {raw:@chapter LINE SEPARATOR| | PARAGRAPH SEPARATOR| |}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
   *argument C1

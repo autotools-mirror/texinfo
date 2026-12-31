@@ -18,14 +18,14 @@ $result_tree_text{'macro_in_accent'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:aletter}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:a\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l5
    |formal_args:A{}
@@ -34,14 +34,14 @@ $result_tree_text{'macro_in_accent'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:aspace}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:  \\n}
     *normal_command@end C1 l7
     |text_arg:{macro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *paragraph C8
    *normal_command@ringaccent C2 l9

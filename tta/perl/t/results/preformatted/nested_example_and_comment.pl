@@ -31,7 +31,7 @@ $result_tree_text{'nested_example_and_comment'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:example}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *preformatted C1
     {normal_text:In first one\\n}
    *normal_command@end C1 l7
@@ -39,7 +39,7 @@ $result_tree_text{'nested_example_and_comment'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@example C5 l9
    *arguments_line C1
@@ -64,7 +64,7 @@ $result_tree_text{'nested_example_and_comment'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:example}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *preformatted C1
     {normal_text:In first one\\n}
    *normal_command@end C1 l15
@@ -72,7 +72,7 @@ $result_tree_text{'nested_example_and_comment'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@example C5 l17
    *arguments_line C1
@@ -97,7 +97,7 @@ $result_tree_text{'nested_example_and_comment'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:example}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *preformatted C2
     {normal_text:In first one }
     *normal_command@c C1
@@ -108,7 +108,7 @@ $result_tree_text{'nested_example_and_comment'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

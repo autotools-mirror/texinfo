@@ -29,7 +29,7 @@ $result_tree_text{'custom_headings_and_comments'} = '*document_root C7
      *normal_command@thischaptername
      {normal_text: }
      *normal_command@thischapternum
-     {ignorable_space_after:  \\n}
+     {ignorable_leading_space:  \\n}
    *normal_command@evenfooting C1 l2
     *argument C14
      {ignorable_leading_space:   }
@@ -48,12 +48,12 @@ $result_tree_text{'custom_headings_and_comments'} = '*document_root C7
        {ignorable_delimiter:{}
        *normal_command@thischaptername
        {ignorable_delimiter:}}
-     {ignorable_space_after:  }
+     {ignorable_leading_space:  }
      *normal_command@c C1
       *argument C3
        {ignorable_leading_space: }
        {raw:comment}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l4 {Top}
  |node_number:{1}
@@ -62,7 +62,7 @@ $result_tree_text{'custom_headings_and_comments'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C2 l5 {top sectionning}
  |section_level:{0}
  |section_number:{1}
@@ -70,7 +70,7 @@ $result_tree_text{'custom_headings_and_comments'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top sectionning}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l7 {chapter}
  |node_number:{2}
@@ -79,7 +79,7 @@ $result_tree_text{'custom_headings_and_comments'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C10 l8 {ch--ap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -88,7 +88,7 @@ $result_tree_text{'custom_headings_and_comments'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:ch--ap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@page C1
    *argument C1
@@ -113,7 +113,7 @@ $result_tree_text{'custom_headings_and_comments'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:sec1}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@chapter C2 l20 {chap 2}
  |section_heading_number:{2}
@@ -124,7 +124,7 @@ $result_tree_text{'custom_headings_and_comments'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap 2}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
 ';
 

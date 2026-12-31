@@ -21,7 +21,7 @@ $result_tree_text{'char_latin1_latin1_in_refs_output_encoding_latin1'} = '*docum
     *argument C3
      {ignorable_leading_space: }
      {normal_text:ISO-8859-1}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 char_latin1_latin1_in_refs.texi:l5 {Top}
  |node_isindex:{1}
@@ -31,7 +31,7 @@ $result_tree_text{'char_latin1_latin1_in_refs_output_encoding_latin1'} = '*docum
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C6 char_latin1_latin1_in_refs.texi:l6 {accented char in latin1 in refs}
  |section_level:{0}
  |section_number:{1}
@@ -39,7 +39,7 @@ $result_tree_text{'char_latin1_latin1_in_refs_output_encoding_latin1'} = '*docum
    *argument C3
     {ignorable_leading_space: }
     {normal_text:accented char in latin1 in refs}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 char_latin1_latin1_in_refs.texi:l8
   |global_command_number:{1}
@@ -47,7 +47,7 @@ $result_tree_text{'char_latin1_latin1_in_refs_output_encoding_latin1'} = '*docum
    *argument C3
     {ignorable_leading_space: }
     {normal_text:cp}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C7 char_latin1_latin1_in_refs.texi:l10
    *arguments_line C1
@@ -108,7 +108,7 @@ $result_tree_text{'char_latin1_latin1_in_refs_output_encoding_latin1'} = '*docum
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 char_latin1_latin1_in_refs.texi:l18 {ä ë ï ö ü ÿ Ä Ë Ï Ö Ü}
  |node_number:{2}
@@ -117,7 +117,7 @@ $result_tree_text{'char_latin1_latin1_in_refs_output_encoding_latin1'} = '*docum
    *argument C3
     {ignorable_leading_space: }
     {normal_text:ä ë ï ö ü ÿ Ä Ë Ï Ö Ü}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 char_latin1_latin1_in_refs.texi:l19 {ä ë ï ö ü ÿ Ä Ë Ï Ö Ü}
  |section_heading_number:{1}
  |section_level:{1}
@@ -126,7 +126,7 @@ $result_tree_text{'char_latin1_latin1_in_refs_output_encoding_latin1'} = '*docum
    *argument C3
     {ignorable_leading_space: }
     {normal_text:ä ë ï ö ü ÿ Ä Ë Ï Ö Ü}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 char_latin1_latin1_in_refs.texi:l21 {é}
  |node_number:{3}
@@ -135,7 +135,7 @@ $result_tree_text{'char_latin1_latin1_in_refs_output_encoding_latin1'} = '*docum
    *argument C3
     {ignorable_leading_space: }
     {normal_text:é}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 char_latin1_latin1_in_refs.texi:l22 {é}
  |section_heading_number:{2}
  |section_level:{1}
@@ -144,7 +144,7 @@ $result_tree_text{'char_latin1_latin1_in_refs_output_encoding_latin1'} = '*docum
    *argument C3
     {ignorable_leading_space: }
     {normal_text:é}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 char_latin1_latin1_in_refs.texi:l24 {à è ù}
  |node_number:{4}
@@ -153,7 +153,7 @@ $result_tree_text{'char_latin1_latin1_in_refs_output_encoding_latin1'} = '*docum
    *argument C3
     {ignorable_leading_space: }
     {normal_text:à è ù}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 char_latin1_latin1_in_refs.texi:l25 {à è ù}
  |section_heading_number:{3}
  |section_level:{1}
@@ -162,7 +162,7 @@ $result_tree_text{'char_latin1_latin1_in_refs_output_encoding_latin1'} = '*docum
    *argument C3
     {ignorable_leading_space: }
     {normal_text:à è ù}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 char_latin1_latin1_in_refs.texi:l27 {â ê î ô û Â Ê Î Ô Û}
  |node_number:{5}
@@ -171,7 +171,7 @@ $result_tree_text{'char_latin1_latin1_in_refs_output_encoding_latin1'} = '*docum
    *argument C3
     {ignorable_leading_space: }
     {normal_text:â ê î ô û Â Ê Î Ô Û}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 char_latin1_latin1_in_refs.texi:l28 {â ê î ô û Â Ê Î Ô Û}
  |section_heading_number:{4}
  |section_level:{1}
@@ -180,7 +180,7 @@ $result_tree_text{'char_latin1_latin1_in_refs_output_encoding_latin1'} = '*docum
    *argument C3
     {ignorable_leading_space: }
     {normal_text:â ê î ô û Â Ê Î Ô Û}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 char_latin1_latin1_in_refs.texi:l30 {ç}
  |node_number:{6}
@@ -189,7 +189,7 @@ $result_tree_text{'char_latin1_latin1_in_refs_output_encoding_latin1'} = '*docum
    *argument C3
     {ignorable_leading_space: }
     {normal_text:ç}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C11 char_latin1_latin1_in_refs.texi:l31 {ç}
  |section_heading_number:{5}
  |section_level:{1}
@@ -198,7 +198,7 @@ $result_tree_text{'char_latin1_latin1_in_refs_output_encoding_latin1'} = '*docum
    *argument C3
     {ignorable_leading_space: }
     {normal_text:ç}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C10
    *normal_command@ref C1 char_latin1_latin1_in_refs.texi:l33
@@ -248,42 +248,42 @@ $result_tree_text{'char_latin1_latin1_in_refs_output_encoding_latin1'} = '*docum
    *argument C3
     {ignorable_leading_space: }
     {normal_text:ä ë ï ö ü ÿ}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *index_entry_command@cindex C1 char_latin1_latin1_in_refs.texi:l40
   |element_node:{_00e7}
   |index_entry:I{cp,2}
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Ä Ë Ï Ö Ü}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *index_entry_command@cindex C1 char_latin1_latin1_in_refs.texi:l41
   |element_node:{_00e7}
   |index_entry:I{cp,3}
    *argument C3
     {ignorable_leading_space: }
     {normal_text:é}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *index_entry_command@cindex C1 char_latin1_latin1_in_refs.texi:l42
   |element_node:{_00e7}
   |index_entry:I{cp,4}
    *argument C3
     {ignorable_leading_space: }
     {normal_text:è}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *index_entry_command@cindex C1 char_latin1_latin1_in_refs.texi:l43
   |element_node:{_00e7}
   |index_entry:I{cp,5}
    *argument C3
     {ignorable_leading_space: }
     {normal_text:â ê î ô û Â Ê Î Ô Û}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *index_entry_command@cindex C1 char_latin1_latin1_in_refs.texi:l44
   |element_node:{_00e7}
   |index_entry:I{cp,6}
    *argument C3
     {ignorable_leading_space: }
     {normal_text:ç}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
   *argument C1

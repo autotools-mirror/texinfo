@@ -18,7 +18,7 @@ $result_tree_text{'test_formatting_customizations'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C2 formatting_customizations_input.texi:l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'test_formatting_customizations'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 formatting_customizations_input.texi:l4 {chapt}
  |node_number:{2}
@@ -35,7 +35,7 @@ $result_tree_text{'test_formatting_customizations'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chapt}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C4 formatting_customizations_input.texi:l5 {Chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -44,7 +44,7 @@ $result_tree_text{'test_formatting_customizations'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C8
    *normal_command@AA C1 formatting_customizations_input.texi:l7

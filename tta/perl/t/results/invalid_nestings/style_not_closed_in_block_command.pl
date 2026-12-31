@@ -26,7 +26,7 @@ $result_tree_text{'style_not_closed_in_block_command'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:cartouche}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

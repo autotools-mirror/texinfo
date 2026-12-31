@@ -20,7 +20,7 @@ $result_tree_text{'master_menu_fr'} = '*document_root C7
     *argument C3
      {ignorable_leading_space: }
      {normal_text:fr}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 no_master_menu_fr.texi:l5 {Top}
  |node_number:{1}
@@ -29,7 +29,7 @@ $result_tree_text{'master_menu_fr'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C4 no_master_menu_fr.texi:l6 {max}
  |section_level:{0}
  |section_number:{1}
@@ -37,7 +37,7 @@ $result_tree_text{'master_menu_fr'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:max}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 no_master_menu_fr.texi:l8
    *arguments_line C1
@@ -96,13 +96,13 @@ $result_tree_text{'master_menu_fr'} = '*document_root C7
      *argument C3
       {ignorable_leading_space: }
       {normal_text:detailmenu}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *normal_command@end C1 no_master_menu_fr.texi:l10
    |text_arg:{menu}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 no_master_menu_fr.texi:l12 {chap}
  |node_number:{2}
@@ -111,7 +111,7 @@ $result_tree_text{'master_menu_fr'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C4 no_master_menu_fr.texi:l13 {chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -120,7 +120,7 @@ $result_tree_text{'master_menu_fr'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 no_master_menu_fr.texi:l15
    *arguments_line C1
@@ -141,7 +141,7 @@ $result_tree_text{'master_menu_fr'} = '*document_root C7
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 no_master_menu_fr.texi:l19 {section}
  |node_number:{3}
@@ -150,7 +150,7 @@ $result_tree_text{'master_menu_fr'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:section}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@section C1 no_master_menu_fr.texi:l20 {sec}
  |section_heading_number:{1.1}
  |section_level:{2}
@@ -159,7 +159,7 @@ $result_tree_text{'master_menu_fr'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:sec}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

@@ -18,7 +18,7 @@ $result_tree_text{'backslash_in_arg'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@node C9 l2 {chap}
  |node_isindex:{1}
  |node_number:{2}
@@ -27,7 +27,7 @@ $result_tree_text{'backslash_in_arg'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@macro C3 l4
   |formal_args:A{TEXT}
@@ -36,19 +36,19 @@ $result_tree_text{'backslash_in_arg'} = '*document_root C3
     *argument C3
      {ignorable_leading_space: }
      {raw:funindex}
-     {ignorable_space_after: }
+     {ignorable_leading_space: }
     *argument C4
      {ignorable_delimiter:{}
      {raw:TEXT}
      {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {raw:@findex \\TEXT\\\\n}
    *normal_command@end C1 l6
    |text_arg:{macro}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:macro}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >macro_expansion<start;1><p:1>
@@ -73,7 +73,7 @@ $result_tree_text{'backslash_in_arg'} = '*document_root C3
     {normal_text:\\\\q}
     >SOURCEMARKS
     >macro_expansion<end;1><p:3>
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *index_entry_command@findex C1 l9:@funindex
   |element_node:{chap}
   |index_entry:I{fn,2}
@@ -88,7 +88,7 @@ $result_tree_text{'backslash_in_arg'} = '*document_root C3
     {normal_text:\\r}
     >SOURCEMARKS
     >macro_expansion<end;2><p:2>
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *index_entry_command@findex C1 l10:@funindex
   |element_node:{chap}
   |index_entry:I{fn,3}
@@ -104,7 +104,7 @@ $result_tree_text{'backslash_in_arg'} = '*document_root C3
     {normal_text:\\q}
     >SOURCEMARKS
     >macro_expansion<end;3><p:2>
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *index_entry_command@findex C1 l11:@funindex
   |element_node:{chap}
   |index_entry:I{fn,4}
@@ -113,14 +113,14 @@ $result_tree_text{'backslash_in_arg'} = '*document_root C3
     {normal_text:\\r}
     >SOURCEMARKS
     >macro_expansion<end;4><p:2>
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *normal_command@printindex C1 l12
   |global_command_number:{1}
   |misc_args:A{fn}
    *argument C3
     {ignorable_leading_space: }
     {normal_text:fn}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

@@ -22,14 +22,14 @@ $result_tree_text{'table_in_code'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      *normal_command@emph l3
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *table_entry C2
     *table_term C1
      *normal_command@item C1 l4
       *argument C3
        {ignorable_leading_space: }
        {normal_text:line}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
     *table_definition C1
      *paragraph C1
       {normal_text:text\\n}
@@ -38,7 +38,7 @@ $result_tree_text{'table_in_code'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:table}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
 ';
 

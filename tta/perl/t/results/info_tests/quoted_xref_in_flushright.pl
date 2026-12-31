@@ -18,7 +18,7 @@ $result_tree_text{'quoted_xref_in_flushright'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C2 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'quoted_xref_in_flushright'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {a:@comma{}b}
  |node_number:{2}
@@ -40,7 +40,7 @@ $result_tree_text{'quoted_xref_in_flushright'} = '*document_root C5
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
     {normal_text:b}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C3 l5 {a:@comma{}b}
  |section_heading_number:{1}
  |section_level:{1}
@@ -54,7 +54,7 @@ $result_tree_text{'quoted_xref_in_flushright'} = '*document_root C5
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
     {normal_text:b}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@flushright C3 l7
    *arguments_line C1
@@ -82,7 +82,7 @@ $result_tree_text{'quoted_xref_in_flushright'} = '*document_root C5
     *argument C3
      {ignorable_leading_space: }
      {normal_text:flushright}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

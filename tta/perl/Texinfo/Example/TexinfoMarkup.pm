@@ -550,8 +550,7 @@ sub _convert_def_line($$) {
       # was not split in def roles
       next if (!defined($type));
       my $content = $self->_convert($arg);
-      if ($type eq 'spaces' or $type eq 'ignorable_space_after'
-          or $type eq 'ignorable_leading_space') {
+      if ($type eq 'spaces' or $type eq 'ignorable_leading_space') {
         $content =~ s/\n$//;
         $result .= $content;
       } else {

@@ -18,7 +18,7 @@ $result_tree_text{'undefined_node_filename'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l3 {chap Other}
  |node_number:{2}
@@ -27,7 +27,7 @@ $result_tree_text{'undefined_node_filename'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap Other}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

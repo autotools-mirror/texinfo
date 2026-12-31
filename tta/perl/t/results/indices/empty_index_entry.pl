@@ -18,7 +18,7 @@ $result_tree_text{'empty_index_entry'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C5 l3 {chap}
  |node_isindex:{1}
@@ -28,7 +28,7 @@ $result_tree_text{'empty_index_entry'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deffn C2 l5
    *arguments_line C1 l5
@@ -42,13 +42,13 @@ $result_tree_text{'empty_index_entry'} = '*document_root C3
      *def_name C1
       *bracketed_arg C1 l5
        {ignorable_leading_space: }
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l6
    |text_arg:{deffn}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deffn}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 l8
   |global_command_number:{1}
@@ -56,7 +56,7 @@ $result_tree_text{'empty_index_entry'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:fn}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

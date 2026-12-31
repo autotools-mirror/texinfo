@@ -21,7 +21,7 @@ $result_tree_text{'good'} = '*document_root C1
       *argument C3
        {ignorable_leading_space: }
        {normal_text:0.4 .6 5.}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
    *normal_command@end C1 l2
    |text_arg:{multitable}
     *argument C2

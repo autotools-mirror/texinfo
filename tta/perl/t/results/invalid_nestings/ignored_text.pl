@@ -18,7 +18,7 @@ $result_tree_text{'ignored_text'} = '*document_root C2
    *argument C3
     {ignorable_leading_space: }
     {normal_text:before ignore}
-    {ignorable_space_after: }
+    {ignorable_leading_space: }
     >SOURCEMARKS
     >ignored_conditional_block<1><p:1>
      >*normal_command@ifinfo C1 l1

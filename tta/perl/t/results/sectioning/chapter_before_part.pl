@@ -24,7 +24,7 @@ Forward: [U1]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
 U1 unit{C1}{S:@part part}
 unit_directions:D[prev->[U0]]
@@ -39,7 +39,7 @@ Back: [U0]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:part}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

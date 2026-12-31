@@ -18,7 +18,7 @@ $result_tree_text{'macro_expansion_end_in_ignored_ifset_content'} = '*document_r
      *argument C3
       {ignorable_leading_space: }
       {raw:beginifsetcontent}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:@ifset a\\n}
     {raw:going \\n}
     *normal_command@end C1 l4
@@ -26,7 +26,7 @@ $result_tree_text{'macro_expansion_end_in_ignored_ifset_content'} = '*document_r
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >macro_expansion<start;1><p:1>
@@ -40,7 +40,7 @@ $result_tree_text{'macro_expansion_end_in_ignored_ifset_content'} = '*document_r
       >*argument C3
        >{ignorable_leading_space: }
        >{normal_text:a}
-       >{ignorable_space_after:\\n}
+       >{ignorable_leading_space:\\n}
      >{raw:going }
      >>SOURCEMARKS
      >>macro_expansion<end;1><p:6>
@@ -50,7 +50,7 @@ $result_tree_text{'macro_expansion_end_in_ignored_ifset_content'} = '*document_r
       >*argument C3
        >{ignorable_leading_space: }
        >{normal_text:ifset}
-       >{ignorable_space_after:\\n}
+       >{ignorable_leading_space:\\n}
 ';
 
 

@@ -18,7 +18,7 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:codekbdmacro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:@table @kbd\\n}
     {raw:@item i--tem out of example\\n}
     {raw:@end table\\n}
@@ -41,7 +41,7 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *paragraph C2
    *normal_command@@
@@ -53,7 +53,7 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
    *argument C3
     {ignorable_leading_space: }
     {normal_text:code}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >macro_expansion<start;1><p:1>
@@ -68,20 +68,20 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
      {ignorable_leading_space: }
      *normal_command@kbd l25:@codekbdmacro
      |kbd_code:{1}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l25:@codekbdmacro
       *argument C3
        {ignorable_leading_space: }
        {normal_text:i--tem out of example}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
    *normal_command@end C1 l25:@codekbdmacro
    |text_arg:{table}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:table}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@table C3 l25:@codekbdmacro
   |command_as_argument_kbd_code:{1}
@@ -93,20 +93,20 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
       *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l25:@codekbdmacro
       *argument C3
        {ignorable_leading_space: }
        {normal_text:braced i--tem out of example}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
    *normal_command@end C1 l25:@codekbdmacro
    |text_arg:{table}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:table}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:in example\\n}
@@ -121,20 +121,20 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
       {ignorable_leading_space: }
       *normal_command@kbd l25:@codekbdmacro
       |kbd_code:{1}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     *table_entry C1
      *table_term C1
       *normal_command@item C1 l25:@codekbdmacro
        *argument C3
         {ignorable_leading_space: }
         {normal_text:i--tem in example}
-        {ignorable_space_after:\\n}
+        {ignorable_leading_space:\\n}
     *normal_command@end C1 l25:@codekbdmacro
     |text_arg:{table}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:table}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *normal_command@table C3 l25:@codekbdmacro
    |command_as_argument_kbd_code:{1}
     *arguments_line C1
@@ -145,20 +145,20 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
        *argument C2
         {ignorable_delimiter:{}
         {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     *table_entry C1
      *table_term C1
       *normal_command@item C1 l25:@codekbdmacro
        *argument C3
         {ignorable_leading_space: }
         {normal_text:braced i--tem in example}
-        {ignorable_space_after:\\n}
+        {ignorable_leading_space:\\n}
     *normal_command@end C1 l25:@codekbdmacro
     |text_arg:{table}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:table}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *normal_command@end C1 l25:@codekbdmacro
    |text_arg:{example}
     *argument C3
@@ -166,7 +166,7 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
      {normal_text:example}
      >SOURCEMARKS
      >macro_expansion<end;1><p:7>
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@@
@@ -178,7 +178,7 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
    *argument C3
     {ignorable_leading_space: }
     {normal_text:example}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >macro_expansion<start;2><p:1>
@@ -193,20 +193,20 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
      {ignorable_leading_space: }
      *normal_command@kbd l31:@codekbdmacro
      |kbd_code:{1}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l31:@codekbdmacro
       *argument C3
        {ignorable_leading_space: }
        {normal_text:i--tem out of example}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
    *normal_command@end C1 l31:@codekbdmacro
    |text_arg:{table}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:table}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@table C3 l31:@codekbdmacro
   |command_as_argument_kbd_code:{1}
@@ -218,20 +218,20 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
       *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l31:@codekbdmacro
       *argument C3
        {ignorable_leading_space: }
        {normal_text:braced i--tem out of example}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
    *normal_command@end C1 l31:@codekbdmacro
    |text_arg:{table}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:table}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:in example\\n}
@@ -244,20 +244,20 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       *normal_command@kbd l31:@codekbdmacro
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     *table_entry C1
      *table_term C1
       *normal_command@item C1 l31:@codekbdmacro
        *argument C3
         {ignorable_leading_space: }
         {normal_text:i--tem in example}
-        {ignorable_space_after:\\n}
+        {ignorable_leading_space:\\n}
     *normal_command@end C1 l31:@codekbdmacro
     |text_arg:{table}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:table}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *normal_command@table C3 l31:@codekbdmacro
     *arguments_line C1
      *argument C3
@@ -266,20 +266,20 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
        *argument C2
         {ignorable_delimiter:{}
         {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     *table_entry C1
      *table_term C1
       *normal_command@item C1 l31:@codekbdmacro
        *argument C3
         {ignorable_leading_space: }
         {normal_text:braced i--tem in example}
-        {ignorable_space_after:\\n}
+        {ignorable_leading_space:\\n}
     *normal_command@end C1 l31:@codekbdmacro
     |text_arg:{table}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:table}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *normal_command@end C1 l31:@codekbdmacro
    |text_arg:{example}
     *argument C3
@@ -287,7 +287,7 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
      {normal_text:example}
      >SOURCEMARKS
      >macro_expansion<end;2><p:7>
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@@
@@ -299,7 +299,7 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
    *argument C3
     {ignorable_leading_space: }
     {normal_text:distinct}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >macro_expansion<start;3><p:1>
@@ -312,20 +312,20 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      *normal_command@kbd l37:@codekbdmacro
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l37:@codekbdmacro
       *argument C3
        {ignorable_leading_space: }
        {normal_text:i--tem out of example}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
    *normal_command@end C1 l37:@codekbdmacro
    |text_arg:{table}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:table}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@table C3 l37:@codekbdmacro
    *arguments_line C1
@@ -335,20 +335,20 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
       *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *table_entry C1
     *table_term C1
      *normal_command@item C1 l37:@codekbdmacro
       *argument C3
        {ignorable_leading_space: }
        {normal_text:braced i--tem out of example}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
    *normal_command@end C1 l37:@codekbdmacro
    |text_arg:{table}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:table}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:in example\\n}
@@ -361,20 +361,20 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       *normal_command@kbd l37:@codekbdmacro
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     *table_entry C1
      *table_term C1
       *normal_command@item C1 l37:@codekbdmacro
        *argument C3
         {ignorable_leading_space: }
         {normal_text:i--tem in example}
-        {ignorable_space_after:\\n}
+        {ignorable_leading_space:\\n}
     *normal_command@end C1 l37:@codekbdmacro
     |text_arg:{table}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:table}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *normal_command@table C3 l37:@codekbdmacro
     *arguments_line C1
      *argument C3
@@ -383,20 +383,20 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
        *argument C2
         {ignorable_delimiter:{}
         {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     *table_entry C1
      *table_term C1
       *normal_command@item C1 l37:@codekbdmacro
        *argument C3
         {ignorable_leading_space: }
         {normal_text:braced i--tem in example}
-        {ignorable_space_after:\\n}
+        {ignorable_leading_space:\\n}
     *normal_command@end C1 l37:@codekbdmacro
     |text_arg:{table}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:table}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *normal_command@end C1 l37:@codekbdmacro
    |text_arg:{example}
     *argument C3
@@ -404,7 +404,7 @@ $result_tree_text{'kbdinputstyle_in_table'} = '*document_root C1
      {normal_text:example}
      >SOURCEMARKS
      >macro_expansion<end;3><p:7>
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

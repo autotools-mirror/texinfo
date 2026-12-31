@@ -18,18 +18,18 @@ $result_tree_text{'macro_for_verb'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:verbopen}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
      *argument C3
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:@verb{\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >macro_expansion<start;1><p:1>

@@ -15,7 +15,7 @@ $result_tree_text{'synindex_too_much_args'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:cp fn    truc}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

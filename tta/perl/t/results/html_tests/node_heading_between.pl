@@ -15,7 +15,7 @@ $result_tree_text{'node_heading_between'} = '*document_root C6
     *argument C3
      {ignorable_leading_space: }
      {normal_text:node heading between}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
  *normal_command@node C1 l2 {Chapter}
  |node_number:{1}
  |target_identifier:{Chapter}
@@ -23,7 +23,7 @@ $result_tree_text{'node_heading_between'} = '*document_root C6
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 l3 {Chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -32,7 +32,7 @@ $result_tree_text{'node_heading_between'} = '*document_root C6
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C3 l5 {Topic}
  |node_number:{2}
@@ -41,14 +41,14 @@ $result_tree_text{'node_heading_between'} = '*document_root C6
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Topic}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *normal_command@subsubheading C1 l6
   |global_command_number:{1}
   |heading_number:{1}
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Topic}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l8 {Section}
  |node_number:{3}
@@ -57,7 +57,7 @@ $result_tree_text{'node_heading_between'} = '*document_root C6
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Section}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@section C3 l9 {Section}
  |section_heading_number:{1.1}
  |section_level:{2}
@@ -66,7 +66,7 @@ $result_tree_text{'node_heading_between'} = '*document_root C6
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Section}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l11

@@ -25,7 +25,7 @@ NodeForward: [U1]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C3 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -33,7 +33,7 @@ NodeForward: [U1]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *paragraph C1
    {normal_text:In top\\n}
   {empty_line:\\n}
@@ -54,7 +54,7 @@ NodeBack: [U0]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C1 l6 {Chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -63,7 +63,7 @@ NodeBack: [U0]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

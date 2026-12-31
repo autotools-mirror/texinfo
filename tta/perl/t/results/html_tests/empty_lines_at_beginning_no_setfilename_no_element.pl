@@ -19,7 +19,7 @@ $result_tree_text{'empty_lines_at_beginning_no_setfilename_no_element'} = '*docu
    *argument C3
     {ignorable_leading_space: }
     {normal_text:centered}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Some text.\\n}

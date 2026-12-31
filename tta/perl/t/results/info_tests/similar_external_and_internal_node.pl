@@ -28,7 +28,7 @@ $result_tree_text{'similar_external_and_internal_node'} = '*document_root C2
     {normal_text:toto}
     {normal_text:)}
     {normal_text:bb}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C8
    *normal_command@xref C4 l3

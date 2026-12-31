@@ -35,7 +35,7 @@ $result_tree_text{'example_empty_arguments'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l5
    *arguments_line C7
@@ -63,7 +63,7 @@ $result_tree_text{'example_empty_arguments'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l9
    *arguments_line C7
@@ -90,7 +90,7 @@ $result_tree_text{'example_empty_arguments'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

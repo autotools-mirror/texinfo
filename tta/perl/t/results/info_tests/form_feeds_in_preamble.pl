@@ -15,14 +15,14 @@ $result_tree_text{'form_feeds_in_preamble'} = '*document_root C3
     *argument C3
      {ignorable_leading_space: }
      {normal_text:A manual}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    {empty_line:\\f\\n}
    *normal_command@c C1
     *argument C3
      {ignorable_leading_space: }
      {raw:comment}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l6
    |formal_args:A{field}
@@ -35,14 +35,14 @@ $result_tree_text{'form_feeds_in_preamble'} = '*document_root C3
       {ignorable_delimiter:{}
       {raw:field}
       {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:@ref{\\field\\ (Compact Disc fields)}\\n}
     *normal_command@end C1 l8
     |text_arg:{macro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    {empty_line:\\f\\n}
    {empty_line:\\n}
@@ -53,7 +53,7 @@ $result_tree_text{'form_feeds_in_preamble'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C1 l13 {The}
  |section_level:{0}
  |section_number:{1}
@@ -61,7 +61,7 @@ $result_tree_text{'form_feeds_in_preamble'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:The}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

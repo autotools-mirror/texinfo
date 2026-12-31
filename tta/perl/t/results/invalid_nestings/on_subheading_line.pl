@@ -44,7 +44,7 @@ $result_tree_text{'on_subheading_line'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:exdent}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
 ';
 
 

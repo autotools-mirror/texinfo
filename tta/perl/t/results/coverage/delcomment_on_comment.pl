@@ -22,7 +22,7 @@ $result_tree_text{'delcomment_on_comment'} = '*document_root C2
      {raw:a comment with del next line}
      >SOURCEMARKS
      >delcomment<1><p:19>{ after del.\\n}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
   *argument C1

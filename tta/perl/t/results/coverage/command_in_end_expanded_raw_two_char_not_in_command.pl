@@ -27,7 +27,7 @@ $result_tree_text{'command_in_end_expanded_raw_two_char_not_in_command'} = '*doc
          {ignorable_delimiter:{}
          {normal_text:x}
          {ignorable_delimiter:}}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
 ';
 
 

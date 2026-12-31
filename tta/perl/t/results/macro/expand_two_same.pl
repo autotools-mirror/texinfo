@@ -18,14 +18,14 @@ $result_tree_text{'expand_two_same'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:macrotwo}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
      *argument C6
       {ignorable_delimiter:{}
       {ignorable_leading_space: }
       {raw:arg}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
       {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:With a doubles arg \\arg\\ and re \\arg\\\\n}
     {raw:\\n}
     *normal_command@end C1 l4
@@ -33,7 +33,7 @@ $result_tree_text{'expand_two_same'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
   *paragraph C7
    {normal_text:Call macro2\\n}
    {normal_text:With a doubles arg a simple }

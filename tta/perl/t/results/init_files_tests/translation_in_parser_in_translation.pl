@@ -17,7 +17,7 @@ $result_tree_text{'translation_in_parser_in_translation'} = '*document_root C5
     *argument C3
      {ignorable_leading_space: }
      {normal_text:fr}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {Top}
  |node_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'translation_in_parser_in_translation'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C2 l4 {top}
  |section_level:{0}
  |section_number:{1}
@@ -34,7 +34,7 @@ $result_tree_text{'translation_in_parser_in_translation'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l6 {chap}
  |node_number:{2}
@@ -43,7 +43,7 @@ $result_tree_text{'translation_in_parser_in_translation'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C4 l7 {Chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -52,7 +52,7 @@ $result_tree_text{'translation_in_parser_in_translation'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypeop C3 l9
    *arguments_line C1 l9
@@ -82,7 +82,7 @@ $result_tree_text{'translation_in_parser_in_translation'} = '*document_root C5
      *def_typearg C1
       *def_line_arg C1
        {normal_text:de}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:DOC\\n}
@@ -91,7 +91,7 @@ $result_tree_text{'translation_in_parser_in_translation'} = '*document_root C5
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypeop}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
 ';
 

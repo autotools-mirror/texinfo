@@ -18,7 +18,7 @@ $result_tree_text{'anchor_in_chapter_and_contents'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C4 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'anchor_in_chapter_and_contents'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@contents C1 l4
   |global_command_number:{1}
@@ -40,7 +40,7 @@ $result_tree_text{'anchor_in_chapter_and_contents'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C1 l7 {Chapter @anchor{point} after anchor}
  |section_heading_number:{1}
  |section_level:{1}
@@ -57,7 +57,7 @@ $result_tree_text{'anchor_in_chapter_and_contents'} = '*document_root C5
       {ignorable_delimiter:}}
     {ignorable_leading_space: }
     {normal_text:after anchor}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

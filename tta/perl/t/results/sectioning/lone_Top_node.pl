@@ -22,7 +22,7 @@ NodeUp: [U0]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l3
    *arguments_line C1
@@ -43,7 +43,7 @@ NodeUp: [U0]
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l7 {First}
  |node_number:{2}
@@ -52,7 +52,7 @@ NodeUp: [U0]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:First}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C1 l8 {chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -61,7 +61,7 @@ NodeUp: [U0]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

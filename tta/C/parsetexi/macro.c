@@ -200,7 +200,7 @@ parse_macro_command_line (enum command_id cmd, const char **line_inout,
 
   if (leading_spaces_len)
     {
-      space_or_delimiter = new_text_element (ET_ignorable_space_after);
+      space_or_delimiter = new_text_element (ET_ignorable_leading_space);
       text_append_n (space_or_delimiter->e.text, args_ptr, leading_spaces_len);
       add_to_contents_as_array (macro_argument, space_or_delimiter);
 
@@ -308,7 +308,7 @@ parse_macro_command_line (enum command_id cmd, const char **line_inout,
 
       if (q2 < q)
         {
-          space_or_delimiter = new_text_element (ET_ignorable_space_after);
+          space_or_delimiter = new_text_element (ET_ignorable_leading_space);
           text_append_n (space_or_delimiter->e.text, q2, q - q2);
           add_to_contents_as_array (line_arg, space_or_delimiter);
         }
@@ -330,7 +330,7 @@ parse_macro_command_line (enum command_id cmd, const char **line_inout,
       size_t after_arg_space_len = strspn (args_ptr, whitespace_chars);
       if (after_arg_space_len)
         {
-          space_or_delimiter = new_text_element (ET_ignorable_space_after);
+          space_or_delimiter = new_text_element (ET_ignorable_leading_space);
           text_append_n (space_or_delimiter->e.text, args_ptr,
                          after_arg_space_len);
           add_to_contents_as_array (line_arg, space_or_delimiter);

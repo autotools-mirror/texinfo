@@ -15,7 +15,7 @@ $result_tree_text{'center_flush'} = '*document_root C1
    *argument C3
     {ignorable_leading_space: }
     {normal_text:centered}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@flushleft C10 l3
    *arguments_line C1
@@ -48,7 +48,7 @@ $result_tree_text{'center_flush'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:flushleft}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@flushright C10 l18
    *arguments_line C1
@@ -90,7 +90,7 @@ $result_tree_text{'center_flush'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:flushright}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

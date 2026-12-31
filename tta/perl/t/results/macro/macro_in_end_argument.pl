@@ -18,14 +18,14 @@ $result_tree_text{'macro_in_end_argument'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:acartouche}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:cartouche\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *normal_command@cartouche C2 l5
    *arguments_line C1
@@ -44,7 +44,7 @@ $result_tree_text{'macro_in_end_argument'} = '*document_root C1
      {normal_text:cartouche}
      >SOURCEMARKS
      >macro_expansion<end;1><p:9>
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

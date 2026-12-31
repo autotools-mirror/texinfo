@@ -16,7 +16,7 @@ $result_tree_text{'example_multi_class'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:C++}
-     {ignorable_space_after: }
+     {ignorable_leading_space: }
     *argument C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
@@ -29,7 +29,7 @@ $result_tree_text{'example_multi_class'} = '*document_root C1
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:embed}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *preformatted C29
     {normal_text:void StateManager::deallocate() }
     *normal_command@{
@@ -65,7 +65,7 @@ $result_tree_text{'example_multi_class'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

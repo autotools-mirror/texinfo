@@ -42,7 +42,7 @@ $result_tree_text{'one_argument_leading_trailing_spaces'} = '*document_root C1
      {ignorable_delimiter:{}
      {ignorable_leading_space: }
      {normal_text:a-b c-d}
-     {ignorable_space_after: }
+     {ignorable_leading_space: }
      {ignorable_delimiter:}}
    {ignorable_leading_space:\\n}
    *normal_command@indicateurl C1 l3
@@ -56,7 +56,7 @@ $result_tree_text{'one_argument_leading_trailing_spaces'} = '*document_root C1
      {ignorable_delimiter:{}
      {ignorable_leading_space: }
      {normal_text:1234}
-     {ignorable_space_after: }
+     {ignorable_leading_space: }
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@w C1 l3

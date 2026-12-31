@@ -18,7 +18,7 @@ $result_tree_text{'nodes_before_top_split_chapter_no_nodes'} = '*document_root C
     *argument C3
      {ignorable_leading_space: }
      {raw:test nodes before Top node}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    {empty_line:\\n}
  *normal_command@node C6 nodes_before_top.texi:l6 {first before top}
@@ -44,21 +44,21 @@ $result_tree_text{'nodes_before_top_split_chapter_no_nodes'} = '*document_root C
     {normal_text:(}
     {normal_text:dir}
     {normal_text:)}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *index_entry_command@cindex C1 nodes_before_top.texi:l7
   |element_node:{first-before-top}
   |index_entry:I{cp,1}
    *argument C3
     {ignorable_leading_space: }
     {normal_text:first before top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *normal_command@printindex C1 nodes_before_top.texi:l8
   |global_command_number:{1}
   |misc_args:A{cp}
    *argument C3
     {ignorable_leading_space: }
     {normal_text:cp}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *paragraph C1
    {normal_text:in first node\\n}
   *normal_command@menu C3 nodes_before_top.texi:l10
@@ -80,7 +80,7 @@ $result_tree_text{'nodes_before_top_split_chapter_no_nodes'} = '*document_root C
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C9 nodes_before_top.texi:l14 {node in menu before top}
  |node_isindex:{1}
@@ -99,7 +99,7 @@ $result_tree_text{'nodes_before_top_split_chapter_no_nodes'} = '*document_root C
    |normalized_target:{first-before-top}
     {ignorable_delimiter:,}
     {normal_text:first before top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 nodes_before_top.texi:l16
   |element_node:{node-in-menu-before-top}
@@ -107,14 +107,14 @@ $result_tree_text{'nodes_before_top_split_chapter_no_nodes'} = '*document_root C
    *argument C3
     {ignorable_leading_space: }
     {normal_text:node in menu before top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *normal_command@printindex C1 nodes_before_top.texi:l17
   |global_command_number:{2}
   |misc_args:A{cp}
    *argument C3
     {ignorable_leading_space: }
     {normal_text:cp}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *paragraph C1
    {normal_text:node in menu before top text\\n}
   {empty_line:\\n}
@@ -124,7 +124,7 @@ $result_tree_text{'nodes_before_top_split_chapter_no_nodes'} = '*document_root C
    *argument C3
     {ignorable_leading_space: }
     {normal_text:printindex node in menu before top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   {empty_line:\\n}
  *normal_command@node C13 nodes_before_top.texi:l23 {Top}
@@ -143,14 +143,14 @@ $result_tree_text{'nodes_before_top_split_chapter_no_nodes'} = '*document_root C
    |normalized_target:{first-before-top}
     {ignorable_delimiter:,}
     {normal_text:first before top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *index_entry_command@cindex C1 nodes_before_top.texi:l24
   |element_node:{Top}
   |index_entry:I{cp,4}
    *argument C3
     {ignorable_leading_space: }
     {normal_text:entry a}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 nodes_before_top.texi:l26
   |global_command_number:{3}
@@ -158,7 +158,7 @@ $result_tree_text{'nodes_before_top_split_chapter_no_nodes'} = '*document_root C
    *argument C3
     {ignorable_leading_space: }
     {normal_text:cp}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 nodes_before_top.texi:l28
   |global_command_number:{4}
@@ -166,7 +166,7 @@ $result_tree_text{'nodes_before_top_split_chapter_no_nodes'} = '*document_root C
    *argument C3
     {ignorable_leading_space: }
     {normal_text:fn}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:And one one more index\\n}
@@ -177,7 +177,7 @@ $result_tree_text{'nodes_before_top_split_chapter_no_nodes'} = '*document_root C
    *argument C3
     {ignorable_leading_space: }
     {normal_text:cp}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 nodes_before_top.texi:l34
    *arguments_line C1
@@ -198,7 +198,7 @@ $result_tree_text{'nodes_before_top_split_chapter_no_nodes'} = '*document_root C
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C7 nodes_before_top.texi:l38 {chap first}
  |node_isindex:{1}
@@ -221,7 +221,7 @@ $result_tree_text{'nodes_before_top_split_chapter_no_nodes'} = '*document_root C
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *paragraph C4
    {normal_text:Text and then index entries\\n}
    *index_entry_command@cindex C1 nodes_before_top.texi:l40
@@ -230,21 +230,21 @@ $result_tree_text{'nodes_before_top_split_chapter_no_nodes'} = '*document_root C
     *argument C3
      {ignorable_leading_space: }
      {normal_text:! entry in node}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *index_entry_command@findex C1 nodes_before_top.texi:l41
    |element_node:{chap-first}
    |index_entry:I{fn,1}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:fun in node}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *index_entry_command@cindex C1 nodes_before_top.texi:l42
    |element_node:{chap-first}
    |index_entry:I{cp,6}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:entry in node}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 nodes_before_top.texi:l44
   |global_command_number:{6}
@@ -252,7 +252,7 @@ $result_tree_text{'nodes_before_top_split_chapter_no_nodes'} = '*document_root C
    *argument C3
     {ignorable_leading_space: }
     {normal_text:cp}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 nodes_before_top.texi:l46
    *arguments_line C1
@@ -273,7 +273,7 @@ $result_tree_text{'nodes_before_top_split_chapter_no_nodes'} = '*document_root C
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C5 nodes_before_top.texi:l50 {second}
  |node_isindex:{1}
@@ -292,7 +292,7 @@ $result_tree_text{'nodes_before_top_split_chapter_no_nodes'} = '*document_root C
    |normalized_target:{chap-first}
     {ignorable_delimiter:,}
     {normal_text:chap first}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *normal_command@menu C4 nodes_before_top.texi:l51
    *arguments_line C1
     *argument C1
@@ -322,7 +322,7 @@ $result_tree_text{'nodes_before_top_split_chapter_no_nodes'} = '*document_root C
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 nodes_before_top.texi:l56
   |global_command_number:{7}
@@ -330,7 +330,7 @@ $result_tree_text{'nodes_before_top_split_chapter_no_nodes'} = '*document_root C
    *argument C3
     {ignorable_leading_space: }
     {normal_text:fn}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C6 nodes_before_top.texi:l58 {another}
  |node_number:{6}
@@ -354,7 +354,7 @@ $result_tree_text{'nodes_before_top_split_chapter_no_nodes'} = '*document_root C
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:second}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 nodes_before_top.texi:l60
   |element_node:{another}
@@ -362,21 +362,21 @@ $result_tree_text{'nodes_before_top_split_chapter_no_nodes'} = '*document_root C
    *argument C3
     {ignorable_leading_space: }
     {normal_text:something}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *index_entry_command@findex C1 nodes_before_top.texi:l61
   |element_node:{another}
   |index_entry:I{fn,2}
    *argument C3
     {ignorable_leading_space: }
     {normal_text:somewhere}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *index_entry_command@cindex C1 nodes_before_top.texi:l62
   |element_node:{another}
   |index_entry:I{cp,8}
    *argument C3
     {ignorable_leading_space: }
     {normal_text:another}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C10 nodes_before_top.texi:l64 {a node}
  |node_isindex:{1}
@@ -400,14 +400,14 @@ $result_tree_text{'nodes_before_top_split_chapter_no_nodes'} = '*document_root C
    |normalized_target:{second}
     {ignorable_delimiter:,}
     {normal_text:second}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *index_entry_command@cindex C1 nodes_before_top.texi:l65
   |element_node:{a-node}
   |index_entry:I{cp,9}
    *argument C3
     {ignorable_leading_space: }
     {normal_text:entry after printindex}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 nodes_before_top.texi:l67
   |global_command_number:{8}
@@ -415,7 +415,7 @@ $result_tree_text{'nodes_before_top_split_chapter_no_nodes'} = '*document_root C
    *argument C3
     {ignorable_leading_space: }
     {normal_text:cp}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *index_entry_command@findex C1 nodes_before_top.texi:l69
   |element_node:{a-node}
@@ -423,14 +423,14 @@ $result_tree_text{'nodes_before_top_split_chapter_no_nodes'} = '*document_root C
    *argument C3
     {ignorable_leading_space: }
     {normal_text:a function}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *index_entry_command@cindex C1 nodes_before_top.texi:l70
   |element_node:{a-node}
   |index_entry:I{cp,10}
    *argument C3
     {ignorable_leading_space: }
     {normal_text:a concept a node}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 nodes_before_top.texi:l72
   |global_command_number:{9}
@@ -438,7 +438,7 @@ $result_tree_text{'nodes_before_top_split_chapter_no_nodes'} = '*document_root C
    *argument C3
     {ignorable_leading_space: }
     {normal_text:cp}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
   *argument C1

@@ -29,7 +29,7 @@ $result_tree_text{'section_in_footnote'} = '*document_root C2
    *argument C3
     {ignorable_leading_space: }
     {normal_text:a section}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

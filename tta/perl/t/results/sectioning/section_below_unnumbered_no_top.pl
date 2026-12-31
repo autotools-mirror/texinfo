@@ -19,7 +19,7 @@ $result_tree_text{'section_below_unnumbered_no_top'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:U}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@section C1 l2 {S}
  |section_level:{2}
  |section_number:{2}
@@ -28,7 +28,7 @@ $result_tree_text{'section_below_unnumbered_no_top'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:S}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

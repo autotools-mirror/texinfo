@@ -89,7 +89,7 @@ $result_tree_text{'double_command'} = '*document_root C1
           *def_line_arg C1
            {normal_text:d}
          {delimiter:)}
-         {ignorable_space_after:\\n}
+         {ignorable_leading_space:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:aaa\\n}
@@ -98,7 +98,7 @@ $result_tree_text{'double_command'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deffn}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deffn C3 l5
    *arguments_line C1 l5
@@ -135,7 +135,7 @@ $result_tree_text{'double_command'} = '*document_root C1
           *def_name C1
            *def_line_arg C1
             {normal_text:d--efvr_name}
-          {ignorable_space_after:\\n}
+          {ignorable_leading_space:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:bbb\\n}
@@ -144,7 +144,7 @@ $result_tree_text{'double_command'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deffn}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

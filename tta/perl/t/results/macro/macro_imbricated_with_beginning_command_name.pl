@@ -18,7 +18,7 @@ $result_tree_text{'macro_imbricated_with_beginning_command_name'} = '*document_r
      *argument C3
       {ignorable_leading_space: }
       {raw:foo}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:\\n}
     {raw:@macrototo\\n}
     {raw:in macrototo\\n}
@@ -27,7 +27,7 @@ $result_tree_text{'macro_imbricated_with_beginning_command_name'} = '*document_r
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
 ';
 

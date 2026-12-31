@@ -25,7 +25,7 @@ NodeForward: [U1]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C4 character_and_spaces_in_refs_text.texi:l2 {Test refs}
  |section_level:{0}
  |section_number:{1}
@@ -33,7 +33,7 @@ NodeForward: [U1]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Test refs}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 character_and_spaces_in_refs_text.texi:l4
    *arguments_line C1
@@ -64,7 +64,7 @@ NodeForward: [U1]
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
 U1 unit{C2}{N:node to avoid DocBook or LaTeX ignored}{s:@chapter 1 first chapter}
 unit_directions:D[next->[U2]|prev->[U0]]
@@ -88,7 +88,7 @@ NodeBack: [U0]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:node to avoid DocBook or LaTeX ignored}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C13 character_and_spaces_in_refs_text.texi:l10 {first chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -97,7 +97,7 @@ NodeBack: [U0]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:first chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@subheading C1 character_and_spaces_in_refs_text.texi:l12
   |global_command_number:{1}
@@ -105,7 +105,7 @@ NodeBack: [U0]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Testing distant nodes}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C8
    *normal_command@ref C4 character_and_spaces_in_refs_text.texi:l14
@@ -114,7 +114,7 @@ NodeBack: [U0]
      {ignorable_delimiter:{}
      {ignorable_leading_space: }
      {normal_text:a  node}
-     {ignorable_space_after: }
+     {ignorable_leading_space: }
     *argument C1
      {ignorable_delimiter:,}
     *argument C1
@@ -145,7 +145,7 @@ NodeBack: [U0]
      {ignorable_delimiter:{}
      {ignorable_leading_space: }
      {normal_text:top}
-     {ignorable_space_after: }
+     {ignorable_leading_space: }
     *argument C1
      {ignorable_delimiter:,}
     *argument C1
@@ -178,7 +178,7 @@ NodeBack: [U0]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Testing local nodes}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C10
    *normal_command@ref C1 character_and_spaces_in_refs_text.texi:l21
@@ -271,7 +271,7 @@ NodeBack: [U1]
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C4 character_and_spaces_in_refs_text.texi:l30 {Chapter with nodes}
  |section_heading_number:{2}
  |section_level:{1}
@@ -280,7 +280,7 @@ NodeBack: [U1]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter with nodes}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 character_and_spaces_in_refs_text.texi:l32
    *arguments_line C1
@@ -321,7 +321,7 @@ NodeBack: [U1]
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
 U3 unit{C1}{N:!_"#$%&\'()*+-.}
 unit_directions:D[next->[U4]|prev->[U2]]
@@ -360,7 +360,7 @@ NodeBack: [U2]
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:other nodes}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
 U4 unit{C1}{N:/;<=>?[\\]^_`|~}
 unit_directions:D[next->[U5]|prev->[U3]]
@@ -397,7 +397,7 @@ NodeBack: [U3]
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:other nodes}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
 U5 unit{C2}{N:local   node}
 unit_directions:D[prev->[U4]]
@@ -428,7 +428,7 @@ NodeBack: [U4]
    |normalized_target:{other-nodes}
     {ignorable_delimiter:,}
     {normal_text:other nodes}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
   *argument C1

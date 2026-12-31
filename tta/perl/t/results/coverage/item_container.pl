@@ -18,7 +18,7 @@ $result_tree_text{'item_container'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:+}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@item C2 l3
    |item_number:{1}
     {ignorable_leading_space: }
@@ -29,14 +29,14 @@ $result_tree_text{'item_container'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l6
    *arguments_line C1
     *argument C3
      {ignorable_leading_space: }
      *normal_command@bullet l6
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@item C3 l7
    |item_number:{1}
     {ignorable_leading_space:\\n}
@@ -48,7 +48,7 @@ $result_tree_text{'item_container'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@itemize C3 l11
    *arguments_line C1
@@ -64,7 +64,7 @@ $result_tree_text{'item_container'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

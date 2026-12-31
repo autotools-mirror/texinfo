@@ -18,7 +18,7 @@ $result_tree_text{'anchor_links_xref_xrefautomaticsectiontitle'} = '*document_ro
    *argument C3
     {ignorable_leading_space: }
     {normal_text:node before}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:In node before\\n}
@@ -37,7 +37,7 @@ $result_tree_text{'anchor_links_xref_xrefautomaticsectiontitle'} = '*document_ro
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C4 l7 {top sectionning}
  |section_level:{0}
  |section_number:{1}
@@ -45,7 +45,7 @@ $result_tree_text{'anchor_links_xref_xrefautomaticsectiontitle'} = '*document_ro
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top sectionning}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:in node Top\\n}
@@ -64,7 +64,7 @@ $result_tree_text{'anchor_links_xref_xrefautomaticsectiontitle'} = '*document_ro
    *argument C3
     {ignorable_leading_space: }
     {normal_text:after}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:in node after\\n}
@@ -83,7 +83,7 @@ $result_tree_text{'anchor_links_xref_xrefautomaticsectiontitle'} = '*document_ro
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C9 l18 {chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -92,7 +92,7 @@ $result_tree_text{'anchor_links_xref_xrefautomaticsectiontitle'} = '*document_ro
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:in chap\\n}
@@ -110,7 +110,7 @@ $result_tree_text{'anchor_links_xref_xrefautomaticsectiontitle'} = '*document_ro
    *argument C3
     {ignorable_leading_space: }
     {normal_text:on}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *paragraph C8
    *normal_command@xref C1 l24
     *argument C3
@@ -151,7 +151,7 @@ $result_tree_text{'anchor_links_xref_xrefautomaticsectiontitle'} = '*document_ro
    *argument C3
     {ignorable_leading_space: }
     {normal_text:off}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *paragraph C8
    *normal_command@xref C1 l30
     *argument C3

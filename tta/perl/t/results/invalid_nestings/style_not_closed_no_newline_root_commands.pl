@@ -18,7 +18,7 @@ $result_tree_text{'style_not_closed_no_newline_root_commands'} = '*document_root
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C5 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'style_not_closed_no_newline_root_commands'} = '*document_root
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l4
    *arguments_line C1
@@ -47,7 +47,7 @@ $result_tree_text{'style_not_closed_no_newline_root_commands'} = '*document_root
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    *normal_command@code C1 l8
@@ -61,7 +61,7 @@ $result_tree_text{'style_not_closed_no_newline_root_commands'} = '*document_root
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C3 l10 {chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -70,7 +70,7 @@ $result_tree_text{'style_not_closed_no_newline_root_commands'} = '*document_root
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    *normal_command@code C1 l12

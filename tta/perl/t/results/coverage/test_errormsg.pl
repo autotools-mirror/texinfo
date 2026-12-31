@@ -33,7 +33,7 @@ $result_tree_text{'test_errormsg'} = '*document_root C1
      {ignorable_delimiter:{}
      {ignorable_leading_space:  }
      {normal_text:with surrounding spaces}
-     {ignorable_space_after:   }
+     {ignorable_leading_space:   }
      {ignorable_delimiter:}}
    {normal_text:\\n}
 ';

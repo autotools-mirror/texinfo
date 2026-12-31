@@ -19,7 +19,7 @@ $result_tree_text{'character_number_leading_toc_stoc'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C1 l2 {0}
  |section_heading_number:{1}
  |section_level:{1}
@@ -29,7 +29,7 @@ $result_tree_text{'character_number_leading_toc_stoc'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:0}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@unnumbered C1 l3 {_}
  |section_level:{1}
  |section_number:{3}
@@ -38,7 +38,7 @@ $result_tree_text{'character_number_leading_toc_stoc'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:_}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@section C6 l4 {?}
  |section_level:{2}
  |section_number:{4}
@@ -47,7 +47,7 @@ $result_tree_text{'character_number_leading_toc_stoc'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:?}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@contents C1 l6
   |global_command_number:{1}

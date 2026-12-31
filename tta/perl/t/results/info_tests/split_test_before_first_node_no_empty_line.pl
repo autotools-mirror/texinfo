@@ -16,7 +16,7 @@ $result_tree_text{'split_test_before_first_node_no_empty_line'} = '*document_roo
     *argument C3
      {ignorable_leading_space: }
      {normal_text:split_test_before_first_node_no_empty_line.info}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:truc machin et reuc machin  ze aze zea zae eaz eaz zae\\n}
@@ -27,7 +27,7 @@ $result_tree_text{'split_test_before_first_node_no_empty_line'} = '*document_roo
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C6 l5 {top}
  |section_level:{0}
  |section_number:{1}
@@ -35,7 +35,7 @@ $result_tree_text{'split_test_before_first_node_no_empty_line'} = '*document_roo
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:In top node\\n}
@@ -59,7 +59,7 @@ $result_tree_text{'split_test_before_first_node_no_empty_line'} = '*document_roo
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l13 {chap1}
  |node_number:{2}
@@ -68,7 +68,7 @@ $result_tree_text{'split_test_before_first_node_no_empty_line'} = '*document_roo
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap1}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C4 l14 {chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -77,7 +77,7 @@ $result_tree_text{'split_test_before_first_node_no_empty_line'} = '*document_roo
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:In chap1.\\n}

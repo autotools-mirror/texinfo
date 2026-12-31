@@ -84,7 +84,7 @@ $result_tree_text{'things_before_setfilename_no_element'} = '*document_root C1
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:float anchor}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     *paragraph C1
      {normal_text:In float\\n}
     *normal_command@end C1 things_before_setfilename_no_element.texi:l21
@@ -92,7 +92,7 @@ $result_tree_text{'things_before_setfilename_no_element'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:float}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *paragraph C3
     {normal_text:Ref to float\\n}
@@ -118,7 +118,7 @@ $result_tree_text{'things_before_setfilename_no_element'} = '*document_root C1
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:ta}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     *paragraph C1
      {normal_text:In float\\n}
     {empty_line:\\n}
@@ -134,7 +134,7 @@ $result_tree_text{'things_before_setfilename_no_element'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:float}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@contents C1 things_before_setfilename_no_element.texi:l32
    |global_command_number:{1}
@@ -160,14 +160,14 @@ $result_tree_text{'things_before_setfilename_no_element'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:menu}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *index_entry_command@cindex C1 things_before_setfilename_no_element.texi:l38
    |index_entry:I{cp,1}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:index entry}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@printindex C1 things_before_setfilename_no_element.texi:l40
    |global_command_number:{1}
@@ -175,7 +175,7 @@ $result_tree_text{'things_before_setfilename_no_element'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:cp}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@listoffloats C1 things_before_setfilename_no_element.texi:l42
    |float_type:{Text}
@@ -183,7 +183,7 @@ $result_tree_text{'things_before_setfilename_no_element'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:Text}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *preamble C2
    *normal_command@setfilename C1 things_before_setfilename_no_element.texi:l44
@@ -191,7 +191,7 @@ $result_tree_text{'things_before_setfilename_no_element'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:things_before_setfilename_no_element.info}
-     {ignorable_space_after: \\n}
+     {ignorable_leading_space: \\n}
    {empty_line:\\n}
   *paragraph C3
    {normal_text:Ref to anchor\\n}

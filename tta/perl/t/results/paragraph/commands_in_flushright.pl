@@ -27,14 +27,14 @@ $result_tree_text{'commands_in_flushright'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:group}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@quotation C3 l7
     *arguments_line C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:type}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     *paragraph C1
      {normal_text:in quotation\\n}
     *normal_command@end C1 l9
@@ -42,7 +42,7 @@ $result_tree_text{'commands_in_flushright'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:quotation}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@enumerate C4 l11
     *arguments_line C1
@@ -64,26 +64,26 @@ $result_tree_text{'commands_in_flushright'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:enumerate}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@table C3 l17
     *arguments_line C1
      *argument C3
       {ignorable_leading_space: }
       *normal_command@emph l17
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     *table_entry C2
      *table_term C2
       *normal_command@item C1 l18
        *argument C3
         {ignorable_leading_space: }
         {normal_text:table item}
-        {ignorable_space_after:\\n}
+        {ignorable_leading_space:\\n}
       *normal_command@itemx C1 l19
        *argument C3
         {ignorable_leading_space: }
         {normal_text:table itemx}
-        {ignorable_space_after:\\n}
+        {ignorable_leading_space:\\n}
      *table_definition C3
       *paragraph C1
        {normal_text:Table text\\n}
@@ -95,7 +95,7 @@ $result_tree_text{'commands_in_flushright'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:table}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@multitable C3 l25
    |max_columns:{2}
@@ -107,7 +107,7 @@ $result_tree_text{'commands_in_flushright'} = '*document_root C1
        *argument C3
         {ignorable_leading_space: }
         {normal_text:0.5 0.5}
-        {ignorable_space_after:\\n}
+        {ignorable_leading_space:\\n}
     *multitable_body C2
      *row C2
      |row_number:{1}
@@ -142,7 +142,7 @@ $result_tree_text{'commands_in_flushright'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:multitable}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@float C7 l35
    |float_number:{1}
@@ -157,7 +157,7 @@ $result_tree_text{'commands_in_flushright'} = '*document_root C1
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:type}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {empty_line:\\n}
     *paragraph C1
      {normal_text:in float\\n}
@@ -174,7 +174,7 @@ $result_tree_text{'commands_in_flushright'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:float}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *paragraph C1
     {normal_text:Sp:\\n}
@@ -183,7 +183,7 @@ $result_tree_text{'commands_in_flushright'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:2}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@smallexample C3 l45
     *arguments_line C1
@@ -196,7 +196,7 @@ $result_tree_text{'commands_in_flushright'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:smallexample}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@format C3 l49
     *arguments_line C1
@@ -209,7 +209,7 @@ $result_tree_text{'commands_in_flushright'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:format}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@flushleft C3 l53
     *arguments_line C1
@@ -222,20 +222,20 @@ $result_tree_text{'commands_in_flushright'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:flushleft}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@center C1 l57
     *argument C3
      {ignorable_leading_space: }
      {normal_text:in center}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@end C1 l59
    |text_arg:{flushright}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:flushright}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

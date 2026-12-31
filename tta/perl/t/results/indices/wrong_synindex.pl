@@ -16,7 +16,7 @@ $result_tree_text{'wrong_synindex'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:aaa}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@synindex C1 l2
     *argument C2
      {ignorable_leading_space: }

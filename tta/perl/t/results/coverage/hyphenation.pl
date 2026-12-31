@@ -18,7 +18,7 @@ $result_tree_text{'hyphenation'} = '*document_root C1
     *argument C4
      {ignorable_delimiter:{}
      {normal_text:some-where}
-     {ignorable_space_after: }
+     {ignorable_leading_space: }
      {ignorable_delimiter:}}
    {ignorable_leading_space:\\n}
    {empty_line:\\n}

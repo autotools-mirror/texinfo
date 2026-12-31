@@ -18,7 +18,7 @@ $result_tree_text{'formats_in_menu'} = '*document_root C2
    *argument C3
     {ignorable_leading_space: }
     {normal_text:first}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C8 l3
    *arguments_line C1
@@ -40,14 +40,14 @@ $result_tree_text{'formats_in_menu'} = '*document_root C2
        *argument C3
         {ignorable_leading_space: }
         *normal_command@asis l5
-        {ignorable_space_after:\\n}
+        {ignorable_leading_space:\\n}
       *table_entry C2
        *table_term C1
         *normal_command@item C1 l6
          *argument C3
           {ignorable_leading_space: }
           {normal_text:item}
-          {ignorable_space_after:\\n}
+          {ignorable_leading_space:\\n}
        *table_definition C1
         *preformatted C1
          {normal_text:* table line::\\n}
@@ -56,7 +56,7 @@ $result_tree_text{'formats_in_menu'} = '*document_root C2
        *argument C3
         {ignorable_leading_space: }
         {normal_text:table}
-        {ignorable_space_after:\\n}
+        {ignorable_leading_space:\\n}
    *menu_comment C1
     *preformatted C1
      {empty_line:\\n}
@@ -82,7 +82,7 @@ $result_tree_text{'formats_in_menu'} = '*document_root C2
        *argument C3
         {ignorable_leading_space: }
         {normal_text:verbatim}
-        {ignorable_space_after:\\n}
+        {ignorable_leading_space:\\n}
    *menu_entry C4 l15
     {normal_text:* }
     *menu_entry_node C3
@@ -106,7 +106,7 @@ $result_tree_text{'formats_in_menu'} = '*document_root C2
         *argument C3
          {ignorable_leading_space: }
          {normal_text:html}
-         {ignorable_space_after:\\n}
+         {ignorable_leading_space:\\n}
       {normal_text:Log$\\n}
    *menu_entry C4 l21
     {normal_text:* }
@@ -140,7 +140,7 @@ $result_tree_text{'formats_in_menu'} = '*document_root C2
       *argument C3
        {ignorable_leading_space: }
        {normal_text:example}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
     *preformatted C1
      {empty_line:\\n}
    *normal_command@end C1 l29
@@ -148,7 +148,7 @@ $result_tree_text{'formats_in_menu'} = '*document_root C2
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

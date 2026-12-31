@@ -37,7 +37,7 @@ $result_tree_text{'defx_after_paragraph_end'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:g}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *inter_def_item C2
     *paragraph C1
      {normal_text:Text in paragraph.\\n}
@@ -60,7 +60,7 @@ $result_tree_text{'defx_after_paragraph_end'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:machin...}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l5
    |text_arg:{deffn}
     *argument C2

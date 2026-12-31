@@ -18,7 +18,7 @@ $result_tree_text{'test_image'} = '*document_root C3
      *argument C3
       {ignorable_leading_space: }
       {raw:files-char}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:@image{f@@i--le@/.@.  a@@<"%@@@verb{:  < & @ % " :} ,,,,.ext@@i--le@/.@.  a@@<"%@@@verb{:  < & @ % " :}}\\n}
     {raw:\\n}
     {raw:In text @image{f@@i--le@/.@.  a@@<"%@@@verb{:  < & @ % " :} ,1in, 1cm, alt @b{@^{@dotless{i}}--le@/.@.}  a@*<"%@@@verb{:  < & @ % " :}  ,.ext@@i--le@/.@.  a@@<"%@@@verb{:  < & @ % " :}}.\\n}
@@ -27,7 +27,7 @@ $result_tree_text{'test_image'} = '*document_root C3
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@copying C5 l7
     *arguments_line C1
@@ -62,7 +62,7 @@ $result_tree_text{'test_image'} = '*document_root C3
          {raw:  < & @ % " }
          {ignorable_delimiter::}
          {ignorable_delimiter:}}
-       {ignorable_space_after: }
+       {ignorable_leading_space: }
       *argument C1
        {ignorable_delimiter:,}
       *argument C1
@@ -114,7 +114,7 @@ $result_tree_text{'test_image'} = '*document_root C3
          {raw:  < & @ % " }
          {ignorable_delimiter::}
          {ignorable_delimiter:}}
-       {ignorable_space_after: }
+       {ignorable_leading_space: }
       *argument C2
        {ignorable_delimiter:,}
        {normal_text:1in}
@@ -154,7 +154,7 @@ $result_tree_text{'test_image'} = '*document_root C3
          {raw:  < & @ % " }
          {ignorable_delimiter::}
          {ignorable_delimiter:}}
-       {ignorable_space_after:  }
+       {ignorable_leading_space:  }
       *argument C13
        {ignorable_delimiter:,}
        {normal_text:.ext}
@@ -183,7 +183,7 @@ $result_tree_text{'test_image'} = '*document_root C3
      *argument C3
       {ignorable_leading_space: }
       {normal_text:copying}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l12 {Top}
  |node_number:{1}
@@ -192,7 +192,7 @@ $result_tree_text{'test_image'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@node C16 l13 {chapter}
  |node_number:{2}
  |target_identifier:{chapter}
@@ -200,7 +200,7 @@ $result_tree_text{'test_image'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >macro_expansion<start;2><p:1>
@@ -229,7 +229,7 @@ $result_tree_text{'test_image'} = '*document_root C3
       {raw:  < & @ % " }
       {ignorable_delimiter::}
       {ignorable_delimiter:}}
-    {ignorable_space_after: }
+    {ignorable_leading_space: }
    *argument C1
     {ignorable_delimiter:,}
    *argument C1
@@ -281,7 +281,7 @@ $result_tree_text{'test_image'} = '*document_root C3
        {raw:  < & @ % " }
        {ignorable_delimiter::}
        {ignorable_delimiter:}}
-     {ignorable_space_after: }
+     {ignorable_leading_space: }
     *argument C2
      {ignorable_delimiter:,}
      {normal_text:1in}
@@ -321,7 +321,7 @@ $result_tree_text{'test_image'} = '*document_root C3
        {raw:  < & @ % " }
        {ignorable_delimiter::}
        {ignorable_delimiter:}}
-     {ignorable_space_after:  }
+     {ignorable_leading_space:  }
     *argument C13
      {ignorable_delimiter:,}
      {normal_text:.ext}
@@ -386,7 +386,7 @@ $result_tree_text{'test_image'} = '*document_root C3
         {raw:  < & @ % " }
         {ignorable_delimiter::}
         {ignorable_delimiter:}}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
      *argument C1
       {ignorable_delimiter:,}
      *argument C1
@@ -437,7 +437,7 @@ $result_tree_text{'test_image'} = '*document_root C3
         {raw:  < & @ % " }
         {ignorable_delimiter::}
         {ignorable_delimiter:}}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
      *argument C2
       {ignorable_delimiter:,}
       {normal_text:1in}
@@ -477,7 +477,7 @@ $result_tree_text{'test_image'} = '*document_root C3
         {raw:  < & @ % " }
         {ignorable_delimiter::}
         {ignorable_delimiter:}}
-      {ignorable_space_after:  }
+      {ignorable_leading_space:  }
      *argument C13
       {ignorable_delimiter:,}
       {normal_text:.ext}
@@ -506,7 +506,7 @@ $result_tree_text{'test_image'} = '*document_root C3
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@float C9 l24
   |float_number:{1}
@@ -527,7 +527,7 @@ $result_tree_text{'test_image'} = '*document_root C3
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:Image with commands}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@image C5 l25:@files-char
    |input_encoding_name:{utf-8}
     *argument C13
@@ -549,7 +549,7 @@ $result_tree_text{'test_image'} = '*document_root C3
        {raw:  < & @ % " }
        {ignorable_delimiter::}
        {ignorable_delimiter:}}
-     {ignorable_space_after: }
+     {ignorable_leading_space: }
     *argument C1
      {ignorable_delimiter:,}
     *argument C1
@@ -601,7 +601,7 @@ $result_tree_text{'test_image'} = '*document_root C3
         {raw:  < & @ % " }
         {ignorable_delimiter::}
         {ignorable_delimiter:}}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
      *argument C2
       {ignorable_delimiter:,}
       {normal_text:1in}
@@ -641,7 +641,7 @@ $result_tree_text{'test_image'} = '*document_root C3
         {raw:  < & @ % " }
         {ignorable_delimiter::}
         {ignorable_delimiter:}}
-      {ignorable_space_after:  }
+      {ignorable_leading_space:  }
      *argument C13
       {ignorable_delimiter:,}
       {normal_text:.ext}
@@ -696,7 +696,7 @@ $result_tree_text{'test_image'} = '*document_root C3
          {raw:  < & @ % " }
          {ignorable_delimiter::}
          {ignorable_delimiter:}}
-       {ignorable_space_after: }
+       {ignorable_leading_space: }
       *argument C1
        {ignorable_delimiter:,}
       *argument C1
@@ -748,7 +748,7 @@ $result_tree_text{'test_image'} = '*document_root C3
           {raw:  < & @ % " }
           {ignorable_delimiter::}
           {ignorable_delimiter:}}
-        {ignorable_space_after: }
+        {ignorable_leading_space: }
        *argument C2
         {ignorable_delimiter:,}
         {normal_text:1in}
@@ -788,7 +788,7 @@ $result_tree_text{'test_image'} = '*document_root C3
           {raw:  < & @ % " }
           {ignorable_delimiter::}
           {ignorable_delimiter:}}
-        {ignorable_space_after:  }
+        {ignorable_leading_space:  }
        *argument C13
         {ignorable_delimiter:,}
         {normal_text:.ext}
@@ -819,7 +819,7 @@ $result_tree_text{'test_image'} = '*document_root C3
     *argument C3
      {ignorable_leading_space: }
      {normal_text:float}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@listoffloats C1 l30
   |float_type:{Image}
@@ -827,7 +827,7 @@ $result_tree_text{'test_image'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Image}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
 ';
 

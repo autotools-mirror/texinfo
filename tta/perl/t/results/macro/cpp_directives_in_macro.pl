@@ -24,14 +24,14 @@ $result_tree_text{'cpp_directives_in_macro'} = '*document_root C1
       {ignorable_delimiter:{}
       {raw:out}
       {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:\\out\\\\n}
     *normal_command@end C1 cpp_directives_in_macro.texi:l4
     |text_arg:{macro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:#line 100 "in_arg_file"\\n}

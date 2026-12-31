@@ -29,7 +29,7 @@ $result_tree_text{'end_of_line_end_file'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:arguments}
-     {ignorable_space_after: }
+     {ignorable_leading_space: }
      >SOURCEMARKS
      >defline_continuation<1><p:1>
 ';

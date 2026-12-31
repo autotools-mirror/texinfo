@@ -15,12 +15,12 @@ $result_tree_text{'comment_on_clear_line'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {raw:x}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@set C1
     *argument C3
      {ignorable_leading_space: }
      {raw:y}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@set C2
     *argument C2
      {ignorable_leading_space: }
@@ -28,7 +28,7 @@ $result_tree_text{'comment_on_clear_line'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {raw:g}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@set C2
     *argument C2
      {ignorable_leading_space: }
@@ -36,11 +36,11 @@ $result_tree_text{'comment_on_clear_line'} = '*document_root C1
     *argument C4
      {ignorable_leading_space: }
      {raw:a vv}
-     {ignorable_space_after: }
+     {ignorable_leading_space: }
      *normal_command@comment C1
       *argument C2
        {raw:@ggg}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@clear C1
     *argument C3
@@ -53,7 +53,7 @@ $result_tree_text{'comment_on_clear_line'} = '*document_root C1
     *argument C4
      {ignorable_leading_space: }
      {raw:y}
-     {ignorable_space_after: }
+     {ignorable_leading_space: }
      *normal_command@c C1
       *argument C1
        {ignorable_leading_space:\\n}
@@ -68,11 +68,11 @@ $result_tree_text{'comment_on_clear_line'} = '*document_root C1
     *argument C4
      {ignorable_leading_space: }
      {raw:t a vv}
-     {ignorable_space_after: }
+     {ignorable_leading_space: }
      *normal_command@comment C1
       *argument C2
        {raw:@ggg}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *paragraph C5
    {normal_text:!}

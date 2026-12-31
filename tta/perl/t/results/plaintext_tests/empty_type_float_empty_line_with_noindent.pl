@@ -24,7 +24,7 @@ $result_tree_text{'empty_type_float_empty_line_with_noindent'} = '*document_root
     *argument C3
      {ignorable_leading_space: }
      {normal_text:float}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   *normal_command@noindent l4
   {ignorable_leading_space:\\n}
   *paragraph C1

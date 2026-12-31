@@ -16,7 +16,7 @@ $result_tree_text{'footnote_in_quotation_with_arg'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:lean}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C3
     {normal_text:A}
     *normal_command@footnote C1 l2
@@ -32,7 +32,7 @@ $result_tree_text{'footnote_in_quotation_with_arg'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

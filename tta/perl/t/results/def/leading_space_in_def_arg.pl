@@ -30,13 +30,13 @@ $result_tree_text{'leading_space_in_def_arg'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:arg}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l2
    |text_arg:{deffn}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deffn}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

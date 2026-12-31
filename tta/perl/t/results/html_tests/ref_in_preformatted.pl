@@ -18,7 +18,7 @@ $result_tree_text{'ref_in_preformatted'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l3
    *arguments_line C1
@@ -39,7 +39,7 @@ $result_tree_text{'ref_in_preformatted'} = '*document_root C3
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l7
    *arguments_line C1
@@ -61,7 +61,7 @@ $result_tree_text{'ref_in_preformatted'} = '*document_root C3
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l12 {chap nnn the node name}
  |node_number:{2}
@@ -70,7 +70,7 @@ $result_tree_text{'ref_in_preformatted'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap nnn the node name}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

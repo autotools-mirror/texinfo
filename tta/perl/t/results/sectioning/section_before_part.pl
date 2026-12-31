@@ -20,7 +20,7 @@ $result_tree_text{'section_before_part'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:section}
-    {ignorable_space_after: \\n}
+    {ignorable_leading_space: \\n}
   {empty_line:\\n}
  *normal_command@part C3 l3 {part}
  |global_command_number:{1}
@@ -30,7 +30,7 @@ $result_tree_text{'section_before_part'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:part}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@contents C1 l5
   |global_command_number:{1}

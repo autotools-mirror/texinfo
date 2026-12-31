@@ -17,7 +17,7 @@ $result_tree_text{'exampleindent_set_nestings'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:2}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   *normal_command@example C3 l2
    *arguments_line C1
     *argument C1
@@ -33,13 +33,13 @@ $result_tree_text{'exampleindent_set_nestings'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:quotation}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *normal_command@end C1 l6
    |text_arg:{example}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@quotation C3 l8
    *arguments_line C1
@@ -56,13 +56,13 @@ $result_tree_text{'exampleindent_set_nestings'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:example}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *normal_command@end C1 l12
    |text_arg:{quotation}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l14
    *arguments_line C1
@@ -79,13 +79,13 @@ $result_tree_text{'exampleindent_set_nestings'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:display}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *normal_command@end C1 l18
    |text_arg:{example}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l20
    *arguments_line C1
@@ -102,13 +102,13 @@ $result_tree_text{'exampleindent_set_nestings'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:format}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *normal_command@end C1 l24
    |text_arg:{example}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l26
    *arguments_line C1
@@ -128,7 +128,7 @@ $result_tree_text{'exampleindent_set_nestings'} = '*document_root C1
       *def_name C1
        *def_line_arg C1
         {normal_text:arg}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     *def_item C2
      *preformatted C1
       {normal_text:In deffn\\n}
@@ -136,19 +136,19 @@ $result_tree_text{'exampleindent_set_nestings'} = '*document_root C1
       *argument C3
        {ignorable_leading_space: }
        {normal_text:EXDENT}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
     *normal_command@end C1 l30
     |text_arg:{deffn}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:deffn}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *normal_command@end C1 l31
    |text_arg:{example}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@example C5 l33
    *arguments_line C1
@@ -160,7 +160,7 @@ $result_tree_text{'exampleindent_set_nestings'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:exdented first}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@example C4 l36
     *arguments_line C1
      *argument C1
@@ -171,19 +171,19 @@ $result_tree_text{'exampleindent_set_nestings'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:exdented second}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     *normal_command@end C1 l39
     |text_arg:{example}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:example}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *normal_command@end C1 l40
    |text_arg:{example}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@quotation C3 l42
    *arguments_line C1
@@ -197,7 +197,7 @@ $result_tree_text{'exampleindent_set_nestings'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:exdent in quotation example}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     *preformatted C1
      {normal_text:AA\\n}
     *normal_command@end C1 l46
@@ -205,13 +205,13 @@ $result_tree_text{'exampleindent_set_nestings'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:example}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *normal_command@end C1 l47
    |text_arg:{quotation}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
 ';
 

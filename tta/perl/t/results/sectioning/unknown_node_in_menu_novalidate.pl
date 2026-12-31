@@ -22,7 +22,7 @@ $result_tree_text{'unknown_node_in_menu_novalidate'} = '*document_root C2
    *argument C3
     {ignorable_leading_space: }
     {normal_text:first}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l5
    *arguments_line C1
@@ -43,7 +43,7 @@ $result_tree_text{'unknown_node_in_menu_novalidate'} = '*document_root C2
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

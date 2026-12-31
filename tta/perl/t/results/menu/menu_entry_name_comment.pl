@@ -34,7 +34,7 @@ $result_tree_text{'menu_entry_name_comment'} = '*document_root C1
        *argument C3
         {ignorable_leading_space: }
         {raw:c}
-        {ignorable_space_after:\\n}
+        {ignorable_leading_space:\\n}
    *menu_entry C6 l3
     {normal_text:* }
     *menu_entry_name C1
@@ -55,7 +55,7 @@ $result_tree_text{'menu_entry_name_comment'} = '*document_root C1
        *argument C3
         {ignorable_leading_space: }
         {raw:c}
-        {ignorable_space_after:\\n}
+        {ignorable_leading_space:\\n}
    *menu_entry C6 l4
     {normal_text:* }
     *menu_entry_name C1
@@ -76,7 +76,7 @@ $result_tree_text{'menu_entry_name_comment'} = '*document_root C1
        *argument C3
         {ignorable_leading_space: }
         {raw:c}
-        {ignorable_space_after:\\n}
+        {ignorable_leading_space:\\n}
    *menu_entry C6 l5
     {normal_text:* }
     *menu_entry_name C1
@@ -97,7 +97,7 @@ $result_tree_text{'menu_entry_name_comment'} = '*document_root C1
        *argument C3
         {ignorable_leading_space: }
         {raw:c}
-        {ignorable_space_after:\\n}
+        {ignorable_leading_space:\\n}
    *menu_entry C6 l6
     {normal_text:* }
     *menu_entry_name C1
@@ -119,13 +119,13 @@ $result_tree_text{'menu_entry_name_comment'} = '*document_root C1
        *argument C3
         {ignorable_leading_space: }
         {raw:c}
-        {ignorable_space_after:\\n}
+        {ignorable_leading_space:\\n}
    *normal_command@end C1 l7
    |text_arg:{menu}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

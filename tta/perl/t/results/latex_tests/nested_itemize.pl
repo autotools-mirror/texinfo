@@ -84,25 +84,25 @@ $result_tree_text{'nested_itemize'} = '*document_root C1
           *argument C3
            {ignorable_leading_space: }
            {normal_text:itemize}
-           {ignorable_space_after:\\n}
+           {ignorable_leading_space:\\n}
        *normal_command@end C1 l14
        |text_arg:{itemize}
         *argument C3
          {ignorable_leading_space: }
          {normal_text:itemize}
-         {ignorable_space_after:\\n}
+         {ignorable_leading_space:\\n}
      *normal_command@end C1 l15
      |text_arg:{itemize}
       *argument C3
        {ignorable_leading_space: }
        {normal_text:itemize}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
    *normal_command@end C1 l16
    |text_arg:{itemize}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
 ';
 

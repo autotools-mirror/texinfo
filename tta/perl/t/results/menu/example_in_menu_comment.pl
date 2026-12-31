@@ -41,7 +41,7 @@ $result_tree_text{'example_in_menu_comment'} = '*document_root C1
       *argument C3
        {ignorable_leading_space: }
        {normal_text:example}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
     *preformatted C3
      {empty_line:\\n}
      {normal_text:menu comment.\\n}
@@ -51,7 +51,7 @@ $result_tree_text{'example_in_menu_comment'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

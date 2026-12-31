@@ -16,12 +16,12 @@ $result_tree_text{'contents_arg_and_comment'} = '*document_root C1
     *argument C4
      {ignorable_leading_space: }
      {raw:aa}
-     {ignorable_space_after: }
+     {ignorable_leading_space: }
      *normal_command@comment C1
       *argument C3
        {ignorable_leading_space: }
        {raw:v}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
 ';
 
 

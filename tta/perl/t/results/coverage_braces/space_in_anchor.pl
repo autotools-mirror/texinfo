@@ -17,7 +17,7 @@ $result_tree_text{'space_in_anchor'} = '*document_root C1
     {ignorable_delimiter:{}
     {ignorable_leading_space:   }
     {normal_text:anchor  name}
-    {ignorable_space_after:   }
+    {ignorable_leading_space:   }
     {ignorable_delimiter:}}
   *paragraph C1
    {normal_text:.\\n}

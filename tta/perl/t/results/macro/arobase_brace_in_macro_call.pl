@@ -18,19 +18,19 @@ $result_tree_text{'arobase_brace_in_macro_call'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:simplemac}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
      *argument C4
       {ignorable_delimiter:{}
       {ignorable_leading_space: }
       {raw:arg1}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
      *argument C6
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {raw:arg2}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
       {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:first: \\arg1\\|\\n}
     {raw:second: \\arg2\\|\\n}
     *normal_command@end C1 l4
@@ -38,7 +38,7 @@ $result_tree_text{'arobase_brace_in_macro_call'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *paragraph C6
    {normal_text:first: }

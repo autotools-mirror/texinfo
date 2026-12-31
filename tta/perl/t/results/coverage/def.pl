@@ -31,7 +31,7 @@ $result_tree_text{'def'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:a--rguments...}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:d--effn\\n}
@@ -40,7 +40,7 @@ $result_tree_text{'def'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deffn}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deffn C3 l6
    *arguments_line C1 l6
@@ -86,7 +86,7 @@ $result_tree_text{'def'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:so}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:def--fn\\n}
@@ -95,7 +95,7 @@ $result_tree_text{'def'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deffn}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deffn C17 l11
    *arguments_line C1 l11
@@ -123,7 +123,7 @@ $result_tree_text{'def'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:g}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@deffnx C1 l12
    |def_command:{deffn}
    |index_entry:I{fn,4}
@@ -140,7 +140,7 @@ $result_tree_text{'def'} = '*document_root C1
      {spaces: }
      *def_arg C1
       *bracketed_arg l12
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@deffnx C1 l13
    |def_command:{deffn}
    |index_entry:I{fn,5}
@@ -157,7 +157,7 @@ $result_tree_text{'def'} = '*document_root C1
      {spaces: }
      *def_arg C1
       *bracketed_arg l13
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@deffnx C1 l14
    |def_command:{deffn}
    |index_entry:I{fn,6}
@@ -175,7 +175,7 @@ $result_tree_text{'def'} = '*document_root C1
      {spaces: }
      *def_arg C1
       *bracketed_arg l14
-     {ignorable_space_after:  \\n}
+     {ignorable_leading_space:  \\n}
    *normal_command@deffnx C1 l15
    |def_command:{deffn}
    |index_entry:I{fn,7}
@@ -189,11 +189,11 @@ $result_tree_text{'def'} = '*document_root C1
      *def_name C1
       *bracketed_arg C2 l15
        {normal_text:log trap2}
-       {ignorable_space_after: }
+       {ignorable_leading_space: }
      {spaces: }
      *def_arg C1
       *bracketed_arg l15
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@deffnx C1 l16
    |def_command:{deffn}
    |index_entry:I{fn,8}
@@ -215,7 +215,7 @@ $result_tree_text{'def'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:truc}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@deffnx C1 l17
    |def_command:{deffn}
    |index_entry:I{fn,9}
@@ -243,7 +243,7 @@ $result_tree_text{'def'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:truc}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@deffnx C1 l18
    |def_command:{deffn}
    |index_entry:I{fn,10}
@@ -255,7 +255,7 @@ $result_tree_text{'def'} = '*document_root C1
      *def_name C1
       *def_line_arg C1
        {normal_text:machin}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@deffnx C1 l19
    |def_command:{deffn}
    |index_entry:I{fn,11}
@@ -267,7 +267,7 @@ $result_tree_text{'def'} = '*document_root C1
      *def_name C1
       *bracketed_arg C1 l19
        {normal_text:bidule machin}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@deffnx C1 l20
    |def_command:{deffn}
    |index_entry:I{fn,12}
@@ -280,7 +280,7 @@ $result_tree_text{'def'} = '*document_root C1
      *def_name C1
       *def_line_arg C1
        {normal_text:machin}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@deffnx C1 l21
    |def_command:{deffn}
    |index_entry:I{fn,13}
@@ -306,13 +306,13 @@ $result_tree_text{'def'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:comment}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *inter_def_item C1
     *normal_command@c C1
      *argument C3
       {ignorable_leading_space: }
       {raw:comment}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *normal_command@deffnx C1 l23
    |def_command:{deffn}
    |index_entry:I{fn,14}
@@ -338,13 +338,13 @@ $result_tree_text{'def'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:item}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *inter_def_item C1
     *normal_command@c C1
      *argument C3
       {ignorable_leading_space: }
       {raw:comment}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *normal_command@deffnx C1 l25
    |def_command:{deffn}
    |index_entry:I{fn,15}
@@ -370,7 +370,7 @@ $result_tree_text{'def'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:deffn}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:Various deff lines\\n}
@@ -379,7 +379,7 @@ $result_tree_text{'def'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deffn}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

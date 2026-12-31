@@ -17,7 +17,7 @@ $result_tree_text{'text_before_and_after_bye'} = '*document_root C3
   *argument C3
    {ignorable_leading_space: }
    {raw:on bye line}
-   {ignorable_space_after:\\n}
+   {ignorable_leading_space:\\n}
  *after_end C2
   {raw:\\n}
   {raw:after bye\\n}

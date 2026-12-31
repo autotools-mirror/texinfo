@@ -200,7 +200,7 @@ $result_tree_text{'nested_code_commands'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@display C3 l22
    *arguments_line C1
@@ -295,7 +295,7 @@ $result_tree_text{'nested_code_commands'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:display}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

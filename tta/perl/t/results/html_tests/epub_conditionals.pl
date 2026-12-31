@@ -28,7 +28,7 @@ $result_tree_text{'epub_conditionals'} = '*document_root C5
        >*argument C3
         >{ignorable_leading_space: }
         >{normal_text:ifepub}
-        >{ignorable_space_after:\\n}
+        >{ignorable_leading_space:\\n}
     >expanded_conditional_command<start;1>
      >*normal_command@ifnotepub C1 l6
       >*arguments_line C1
@@ -37,7 +37,7 @@ $result_tree_text{'epub_conditionals'} = '*document_root C5
      *argument C3
       {ignorable_leading_space: }
       {normal_text:title}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     *normal_command@subtitle C1 l7
     |global_command_number:{1}
     >SOURCEMARKS
@@ -47,17 +47,17 @@ $result_tree_text{'epub_conditionals'} = '*document_root C5
       >*argument C3
        >{ignorable_leading_space: }
        >{normal_text:ifnotepub}
-       >{ignorable_space_after:\\n}
+       >{ignorable_leading_space:\\n}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:Online}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     *normal_command@end C1 l9
     |text_arg:{documentinfo}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:documentinfo}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *normal_command@maketitle C1 l11
    *argument C1
@@ -70,7 +70,7 @@ $result_tree_text{'epub_conditionals'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C2 l14 {top}
  |section_level:{0}
  |section_number:{1}
@@ -78,7 +78,7 @@ $result_tree_text{'epub_conditionals'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l16 {chapter}
  |node_number:{2}
@@ -87,7 +87,7 @@ $result_tree_text{'epub_conditionals'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C7 l17 {Chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -96,7 +96,7 @@ $result_tree_text{'epub_conditionals'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >ignored_conditional_block<2><p:1>
@@ -112,7 +112,7 @@ $result_tree_text{'epub_conditionals'} = '*document_root C5
      >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:ifepub}
-      >{ignorable_space_after:\\n}
+      >{ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Some content\\n}
@@ -131,7 +131,7 @@ $result_tree_text{'epub_conditionals'} = '*document_root C5
      >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:ifepub}
-      >{ignorable_space_after:\\n}
+      >{ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C6
    {normal_text:Text }

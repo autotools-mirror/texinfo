@@ -18,7 +18,7 @@ $result_tree_text{'line_after_recursive_call'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:mac}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:ggg\\n}
     {raw:@mac xxx\\n}
     {raw:fff\\n}
@@ -27,7 +27,7 @@ $result_tree_text{'line_after_recursive_call'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
   *paragraph C3
    {normal_text:ggg\\n}
    >SOURCEMARKS

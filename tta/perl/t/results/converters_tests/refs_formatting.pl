@@ -18,7 +18,7 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C7 l2 {chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -27,7 +27,7 @@ $result_tree_text{'refs_formatting'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C56
    *normal_command@code C1 l4

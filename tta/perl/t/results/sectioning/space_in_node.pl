@@ -20,7 +20,7 @@ $result_tree_text{'space_in_node'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 l4
    *arguments_line C1
@@ -64,7 +64,7 @@ $result_tree_text{'space_in_node'} = '*document_root C5
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C2 l10 {Chap first  here}
  |node_number:{2}
@@ -73,7 +73,7 @@ $result_tree_text{'space_in_node'} = '*document_root C5
    *argument C3
     {ignorable_leading_space:  }
     {normal_text:Chap first  here}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C2 l12 {Test               title}
  |node_number:{3}
@@ -82,7 +82,7 @@ $result_tree_text{'space_in_node'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Test               title}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l14 {Last with spaces}
  |node_number:{4}
@@ -91,7 +91,7 @@ $result_tree_text{'space_in_node'} = '*document_root C5
    *argument C3
     {ignorable_leading_space:   }
     {normal_text:Last with spaces}
-    {ignorable_space_after: \\n}
+    {ignorable_leading_space: \\n}
 ';
 
 

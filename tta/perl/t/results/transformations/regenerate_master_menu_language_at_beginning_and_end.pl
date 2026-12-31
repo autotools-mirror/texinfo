@@ -20,19 +20,19 @@ $result_tree_text{'regenerate_master_menu_language_at_beginning_and_end'} = '*do
     *argument C3
      {ignorable_leading_space: }
      {normal_text:sr}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@c C1
     *argument C3
      {ignorable_leading_space: }
      {raw:test having an alias and not an ISO 4 letter script tag}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@documentscript C1 no_detailmenu_lang_at_begin_end.texi:l5
    |global_command_number:{1}
    |text_arg:{latin}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:latin}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 no_detailmenu_lang_at_begin_end.texi:l7 {Top}
  |node_number:{1}
@@ -41,7 +41,7 @@ $result_tree_text{'regenerate_master_menu_language_at_beginning_and_end'} = '*do
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C4 no_detailmenu_lang_at_begin_end.texi:l8 {top}
  |section_level:{0}
  |section_number:{1}
@@ -49,7 +49,7 @@ $result_tree_text{'regenerate_master_menu_language_at_beginning_and_end'} = '*do
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 no_detailmenu_lang_at_begin_end.texi:l10
    *arguments_line C1
@@ -95,13 +95,13 @@ $result_tree_text{'regenerate_master_menu_language_at_beginning_and_end'} = '*do
      *argument C3
       {ignorable_leading_space: }
       {normal_text:detailmenu}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *normal_command@end C1 no_detailmenu_lang_at_begin_end.texi:l12
    |text_arg:{menu}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 no_detailmenu_lang_at_begin_end.texi:l14 {chap}
  |node_number:{2}
@@ -110,7 +110,7 @@ $result_tree_text{'regenerate_master_menu_language_at_beginning_and_end'} = '*do
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C4 no_detailmenu_lang_at_begin_end.texi:l15 {Chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -119,7 +119,7 @@ $result_tree_text{'regenerate_master_menu_language_at_beginning_and_end'} = '*do
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 no_detailmenu_lang_at_begin_end.texi:l17
    *arguments_line C1
@@ -140,7 +140,7 @@ $result_tree_text{'regenerate_master_menu_language_at_beginning_and_end'} = '*do
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 no_detailmenu_lang_at_begin_end.texi:l21 {sec}
  |node_number:{3}
@@ -149,7 +149,7 @@ $result_tree_text{'regenerate_master_menu_language_at_beginning_and_end'} = '*do
    *argument C3
     {ignorable_leading_space: }
     {normal_text:sec}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@section C4 no_detailmenu_lang_at_begin_end.texi:l22 {Sec}
  |section_heading_number:{1.1}
  |section_level:{2}
@@ -158,7 +158,7 @@ $result_tree_text{'regenerate_master_menu_language_at_beginning_and_end'} = '*do
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Sec}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@documentlanguage C1 no_detailmenu_lang_at_begin_end.texi:l24
   |global_command_number:{2}
@@ -166,7 +166,7 @@ $result_tree_text{'regenerate_master_menu_language_at_beginning_and_end'} = '*do
    *argument C3
     {ignorable_leading_space: }
     {normal_text:fr}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
 ';
 

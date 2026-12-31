@@ -27,14 +27,14 @@ $result_tree_text{'format_in_titlepage_titlepage'} = '*document_root C3
       *argument C3
        {ignorable_leading_space: }
        {normal_text:format}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
     {empty_line:\\n}
     *normal_command@end C1 l7
     |text_arg:{titlepage}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:titlepage}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l9 {Top}
  |node_number:{1}
@@ -43,7 +43,7 @@ $result_tree_text{'format_in_titlepage_titlepage'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@node C2 l10 {chap}
  |node_number:{2}
  |target_identifier:{chap}
@@ -51,7 +51,7 @@ $result_tree_text{'format_in_titlepage_titlepage'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
 ';
 

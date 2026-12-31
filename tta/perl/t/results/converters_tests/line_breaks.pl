@@ -24,7 +24,7 @@ $result_tree_text{'line_breaks'} = '*document_root C5
      *argument C3
       {ignorable_leading_space: }
       {normal_text:documentdescription}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@settitle C1 l5
     *argument C5
@@ -32,14 +32,14 @@ $result_tree_text{'line_breaks'} = '*document_root C5
      {normal_text:the manual }
      *normal_command@*
      {normal_text: new version}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   *normal_command@title C1 l6
    *argument C5
     {ignorable_leading_space: }
     {normal_text:AWK As A Major Systems Programming }
     *normal_command@*
     {normal_text: Language---Revisited}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l8 {Top}
  |node_number:{1}
@@ -48,7 +48,7 @@ $result_tree_text{'line_breaks'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C2 l9 {a @* top}
  |section_level:{0}
  |section_number:{1}
@@ -58,7 +58,7 @@ $result_tree_text{'line_breaks'} = '*document_root C5
     {normal_text:a }
     *normal_command@*
     {normal_text: top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l11 {a @* new node}
  |node_number:{2}
@@ -69,7 +69,7 @@ $result_tree_text{'line_breaks'} = '*document_root C5
     {normal_text:a }
     *normal_command@*
     {normal_text: new node}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C11 l12 {a @* chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -80,7 +80,7 @@ $result_tree_text{'line_breaks'} = '*document_root C5
     {normal_text:a }
     *normal_command@*
     {normal_text: chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@center C1 l14
    *argument C5
@@ -88,14 +88,14 @@ $result_tree_text{'line_breaks'} = '*document_root C5
     {normal_text:in center }
     *normal_command@*
     {normal_text: line break}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@table C3 l16
    *arguments_line C1
     *argument C3
      {ignorable_leading_space: }
      *normal_command@strong l16
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *table_entry C2
     *table_term C2
      *normal_command@item C1 l17
@@ -104,14 +104,14 @@ $result_tree_text{'line_breaks'} = '*document_root C5
        {normal_text:with break }
        *normal_command@*
        {normal_text: after}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
      *normal_command@itemx C1 l18
       *argument C5
        {ignorable_leading_space: }
        {normal_text:withx breakx }
        *normal_command@*
        {normal_text: afterx}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
     *table_definition C1
      *paragraph C3
       {normal_text:Text, }
@@ -136,7 +136,7 @@ $result_tree_text{'line_breaks'} = '*document_root C5
     *argument C3
      {ignorable_leading_space: }
      {normal_text:table}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@quotation C3 l22
    *arguments_line C1
@@ -145,7 +145,7 @@ $result_tree_text{'line_breaks'} = '*document_root C5
      {normal_text:Q}
      *normal_command@*
      {normal_text: uotation}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:T\\n}
    *normal_command@end C1 l24
@@ -153,7 +153,7 @@ $result_tree_text{'line_breaks'} = '*document_root C5
     *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l26
    *arguments_line C1
@@ -168,7 +168,7 @@ $result_tree_text{'line_breaks'} = '*document_root C5
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@flushright C5 l30
    *arguments_line C1
@@ -195,7 +195,7 @@ $result_tree_text{'line_breaks'} = '*document_root C5
     *argument C3
      {ignorable_leading_space: }
      {normal_text:flushright}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

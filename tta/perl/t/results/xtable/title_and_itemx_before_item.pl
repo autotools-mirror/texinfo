@@ -16,7 +16,7 @@ $result_tree_text{'title_and_itemx_before_item'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      *normal_command@emph l1
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *before_item C1
     *paragraph C1
      {normal_text:Title\\n}
@@ -26,13 +26,13 @@ $result_tree_text{'title_and_itemx_before_item'} = '*document_root C1
       *argument C3
        {ignorable_leading_space: }
        {normal_text:in itemx}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
    *normal_command@end C1 l4
    |text_arg:{table}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:table}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

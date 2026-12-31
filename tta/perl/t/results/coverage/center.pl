@@ -22,7 +22,7 @@ $result_tree_text{'center'} = '*document_root C1
       {ignorable_delimiter:{}
       {normal_text:in code}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
 ';
 

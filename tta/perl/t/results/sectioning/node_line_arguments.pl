@@ -20,7 +20,7 @@ $result_tree_text{'node_line_arguments'} = '*document_root C8
    *argument C3
     {ignorable_leading_space: }
     {normal_text:one arg1}
-    {ignorable_space_after: \\n}
+    {ignorable_leading_space: \\n}
  *normal_command@node C1 l3 {one arg2}
  |node_number:{2}
  |target_identifier:{one-arg2}
@@ -34,7 +34,7 @@ $result_tree_text{'node_line_arguments'} = '*document_root C8
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:two arg}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@node C1 l4 {one arg3}
  |node_number:{3}
  |target_identifier:{one-arg3}
@@ -54,7 +54,7 @@ $result_tree_text{'node_line_arguments'} = '*document_root C8
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:three arg}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@node C1 l5 {one arg4}
  |node_number:{4}
  |target_identifier:{one-arg4}
@@ -80,7 +80,7 @@ $result_tree_text{'node_line_arguments'} = '*document_root C8
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:four arg}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@node C2 l6 {one arg5}
  |node_number:{5}
  |target_identifier:{one-arg5}
@@ -106,7 +106,7 @@ $result_tree_text{'node_line_arguments'} = '*document_root C8
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:four arg five arg}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C2 l8 {comment}
  |node_number:{6}
@@ -115,7 +115,7 @@ $result_tree_text{'node_line_arguments'} = '*document_root C8
    *argument C4
     {ignorable_leading_space: }
     {normal_text:comment}
-    {ignorable_space_after: }
+    {ignorable_leading_space: }
     *normal_command@comment C1
      *argument C1
       {ignorable_leading_space:\\n}
@@ -151,12 +151,12 @@ $result_tree_text{'node_line_arguments'} = '*document_root C8
       {ignorable_delimiter:{}
       {normal_text:comma in strong,}
       {ignorable_delimiter:}}
-    {ignorable_space_after: }
+    {ignorable_leading_space: }
     *normal_command@c C1
      *argument C3
       {ignorable_leading_space: }
       {raw:comma , end}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
 ';
 
 

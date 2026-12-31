@@ -19,7 +19,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
      >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:at_commands_in_refs.texi}
-      >{ignorable_space_after:\\n}
+      >{ignorable_leading_space:\\n}
  *normal_command@node C1 at_commands_in_refs.texi:l1 {Top}
  |node_number:{1}
  |target_identifier:{Top}
@@ -27,7 +27,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C4 at_commands_in_refs.texi:l2 {Top}
  |section_level:{0}
  |section_number:{1}
@@ -35,7 +35,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C28 at_commands_in_refs.texi:l4
    *arguments_line C1
@@ -908,7 +908,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 at_commands_in_refs.texi:l33 {@- @{ @}}
  |node_number:{2}
@@ -921,7 +921,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
     *normal_command@{
     {normal_text: }
     *normal_command@}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 at_commands_in_refs.texi:l34 {@- @{ @}}
  |section_heading_number:{1}
  |section_level:{1}
@@ -934,7 +934,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
     *normal_command@{
     {normal_text: }
     *normal_command@}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 at_commands_in_refs.texi:l36 {@  @	 @! @* @. @: .@: @? @@}
  |node_number:{3}
@@ -959,7 +959,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
     *normal_command@?
     {normal_text: }
     *normal_command@@
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 at_commands_in_refs.texi:l37 {@  @	 @! @* @. @: .@: @? @@}
  |section_heading_number:{2}
  |section_level:{1}
@@ -984,7 +984,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
     *normal_command@?
     {normal_text: }
     *normal_command@@
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 at_commands_in_refs.texi:l39 {@atchar{} @lbracechar{} @rbracechar{} @backslashchar{} @hashchar{}}
  |node_number:{4}
@@ -1016,7 +1016,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 at_commands_in_refs.texi:l40 {@atchar{} @lbracechar{} @rbracechar{} @backslashchar{} @hashchar{}}
  |section_heading_number:{3}
  |section_level:{1}
@@ -1048,7 +1048,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 at_commands_in_refs.texi:l42 {@LaTeX{} @TeX{} @comma{} @dots{} @enddots{}}
  |node_number:{5}
@@ -1080,7 +1080,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 at_commands_in_refs.texi:l43 {@LaTeX{} @TeX{} @comma{} @dots{} @enddots{}}
  |section_heading_number:{4}
  |section_level:{1}
@@ -1112,7 +1112,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 at_commands_in_refs.texi:l45 {@error{} @euro{} @exclamdown{}}
  |node_number:{6}
@@ -1134,7 +1134,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 at_commands_in_refs.texi:l46 {@error{} @euro{} @exclamdown{}}
  |section_heading_number:{5}
  |section_level:{1}
@@ -1156,7 +1156,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 at_commands_in_refs.texi:l48 {@ordf{} @ordm{} @questiondown{}}
  |node_number:{7}
@@ -1178,7 +1178,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 at_commands_in_refs.texi:l49 {@ordf{} @ordm{} @questiondown{}}
  |section_heading_number:{6}
  |section_level:{1}
@@ -1200,7 +1200,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 at_commands_in_refs.texi:l51 {a@tie{}b @today{} @aa{}}
  |node_number:{8}
@@ -1223,7 +1223,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 at_commands_in_refs.texi:l52 {a@tie{}b @today{} @aa{}}
  |section_heading_number:{7}
  |section_level:{1}
@@ -1246,7 +1246,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 at_commands_in_refs.texi:l54 {@AA{} @ae{} @oe{} @AE{} @OE{} @o{} @O{} @ss{} @l{} @L{} @DH{} @dh{} @th{}}
  |node_number:{9}
@@ -1318,7 +1318,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 at_commands_in_refs.texi:l55 {@AA{} @ae{} @oe{} @AE{} @OE{} @o{} @O{} @ss{} @l{} @L{} @DH{} @dh{} @th{}}
  |section_heading_number:{8}
  |section_level:{1}
@@ -1390,7 +1390,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 at_commands_in_refs.texi:l57 {@"{a} @~{e} @^{@dotless{i}} @^{a} @`{a} @\'e @,{c} @={e} @ringaccent{e} @H{e} @ogonek{e}}
  |node_number:{10}
@@ -1465,7 +1465,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
       {ignorable_delimiter:{}
       {normal_text:e}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 at_commands_in_refs.texi:l58 {@"{a} @~{e} @^{@dotless{i}} @^{a} @`{a} @\'e @,{c} @={e} @ringaccent{e} @H{e} @ogonek{e}}
  |section_heading_number:{9}
  |section_level:{1}
@@ -1540,7 +1540,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
       {ignorable_delimiter:{}
       {normal_text:e}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 at_commands_in_refs.texi:l60 {@dotaccent{e} @u{e} @ubaraccent{e} @udotaccent{e} @v{e} @dotless{j} @tieaccent{ee}}
  |node_number:{11}
@@ -1589,7 +1589,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
       {ignorable_delimiter:{}
       {normal_text:ee}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 at_commands_in_refs.texi:l61 {@dotaccent{e} @u{e} @ubaraccent{e} @udotaccent{e} @v{e} @dotless{j} @tieaccent{ee}}
  |section_heading_number:{10}
  |section_level:{1}
@@ -1638,7 +1638,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
       {ignorable_delimiter:{}
       {normal_text:ee}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 at_commands_in_refs.texi:l63 {@dotless{i} @`{@=E} @,{@\'C}}
  |node_number:{12}
@@ -1667,7 +1667,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
        *argument C1
         {normal_text:C}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 at_commands_in_refs.texi:l64 {@dotless{i} @`{@=E} @,{@\'C}}
  |section_heading_number:{11}
  |section_level:{1}
@@ -1696,7 +1696,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
        *argument C1
         {normal_text:C}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 at_commands_in_refs.texi:l66 {@quotedblleft{} @quotedblright{} @quoteleft{} @quoteright{} @quotedblbase{} @quotesinglbase{}}
  |node_number:{13}
@@ -1733,7 +1733,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 at_commands_in_refs.texi:l67 {@quotedblleft{} @quotedblright{} @quoteleft{} @quoteright{} @quotedblbase{} @quotesinglbase{}}
  |section_heading_number:{12}
  |section_level:{1}
@@ -1770,7 +1770,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 at_commands_in_refs.texi:l69 {@guillemetleft{} @guillemetright{} @guillemotleft{} @guillemotright{} @guilsinglleft{} @guilsinglright{}}
  |node_number:{14}
@@ -1807,7 +1807,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 at_commands_in_refs.texi:l70 {@guillemetleft{} @guillemetright{} @guillemotleft{} @guillemotright{} @guilsinglleft{} @guilsinglright{}}
  |section_heading_number:{13}
  |section_level:{1}
@@ -1844,7 +1844,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 at_commands_in_refs.texi:l72 {`` \'\' --- -- ` \'}
  |node_number:{15}
@@ -1853,7 +1853,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
    *argument C3
     {ignorable_leading_space: }
     {normal_text:`` \'\' --- -- ` \'}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 at_commands_in_refs.texi:l73 {`` \'\' --- -- ` \'}
  |section_heading_number:{14}
  |section_level:{1}
@@ -1862,7 +1862,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
    *argument C3
     {ignorable_leading_space: }
     {normal_text:`` \'\' --- -- ` \'}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 at_commands_in_refs.texi:l75 {@acronym{AAA, fff} @acronym{AAA} @acronym{BBB}}
  |node_number:{16}
@@ -1891,7 +1891,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
       {ignorable_delimiter:{}
       {normal_text:BBB}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 at_commands_in_refs.texi:l76 {@acronym{AAA, fff} @acronym{AAA} @acronym{BBB}}
  |section_heading_number:{15}
  |section_level:{1}
@@ -1920,7 +1920,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
       {ignorable_delimiter:{}
       {normal_text:BBB}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 at_commands_in_refs.texi:l78 {@abbr{CCC, rrr} @abbr{CCC} @abbr{DDD}}
  |node_number:{17}
@@ -1955,7 +1955,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
       {ignorable_delimiter:{}
       {normal_text:DDD}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 at_commands_in_refs.texi:l80 {@abbr{CCC, rrr} @abbr{CCC} @abbr{DDD}}
  |section_heading_number:{16}
  |section_level:{1}
@@ -1969,7 +1969,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
      >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:ifnottex}
-      >{ignorable_space_after:\\n}
+      >{ignorable_leading_space:\\n}
     {ignorable_leading_space: }
     *normal_command@abbr C2 at_commands_in_refs.texi:l80
      *argument C2
@@ -1992,7 +1992,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
       {ignorable_delimiter:{}
       {normal_text:DDD}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 at_commands_in_refs.texi:l83 {@email{someone@@somewher, the someone} @email{no_explain@@there}}
  |node_number:{18}
@@ -2019,7 +2019,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
       *normal_command@@
       {normal_text:there}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 at_commands_in_refs.texi:l84 {@email{someone@@somewher, the someone} @email{no_explain@@there}}
  |section_heading_number:{17}
  |section_level:{1}
@@ -2046,7 +2046,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
       *normal_command@@
       {normal_text:there}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 at_commands_in_refs.texi:l86 {@image{f--ile1}  @image{f--ile,aze,az,alt,e--xt}}
  |node_number:{19}
@@ -2085,7 +2085,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
       {ignorable_delimiter:,}
       {normal_text:e--xt}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 at_commands_in_refs.texi:l88 {@image{f--ile1}  @image{f--ile,aze,az,alt,e--xt}}
  |section_heading_number:{18}
  |section_level:{1}
@@ -2099,7 +2099,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
      >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:ifnottex}
-      >{ignorable_space_after:\\n}
+      >{ignorable_leading_space:\\n}
     {ignorable_leading_space: }
     *normal_command@image C1 at_commands_in_refs.texi:l88
     |input_encoding_name:{utf-8}
@@ -2126,7 +2126,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
       {ignorable_delimiter:,}
       {normal_text:e--xt}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 at_commands_in_refs.texi:l91 {@verb{. @ {} . .}}
  |node_number:{20}
@@ -2147,7 +2147,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
       {raw: @ {} . }
       {ignorable_delimiter:.}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 at_commands_in_refs.texi:l93 {@verb{. @ {} . .}}
  |section_heading_number:{19}
  |section_level:{1}
@@ -2161,7 +2161,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
      >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:ifnottex}
-      >{ignorable_space_after:\\n}
+      >{ignorable_leading_space:\\n}
     {ignorable_leading_space: }
     *normal_command@verb C1 at_commands_in_refs.texi:l93
      *argument C5
@@ -2170,7 +2170,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
       {raw: @ {} . }
       {ignorable_delimiter:.}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 at_commands_in_refs.texi:l96 {@cite{cite @asis{asis}} @w{in @@w @b{b}} @r{in r} @sc{sc} @strong{str} @t{t} @var{var} @dfn{dfn} @i{i}}
  |node_number:{21}
@@ -2243,7 +2243,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
       {ignorable_delimiter:{}
       {normal_text:i}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 at_commands_in_refs.texi:l97 {@cite{cite @asis{asis}} @w{in @@w @b{b}} @r{in r} @sc{sc} @strong{str} @t{t} @var{var} @dfn{dfn} @i{i}}
  |section_heading_number:{20}
  |section_level:{1}
@@ -2316,7 +2316,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
       {ignorable_delimiter:{}
       {normal_text:i}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 at_commands_in_refs.texi:l99 {@env{env} @code{code} @option{option} @samp{samp} @command{command} @file{file} @kbd{C-x @key{ESC}}}
  |node_number:{22}
@@ -2370,7 +2370,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
         {normal_text:ESC}
         {ignorable_delimiter:}}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 at_commands_in_refs.texi:l100 {@env{env} @code{code} @option{option} @samp{samp} @command{command} @file{file} @kbd{C-x @key{ESC}}}
  |section_heading_number:{21}
  |section_level:{1}
@@ -2424,7 +2424,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
         {normal_text:ESC}
         {ignorable_delimiter:}}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 at_commands_in_refs.texi:l102 {8.27@dmn{in}}
  |node_number:{23}
@@ -2438,7 +2438,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
       {ignorable_delimiter:{}
       {normal_text:in}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 at_commands_in_refs.texi:l103 {8.27@dmn{in}}
  |section_heading_number:{22}
  |section_level:{1}
@@ -2452,7 +2452,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
       {ignorable_delimiter:{}
       {normal_text:in}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 at_commands_in_refs.texi:l105 {@sansserif{sansserif} @slanted{slanted}}
  |node_number:{24}
@@ -2471,7 +2471,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
       {ignorable_delimiter:{}
       {normal_text:slanted}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 at_commands_in_refs.texi:l106 {@sansserif{sansserif} @slanted{slanted}}
  |section_heading_number:{23}
  |section_level:{1}
@@ -2490,7 +2490,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
       {ignorable_delimiter:{}
       {normal_text:slanted}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 at_commands_in_refs.texi:l108 {@indicateurl{indicateurl}}
  |node_number:{25}
@@ -2503,7 +2503,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
       {ignorable_delimiter:{}
       {normal_text:indicateurl}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 at_commands_in_refs.texi:l109 {@indicateurl{indicateurl}}
  |section_heading_number:{24}
  |section_level:{1}
@@ -2516,7 +2516,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
       {ignorable_delimiter:{}
       {normal_text:indicateurl}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 at_commands_in_refs.texi:l111 {@sub{g}H 3@sup{rd}}
  |node_number:{26}
@@ -2535,7 +2535,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
       {ignorable_delimiter:{}
       {normal_text:rd}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 at_commands_in_refs.texi:l112 {@sub{g}H 3@sup{rd}}
  |section_heading_number:{25}
  |section_level:{1}
@@ -2554,7 +2554,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
       {ignorable_delimiter:{}
       {normal_text:rd}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 at_commands_in_refs.texi:l114 {@url{http://somewhere_aaa} @url{url, text} @uref{/man.cgi/1/ls,,ls}}
  |node_number:{27}
@@ -2588,7 +2588,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
       {ignorable_delimiter:,}
       {normal_text:ls}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C65 at_commands_in_refs.texi:l115 {@url{http://somewhere_aaa} @url{url, text} @uref{/man.cgi/1/ls,,ls}}
  |section_heading_number:{26}
  |section_level:{1}
@@ -2622,7 +2622,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
       {ignorable_delimiter:,}
       {normal_text:ls}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@ref C1 at_commands_in_refs.texi:l117
@@ -3187,7 +3187,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
      >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:ifnottex}
-      >{ignorable_space_after:\\n}
+      >{ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@ref C1 at_commands_in_refs.texi:l151
@@ -3279,7 +3279,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
      >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:ifnottex}
-      >{ignorable_space_after:\\n}
+      >{ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@ref C1 at_commands_in_refs.texi:l159
@@ -3522,7 +3522,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
     >*argument C3
      >{ignorable_leading_space: }
      >{normal_text:at_commands_in_refs_no_translit.texi}
-     >{ignorable_space_after:\\n}
+     >{ignorable_leading_space:\\n}
   *paragraph C2
    *normal_command@ref C1 at_commands_in_refs_no_translit.texi:l1
     *argument C7
@@ -3747,7 +3747,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 at_commands_in_refs_no_translit.texi:l17 {@bullet{} @copyright{} @equiv{}}
  |node_number:{28}
@@ -3769,7 +3769,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@section C2 at_commands_in_refs_no_translit.texi:l18 {@bullet{} @copyright{} @equiv{}}
  |section_heading_number:{26.1}
  |section_level:{2}
@@ -3791,7 +3791,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 at_commands_in_refs_no_translit.texi:l20 {@geq{} @leq{} @arrow{} @expansion{} @minus{}}
  |node_number:{29}
@@ -3823,7 +3823,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@section C2 at_commands_in_refs_no_translit.texi:l21 {@geq{} @leq{} @arrow{} @expansion{} @minus{}}
  |section_heading_number:{26.2}
  |section_level:{2}
@@ -3855,7 +3855,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 at_commands_in_refs_no_translit.texi:l23 {@point{} @pounds{} @print{} @registeredsymbol{} @result{}}
  |node_number:{30}
@@ -3887,7 +3887,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@section C2 at_commands_in_refs_no_translit.texi:l24 {@point{} @pounds{} @print{} @registeredsymbol{} @result{}}
  |section_heading_number:{26.3}
  |section_level:{2}
@@ -3919,7 +3919,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 at_commands_in_refs_no_translit.texi:l26 {@textdegree{} @TH{}}
  |node_number:{31}
@@ -3936,7 +3936,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@section C2 at_commands_in_refs_no_translit.texi:l27 {@textdegree{} @TH{}}
  |section_heading_number:{26.4}
  |section_level:{2}
@@ -3953,7 +3953,7 @@ $result_tree_text{'at_commands_in_refs'} = '*document_root C63
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >include<end;2><p:1>

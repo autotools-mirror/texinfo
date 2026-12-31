@@ -43,7 +43,7 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
       *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@contents C1 l4
    |global_command_number:{1}
@@ -57,7 +57,7 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C2 l7 {top}
  |section_level:{0}
  |section_number:{1}
@@ -65,7 +65,7 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l9 {chapter}
  |node_number:{2}
@@ -74,7 +74,7 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C28 l10 {Chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -83,7 +83,7 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C11
    *normal_command@sansserif C1 l12
@@ -227,13 +227,13 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
      *argument C3
       {ignorable_leading_space: }
       {normal_text:example}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *normal_command@end C1 l27
    |text_arg:{indentedblock}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:indentedblock}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@display C3 l29
    *arguments_line C1
@@ -253,7 +253,7 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
     *argument C3
      {ignorable_leading_space: }
      {normal_text:display}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@displaymath C9 l33
    *arguments_line C1
@@ -281,7 +281,7 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
     *argument C3
      {ignorable_leading_space: }
      {normal_text:displaymath}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 l37
   |element_node:{chapter}
@@ -293,14 +293,14 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
       {ignorable_delimiter:{}
       {normal_text:e1}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *index_entry_command@cindex C1 l38
   |element_node:{chapter}
   |index_entry:I{cp,2}
    *argument C3
     {ignorable_leading_space: }
     {normal_text:i2}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *index_entry_command@vindex C1 l40
    *argument C1
@@ -312,7 +312,7 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
    *argument C3
     {ignorable_leading_space: }
     {normal_text:fr}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@error C1 l44
@@ -340,7 +340,7 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
    *argument C3
     {ignorable_leading_space: }
     {normal_text:my node}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C8 l51 {New node}
  |section_heading_number:{2}
  |section_level:{1}
@@ -349,7 +349,7 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
    *argument C3
     {ignorable_leading_space: }
     {normal_text:New node}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@documentlanguage C1 l53
   |global_command_number:{2}
@@ -357,7 +357,7 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
    *argument C3
     {ignorable_leading_space: }
     {normal_text:pl}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@error C1 l55
@@ -381,7 +381,7 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Index}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@appendix C4 l60 {Index}
  |section_heading_number:{A}
  |section_level:{1}
@@ -390,7 +390,7 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Index}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 l62
   |global_command_number:{1}
@@ -398,7 +398,7 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
    *argument C3
     {ignorable_leading_space: }
     {normal_text:cp}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l64 {Second appendix}
  |node_number:{5}
@@ -407,7 +407,7 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Second appendix}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@appendix C2 l65 {Second appendix}
  |section_heading_number:{B}
  |section_level:{1}
@@ -416,7 +416,7 @@ $result_tree_text{'documentation_examples_texi2html'} = '*document_root C11
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Second appendix}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
 ';
 

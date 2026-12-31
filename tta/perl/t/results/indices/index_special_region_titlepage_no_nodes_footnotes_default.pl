@@ -25,7 +25,7 @@ $result_tree_text{'index_special_region_titlepage_no_nodes_footnotes_default'} =
      *argument C3
       {ignorable_leading_space: }
       {normal_text:Copying this document}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     *normal_command@anchor C1 index_special_region.texi:l6
     |target_identifier:{Copying-information}
      *argument C3
@@ -60,7 +60,7 @@ $result_tree_text{'index_special_region_titlepage_no_nodes_footnotes_default'} =
         *argument C3
          {ignorable_leading_space: }
          {normal_text:Public domain}
-         {ignorable_space_after:\\n}
+         {ignorable_leading_space:\\n}
        {ignorable_delimiter:}}
      {normal_text:.\\n}
     {empty_line:\\n}
@@ -70,14 +70,14 @@ $result_tree_text{'index_special_region_titlepage_no_nodes_footnotes_default'} =
      *argument C3
       {ignorable_leading_space: }
       {normal_text:cp}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {empty_line:\\n}
     *normal_command@end C1 index_special_region.texi:l17
     |text_arg:{copying}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:copying}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@titlepage C10 index_special_region.texi:l19
     *arguments_line C1
@@ -90,7 +90,7 @@ $result_tree_text{'index_special_region_titlepage_no_nodes_footnotes_default'} =
      *argument C3
       {ignorable_leading_space: }
       {normal_text:Titlepage index}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     *normal_command@anchor C1 index_special_region.texi:l22
     |target_identifier:{Titlepage-anchor}
      *argument C3
@@ -123,7 +123,7 @@ $result_tree_text{'index_special_region_titlepage_no_nodes_footnotes_default'} =
         *argument C3
          {ignorable_leading_space: }
          {normal_text:Titlepage footnote}
-         {ignorable_space_after:\\n}
+         {ignorable_leading_space:\\n}
        {ignorable_delimiter:}}
      {normal_text:\\n}
     {empty_line:\\n}
@@ -136,7 +136,7 @@ $result_tree_text{'index_special_region_titlepage_no_nodes_footnotes_default'} =
      *argument C3
       {ignorable_leading_space: }
       {normal_text:titlepage}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 index_special_region.texi:l33 {Top}
  |node_number:{1}
@@ -145,7 +145,7 @@ $result_tree_text{'index_special_region_titlepage_no_nodes_footnotes_default'} =
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C1 index_special_region.texi:l34 {Top}
  |section_level:{0}
  |section_number:{1}
@@ -153,7 +153,7 @@ $result_tree_text{'index_special_region_titlepage_no_nodes_footnotes_default'} =
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C15 index_special_region.texi:l35 {Chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -163,12 +163,12 @@ $result_tree_text{'index_special_region_titlepage_no_nodes_footnotes_default'} =
    *argument C4
     {ignorable_leading_space: }
     {normal_text:Chapter}
-    {ignorable_space_after:  }
+    {ignorable_leading_space:  }
     *normal_command@c C1
      *argument C3
       {ignorable_leading_space: }
       {raw:note this chapter is not associated to a node}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@insertcopying C1 index_special_region.texi:l37
   |global_command_number:{2}
@@ -189,7 +189,7 @@ $result_tree_text{'index_special_region_titlepage_no_nodes_footnotes_default'} =
    *argument C3
     {ignorable_leading_space: }
     {normal_text:findex entry}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 index_special_region.texi:l44
    *argument C1
@@ -206,7 +206,7 @@ $result_tree_text{'index_special_region_titlepage_no_nodes_footnotes_default'} =
      *def_name C1
       *bracketed_arg C1 index_special_region.texi:l45
        {ignorable_leading_space: }
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@deffnx C1 index_special_region.texi:l46
    |def_command:{deffn}
    |original_def_cmdname:{deffnx}
@@ -214,7 +214,7 @@ $result_tree_text{'index_special_region_titlepage_no_nodes_footnotes_default'} =
      *def_category C1
       *bracketed_arg C1 index_special_region.texi:l46
        {normal_text:truc}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@deffnx C1 index_special_region.texi:l47
    |def_command:{deffn}
    |original_def_cmdname:{deffnx}
@@ -224,13 +224,13 @@ $result_tree_text{'index_special_region_titlepage_no_nodes_footnotes_default'} =
      {spaces: }
      *def_name C1
       *bracketed_arg index_special_region.texi:l47
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 index_special_region.texi:l48
    |text_arg:{deffn}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deffn}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@ftable C4 index_special_region.texi:l50
    *arguments_line C1
@@ -249,13 +249,13 @@ $result_tree_text{'index_special_region_titlepage_no_nodes_footnotes_default'} =
       *argument C3
        {ignorable_leading_space: }
        {normal_text:fun}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
    *normal_command@end C1 index_special_region.texi:l53
    |text_arg:{ftable}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:ftable}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 index_special_region.texi:l55
    *arguments_line C1
@@ -276,7 +276,7 @@ $result_tree_text{'index_special_region_titlepage_no_nodes_footnotes_default'} =
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 index_special_region.texi:l59 {Copying and indices}
  |node_isindex:{1}
@@ -286,7 +286,7 @@ $result_tree_text{'index_special_region_titlepage_no_nodes_footnotes_default'} =
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Copying and indices}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@appendix C18 index_special_region.texi:l60 {Copying and indices}
  |section_heading_number:{A}
  |section_level:{1}
@@ -295,7 +295,7 @@ $result_tree_text{'index_special_region_titlepage_no_nodes_footnotes_default'} =
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Copying and indices}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:In the appendix, we print the indices and references.\\n}
@@ -306,7 +306,7 @@ $result_tree_text{'index_special_region_titlepage_no_nodes_footnotes_default'} =
    *argument C3
     {ignorable_leading_space: }
     {normal_text:another fun}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 index_special_region.texi:l66
   |element_node:{Copying-and-indices}
@@ -314,7 +314,7 @@ $result_tree_text{'index_special_region_titlepage_no_nodes_footnotes_default'} =
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Copying appendix}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C4
    *normal_command@ref C1 index_special_region.texi:l68
@@ -363,14 +363,14 @@ $result_tree_text{'index_special_region_titlepage_no_nodes_footnotes_default'} =
    *argument C3
     {ignorable_leading_space: }
     {normal_text:cp}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *normal_command@printindex C1 index_special_region.texi:l77
   |global_command_number:{3}
   |misc_args:A{fn}
    *argument C3
     {ignorable_leading_space: }
     {normal_text:fn}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@contents C1 index_special_region.texi:l79
   |global_command_number:{1}

@@ -38,7 +38,7 @@ $result_tree_text{'empty_node'} = '*document_root C3
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:up}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

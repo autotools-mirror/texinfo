@@ -24,14 +24,14 @@ $result_tree_text{'section_on_xtable_line'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:first}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@table C1 l3
    *arguments_line C1
     *argument C3
      {ignorable_leading_space: }
      *normal_command@TeX l3
-     {ignorable_space_after: }
+     {ignorable_leading_space: }
  *normal_command@section C3 l3 {second}
  |section_heading_number:{2}
  |section_level:{2}
@@ -41,14 +41,14 @@ $result_tree_text{'section_on_xtable_line'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:second}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@table C1 l5
    *arguments_line C1
     *argument C3
      {ignorable_leading_space: }
      *normal_command@code l5
-     {ignorable_space_after: }
+     {ignorable_leading_space: }
  *normal_command@section C3 l5 {third}
  |section_heading_number:{3}
  |section_level:{2}
@@ -58,7 +58,7 @@ $result_tree_text{'section_on_xtable_line'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:third}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@ftable C1 l7
    *arguments_line C1
@@ -75,7 +75,7 @@ $result_tree_text{'section_on_xtable_line'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:fourth}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

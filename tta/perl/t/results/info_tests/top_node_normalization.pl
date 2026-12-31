@@ -18,7 +18,7 @@ $result_tree_text{'top_node_normalization'} = '*document_root C2
    *argument C3
     {ignorable_leading_space: }
     {normal_text:ToP}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C4
    *normal_command@xref C1 l3
@@ -57,7 +57,7 @@ $result_tree_text{'top_node_normalization'} = '*document_root C2
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

@@ -34,7 +34,7 @@ $result_tree_text{'anchor_in_copying'} = '*document_root C3
      *argument C3
       {ignorable_leading_space: }
       {normal_text:copying}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
  *normal_command@node C2 l9 {Top}
  |node_number:{1}
@@ -43,7 +43,7 @@ $result_tree_text{'anchor_in_copying'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C8 l11 {chap}
  |node_number:{2}
@@ -52,7 +52,7 @@ $result_tree_text{'anchor_in_copying'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@insertcopying C1 l13
   |global_command_number:{1}

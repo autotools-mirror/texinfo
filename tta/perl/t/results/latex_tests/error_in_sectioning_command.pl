@@ -23,7 +23,7 @@ $result_tree_text{'error_in_sectioning_command'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C2 l4 {top section}
  |section_level:{0}
  |section_number:{1}
@@ -31,7 +31,7 @@ $result_tree_text{'error_in_sectioning_command'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top section}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l6 {@code{@@error@{@}} (@error{}): Indicating an Error Message}
  |node_number:{2}
@@ -53,7 +53,7 @@ $result_tree_text{'error_in_sectioning_command'} = '*document_root C5
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
     {normal_text:): Indicating an Error Message}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C3 l7 {@code{@@error@{@}} (@error{}): Indicating an Error Message}
  |section_heading_number:{1}
  |section_level:{1}
@@ -75,7 +75,7 @@ $result_tree_text{'error_in_sectioning_command'} = '*document_root C5
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
     {normal_text:): Indicating an Error Message}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Describe }

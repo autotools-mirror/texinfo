@@ -25,7 +25,7 @@ NodeForward: [U1]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C2 simple_only_special_spaces_node.texi:l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -33,7 +33,7 @@ NodeForward: [U1]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
 U1 unit{C3}{S:@chapter 1 EN QUAD| |}{n:  }
 unit_directions:D[next->[U2]|prev->[U0]]
@@ -55,7 +55,7 @@ NodeBack: [U0]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:  }
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 simple_only_special_spaces_node.texi:l5 {EN QUAD| |}
  |section_heading_number:{1}
  |section_level:{1}
@@ -64,7 +64,7 @@ NodeBack: [U0]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:EN QUAD| |}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 simple_only_special_spaces_node.texi:l7
   *arguments_line C1
@@ -90,7 +90,7 @@ Up: [U0]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:CARRIAGE RETURN|\\r|}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
 U3 unit{C2}{S:@chapter 3 THREE-PER-EM SPACE}{n:  }
 unit_directions:D[prev->[U2]]
@@ -108,7 +108,7 @@ NodeUp: [U0]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:  }
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 simple_only_special_spaces_node.texi:l11 {THREE-PER-EM SPACE}
  |section_heading_number:{3}
  |section_level:{1}
@@ -117,7 +117,7 @@ NodeUp: [U0]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:THREE-PER-EM SPACE}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
 ';
 

@@ -30,7 +30,7 @@ $result_tree_text{'anchor_in_copying_insertcopying_titlepage'} = '*document_root
      *argument C3
       {ignorable_leading_space: }
       {normal_text:copying}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@titlepage C8 l5
     *arguments_line C1
@@ -40,7 +40,7 @@ $result_tree_text{'anchor_in_copying_insertcopying_titlepage'} = '*document_root
      *argument C3
       {ignorable_leading_space: }
       {normal_text:Manual}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {empty_line:\\n}
     *normal_command@page C1
      *argument C1
@@ -62,7 +62,7 @@ $result_tree_text{'anchor_in_copying_insertcopying_titlepage'} = '*document_root
      *argument C3
       {ignorable_leading_space: }
       {normal_text:titlepage}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l13 {Top}
  |node_number:{1}
@@ -71,7 +71,7 @@ $result_tree_text{'anchor_in_copying_insertcopying_titlepage'} = '*document_root
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C2 l14 {top}
  |section_level:{0}
  |section_number:{1}
@@ -79,7 +79,7 @@ $result_tree_text{'anchor_in_copying_insertcopying_titlepage'} = '*document_root
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l16 {Chapter}
  |node_number:{2}
@@ -88,7 +88,7 @@ $result_tree_text{'anchor_in_copying_insertcopying_titlepage'} = '*document_root
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C3 l17 {Chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -97,7 +97,7 @@ $result_tree_text{'anchor_in_copying_insertcopying_titlepage'} = '*document_root
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C4
    *normal_command@pxref C1 l19

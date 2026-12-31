@@ -19,7 +19,7 @@ $result_tree_text{'bad_formal_arg'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:bad}
-      {ignorable_space_after:  }
+      {ignorable_leading_space:  }
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_leading_space: }
@@ -28,14 +28,14 @@ $result_tree_text{'bad_formal_arg'} = '*document_root C1
       {ignorable_leading_space: }
       {raw:not_empty}
       {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:in bad macro\\n}
     *normal_command@end C1 l4
     |text_arg:{macro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l6
    |macro_name:{badspace}
@@ -51,14 +51,14 @@ $result_tree_text{'bad_formal_arg'} = '*document_root C1
       {ignorable_leading_space: }
       {raw:in 2arg}
       {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:bad space\\n}
     *normal_command@end C1 l8
     |text_arg:{macro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C6 l10
    |macro_name:{abar}
@@ -66,12 +66,12 @@ $result_tree_text{'bad_formal_arg'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:abar}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
      *argument C4
       {ignorable_delimiter:{}
       {raw::::}
       {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:in bar\\n}
     {raw:@macro foo {? aaa}\\n}
     {raw:in macro foo\\n}
@@ -81,7 +81,7 @@ $result_tree_text{'bad_formal_arg'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
 ';
 
 

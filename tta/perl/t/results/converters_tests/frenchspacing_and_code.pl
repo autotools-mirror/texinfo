@@ -19,7 +19,7 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
     *argument C3
      {ignorable_leading_space: }
      {normal_text:on}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l4 {Top}
  |node_number:{1}
@@ -28,7 +28,7 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C2 l5 {top}
  |section_level:{0}
  |section_number:{1}
@@ -36,7 +36,7 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l7 {chapter frenchspacing}
  |node_number:{2}
@@ -45,7 +45,7 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter frenchspacing}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C13 l8 {Chap frenchspacing}
  |section_heading_number:{1}
  |section_level:{1}
@@ -54,7 +54,7 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Chap frenchspacing}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:In text w: z? n; p. f\\n}
@@ -78,7 +78,7 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypeop C3 l18
    *arguments_line C1 l18
@@ -131,7 +131,7 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
          {ignorable_delimiter:{}
          {normal_text:code? is: k}
          {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:deftypeop\\n}
@@ -140,7 +140,7 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypeop}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@defop C3 l22
    *arguments_line C1 l22
@@ -189,7 +189,7 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
          {ignorable_delimiter:{}
          {normal_text:vcode? is: a}
          {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:defop\\n}
@@ -198,7 +198,7 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
     *argument C3
      {ignorable_leading_space: }
      {normal_text:defop}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@frenchspacing C1 l26
   |global_command_number:{2}
@@ -206,7 +206,7 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:off}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@node C1 l27 {chap no}
  |node_number:{3}
  |target_identifier:{chap-no}
@@ -214,7 +214,7 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap no}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C11 l28 {Chap no}
  |section_heading_number:{2}
  |section_level:{1}
@@ -223,7 +223,7 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Chap no}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:In text w: z? n; p. fn \\n}
@@ -247,7 +247,7 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypeop C3 l38
    *arguments_line C1 l38
@@ -300,7 +300,7 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
          {ignorable_delimiter:{}
          {normal_text:code? is: k}
          {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:deftypeop n\\n}
@@ -309,7 +309,7 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypeop}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@defop C3 l42
    *arguments_line C1 l42
@@ -358,7 +358,7 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
          {ignorable_delimiter:{}
          {normal_text:vcode? is: a}
          {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:defop n\\n}
@@ -367,7 +367,7 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
     *argument C3
      {ignorable_leading_space: }
      {normal_text:defop}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

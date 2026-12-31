@@ -46,7 +46,7 @@ $result_tree_text{'characters_and_commands_in_var'} = '*document_root C1
       *argument C3
        {ignorable_leading_space: }
        {raw:]}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
      {normal_text:vvar}
      {ignorable_delimiter:}}
    {normal_text:.\\n}

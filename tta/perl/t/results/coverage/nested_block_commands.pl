@@ -28,13 +28,13 @@ $result_tree_text{'nested_block_commands'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:quotation}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *normal_command@end C1 l6
    |text_arg:{group}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:group}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@group C3 l8
    *arguments_line C1
@@ -51,13 +51,13 @@ $result_tree_text{'nested_block_commands'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:quotation}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *normal_command@end C1 l12
    |text_arg:{group}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:group}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@group C5 l14
    *arguments_line C1
@@ -76,7 +76,7 @@ $result_tree_text{'nested_block_commands'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:quotation}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:after quotation\\n}
    *normal_command@end C1 l20
@@ -84,7 +84,7 @@ $result_tree_text{'nested_block_commands'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:group}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@group C5 l22
    *arguments_line C1
@@ -104,13 +104,13 @@ $result_tree_text{'nested_block_commands'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:quotation}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *normal_command@end C1 l28
    |text_arg:{group}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:group}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@group C6 l30
    *arguments_line C1
@@ -131,13 +131,13 @@ $result_tree_text{'nested_block_commands'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:quotation}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *normal_command@end C1 l37
    |text_arg:{group}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:group}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@group C5 l39
    *arguments_line C1
@@ -157,13 +157,13 @@ $result_tree_text{'nested_block_commands'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:quotation}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *normal_command@end C1 l45
    |text_arg:{group}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:group}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@group C3 l47
    *arguments_line C1
@@ -181,13 +181,13 @@ $result_tree_text{'nested_block_commands'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:quotation}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *normal_command@end C1 l52
    |text_arg:{group}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:group}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@group C3 l54
    *arguments_line C1
@@ -206,13 +206,13 @@ $result_tree_text{'nested_block_commands'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:quotation}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *normal_command@end C1 l60
    |text_arg:{group}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:group}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@group C3 l62
    *arguments_line C1
@@ -230,13 +230,13 @@ $result_tree_text{'nested_block_commands'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:quotation}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *normal_command@end C1 l67
    |text_arg:{group}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:group}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@group C5 l69
    *arguments_line C1
@@ -253,7 +253,7 @@ $result_tree_text{'nested_block_commands'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:quotation}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *paragraph C1
     {normal_text:After quotation sp b\\n}
@@ -262,7 +262,7 @@ $result_tree_text{'nested_block_commands'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:group}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@group C5 l77
    *arguments_line C1
@@ -279,7 +279,7 @@ $result_tree_text{'nested_block_commands'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:quotation}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *paragraph C1
     {normal_text:After quotation sp a\\n}
    {empty_line:\\n}
@@ -288,7 +288,7 @@ $result_tree_text{'nested_block_commands'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:group}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@group C6 l85
    *arguments_line C1
@@ -305,7 +305,7 @@ $result_tree_text{'nested_block_commands'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:quotation}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *paragraph C1
     {normal_text:After quotation sp b a\\n}
@@ -315,7 +315,7 @@ $result_tree_text{'nested_block_commands'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:group}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

@@ -42,7 +42,7 @@ $result_tree_text{'mathjax_with_texinfo'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:displaymath}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Some }

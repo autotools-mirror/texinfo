@@ -22,7 +22,7 @@ $result_tree_text{'thischapter_in_math_in_evenfooting'} = '*document_root C1
        {normal_text:aa }
        *normal_command@thischapter
        {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

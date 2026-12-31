@@ -18,7 +18,7 @@ $result_tree_text{'braces_after_text'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:mymacro}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
      *argument C2
       {ignorable_delimiter:{}
       {raw:a}
@@ -31,14 +31,14 @@ $result_tree_text{'braces_after_text'} = '*document_root C1
       {ignorable_leading_space: }
       {raw:c}
       {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:@defline \\a\\ \\b\\ \\c\\\\n}
     *normal_command@end C1 l3
     |text_arg:{linemacro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:linemacro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *normal_command@defblock C3 l5
    *arguments_line C1
@@ -74,7 +74,7 @@ $result_tree_text{'braces_after_text'} = '*document_root C1
        {normal_text:rest}
        *bracketed_arg C1 l6:@mymacro
         {normal_text:in paren}
-     {ignorable_space_after: \\n}
+     {ignorable_leading_space: \\n}
      >SOURCEMARKS
      >linemacro_expansion<end;1><p:1>
    *normal_command@end C1 l7
@@ -82,7 +82,7 @@ $result_tree_text{'braces_after_text'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:defblock}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

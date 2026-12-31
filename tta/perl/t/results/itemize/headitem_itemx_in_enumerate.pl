@@ -24,7 +24,7 @@ $result_tree_text{'headitem_itemx_in_enumerate'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:itemx enumerate}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {ignorable_leading_space: }
     *paragraph C1
      {normal_text:headitem enumerate\\n}
@@ -33,7 +33,7 @@ $result_tree_text{'headitem_itemx_in_enumerate'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:enumerate}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

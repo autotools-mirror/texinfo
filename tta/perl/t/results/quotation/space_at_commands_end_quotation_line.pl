@@ -29,7 +29,7 @@ $result_tree_text{'space_at_commands_end_quotation_line'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@quotation C3 l5
    *arguments_line C1
@@ -39,7 +39,7 @@ $result_tree_text{'space_at_commands_end_quotation_line'} = '*document_root C1
      *normal_command@ 
      {normal_text: at the end of line }
      *normal_command@ 
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *paragraph C6
     {normal_text:A }
     *normal_command@@
@@ -52,7 +52,7 @@ $result_tree_text{'space_at_commands_end_quotation_line'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:quotation}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

@@ -18,7 +18,7 @@ $result_tree_text{'ignore_in_xref'} = '*document_root C2
    *argument C3
     {ignorable_leading_space: }
     {normal_text:first}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C2 l3
@@ -40,7 +40,7 @@ $result_tree_text{'ignore_in_xref'} = '*document_root C2
        *argument C3
         {ignorable_leading_space: }
         {normal_text:ignore}
-        {ignorable_space_after:\\n}
+        {ignorable_leading_space:\\n}
      {ignorable_delimiter:}}
    {normal_text:.\\n}
 ';

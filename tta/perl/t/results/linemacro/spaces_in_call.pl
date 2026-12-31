@@ -18,7 +18,7 @@ $result_tree_text{'spaces_in_call'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:mylinecommand}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
      *argument C2
       {ignorable_delimiter:{}
       {raw:first}
@@ -31,7 +31,7 @@ $result_tree_text{'spaces_in_call'} = '*document_root C1
       {ignorable_leading_space: }
       {raw:rest}
       {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:@defblock\\n}
     {raw:@defline category \\first\\ A \\second\\ B \\rest\\\\n}
     {raw:@end defblock\\n}
@@ -40,7 +40,7 @@ $result_tree_text{'spaces_in_call'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:linemacro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >linemacro_expansion<start;1><p:1>
@@ -76,7 +76,7 @@ $result_tree_text{'spaces_in_call'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:B}
-     {ignorable_space_after: \\n}
+     {ignorable_leading_space: \\n}
    *normal_command@end C1 l7:@mylinecommand
    |text_arg:{defblock}
     *argument C3
@@ -84,7 +84,7 @@ $result_tree_text{'spaces_in_call'} = '*document_root C1
      {normal_text:defblock}
      >SOURCEMARKS
      >linemacro_expansion<end;1><p:8>
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

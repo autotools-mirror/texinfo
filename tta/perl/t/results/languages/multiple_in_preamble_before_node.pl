@@ -17,7 +17,7 @@ $result_tree_text{'multiple_in_preamble_before_node'} = '*document_root C5
     *argument C3
      {ignorable_leading_space: }
      {normal_text:fr}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@copying C3 l3
     *arguments_line C1
@@ -50,7 +50,7 @@ $result_tree_text{'multiple_in_preamble_before_node'} = '*document_root C5
        *def_arg C1
         *def_line_arg C1
          {normal_text:b}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
      *def_item C1
       *paragraph C2
        *normal_command@error C1 l5
@@ -63,13 +63,13 @@ $result_tree_text{'multiple_in_preamble_before_node'} = '*document_root C5
       *argument C3
        {ignorable_leading_space: }
        {normal_text:defivar}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
     *normal_command@end C1 l7
     |text_arg:{copying}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:copying}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@documentlanguage C1 l9
    |global_command_number:{2}
@@ -77,7 +77,7 @@ $result_tree_text{'multiple_in_preamble_before_node'} = '*document_root C5
     *argument C3
      {ignorable_leading_space: }
      {normal_text:hr}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *paragraph C1
    {normal_text:Text ending the preamble\\n}
@@ -88,7 +88,7 @@ $result_tree_text{'multiple_in_preamble_before_node'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:de}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l15 {Top}
  |node_number:{1}
@@ -97,7 +97,7 @@ $result_tree_text{'multiple_in_preamble_before_node'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C2 l16 {top section}
  |section_level:{0}
  |section_number:{1}
@@ -105,7 +105,7 @@ $result_tree_text{'multiple_in_preamble_before_node'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top section}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l18 {chapter}
  |node_number:{2}
@@ -114,7 +114,7 @@ $result_tree_text{'multiple_in_preamble_before_node'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C3 l19 {chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -123,7 +123,7 @@ $result_tree_text{'multiple_in_preamble_before_node'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@defivar C3 l21
    *arguments_line C1 l21
@@ -152,7 +152,7 @@ $result_tree_text{'multiple_in_preamble_before_node'} = '*document_root C5
      *def_arg C1
       *def_line_arg C1
        {normal_text:CCC}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *def_item C1
     *paragraph C2
      *normal_command@error C1 l22
@@ -165,7 +165,7 @@ $result_tree_text{'multiple_in_preamble_before_node'} = '*document_root C5
     *argument C3
      {ignorable_leading_space: }
      {normal_text:defivar}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

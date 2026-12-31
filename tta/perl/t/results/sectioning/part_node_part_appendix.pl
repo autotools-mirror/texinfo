@@ -26,7 +26,7 @@ NodeForward: [U1]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C4 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -34,7 +34,7 @@ NodeForward: [U1]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l4
    *arguments_line C1
@@ -55,7 +55,7 @@ NodeForward: [U1]
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
 U1 unit{C3}{S:@chapter 1 chapter}{n:chapter node}
 unit_directions:D[next->[U2]|prev->[U0]]
@@ -76,7 +76,7 @@ NodeBack: [U0]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Part 1}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l10 {chapter node}
  |node_number:{2}
@@ -85,7 +85,7 @@ NodeBack: [U0]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter node}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 l11 {chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -94,7 +94,7 @@ NodeBack: [U0]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
 U2 unit{C2}{S:@appendix A Appendix}
 unit_directions:D[prev->[U1]]
@@ -110,7 +110,7 @@ FastBack: [U1]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Part Appendix}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@appendix C1 l15 {Appendix}
  |section_heading_number:{A}
@@ -121,7 +121,7 @@ FastBack: [U1]
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Appendix}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

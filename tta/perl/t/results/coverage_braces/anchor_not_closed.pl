@@ -15,7 +15,7 @@ $result_tree_text{'anchor_not_closed'} = '*document_root C1
    *argument C4
     {ignorable_delimiter:{}
     {normal_text:my anchor}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
     {empty_line:\\n}
 ';
 

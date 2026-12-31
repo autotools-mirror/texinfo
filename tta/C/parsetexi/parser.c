@@ -204,7 +204,6 @@ text_contents_to_plain_text (ELEMENT *e, int *superfluous_arg)
       if (type_data[e1->type].flags & TF_text)
         {
           if (e1->type == ET_ignorable_leading_space
-              || e1->type == ET_ignorable_space_after
               || e1->type == ET_ignorable_delimiter)
             continue;
           if (e1->e.text->end > 0)
@@ -1127,7 +1126,7 @@ isolate_leading_trailing (ELEMENT *current, int isolate_leading_only)
             break;
 
           spaces_element
-            = isolate_trailing_spaces_element (ET_ignorable_space_after,
+            = isolate_trailing_spaces_element (ET_ignorable_leading_space,
                                                last_element);
           if (spaces_element == last_element)
             {
@@ -1135,7 +1134,7 @@ isolate_leading_trailing (ELEMENT *current, int isolate_leading_only)
                 /* keep some special spaces as is when they carry an interesting
                    information and should not be ignored in most cases as
                    ignorable_space_after should */
-                spaces_element->type = ET_ignorable_space_after;
+                spaces_element->type = ET_ignorable_leading_space;
               else
                 {
                   debug ("C|NOT ISOLATING SPACES ONLY %zu %s", i,
@@ -2498,11 +2497,11 @@ process_remaining_on_line (ELEMENT **current_inout, const char **line_inout)
         {
           if (cmd == CM_subentry)
             isolate_trailing_space (current,
-                                    ET_ignorable_space_after);
+                                    ET_ignorable_leading_space);
           else
                /* an internal and temporary space type that is converted to
                   a normal space if followed by text or a
-                  "ignorable_space_after" if followed by spaces only when the
+                  "space_after" if followed by spaces only when the
                   index or subentry command is done. */
             isolate_trailing_space (current,
                                 ET_internal_spaces_before_brace_in_index);

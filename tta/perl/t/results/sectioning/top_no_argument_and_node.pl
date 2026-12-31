@@ -18,7 +18,7 @@ $result_tree_text{'top_no_argument_and_node'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:start}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C1 l2
  |section_level:{0}
  |section_number:{1}

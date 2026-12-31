@@ -24,7 +24,7 @@ $result_tree_text{'raw_commands_and_end_of_lines'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:html}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *paragraph C3
    {normal_text:Block commands on a line\\n}
@@ -40,7 +40,7 @@ $result_tree_text{'raw_commands_and_end_of_lines'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:html}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {normal_text:end commands on a line.\\n}
   {empty_line:\\n}
   *paragraph C3
@@ -56,7 +56,7 @@ $result_tree_text{'raw_commands_and_end_of_lines'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:html}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {normal_text:end commands on a line.\\n}
   {empty_line:\\n}
   *paragraph C2
@@ -72,7 +72,7 @@ $result_tree_text{'raw_commands_and_end_of_lines'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:html after the closing command.}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Before the opening command }
@@ -87,7 +87,7 @@ $result_tree_text{'raw_commands_and_end_of_lines'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:html}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {normal_text:. A symbol on a line.\\n}
   {empty_line:\\n}
   *paragraph C2
@@ -103,7 +103,7 @@ $result_tree_text{'raw_commands_and_end_of_lines'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:html. A symbol after the closing command.}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@tex C3 l31
    *arguments_line C1
@@ -116,7 +116,7 @@ $result_tree_text{'raw_commands_and_end_of_lines'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:tex}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Block commands on a line\\n}
@@ -131,7 +131,7 @@ $result_tree_text{'raw_commands_and_end_of_lines'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:tex}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {normal_text:end commands on a line.\\n}
   {empty_line:\\n}
   *paragraph C3
@@ -147,7 +147,7 @@ $result_tree_text{'raw_commands_and_end_of_lines'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:tex}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {normal_text:end commands on a line.\\n}
   {empty_line:\\n}
   *paragraph C2
@@ -163,7 +163,7 @@ $result_tree_text{'raw_commands_and_end_of_lines'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:tex after the closing command.}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Before the opening command }
@@ -178,7 +178,7 @@ $result_tree_text{'raw_commands_and_end_of_lines'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:tex}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {normal_text:. A symbol on a line.\\n}
   {empty_line:\\n}
   *paragraph C2
@@ -194,7 +194,7 @@ $result_tree_text{'raw_commands_and_end_of_lines'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:tex. A symbol after the closing command.}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@verbatim C3 l59
    *arguments_line C1
@@ -206,7 +206,7 @@ $result_tree_text{'raw_commands_and_end_of_lines'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:verbatim}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Block commands on a line\\n}
@@ -220,7 +220,7 @@ $result_tree_text{'raw_commands_and_end_of_lines'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:verbatim}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   *paragraph C1
    {normal_text:end commands on a line.\\n}
   {empty_line:\\n}
@@ -236,7 +236,7 @@ $result_tree_text{'raw_commands_and_end_of_lines'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:verbatim}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   *paragraph C1
    {normal_text:end commands on a line.\\n}
   {empty_line:\\n}
@@ -252,7 +252,7 @@ $result_tree_text{'raw_commands_and_end_of_lines'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:verbatim after the closing command.}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Before the opening command }
@@ -266,7 +266,7 @@ $result_tree_text{'raw_commands_and_end_of_lines'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:verbatim}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   *paragraph C1
    {normal_text:. A symbol on a line.\\n}
   {empty_line:\\n}
@@ -282,7 +282,7 @@ $result_tree_text{'raw_commands_and_end_of_lines'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:verbatim. A symbol after the closing command.}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

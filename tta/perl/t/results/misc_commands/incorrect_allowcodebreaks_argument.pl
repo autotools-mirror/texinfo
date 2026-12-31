@@ -16,7 +16,7 @@ $result_tree_text{'incorrect_allowcodebreaks_argument'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:_arg}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   *paragraph C2
    *normal_command@code C1 l2
     *argument C3

@@ -17,7 +17,7 @@ $result_tree_text{'indices'} = '*document_root C5
     *argument C3
      {ignorable_leading_space: }
      {raw:txiindexbackslashignore}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l4 {Top}
  |node_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'indices'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C2 l5 {top section}
  |section_level:{0}
  |section_number:{1}
@@ -34,7 +34,7 @@ $result_tree_text{'indices'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top section}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l7 {chapter}
  |node_isindex:{1}
@@ -44,7 +44,7 @@ $result_tree_text{'indices'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C22 l8 {Index}
  |section_heading_number:{1}
  |section_level:{1}
@@ -53,7 +53,7 @@ $result_tree_text{'indices'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Index}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 l10
   |element_node:{chapter}
@@ -70,7 +70,7 @@ $result_tree_text{'indices'} = '*document_root C5
       {ignorable_delimiter:{}
       {normal_text:o}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *index_entry_command@cindex C1 l11
   |element_node:{chapter}
   |index_entry:I{cp,2}
@@ -78,7 +78,7 @@ $result_tree_text{'indices'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:AA}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *index_entry_command@cindex C1 l12
   |element_node:{chapter}
   |index_entry:I{cp,3}
@@ -86,7 +86,7 @@ $result_tree_text{'indices'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:aa}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *index_entry_command@cindex C1 l13
   |element_node:{chapter}
   |index_entry:I{cp,4}
@@ -94,7 +94,7 @@ $result_tree_text{'indices'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:i}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *index_entry_command@cindex C1 l14
   |element_node:{chapter}
   |index_entry:I{cp,5}
@@ -102,7 +102,7 @@ $result_tree_text{'indices'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Z}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *index_entry_command@cindex C1 l15
   |element_node:{chapter}
   |index_entry:I{cp,6}
@@ -112,7 +112,7 @@ $result_tree_text{'indices'} = '*document_root C5
     *normal_command@^ C1 l15
      *argument C1
       {normal_text:i}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 l17
   |element_node:{chapter}
@@ -139,7 +139,7 @@ $result_tree_text{'indices'} = '*document_root C5
       {ignorable_delimiter:{}
       {normal_text:o}
       {ignorable_delimiter:}}
-    {ignorable_space_after: }
+    {ignorable_leading_space: }
     *normal_command@subentry C1 l17
     |sortas:{a!"@b}
      *argument C14
@@ -172,7 +172,7 @@ $result_tree_text{'indices'} = '*document_root C5
         {ignorable_delimiter:{}
         {normal_text:o}
         {ignorable_delimiter:}}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
       *normal_command@seealso C1 l17
        *argument C9
         {ignorable_delimiter:{}
@@ -204,7 +204,7 @@ $result_tree_text{'indices'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:\\cmd}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *index_entry_command@cindex C1 l19
   |element_node:{chapter}
   |index_entry:I{cp,9}
@@ -213,7 +213,7 @@ $result_tree_text{'indices'} = '*document_root C5
    *argument C5
     {ignorable_leading_space: }
     {normal_text:totocmd}
-    {ignorable_space_after: }
+    {ignorable_leading_space: }
     *normal_command@sortas C1 l19
      *argument C3
       {ignorable_delimiter:{}
@@ -225,7 +225,7 @@ $result_tree_text{'indices'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {raw:txiindexbackslashignore}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 l23
   |element_node:{chapter}
@@ -238,12 +238,12 @@ $result_tree_text{'indices'} = '*document_root C5
       {ignorable_delimiter:{}
       {normal_text:file}
       {ignorable_delimiter:}}
-    {ignorable_space_after: }
+    {ignorable_leading_space: }
     *normal_command@c C1
      *argument C3
       {ignorable_leading_space: }
       {raw:comment}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *index_entry_command@findex C1 l25
   |element_node:{chapter}
@@ -262,7 +262,7 @@ $result_tree_text{'indices'} = '*document_root C5
       {ignorable_delimiter:{}
       {normal_text:aa}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 l27
   |global_command_number:{1}
@@ -270,7 +270,7 @@ $result_tree_text{'indices'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:cp}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 l29
   |global_command_number:{2}
@@ -278,7 +278,7 @@ $result_tree_text{'indices'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:fn}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

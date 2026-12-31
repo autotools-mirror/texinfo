@@ -16,21 +16,21 @@ $result_tree_text{'three_setchapternewpage_on_odd_off'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:on}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@setchapternewpage C1 l3
    |misc_args:A{odd}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:odd}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@setchapternewpage C1 l5
    |misc_args:A{off}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:off}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

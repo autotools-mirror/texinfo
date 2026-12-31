@@ -21,14 +21,14 @@ $result_tree_text{'titlepage_long_title'} = '*document_root C5
       {normal_text:a title than is long, very long, veeeeeeeeeeeeeeeeery long, it seems to never stop and it is not so interesting only very long oh an end of line }
       *normal_command@*
       {normal_text: and the title continue and keep on being unfinished until it is the end}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {empty_line:\\n}
     *normal_command@end C1 l4
     |text_arg:{titlepage}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:titlepage}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l6 {Top}
  |node_number:{1}
@@ -37,7 +37,7 @@ $result_tree_text{'titlepage_long_title'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C2 l7 {section top}
  |section_level:{0}
  |section_number:{1}
@@ -45,7 +45,7 @@ $result_tree_text{'titlepage_long_title'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:section top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l9 {chapter}
  |node_number:{2}
@@ -54,7 +54,7 @@ $result_tree_text{'titlepage_long_title'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C3 l10 {Chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -63,7 +63,7 @@ $result_tree_text{'titlepage_long_title'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:In chapter\\n}

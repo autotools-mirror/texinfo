@@ -18,7 +18,7 @@ $result_tree_text{'nodename_parentheses'} = '*document_root C9
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C4 l2 {The top node}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'nodename_parentheses'} = '*document_root C9
    *argument C3
     {ignorable_leading_space: }
     {normal_text:The top node}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 l4
    *arguments_line C1
@@ -71,7 +71,7 @@ $result_tree_text{'nodename_parentheses'} = '*document_root C9
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l10 {Node (with parentheses)}
  |node_number:{2}
@@ -80,7 +80,7 @@ $result_tree_text{'nodename_parentheses'} = '*document_root C9
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Node (with parentheses)}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C4 l11 {Section (nodename with parentheses)}
  |section_heading_number:{1}
  |section_level:{1}
@@ -89,7 +89,7 @@ $result_tree_text{'nodename_parentheses'} = '*document_root C9
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Section (nodename with parentheses)}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Dummy section\\n}
@@ -101,7 +101,7 @@ $result_tree_text{'nodename_parentheses'} = '*document_root C9
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Other node}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C6 l16 {Section (nodename without parentheses)}
  |section_heading_number:{2}
  |section_level:{1}
@@ -110,7 +110,7 @@ $result_tree_text{'nodename_parentheses'} = '*document_root C9
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Section (nodename without parentheses)}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:Dummy link to }
@@ -141,7 +141,7 @@ $result_tree_text{'nodename_parentheses'} = '*document_root C9
    *argument C3
     {ignorable_leading_space: }
     {normal_text:(manual)node}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C7 l23 {(manual)node}
  |section_heading_number:{3}
  |section_level:{1}
@@ -150,7 +150,7 @@ $result_tree_text{'nodename_parentheses'} = '*document_root C9
    *argument C3
     {ignorable_leading_space: }
     {normal_text:(manual)node}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Dummy section with (manual)node node syntax.\\n}

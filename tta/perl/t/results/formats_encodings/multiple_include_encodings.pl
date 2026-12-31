@@ -20,7 +20,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
     *argument C3
      {ignorable_leading_space: }
      {normal_text:ISO-8859-1}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@copying C3 multiple_include_encodings.texi:l4
     *arguments_line C1
@@ -33,7 +33,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
      *argument C3
       {ignorable_leading_space: }
       {normal_text:copying}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >include<start;1><p:1>
@@ -42,7 +42,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
      >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:documentdescription_EUC_CN.texi}
-      >{ignorable_space_after:\\n}
+      >{ignorable_leading_space:\\n}
    *normal_command@documentencoding C1 documentdescription_EUC_CN.texi:l1
    |global_command_number:{2}
    |input_encoding_name:{euc-cn}
@@ -50,7 +50,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
     *argument C3
      {ignorable_leading_space: }
      {normal_text:EUC-CN}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@documentdescription C3 documentdescription_EUC_CN.texi:l3
    >SOURCEMARKS
@@ -65,7 +65,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
      *argument C3
       {ignorable_leading_space: }
       {normal_text:documentdescription}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@documentencoding C1 multiple_include_encodings.texi:l10
    |global_command_number:{3}
@@ -74,7 +74,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
     *argument C3
      {ignorable_leading_space: }
      {normal_text:ISO-8859-1}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 multiple_include_encodings.texi:l12 {Top}
  |node_number:{1}
@@ -83,7 +83,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C4 multiple_include_encodings.texi:l13 {include files with multiple encodings}
  |section_level:{0}
  |section_number:{1}
@@ -91,7 +91,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
    *argument C3
     {ignorable_leading_space: }
     {normal_text:include files with multiple encodings}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >include<start;2><p:1>
@@ -100,7 +100,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
     >*argument C3
      >{ignorable_leading_space: }
      >{normal_text:verbatim_encoded_latin1.texi}
-     >{ignorable_space_after:\\n}
+     >{ignorable_leading_space:\\n}
   *paragraph C1
    {normal_text:é\\n}
    >SOURCEMARKS
@@ -113,7 +113,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
    *argument C3
     {ignorable_leading_space: }
     {normal_text:ä ë ï ö ü ÿ Ä Ë Ï Ö Ü}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C6 multiple_include_encodings.texi:l18 {ä ë ï ö ü ÿ Ä Ë Ï Ö Ü}
  |section_heading_number:{1}
  |section_level:{1}
@@ -122,7 +122,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
    *argument C3
     {ignorable_leading_space: }
     {normal_text:ä ë ï ö ü ÿ Ä Ë Ï Ö Ü}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >include<start;3><p:1>
@@ -131,7 +131,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
     >*argument C3
      >{ignorable_leading_space: }
      >{normal_text:chapter_japanese_shift_jis.texi}
-     >{ignorable_space_after:\\n}
+     >{ignorable_leading_space:\\n}
   *normal_command@documentencoding C1 chapter_japanese_shift_jis.texi:l1
   |global_command_number:{4}
   |input_encoding_name:{shift_jis}
@@ -139,14 +139,14 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
    *argument C3
     {ignorable_leading_space: }
     {normal_text:shift_jis}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *normal_command@documentlanguage C1 chapter_japanese_shift_jis.texi:l2
   |global_command_number:{1}
   |text_arg:{ja}
    *argument C3
     {ignorable_leading_space: }
     {normal_text:ja}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   {empty_line:\\n}
  *normal_command@node C1 chapter_japanese_shift_jis.texi:l5 {Preface}
@@ -156,7 +156,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Preface}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C7 chapter_japanese_shift_jis.texi:l6 {Preface}
  |section_heading_number:{2}
  |section_level:{1}
@@ -165,7 +165,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Preface}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:これは GNU LilyPond バージョン \\n}
@@ -181,7 +181,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Introduction}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C7 chapter_japanese_shift_jis.texi:l14 {Introduction}
  |section_heading_number:{3}
  |section_level:{1}
@@ -190,7 +190,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Introduction}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:この章では読者に LilyPond とこのドキュメントについての紹介を行います。\\n}
@@ -205,7 +205,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
     >*argument C3
      >{ignorable_leading_space: }
      >{normal_text:chapter_char_latin2_latin2_in_refs.texi}
-     >{ignorable_space_after:\\n}
+     >{ignorable_leading_space:\\n}
   *normal_command@documentencoding C1 chapter_char_latin2_latin2_in_refs.texi:l1
   |global_command_number:{5}
   |input_encoding_name:{iso-8859-2}
@@ -213,7 +213,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
    *argument C3
     {ignorable_leading_space: }
     {normal_text:ISO-8859-2}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 chapter_char_latin2_latin2_in_refs.texi:l3 {char latin2 latin2}
  |node_isindex:{1}
@@ -223,7 +223,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
    *argument C3
     {ignorable_leading_space: }
     {normal_text:char latin2 latin2}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C9 chapter_char_latin2_latin2_in_refs.texi:l4 {char latin2 latin2 in refs}
  |section_heading_number:{4}
  |section_level:{1}
@@ -232,7 +232,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
    *argument C3
     {ignorable_leading_space: }
     {normal_text:char latin2 latin2 in refs}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@ref C1 chapter_char_latin2_latin2_in_refs.texi:l6
@@ -250,13 +250,13 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
    *argument C3
     {ignorable_leading_space: }
     {normal_text:cp}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@c C1
    *argument C3
     {ignorable_leading_space: }
     {raw:Aogonek(0xa1=0241) aogonek(0xb1=0261) standalone ogonek(0xca=0312) Eogonek(0xea=0352) eogonek}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *normal_command@menu C3 chapter_char_latin2_latin2_in_refs.texi:l11
    *arguments_line C1
     *argument C1
@@ -276,7 +276,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 chapter_char_latin2_latin2_in_refs.texi:l15 {Ą ą ˛ Ę ę}
  |node_number:{6}
@@ -285,7 +285,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Ą ą ˛ Ę ę}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@section C7 chapter_char_latin2_latin2_in_refs.texi:l16 {Ą ą ˛ Ę ę}
  |section_heading_number:{4.1}
  |section_level:{2}
@@ -294,7 +294,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Ą ą ˛ Ę ę}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *index_entry_command@cindex C1 chapter_char_latin2_latin2_in_refs.texi:l18
   |element_node:{_0104-_0105-_02db-_0118-_0119}
@@ -302,7 +302,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Ą ą ˛ Ę ę}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >include<end;4><p:1>
@@ -314,7 +314,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
     >*argument C3
      >{ignorable_leading_space: }
      >{normal_text:chapter_chinese_mixed_with_en_EUC_CN.texi}
-     >{ignorable_space_after:\\n}
+     >{ignorable_leading_space:\\n}
   *normal_command@documentencoding C1 chapter_chinese_mixed_with_en_EUC_CN.texi:l1
   |global_command_number:{6}
   |input_encoding_name:{euc-cn}
@@ -322,7 +322,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
    *argument C3
     {ignorable_leading_space: }
     {normal_text:EUC-CN}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 chapter_chinese_mixed_with_en_EUC_CN.texi:l3 {Mixed english and chinese EUC-CN}
  |node_number:{7}
@@ -331,7 +331,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Mixed english and chinese EUC-CN}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C25 chapter_chinese_mixed_with_en_EUC_CN.texi:l4 {Mixed english and chinese EUC-CN}
  |section_heading_number:{5}
  |section_level:{1}
@@ -340,7 +340,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Mixed english and chinese EUC-CN}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    {normal_text:Example of english and chinese, chinese aligned or not.\\n}
@@ -384,12 +384,12 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
    *argument C3
     {ignorable_leading_space: }
     {raw:need to finish with an encoding that can accept all the}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *normal_command@c C1
    *argument C3
     {ignorable_leading_space: }
     {raw:codepoints used in the other encodings}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >include<start;6><p:1>
@@ -398,7 +398,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
     >*argument C3
      >{ignorable_leading_space: }
      >{normal_text:chapter_chinese_mixed_with_en.texi}
-     >{ignorable_space_after:\\n}
+     >{ignorable_leading_space:\\n}
   *normal_command@documentencoding C1 chapter_chinese_mixed_with_en.texi:l1
   |global_command_number:{7}
   |input_encoding_name:{utf-8}
@@ -406,7 +406,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
    *argument C3
     {ignorable_leading_space: }
     {normal_text:utf-8}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 chapter_chinese_mixed_with_en.texi:l3 {Mixed chinese and english utf-8}
  |node_number:{8}
@@ -415,7 +415,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Mixed chinese and english utf-8}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C21 chapter_chinese_mixed_with_en.texi:l4 {Mixed chinese and english utf-8}
  |section_heading_number:{6}
  |section_level:{1}
@@ -424,7 +424,7 @@ $result_tree_text{'multiple_include_encodings'} = '*document_root C19
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Mixed chinese and english utf-8}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:Example of english and chinese, chinese aligned or not.\\n}

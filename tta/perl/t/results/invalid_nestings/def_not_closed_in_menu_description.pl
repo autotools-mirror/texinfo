@@ -44,7 +44,7 @@ $result_tree_text{'def_not_closed_in_menu_description'} = '*document_root C1
         *def_arg C1
          *def_line_arg C1
           {normal_text:chose}
-        {ignorable_space_after:\\n}
+        {ignorable_leading_space:\\n}
       *def_item C1
        *preformatted C2
         {empty_line:\\n}
@@ -54,7 +54,7 @@ $result_tree_text{'def_not_closed_in_menu_description'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

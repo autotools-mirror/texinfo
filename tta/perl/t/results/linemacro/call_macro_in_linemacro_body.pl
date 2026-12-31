@@ -18,7 +18,7 @@ $result_tree_text{'call_macro_in_linemacro_body'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:lm}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
      *argument C2
       {ignorable_delimiter:{}
       {raw:a}
@@ -27,7 +27,7 @@ $result_tree_text{'call_macro_in_linemacro_body'} = '*document_root C1
       {ignorable_leading_space: }
       {raw:b}
       {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:@mymacro{@code{}\\n}
     {raw:@var{\\a\\}\\n}
     {raw:now second arg: \\b\\}\\n}
@@ -36,7 +36,7 @@ $result_tree_text{'call_macro_in_linemacro_body'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:linemacro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C5 l7
    |formal_args:A{c|d}
@@ -45,7 +45,7 @@ $result_tree_text{'call_macro_in_linemacro_body'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:mymacro}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
      *argument C2
       {ignorable_delimiter:{}
       {raw:c}
@@ -54,7 +54,7 @@ $result_tree_text{'call_macro_in_linemacro_body'} = '*document_root C1
       {ignorable_leading_space: }
       {raw:d}
       {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:@table \\c\\\\n}
     {raw:@item \\d\\\\n}
     {raw:@end table\\n}
@@ -63,7 +63,7 @@ $result_tree_text{'call_macro_in_linemacro_body'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >linemacro_expansion<start;1><p:1>
@@ -96,7 +96,7 @@ $result_tree_text{'call_macro_in_linemacro_body'} = '*document_root C1
       *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *before_item C1
     *paragraph C3
      *normal_command@var C1 l14:@mymacro
@@ -112,7 +112,7 @@ $result_tree_text{'call_macro_in_linemacro_body'} = '*document_root C1
       *argument C3
        {ignorable_leading_space: }
        {normal_text:yy}
-       {ignorable_space_after: \\n}
+       {ignorable_leading_space: \\n}
     *table_definition C2
      {spaces_before_paragraph:  }
      *paragraph C1
@@ -125,7 +125,7 @@ $result_tree_text{'call_macro_in_linemacro_body'} = '*document_root C1
      >SOURCEMARKS
      >macro_expansion<end;1><p:5>
      >linemacro_expansion<end;1><p:5>
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

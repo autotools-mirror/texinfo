@@ -18,7 +18,7 @@ $result_tree_text{'anchor_on_vtable_item'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C2 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'anchor_on_vtable_item'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {chap}
  |node_number:{2}
@@ -35,7 +35,7 @@ $result_tree_text{'anchor_on_vtable_item'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C4 l5 {Chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -44,14 +44,14 @@ $result_tree_text{'anchor_on_vtable_item'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@vtable C6 l7
    *arguments_line C1
     *argument C3
      {ignorable_leading_space: }
      *normal_command@code l7
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *before_item C1
     {empty_line:\\n}
    *table_entry C2
@@ -68,7 +68,7 @@ $result_tree_text{'anchor_on_vtable_item'} = '*document_root C7
          {normal_text:label1}
          {ignorable_delimiter:}}
        {normal_text:label1}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
     *table_definition C2
      *paragraph C1
       {normal_text:Text1\\n}
@@ -88,7 +88,7 @@ $result_tree_text{'anchor_on_vtable_item'} = '*document_root C7
          {ignorable_delimiter:}}
        {ignorable_leading_space: }
        {normal_text:label2}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
     *table_definition C2
      *paragraph C1
       {normal_text:Text2\\n}
@@ -101,7 +101,7 @@ $result_tree_text{'anchor_on_vtable_item'} = '*document_root C7
       *argument C3
        {ignorable_leading_space: }
        {normal_text:lab3}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
     *table_definition C1
      {empty_line:\\n}
    *normal_command@end C1 l17
@@ -109,7 +109,7 @@ $result_tree_text{'anchor_on_vtable_item'} = '*document_root C7
     *argument C3
      {ignorable_leading_space: }
      {normal_text:vtable}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l19 {Idx}
  |node_isindex:{1}
@@ -119,7 +119,7 @@ $result_tree_text{'anchor_on_vtable_item'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Idx}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C5 l20 {Idx}
  |section_heading_number:{2}
  |section_level:{1}
@@ -128,7 +128,7 @@ $result_tree_text{'anchor_on_vtable_item'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Idx}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 l22
   |global_command_number:{1}
@@ -136,7 +136,7 @@ $result_tree_text{'anchor_on_vtable_item'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:vr}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l24

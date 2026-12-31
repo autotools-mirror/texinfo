@@ -18,11 +18,11 @@ $result_tree_text{'simple_imbricated_macro_rmacro'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:truc}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
      *argument C3
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:truc.\\n}
     {raw:@rmacro bidule {}\\n}
     {raw:bidule.\\n}
@@ -32,7 +32,7 @@ $result_tree_text{'simple_imbricated_macro_rmacro'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *paragraph C2
    {normal_text:truc.\\n}
@@ -49,11 +49,11 @@ $result_tree_text{'simple_imbricated_macro_rmacro'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:bidule}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
      *argument C3
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:bidule.\\n}
     *normal_command@end C1 l8:@truc
     |text_arg:{rmacro}
@@ -62,7 +62,7 @@ $result_tree_text{'simple_imbricated_macro_rmacro'} = '*document_root C1
       {normal_text:rmacro}
       >SOURCEMARKS
       >macro_expansion<end;1><p:6>
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:bidule.\\n}

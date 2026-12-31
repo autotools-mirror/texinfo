@@ -36,7 +36,7 @@ $result_tree_text{'wrong_braces_with_end_of_lines'} = '*document_root C1
        >SOURCEMARKS
        >defline_continuation<1><p:1>
        {normal_text:more args}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
    *def_item C1
     *paragraph C3
      {normal_text:deffn with }
@@ -47,7 +47,7 @@ $result_tree_text{'wrong_braces_with_end_of_lines'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deffn}
-     {ignorable_space_after: \\n}
+     {ignorable_leading_space: \\n}
   {empty_line:\\n}
   *normal_command@deffn C3 l6
    *arguments_line C1 l6
@@ -77,7 +77,7 @@ $result_tree_text{'wrong_braces_with_end_of_lines'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:args}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *def_item C1
     *paragraph C3
      {normal_text:deffn with }
@@ -88,7 +88,7 @@ $result_tree_text{'wrong_braces_with_end_of_lines'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deffn}
-     {ignorable_space_after: \\n}
+     {ignorable_leading_space: \\n}
 ';
 
 

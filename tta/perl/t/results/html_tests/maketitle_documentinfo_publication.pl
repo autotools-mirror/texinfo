@@ -24,7 +24,7 @@ $result_tree_text{'maketitle_documentinfo_publication'} = '*document_root C8
      *argument C3
       {ignorable_leading_space: }
       {normal_text:publication}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line: \\n}
    *normal_command@documentinfo C8 maketitle_documentinfo_publication.texi:l6
     *arguments_line C1
@@ -35,30 +35,30 @@ $result_tree_text{'maketitle_documentinfo_publication'} = '*document_root C8
      *argument C3
       {ignorable_leading_space: }
       {normal_text:SOme ONe}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     *normal_command@title C1 maketitle_documentinfo_publication.texi:l8
      *argument C3
       {ignorable_leading_space: }
       {normal_text:TTT}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     *normal_command@author C1 maketitle_documentinfo_publication.texi:l9
     |global_command_number:{2}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:Gàther Person}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     *normal_command@subtitle C1 maketitle_documentinfo_publication.texi:l10
     |global_command_number:{1}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:ST1}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     *normal_command@subtitle C1 maketitle_documentinfo_publication.texi:l11
     |global_command_number:{2}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:ST2}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     *paragraph C1
      {normal_text:Toto\\n}
     *normal_command@end C1 maketitle_documentinfo_publication.texi:l13
@@ -66,7 +66,7 @@ $result_tree_text{'maketitle_documentinfo_publication'} = '*document_root C8
      *argument C3
       {ignorable_leading_space: }
       {normal_text:documentinfo}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@copying C3 maketitle_documentinfo_publication.texi:l15
     *arguments_line C1
@@ -79,7 +79,7 @@ $result_tree_text{'maketitle_documentinfo_publication'} = '*document_root C8
      *argument C3
       {ignorable_leading_space: }
       {normal_text:copying}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@contents C1 maketitle_documentinfo_publication.texi:l19
    |global_command_number:{1}
@@ -97,7 +97,7 @@ $result_tree_text{'maketitle_documentinfo_publication'} = '*document_root C8
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C4 maketitle_documentinfo_publication.texi:l24 {top}
  |section_level:{0}
  |section_number:{1}
@@ -105,7 +105,7 @@ $result_tree_text{'maketitle_documentinfo_publication'} = '*document_root C8
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line: \\n}
   *paragraph C1
    {normal_text:aaa\\n}
@@ -117,7 +117,7 @@ $result_tree_text{'maketitle_documentinfo_publication'} = '*document_root C8
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chùpter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 maketitle_documentinfo_publication.texi:l29 {chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -126,7 +126,7 @@ $result_tree_text{'maketitle_documentinfo_publication'} = '*document_root C8
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line: \\n}
  *normal_command@node C1 maketitle_documentinfo_publication.texi:l31 {section}
  |node_number:{3}
@@ -135,7 +135,7 @@ $result_tree_text{'maketitle_documentinfo_publication'} = '*document_root C8
    *argument C3
     {ignorable_leading_space: }
     {normal_text:section}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@section C2 maketitle_documentinfo_publication.texi:l32 {Sec}
  |section_heading_number:{1.1}
  |section_level:{2}
@@ -144,7 +144,7 @@ $result_tree_text{'maketitle_documentinfo_publication'} = '*document_root C8
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Sec}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
   *argument C1

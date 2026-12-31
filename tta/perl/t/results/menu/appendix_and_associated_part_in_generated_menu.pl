@@ -18,7 +18,7 @@ $result_tree_text{'appendix_and_associated_part_in_generated_menu'} = '*document
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C2 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'appendix_and_associated_part_in_generated_menu'} = '*document
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {chapter}
  |node_number:{2}
@@ -35,7 +35,7 @@ $result_tree_text{'appendix_and_associated_part_in_generated_menu'} = '*document
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 l5 {Chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -44,7 +44,7 @@ $result_tree_text{'appendix_and_associated_part_in_generated_menu'} = '*document
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l7 {sec}
  |node_number:{3}
@@ -53,7 +53,7 @@ $result_tree_text{'appendix_and_associated_part_in_generated_menu'} = '*document
    *argument C3
     {ignorable_leading_space: }
     {normal_text:sec}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@appendixsec C2 l8 {Sec}
  |section_heading_number:{1.1}
  |section_level:{2}
@@ -62,7 +62,7 @@ $result_tree_text{'appendix_and_associated_part_in_generated_menu'} = '*document
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Sec}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@part C2 l10 {P1}
  |global_command_number:{1}
@@ -72,7 +72,7 @@ $result_tree_text{'appendix_and_associated_part_in_generated_menu'} = '*document
    *argument C3
     {ignorable_leading_space: }
     {normal_text:P1}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l12 {chap2}
  |node_number:{4}
@@ -81,7 +81,7 @@ $result_tree_text{'appendix_and_associated_part_in_generated_menu'} = '*document
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap2}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 l13 {Chap 2}
  |section_heading_number:{2}
  |section_level:{1}
@@ -90,7 +90,7 @@ $result_tree_text{'appendix_and_associated_part_in_generated_menu'} = '*document
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Chap 2}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@part C2 l15 {Final}
  |global_command_number:{2}
@@ -100,7 +100,7 @@ $result_tree_text{'appendix_and_associated_part_in_generated_menu'} = '*document
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Final}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l17 {app}
  |node_number:{5}
@@ -109,7 +109,7 @@ $result_tree_text{'appendix_and_associated_part_in_generated_menu'} = '*document
    *argument C3
     {ignorable_leading_space: }
     {normal_text:app}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@appendix C1 l18 {GGG}
  |section_heading_number:{A}
  |section_level:{1}
@@ -118,7 +118,7 @@ $result_tree_text{'appendix_and_associated_part_in_generated_menu'} = '*document
    *argument C3
     {ignorable_leading_space: }
     {normal_text:GGG}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

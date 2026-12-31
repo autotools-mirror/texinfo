@@ -27,13 +27,13 @@ $result_tree_text{'flushright_example_nested'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:flushright}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *normal_command@end C1 l6
    |text_arg:{example}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@flushright C3 l8
    *arguments_line C1
@@ -52,13 +52,13 @@ $result_tree_text{'flushright_example_nested'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:example}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *normal_command@end C1 l14
    |text_arg:{flushright}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:flushright}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

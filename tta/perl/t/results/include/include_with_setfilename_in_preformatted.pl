@@ -23,14 +23,14 @@ $result_tree_text{'include_with_setfilename_in_preformatted'} = '*document_root 
      >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:included_file_with_setfilename.texi}
-      >{ignorable_space_after:\\n}
+      >{ignorable_leading_space:\\n}
    >setfilename<1>
     >*normal_command@setfilename C1 included_file_with_setfilename.texi:l1
     >|text_arg:{included_file.info}
      >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:included_file.info}
-      >{ignorable_space_after:\\n}
+      >{ignorable_leading_space:\\n}
    *preformatted C3
     {empty_line:\\n}
     {normal_text:In included file.\\n}

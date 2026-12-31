@@ -17,7 +17,7 @@ $result_tree_text{'punctuation_and_footnotes_frenchspacing'} = '*document_root C
     *argument C3
      {ignorable_leading_space: }
      {normal_text:on}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *paragraph C8
    {normal_text:Text.}

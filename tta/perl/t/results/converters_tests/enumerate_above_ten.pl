@@ -16,7 +16,7 @@ $result_tree_text{'enumerate_above_ten'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:14}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@item C2 l2
    |item_number:{1}
     {ignorable_leading_space: }
@@ -27,7 +27,7 @@ $result_tree_text{'enumerate_above_ten'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:enumerate}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

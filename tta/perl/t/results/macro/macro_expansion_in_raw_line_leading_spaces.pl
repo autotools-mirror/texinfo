@@ -18,19 +18,19 @@ $result_tree_text{'macro_expansion_in_raw_line_leading_spaces'} = '*document_roo
      *argument C3
       {ignorable_leading_space: }
       {raw:mymac}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
      *argument C4
       {ignorable_delimiter:{}
       {raw:a}
       {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:@set \\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >macro_expansion<start;1><p:1>
@@ -47,7 +47,7 @@ $result_tree_text{'macro_expansion_in_raw_line_leading_spaces'} = '*document_roo
     *argument C3
      {ignorable_leading_space: }
      {raw:c}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l7
    |formal_args:A{}
@@ -56,18 +56,18 @@ $result_tree_text{'macro_expansion_in_raw_line_leading_spaces'} = '*document_roo
      *argument C3
       {ignorable_leading_space: }
       {raw:mycontents}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
      *argument C3
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-      {ignorable_space_after: \\n}
+      {ignorable_leading_space: \\n}
     {raw:@contents\\n}
     *normal_command@end C1 l9
     |text_arg:{macro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >macro_expansion<start;2><p:1>

@@ -365,7 +365,7 @@ sub new_block_command($) {
                                  'type' => 'ignorable_leading_space'}),
                      $command_name_text,
                      Texinfo::TreeElement::new({'text' => "\n",
-                                   'type' => 'ignorable_space_after'});
+                                   'type' => 'ignorable_leading_space'});
 
   push @{$element->{'contents'}}, $end;
 

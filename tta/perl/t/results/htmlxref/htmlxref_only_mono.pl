@@ -21,7 +21,7 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C41 test_refs.texi:l4 {Test refs}
  |section_level:{0}
  |section_number:{1}
@@ -29,7 +29,7 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Test refs}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 test_refs.texi:l6
    *arguments_line C1
@@ -50,7 +50,7 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@subheading C1 test_refs.texi:l10
   |global_command_number:{1}
@@ -58,7 +58,7 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Testing distant nodes}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C5
    *normal_command@verb C1 test_refs.texi:l12
@@ -75,7 +75,7 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
      {ignorable_delimiter:{}
      {ignorable_leading_space: }
      {normal_text:a  node}
-     {ignorable_space_after: }
+     {ignorable_leading_space: }
     *argument C1
      {ignorable_delimiter:,}
     *argument C1
@@ -99,7 +99,7 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C4
    *normal_command@verb C1 test_refs.texi:l18
@@ -136,7 +136,7 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C5
    *normal_command@verb C1 test_refs.texi:l24
@@ -153,7 +153,7 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
      {ignorable_delimiter:{}
      {ignorable_leading_space: }
      {normal_text:top}
-     {ignorable_space_after: }
+     {ignorable_leading_space: }
     *argument C1
      {ignorable_delimiter:,}
     *argument C1
@@ -177,7 +177,7 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@subheading C1 test_refs.texi:l30
   |global_command_number:{2}
@@ -185,7 +185,7 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Testing manual name}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C5
    *normal_command@verb C1 test_refs.texi:l32
@@ -224,7 +224,7 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@subheading C1 test_refs.texi:l38
   |global_command_number:{3}
@@ -232,7 +232,7 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Testing local nodes}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C4
    *normal_command@verb C1 test_refs.texi:l40
@@ -262,7 +262,7 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C5
    *normal_command@verb C1 test_refs.texi:l45
@@ -293,7 +293,7 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C4
    *normal_command@verb C1 test_refs.texi:l50
@@ -324,7 +324,7 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C4
    *normal_command@verb C1 test_refs.texi:l55
@@ -355,13 +355,13 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@c C1
    *argument C3
     {ignorable_leading_space: }
     {raw:before 2026 was a reference to the mtexinfo external manual}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *paragraph C4
    *normal_command@verb C1 test_refs.texi:l61
     *argument C5
@@ -390,7 +390,7 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 test_refs.texi:l66
   |target_identifier:{_0028mtexinfo_0029Cross-References}
@@ -425,7 +425,7 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C9 test_refs.texi:l69 {Chapter with nodes}
  |section_heading_number:{1}
  |section_level:{1}
@@ -434,7 +434,7 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter with nodes}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@example C3 test_refs.texi:l71
    *arguments_line C1
@@ -447,7 +447,7 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C4
    *normal_command@verb C1 test_refs.texi:l75
@@ -478,7 +478,7 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C5 test_refs.texi:l80
    *arguments_line C1
@@ -519,7 +519,7 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C3 test_refs.texi:l86 {!_"#$%&\'()*+-.}
  |node_number:{3}
@@ -546,7 +546,7 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:other nodes}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *normal_command@example C3 test_refs.texi:l87
    *arguments_line C1
     *argument C1
@@ -558,7 +558,7 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C3 test_refs.texi:l91 {/;<=>?[\\]^_`|~}
  |node_number:{4}
@@ -583,7 +583,7 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:other nodes}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *normal_command@example C3 test_refs.texi:l92
    *arguments_line C1
     *argument C1
@@ -595,7 +595,7 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C3 test_refs.texi:l96 {local   node}
  |node_number:{5}
@@ -616,7 +616,7 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
    |normalized_target:{other-nodes}
     {ignorable_delimiter:,}
     {normal_text:other nodes}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *normal_command@example C3 test_refs.texi:l97
    *arguments_line C1
     *argument C1
@@ -628,7 +628,7 @@ $result_tree_text{'htmlxref_only_mono'} = '*document_root C9
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
   *argument C1

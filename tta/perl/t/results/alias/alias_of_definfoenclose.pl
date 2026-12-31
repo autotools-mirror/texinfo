@@ -16,14 +16,14 @@ $result_tree_text{'alias_of_definfoenclose'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:phoo,;,:}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@alias C1 l3
    |misc_args:A{new|phoo}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:new = phoo}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *paragraph C2
    *definfoenclose_command@phoo C1 l5

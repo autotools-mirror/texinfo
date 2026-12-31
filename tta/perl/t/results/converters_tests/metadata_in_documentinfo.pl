@@ -40,7 +40,7 @@ $result_tree_text{'metadata_in_documentinfo'} = '*document_root C5
        >*argument C3
         >{ignorable_leading_space: }
         >{normal_text:ifepub}
-        >{ignorable_space_after:\\n}
+        >{ignorable_leading_space:\\n}
     >expanded_conditional_command<start;1>
      >*normal_command@ifnotepub C1 l18
       >*arguments_line C1
@@ -49,7 +49,7 @@ $result_tree_text{'metadata_in_documentinfo'} = '*document_root C5
      *argument C3
       {ignorable_leading_space: }
       {normal_text:The Title}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     *normal_command@html C3 l19
     >SOURCEMARKS
     >expanded_conditional_command<end;1>
@@ -58,7 +58,7 @@ $result_tree_text{'metadata_in_documentinfo'} = '*document_root C5
       >*argument C3
        >{ignorable_leading_space: }
        >{normal_text:ifnotepub}
-       >{ignorable_space_after:\\n}
+       >{ignorable_leading_space:\\n}
      *arguments_line C1
       *argument C1
        {ignorable_leading_space:\\n}
@@ -69,7 +69,7 @@ $result_tree_text{'metadata_in_documentinfo'} = '*document_root C5
       *argument C3
        {ignorable_leading_space: }
        {normal_text:html}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
     *normal_command@docbook C3 l23
      *arguments_line C1
       *argument C1
@@ -105,13 +105,13 @@ $result_tree_text{'metadata_in_documentinfo'} = '*document_root C5
       *argument C3
        {ignorable_leading_space: }
        {normal_text:docbook}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
     *normal_command@end C1 l50
     |text_arg:{documentinfo}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:documentinfo}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l52 {Top}
  |node_number:{1}
@@ -120,7 +120,7 @@ $result_tree_text{'metadata_in_documentinfo'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C2 l53 {top}
  |section_level:{0}
  |section_number:{1}
@@ -128,7 +128,7 @@ $result_tree_text{'metadata_in_documentinfo'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l55 {chapter}
  |node_number:{2}
@@ -137,7 +137,7 @@ $result_tree_text{'metadata_in_documentinfo'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C1 l56 {Chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -146,7 +146,7 @@ $result_tree_text{'metadata_in_documentinfo'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

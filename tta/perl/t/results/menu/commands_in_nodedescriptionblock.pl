@@ -18,7 +18,7 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C6 l2 {test commands in nodedescriptionblock}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:test commands in nodedescriptionblock}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C4 l4
    *arguments_line C1
@@ -57,7 +57,7 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C4
    *normal_command@ref C1 l9
@@ -84,7 +84,7 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:node1}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C4 l12 {chap1}
  |section_heading_number:{1}
  |section_level:{1}
@@ -93,7 +93,7 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap1}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@nodedescriptionblock C10 l14
    *arguments_line C1
@@ -137,7 +137,7 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
      *argument C3
       {ignorable_leading_space: }
       {normal_text:in nodedescriptionblock}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@float C6 l21
    |float_number:{1.1}
@@ -152,7 +152,7 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
       {ignorable_delimiter:,}
       {ignorable_leading_space: }
       {normal_text:f1}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     *normal_command@image C1 l22
     |input_encoding_name:{utf-8}
      *argument C3
@@ -172,7 +172,7 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
      *argument C3
       {ignorable_leading_space: }
       {normal_text:float}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    {empty_line:\\n}
    *normal_command@end C1 l27
@@ -180,7 +180,7 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
     *argument C3
      {ignorable_leading_space: }
      {normal_text:nodedescriptionblock}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l29 {node2}
  |node_isindex:{1}
@@ -190,7 +190,7 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:node2}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C11 l30 {chap2}
  |section_heading_number:{2}
  |section_level:{1}
@@ -199,7 +199,7 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap2}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C4
    *normal_command@ref C1 l32
@@ -223,7 +223,7 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {raw:node1 again to test two nodescription expansions}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *normal_command@menu C3 l35
    *arguments_line C1
     *argument C1
@@ -243,7 +243,7 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 l39
   |global_command_number:{1}
@@ -251,7 +251,7 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:cp}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@listoffloats C1 l41
   |float_type:{tfloat}
@@ -259,7 +259,7 @@ $result_tree_text{'commands_in_nodedescriptionblock'} = '*document_root C7
    *argument C3
     {ignorable_leading_space: }
     {normal_text:tfloat}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
 ';
 

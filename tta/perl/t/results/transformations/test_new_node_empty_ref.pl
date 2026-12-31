@@ -19,7 +19,7 @@ $result_tree_text{'test_new_node_empty_ref'} = '*document_root C9
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C2 l1 {top}
  |section_level:{0}
  |section_number:{1}
@@ -27,7 +27,7 @@ $result_tree_text{'test_new_node_empty_ref'} = '*document_root C9
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l3 {aa  g}
  |added_element:{1}
@@ -38,7 +38,7 @@ $result_tree_text{'test_new_node_empty_ref'} = '*document_root C9
     {ignorable_leading_space: }
     {normal_text:aa }
     {normal_text: g}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C2 l3 {aa @ref{ , , , } g}
  |section_heading_number:{1}
  |section_level:{1}
@@ -62,7 +62,7 @@ $result_tree_text{'test_new_node_empty_ref'} = '*document_root C9
       {ignorable_leading_space: }
       {ignorable_delimiter:}}
     {normal_text: g}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l5 {b}
  |added_element:{1}
@@ -72,7 +72,7 @@ $result_tree_text{'test_new_node_empty_ref'} = '*document_root C9
    *argument C3
     {ignorable_leading_space: }
     {normal_text:b}
-    {ignorable_space_after: \\n}
+    {ignorable_leading_space: \\n}
  *normal_command@section C2 l5 {b @ref{}}
  |section_heading_number:{1.1}
  |section_level:{2}
@@ -85,7 +85,7 @@ $result_tree_text{'test_new_node_empty_ref'} = '*document_root C9
      *argument C2
       {ignorable_delimiter:{}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l7 { [+1+]}
  |added_element:{1}
@@ -96,7 +96,7 @@ $result_tree_text{'test_new_node_empty_ref'} = '*document_root C9
     {ignorable_leading_space: }
     {normal_text:}
     {normal_text: [+1+]}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@subsection C2 l7 {@ref}
  |section_heading_number:{1.1.1}
  |section_level:{3}
@@ -105,7 +105,7 @@ $result_tree_text{'test_new_node_empty_ref'} = '*document_root C9
    *argument C3
     {ignorable_leading_space: }
     *normal_command@ref l7
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
 ';
 

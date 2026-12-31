@@ -18,7 +18,7 @@ $result_tree_text{'documentencoding_utf8_and_insertions'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:utf-8}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *paragraph C5
    {normal_text:-- --- \'\' `` ` \' }
@@ -54,7 +54,7 @@ $result_tree_text{'documentencoding_utf8_and_insertions'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

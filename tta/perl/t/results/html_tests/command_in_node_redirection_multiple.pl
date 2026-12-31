@@ -18,7 +18,7 @@ $result_tree_text{'command_in_node_redirection_multiple'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C13 l2 {t @r{in r}}
  |section_level:{0}
  |section_number:{1}
@@ -31,7 +31,7 @@ $result_tree_text{'command_in_node_redirection_multiple'} = '*document_root C3
       {ignorable_delimiter:{}
       {normal_text:in r}
       {ignorable_delimiter:}}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@anchor C1 l4
   |target_identifier:{yyyy}

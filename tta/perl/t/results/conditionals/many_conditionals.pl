@@ -22,7 +22,7 @@ $result_tree_text{'many_conditionals'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:html}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >expanded_conditional_command<start;1><p:1>
@@ -39,7 +39,7 @@ $result_tree_text{'many_conditionals'} = '*document_root C1
      >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:ifhtml}
-      >{ignorable_space_after:\\n}
+      >{ignorable_leading_space:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >ignored_conditional_block<1><p:1>
@@ -53,7 +53,7 @@ $result_tree_text{'many_conditionals'} = '*document_root C1
      >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:ifnothtml}
-      >{ignorable_space_after:\\n}
+      >{ignorable_leading_space:\\n}
   {empty_line:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
@@ -71,7 +71,7 @@ $result_tree_text{'many_conditionals'} = '*document_root C1
      >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:ifinfo}
-      >{ignorable_space_after:\\n}
+      >{ignorable_leading_space:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >ignored_conditional_block<2><p:1>
@@ -85,7 +85,7 @@ $result_tree_text{'many_conditionals'} = '*document_root C1
      >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:ifnotinfo}
-      >{ignorable_space_after:\\n}
+      >{ignorable_leading_space:\\n}
   {empty_line:\\n}
   {empty_line:\\n}
   *normal_command@tex C3 l23
@@ -99,7 +99,7 @@ $result_tree_text{'many_conditionals'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:tex}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >ignored_conditional_block<3><p:1>
@@ -113,7 +113,7 @@ $result_tree_text{'many_conditionals'} = '*document_root C1
      >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:iftex}
-      >{ignorable_space_after:\\n}
+      >{ignorable_leading_space:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >expanded_conditional_command<start;3><p:1>
@@ -130,7 +130,7 @@ $result_tree_text{'many_conditionals'} = '*document_root C1
      >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:ifnottex}
-      >{ignorable_space_after:\\n}
+      >{ignorable_leading_space:\\n}
 ';
 
 

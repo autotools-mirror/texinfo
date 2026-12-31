@@ -18,18 +18,18 @@ $result_tree_text{'defcondx_Dbar'} = '*document_root C3
     *argument C3
      {ignorable_leading_space: }
      {raw:test def*x in a conditional}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@c C1
     *argument C3
      {ignorable_leading_space: }
      {raw:set this from the command line.}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@c C1
     *argument C3
      {ignorable_leading_space: }
      {raw:set bar}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
  *normal_command@top C4 defxcond.texi:l8 {deffnx inside conditional}
  |section_level:{0}
@@ -39,7 +39,7 @@ $result_tree_text{'defcondx_Dbar'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:deffnx inside conditional}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deffn C5 defxcond.texi:l10
    *arguments_line C1 defxcond.texi:l10
@@ -50,7 +50,7 @@ $result_tree_text{'defcondx_Dbar'} = '*document_root C3
      *def_category C1
       *def_line_arg C1
        {normal_text:foo}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *inter_def_item C1
     {empty_line:\\n}
     >SOURCEMARKS
@@ -60,7 +60,7 @@ $result_tree_text{'defcondx_Dbar'} = '*document_root C3
        >*argument C3
         >{ignorable_leading_space: }
         >{normal_text:bar}
-        >{ignorable_space_after:\\n}
+        >{ignorable_leading_space:\\n}
    *normal_command@deffnx C1 defxcond.texi:l13
    |def_command:{deffn}
    |original_def_cmdname:{deffnx}
@@ -71,13 +71,13 @@ $result_tree_text{'defcondx_Dbar'} = '*document_root C3
      >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:ifset}
-      >{ignorable_space_after:\\n}
+      >{ignorable_leading_space:\\n}
     *argument C3
      {ignorable_leading_space: }
      *def_category C1
       *def_line_arg C1
        {normal_text:bar}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *def_item C3
     {empty_line:\\n}
     *paragraph C1
@@ -88,7 +88,7 @@ $result_tree_text{'defcondx_Dbar'} = '*document_root C3
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deffn}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@bye C1
   *argument C1

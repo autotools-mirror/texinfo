@@ -18,7 +18,7 @@ $result_tree_text{'menu_in_example'} = '*document_root C2
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@example C3 l3
    *arguments_line C1
@@ -50,7 +50,7 @@ $result_tree_text{'menu_in_example'} = '*document_root C2
         *argument C3
          {ignorable_leading_space: }
          {normal_text:cartouche}
-         {ignorable_space_after:\\n}
+         {ignorable_leading_space:\\n}
     *menu_comment C3
      *preformatted C1
       {empty_line:\\n}
@@ -65,7 +65,7 @@ $result_tree_text{'menu_in_example'} = '*document_root C2
        *argument C3
         {ignorable_leading_space: }
         {normal_text:cartouche}
-        {ignorable_space_after:\\n}
+        {ignorable_leading_space:\\n}
      *preformatted C1
       {empty_line:\\n}
     *menu_entry C4 l14
@@ -106,13 +106,13 @@ $result_tree_text{'menu_in_example'} = '*document_root C2
      *argument C3
       {ignorable_leading_space: }
       {normal_text:menu}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    *normal_command@end C1 l17
    |text_arg:{example}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:example}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

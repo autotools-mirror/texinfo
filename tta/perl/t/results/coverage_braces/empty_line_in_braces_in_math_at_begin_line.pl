@@ -22,7 +22,7 @@ $result_tree_text{'empty_line_in_braces_in_math_at_begin_line'} = '*document_roo
       {empty_line:\\n}
       {normal_text:}}
      {normal_text: c}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
      {ignorable_delimiter:}}
 ';
 

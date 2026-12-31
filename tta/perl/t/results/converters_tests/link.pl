@@ -18,7 +18,7 @@ $result_tree_text{'link'} = '*document_root C4
    *argument C3
     {ignorable_leading_space: }
     {normal_text:One}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C4 l2 {ONEX}
  |section_heading_number:{1}
  |section_level:{1}
@@ -27,7 +27,7 @@ $result_tree_text{'link'} = '*document_root C4
    *argument C3
     {ignorable_leading_space: }
     {normal_text:ONEX}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:target node\\n}
@@ -39,7 +39,7 @@ $result_tree_text{'link'} = '*document_root C4
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Two}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    {normal_text:xrefautomaticsectiontitle off\\n}
@@ -49,7 +49,7 @@ $result_tree_text{'link'} = '*document_root C4
     *argument C3
      {ignorable_leading_space: }
      {normal_text:off}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@link C1 l11
@@ -83,7 +83,7 @@ $result_tree_text{'link'} = '*document_root C4
     *argument C3
      {ignorable_leading_space: }
      {normal_text:on}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@link C1 l18

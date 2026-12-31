@@ -18,7 +18,7 @@ $result_tree_text{'closing_brace_in_value_in_ignored_inline'} = '*document_root 
     *argument C3
      {ignorable_leading_space: }
      {raw:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *paragraph C3
    *normal_command@inlinefmt C2 l3

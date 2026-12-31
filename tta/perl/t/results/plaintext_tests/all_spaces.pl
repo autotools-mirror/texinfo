@@ -18,7 +18,7 @@ $result_tree_text{'all_spaces'} = '*document_root C3
     *argument C3
      {ignorable_leading_space: }
      {normal_text:utf-8}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 all_spaces.texi:l3 {Top}
  |node_number:{1}
@@ -27,7 +27,7 @@ $result_tree_text{'all_spaces'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@node C58 all_spaces.texi:l4 {chap}
  |node_number:{2}
  |target_identifier:{chap}
@@ -35,7 +35,7 @@ $result_tree_text{'all_spaces'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C1
    {normal_text:CHARACTER TABULATION: |\\t|\\n}
@@ -108,7 +108,7 @@ $result_tree_text{'all_spaces'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {raw:Perl and C code give different width.}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *paragraph C1
    {normal_text:LINE SEPARATOR: | |\\n}
   {empty_line:\\n}
@@ -116,7 +116,7 @@ $result_tree_text{'all_spaces'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {raw:Perl and C code give different width.}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   *paragraph C1
    {normal_text:PARAGRAPH SEPARATOR: | |\\n}
   {empty_line:\\n}

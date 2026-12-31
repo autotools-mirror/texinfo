@@ -30,7 +30,7 @@ $result_tree_text{'novalidate'} = '*document_root C2
     {ignorable_delimiter:,}
     {ignorable_leading_space: }
     {normal_text:unknown node}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l6
    *arguments_line C1
@@ -51,7 +51,7 @@ $result_tree_text{'novalidate'} = '*document_root C2
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    *normal_command@xref C1 l10

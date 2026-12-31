@@ -22,7 +22,7 @@ $result_tree_text{'all_empty_def'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deffn}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@defvr C2 l4
    *arguments_line C1 l4
@@ -35,7 +35,7 @@ $result_tree_text{'all_empty_def'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:defvr}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypefn C2 l7
    *arguments_line C1 l7
@@ -48,7 +48,7 @@ $result_tree_text{'all_empty_def'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypefn}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypeop C2 l10
    *arguments_line C1 l10
@@ -61,7 +61,7 @@ $result_tree_text{'all_empty_def'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypeop}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypevr C2 l13
    *arguments_line C1 l13
@@ -74,7 +74,7 @@ $result_tree_text{'all_empty_def'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypevr}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@defcv C2 l16
    *arguments_line C1 l16
@@ -87,7 +87,7 @@ $result_tree_text{'all_empty_def'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:defcv}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftypecv C2 l19
    *arguments_line C1 l19
@@ -100,7 +100,7 @@ $result_tree_text{'all_empty_def'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftypecv}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@defop C2 l22
    *arguments_line C1 l22
@@ -113,7 +113,7 @@ $result_tree_text{'all_empty_def'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:defop}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deftp C2 l25
    *arguments_line C1 l25
@@ -126,7 +126,7 @@ $result_tree_text{'all_empty_def'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deftp}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

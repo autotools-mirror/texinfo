@@ -32,7 +32,7 @@ $result_tree_text{'section_in_math'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:sec1}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C2
    {normal_text:More }
@@ -41,7 +41,7 @@ $result_tree_text{'section_in_math'} = '*document_root C3
      {ignorable_delimiter:{}
      {ignorable_leading_space: }
      {normal_text:in math}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
      {empty_line:\\n}
  *normal_command@section C1 l8 {sec2}
  |section_heading_number:{2}
@@ -52,7 +52,7 @@ $result_tree_text{'section_in_math'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:sec2}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

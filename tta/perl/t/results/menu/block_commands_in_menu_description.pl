@@ -18,7 +18,7 @@ $result_tree_text{'block_commands_in_menu_description'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:first}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C3 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'block_commands_in_menu_description'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@menu C3 l4
    *arguments_line C1
@@ -61,13 +61,13 @@ $result_tree_text{'block_commands_in_menu_description'} = '*document_root C3
        *argument C3
         {ignorable_leading_space: }
         {normal_text:itemize}
-        {ignorable_space_after:\\n}
+        {ignorable_leading_space:\\n}
      *normal_command@table C4 l11
       *arguments_line C1
        *argument C3
         {ignorable_leading_space: }
         *normal_command@asis l11
-        {ignorable_space_after:\\n}
+        {ignorable_leading_space:\\n}
       *before_item C1
        *preformatted C1
         {empty_line:\\n}
@@ -77,7 +77,7 @@ $result_tree_text{'block_commands_in_menu_description'} = '*document_root C3
          *argument C3
           {ignorable_leading_space: }
           {normal_text:table item}
-          {ignorable_space_after:\\n}
+          {ignorable_leading_space:\\n}
        *table_definition C1
         *preformatted C3
          {empty_line:\\n}
@@ -88,7 +88,7 @@ $result_tree_text{'block_commands_in_menu_description'} = '*document_root C3
        *argument C3
         {ignorable_leading_space: }
         {normal_text:table}
-        {ignorable_space_after:\\n}
+        {ignorable_leading_space:\\n}
      *preformatted C1
       *normal_command@html C3 l18
        *arguments_line C1
@@ -103,7 +103,7 @@ $result_tree_text{'block_commands_in_menu_description'} = '*document_root C3
         *argument C3
          {ignorable_leading_space: }
          {normal_text:html}
-         {ignorable_space_after:\\n}
+         {ignorable_leading_space:\\n}
      *normal_command@verbatim C3 l23
       *arguments_line C1
        *argument C1
@@ -114,13 +114,13 @@ $result_tree_text{'block_commands_in_menu_description'} = '*document_root C3
        *argument C3
         {ignorable_leading_space: }
         {normal_text:verbatim}
-        {ignorable_space_after:\\n}
+        {ignorable_leading_space:\\n}
    *normal_command@end C1 l26
    |text_arg:{menu}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:menu}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

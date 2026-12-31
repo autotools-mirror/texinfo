@@ -15,7 +15,7 @@ $result_tree_text{'invalid_documentencoding'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {raw:this one is valid}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@documentencoding C1 l2
    |global_command_number:{1}
    |text_arg:{us-ascii}
@@ -26,7 +26,7 @@ $result_tree_text{'invalid_documentencoding'} = '*document_root C1
       *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@documentencoding C1 l4
    |global_command_number:{2}
@@ -39,14 +39,14 @@ $result_tree_text{'invalid_documentencoding'} = '*document_root C1
        {ignorable_delimiter:{}
        {normal_text:a}
        {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@documentencoding C1 l5
    |global_command_number:{3}
    |text_arg:{YS-ASCII}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:YS-ASCII}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   *paragraph C8
    *normal_command@@
    {normal_text:documentencoding }
@@ -56,28 +56,28 @@ $result_tree_text{'invalid_documentencoding'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:bad encoding name}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@documentencoding C1 l7
    |global_command_number:{5}
    |text_arg:{1}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:1}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@documentencoding C1 l8
    |global_command_number:{6}
    |text_arg:{%}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:%}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@documentencoding C1 l9
    |global_command_number:{7}
    |text_arg:{@}
     *argument C3
      {ignorable_leading_space: }
      *normal_command@@
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@documentencoding C1 l10
    |global_command_number:{8}
    |text_arg:{AAA}
@@ -88,7 +88,7 @@ $result_tree_text{'invalid_documentencoding'} = '*document_root C1
       *argument C2
        {ignorable_delimiter:{}
        {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@documentencoding C1 l11
    |global_command_number:{9}
    |text_arg:{BBB}
@@ -98,7 +98,7 @@ $result_tree_text{'invalid_documentencoding'} = '*document_root C1
      *normal_command@\' C1 l11
       *argument C1
        {normal_text:e}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

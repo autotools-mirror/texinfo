@@ -1,5 +1,20 @@
 2026-12-31  Patrice Dumas  <pertusus@free.fr>
 
+	use only one ignorable space element for leading and trailing spaces
+
+	* tta/C/main/element_types.txt, tta/C/parsetexi/indices.c
+	(set_non_ignored_space_in_index_before_command),
+	tta/C/parsetexi/macro.c (parse_macro_command_line),
+	tta/C/parsetexi/parser.c (isolate_leading_trailing)
+	(process_remaining_on_line), tta/perl/Texinfo/ParserNonXS.pm
+	(_parse_macro_command_line, _set_non_ignored_space_in_index_before_command)
+	(_isolate_leading_trailing, _process_remaining_on_line): replace
+	ignorable_space_after by ignorable_leading_space.  Update
+	conditionals, tree generated and ignored text elements list of
+	converters.
+
+2026-12-31  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/parsetexi/handle_commands.c (parse_rawline_command): change
 	index to match with moved code.
 

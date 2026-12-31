@@ -25,7 +25,7 @@ $result_tree_text{'command_in_end'} = '*document_root C1
         {ignorable_delimiter:{}
         {normal_text:quotation}
         {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@quotation C4 l5
     *arguments_line C1
@@ -43,7 +43,7 @@ $result_tree_text{'command_in_end'} = '*document_root C1
          {ignorable_delimiter:{}
          {normal_text:uotation}
          {ignorable_delimiter:}}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
     {empty_line:\\n}
     *normal_command@quotation C4 l9
      *arguments_line C1
@@ -61,7 +61,7 @@ $result_tree_text{'command_in_end'} = '*document_root C1
           {ignorable_delimiter:{}
           {normal_text:otation}
           {ignorable_delimiter:}}
-        {ignorable_space_after:\\n}
+        {ignorable_leading_space:\\n}
      {empty_line:\\n}
      *normal_command@quotation C10 l13
       *arguments_line C1
@@ -80,7 +80,7 @@ $result_tree_text{'command_in_end'} = '*document_root C1
            {normal_text:atio}
            {ignorable_delimiter:}}
          {normal_text:n}
-         {ignorable_space_after:\\n}
+         {ignorable_leading_space:\\n}
       {empty_line:\\n}
       *normal_command@quotation C3 l17
        *arguments_line C1
@@ -98,7 +98,7 @@ $result_tree_text{'command_in_end'} = '*document_root C1
            {ignorable_delimiter:{}
            {ignorable_delimiter:}}
          {normal_text:uotation}
-         {ignorable_space_after:\\n}
+         {ignorable_leading_space:\\n}
       {empty_line:\\n}
       *normal_command@quotation C3 l21
        *arguments_line C1
@@ -116,7 +116,7 @@ $result_tree_text{'command_in_end'} = '*document_root C1
            {ignorable_delimiter:{}
            {ignorable_delimiter:}}
          {normal_text:otation}
-         {ignorable_space_after:\\n}
+         {ignorable_leading_space:\\n}
       {empty_line:\\n}
       *normal_command@quotation C3 l25
        *arguments_line C1
@@ -134,7 +134,7 @@ $result_tree_text{'command_in_end'} = '*document_root C1
            {ignorable_delimiter:{}
            {ignorable_delimiter:}}
          {normal_text:ation}
-         {ignorable_space_after:\\n}
+         {ignorable_leading_space:\\n}
       {empty_line:\\n}
       *normal_command@verbatim C3 l29
        *arguments_line C1

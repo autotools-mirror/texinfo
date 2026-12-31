@@ -20,7 +20,7 @@ $result_tree_text{'customize_informative_commands'} = '*document_root C2
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

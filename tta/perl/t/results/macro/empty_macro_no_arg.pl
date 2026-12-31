@@ -18,13 +18,13 @@ $result_tree_text{'empty_macro_no_arg'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:foo}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     *normal_command@end C1 l2
     |text_arg:{macro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    {empty_line:\\n}
    >SOURCEMARKS

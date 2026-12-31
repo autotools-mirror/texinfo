@@ -16,14 +16,14 @@ $result_tree_text{'alias_of_added_index'} = '*document_root C5
     *argument C3
      {ignorable_leading_space: }
      {normal_text:sli}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@alias C1 l3
    |misc_args:A{new|sliindex}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:new = sliindex}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l5 {Top}
  |node_number:{1}
@@ -32,7 +32,7 @@ $result_tree_text{'alias_of_added_index'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C4 l6 {top}
  |section_level:{0}
  |section_number:{1}
@@ -40,7 +40,7 @@ $result_tree_text{'alias_of_added_index'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *index_entry_command@sliindex C1 l8
   |alias_of:{new}
@@ -49,7 +49,7 @@ $result_tree_text{'alias_of_added_index'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:entry}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l10 {chap}
  |node_isindex:{1}
@@ -59,7 +59,7 @@ $result_tree_text{'alias_of_added_index'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C3 l11 {Chapter}
  |section_heading_number:{1}
  |section_level:{1}
@@ -68,7 +68,7 @@ $result_tree_text{'alias_of_added_index'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 l13
   |global_command_number:{1}
@@ -76,7 +76,7 @@ $result_tree_text{'alias_of_added_index'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:sli}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
 ';
 
 

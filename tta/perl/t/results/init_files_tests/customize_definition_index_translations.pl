@@ -19,7 +19,7 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
     *argument C3
      {ignorable_leading_space: }
      {normal_text:vr fn}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 customize_definition_index_translations.texi:l5 {Top}
  |node_number:{1}
@@ -28,7 +28,7 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C2 customize_definition_index_translations.texi:l6 {top}
  |section_level:{0}
  |section_number:{1}
@@ -36,7 +36,7 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 customize_definition_index_translations.texi:l8 {Chapter}
  |node_number:{2}
@@ -45,7 +45,7 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C7 customize_definition_index_translations.texi:l9 {chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -54,7 +54,7 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@defcv C2 customize_definition_index_translations.texi:l11
    *arguments_line C1 customize_definition_index_translations.texi:l11
@@ -75,13 +75,13 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
      *def_name C1
       *bracketed_arg C1 customize_definition_index_translations.texi:l11
        {normal_text:default}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 customize_definition_index_translations.texi:l12
    |text_arg:{defcv}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:defcv}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@defop C2 customize_definition_index_translations.texi:l14
    *arguments_line C1 customize_definition_index_translations.texi:l14
@@ -102,13 +102,13 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
      *def_name C1
       *bracketed_arg C1 customize_definition_index_translations.texi:l14
        {normal_text:default}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 customize_definition_index_translations.texi:l15
    |text_arg:{defop}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:defop}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@documentlanguage C1 customize_definition_index_translations.texi:l17
   |global_command_number:{1}
@@ -116,7 +116,7 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
    *argument C3
     {ignorable_leading_space: }
     {normal_text:fr}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@node C1 customize_definition_index_translations.texi:l18 {Chapter fr}
  |node_number:{3}
  |target_identifier:{Chapter-fr}
@@ -124,7 +124,7 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter fr}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C6 customize_definition_index_translations.texi:l19 {chap fr}
  |section_heading_number:{2}
  |section_level:{1}
@@ -133,7 +133,7 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap fr}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@defcv C2 customize_definition_index_translations.texi:l21
    *arguments_line C1 customize_definition_index_translations.texi:l21
@@ -155,13 +155,13 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
      *def_name C1
       *bracketed_arg C1 customize_definition_index_translations.texi:l21
        {normal_text:fr}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 customize_definition_index_translations.texi:l22
    |text_arg:{defcv}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:defcv}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@defop C2 customize_definition_index_translations.texi:l24
    *arguments_line C1 customize_definition_index_translations.texi:l24
@@ -183,13 +183,13 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
      *def_name C1
       *bracketed_arg C1 customize_definition_index_translations.texi:l24
        {normal_text:fr}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 customize_definition_index_translations.texi:l25
    |text_arg:{defop}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:defop}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 customize_definition_index_translations.texi:l27 {section fr}
  |node_number:{4}
@@ -198,7 +198,7 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
    *argument C3
     {ignorable_leading_space: }
     {normal_text:section fr}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@section C3 customize_definition_index_translations.texi:l28 {sec fr}
  |section_heading_number:{2.1}
  |section_level:{2}
@@ -207,7 +207,7 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
    *argument C3
     {ignorable_leading_space: }
     {normal_text:sec fr}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@documentlanguage C1 customize_definition_index_translations.texi:l30
   |global_command_number:{2}
@@ -215,7 +215,7 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
    *argument C3
     {ignorable_leading_space: }
     {normal_text:de}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@node C1 customize_definition_index_translations.texi:l31 {Chapter de}
  |node_number:{5}
  |target_identifier:{Chapter-de}
@@ -223,7 +223,7 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter de}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C7 customize_definition_index_translations.texi:l32 {chap de}
  |section_heading_number:{3}
  |section_level:{1}
@@ -232,7 +232,7 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap de}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@defcv C2 customize_definition_index_translations.texi:l34
    *arguments_line C1 customize_definition_index_translations.texi:l34
@@ -254,13 +254,13 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
      *def_name C1
       *bracketed_arg C1 customize_definition_index_translations.texi:l34
        {normal_text:de}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 customize_definition_index_translations.texi:l35
    |text_arg:{defcv}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:defcv}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@defop C2 customize_definition_index_translations.texi:l37
    *arguments_line C1 customize_definition_index_translations.texi:l37
@@ -282,13 +282,13 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
      *def_name C1
       *bracketed_arg C1 customize_definition_index_translations.texi:l37
        {normal_text:de}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 customize_definition_index_translations.texi:l38
    |text_arg:{defop}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:defop}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@documentlanguage C1 customize_definition_index_translations.texi:l40
   |global_command_number:{3}
@@ -296,7 +296,7 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
    *argument C3
     {ignorable_leading_space: }
     {normal_text:de_AT}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@node C1 customize_definition_index_translations.texi:l41 {Chapter de_AT}
  |node_number:{6}
  |target_identifier:{Chapter-de_005fAT}
@@ -304,7 +304,7 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Chapter de_AT}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C6 customize_definition_index_translations.texi:l42 {chap de_AT}
  |section_heading_number:{4}
  |section_level:{1}
@@ -313,7 +313,7 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap de_AT}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@defcv C2 customize_definition_index_translations.texi:l44
    *arguments_line C1 customize_definition_index_translations.texi:l44
@@ -335,13 +335,13 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
      *def_name C1
       *bracketed_arg C1 customize_definition_index_translations.texi:l44
        {normal_text:deAT}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 customize_definition_index_translations.texi:l45
    |text_arg:{defcv}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:defcv}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@defop C2 customize_definition_index_translations.texi:l47
    *arguments_line C1 customize_definition_index_translations.texi:l47
@@ -363,13 +363,13 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
      *def_name C1
       *bracketed_arg C1 customize_definition_index_translations.texi:l47
        {normal_text:deAT}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 customize_definition_index_translations.texi:l48
    |text_arg:{defop}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:defop}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 customize_definition_index_translations.texi:l50 {Last chapter}
  |node_isindex:{1}
@@ -379,7 +379,7 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Last chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C3 customize_definition_index_translations.texi:l51 {Last Chapter}
  |section_heading_number:{5}
  |section_level:{1}
@@ -388,7 +388,7 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Last Chapter}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@printindex C1 customize_definition_index_translations.texi:l53
   |global_command_number:{1}
@@ -396,7 +396,7 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
    *argument C3
     {ignorable_leading_space: }
     {normal_text:fn}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@bye C1
   *argument C1
    {ignorable_leading_space:\\n}

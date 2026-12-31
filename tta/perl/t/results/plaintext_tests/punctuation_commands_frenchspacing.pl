@@ -17,7 +17,7 @@ $result_tree_text{'punctuation_commands_frenchspacing'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:on}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *paragraph C13
    {normal_text:Dot}

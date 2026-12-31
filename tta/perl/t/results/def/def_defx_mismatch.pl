@@ -45,7 +45,7 @@ $result_tree_text{'def_defx_mismatch'} = '*document_root C1
         *argument C2
          {ignorable_delimiter:{}
          {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@deffnx C1 l2
    |def_command:{deffn}
    |index_entry:I{fn,2}
@@ -76,7 +76,7 @@ $result_tree_text{'def_defx_mismatch'} = '*document_root C1
      *def_arg C1
       *def_line_arg C1
        {normal_text:args}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *def_item C3
     {empty_line:\\n}
     *paragraph C1
@@ -87,7 +87,7 @@ $result_tree_text{'def_defx_mismatch'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:defun}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

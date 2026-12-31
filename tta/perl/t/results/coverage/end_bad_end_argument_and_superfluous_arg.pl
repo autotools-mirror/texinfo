@@ -27,7 +27,7 @@ $result_tree_text{'end_bad_end_argument_and_superfluous_arg'} = '*document_root 
         {ignorable_delimiter:{}
         {normal_text:in c}
         {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
 ';
 
 

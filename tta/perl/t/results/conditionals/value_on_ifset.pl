@@ -18,7 +18,7 @@ $result_tree_text{'value_on_ifset'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {raw:x}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@set C2
     *argument C2
      {ignorable_leading_space: }
@@ -26,7 +26,7 @@ $result_tree_text{'value_on_ifset'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {raw:1}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >expanded_conditional_command<start;1><p:1>
@@ -44,7 +44,7 @@ $result_tree_text{'value_on_ifset'} = '*document_root C1
        >{normal_text:x}
        >>SOURCEMARKS
        >>value_expansion<end;1><p:1>
-       >{ignorable_space_after:\\n}
+       >{ignorable_leading_space:\\n}
   *paragraph C1
    {normal_text:XVAL SET\\n}
    >SOURCEMARKS
@@ -54,7 +54,7 @@ $result_tree_text{'value_on_ifset'} = '*document_root C1
      >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:ifset}
-      >{ignorable_space_after:\\n}
+      >{ignorable_leading_space:\\n}
   {empty_line:\\n}
   >SOURCEMARKS
   >ignored_conditional_block<1><p:1>
@@ -63,7 +63,7 @@ $result_tree_text{'value_on_ifset'} = '*document_root C1
      >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:b}
-      >{ignorable_space_after:\\n}
+      >{ignorable_leading_space:\\n}
     >{raw:@ifset @value{xval}\\n}
     >{raw:INTERNALXV\\n}
     >{raw:@end ifset\\n}
@@ -72,7 +72,7 @@ $result_tree_text{'value_on_ifset'} = '*document_root C1
      >*argument C3
       >{ignorable_leading_space: }
       >{normal_text:ifset}
-      >{ignorable_space_after:\\n}
+      >{ignorable_leading_space:\\n}
 ';
 
 

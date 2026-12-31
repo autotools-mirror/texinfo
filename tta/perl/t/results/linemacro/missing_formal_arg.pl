@@ -17,7 +17,7 @@ $result_tree_text{'missing_formal_arg'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:mymacro}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
      *argument C2
       {ignorable_delimiter:{}
       {raw:a}
@@ -29,14 +29,14 @@ $result_tree_text{'missing_formal_arg'} = '*document_root C1
       {ignorable_leading_space: }
       {raw:b}
       {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:\\a\\ and \\b\\.\\n}
     *normal_command@end C1 l3
     |text_arg:{linemacro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:linemacro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    {spaces_before_paragraph: }
   *paragraph C1

@@ -24,7 +24,7 @@ $result_tree_text{'consecutive_conditionals'} = '*document_root C1
       >*argument C3
        >{ignorable_leading_space: }
        >{normal_text:ifinfo}
-       >{ignorable_space_after:\\n}
+       >{ignorable_leading_space:\\n}
    >ignored_conditional_block<2>
     >*normal_command@iftex C3 l4
      >*arguments_line C1
@@ -36,13 +36,13 @@ $result_tree_text{'consecutive_conditionals'} = '*document_root C1
       >*argument C3
        >{ignorable_leading_space: }
        >{normal_text:iftex}
-       >{ignorable_space_after:\\n}
+       >{ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@set C1
     *argument C3
      {ignorable_leading_space: }
      {raw:b}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >ignored_conditional_block<3><p:1>
@@ -51,28 +51,28 @@ $result_tree_text{'consecutive_conditionals'} = '*document_root C1
       >*argument C3
        >{ignorable_leading_space: }
        >{normal_text:b}
-       >{ignorable_space_after:\\n}
+       >{ignorable_leading_space:\\n}
      >{raw:in ifclear\\n}
      >*normal_command@end C1 l12
      >|text_arg:{ifclear}
       >*argument C3
        >{ignorable_leading_space: }
        >{normal_text:ifclear}
-       >{ignorable_space_after:\\n}
+       >{ignorable_leading_space:\\n}
    >ignored_conditional_block<4><p:1>
     >*normal_command@ifset C3 l13
      >*arguments_line C1
       >*argument C3
        >{ignorable_leading_space: }
        >{normal_text:a}
-       >{ignorable_space_after:\\n}
+       >{ignorable_leading_space:\\n}
      >{raw:in ifset\\n}
      >*normal_command@end C1 l15
      >|text_arg:{ifset}
       >*argument C3
        >{ignorable_leading_space: }
        >{normal_text:ifset}
-       >{ignorable_space_after:\\n}
+       >{ignorable_leading_space:\\n}
 ';
 
 

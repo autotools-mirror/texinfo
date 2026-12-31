@@ -27,7 +27,7 @@ $result_tree_text{'defline_no_params'} = '*document_root C1
      *def_name C1
       *def_line_arg C1
        {normal_text:truc}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *def_item C1
     *paragraph C1
      {normal_text:Description of truc\\n}
@@ -36,7 +36,7 @@ $result_tree_text{'defline_no_params'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:defblock}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

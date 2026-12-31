@@ -19,7 +19,7 @@ $result_tree_text{'comment_first_on_itemize_line'} = '*document_root C1
       *argument C3
        {ignorable_leading_space: }
        {raw:comment on itemize line}
-       {ignorable_space_after:\\n}
+       {ignorable_leading_space:\\n}
    *normal_command@item C2 l2
    |item_number:{1}
     {ignorable_leading_space: }
@@ -30,7 +30,7 @@ $result_tree_text{'comment_first_on_itemize_line'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {normal_text:itemize}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

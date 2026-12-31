@@ -20,14 +20,14 @@ $result_tree_text{'arg_body_expansion_order'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:othermacro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:initial\\n}
     *normal_command@end C1 l4
     |text_arg:{macro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C7 l6
    |formal_args:A{arg}
@@ -36,12 +36,12 @@ $result_tree_text{'arg_body_expansion_order'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:redefineothermacro}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
      *argument C4
       {ignorable_delimiter:{}
       {raw:arg}
       {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:@unmacro othermacro\\n}
     {raw:@macro othermacro\\n}
     {raw:different\\n}
@@ -52,7 +52,7 @@ $result_tree_text{'arg_body_expansion_order'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >macro_expansion<start;1><p:1>
@@ -65,7 +65,7 @@ $result_tree_text{'arg_body_expansion_order'} = '*document_root C1
     *argument C3
      {ignorable_leading_space: }
      {raw:othermacro}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@macro C3 l14:@redefineothermacro
    |formal_args:A{}
    |macro_name:{othermacro}
@@ -73,14 +73,14 @@ $result_tree_text{'arg_body_expansion_order'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:othermacro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:different\\n}
     *normal_command@end C1 l14:@redefineothermacro
     |text_arg:{macro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
   *paragraph C1
    {normal_text:different\\n}
    >SOURCEMARKS

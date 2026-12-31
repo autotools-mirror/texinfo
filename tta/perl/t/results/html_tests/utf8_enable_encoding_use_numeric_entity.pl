@@ -18,7 +18,7 @@ $result_tree_text{'utf8_enable_encoding_use_numeric_entity'} = '*document_root C
     *argument C3
      {ignorable_leading_space: }
      {normal_text:utf-8}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *paragraph C3
    {normal_text:AA }

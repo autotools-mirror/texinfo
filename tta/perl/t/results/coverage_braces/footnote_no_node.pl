@@ -19,7 +19,7 @@ $result_tree_text{'footnote_no_node'} = '*document_root C2
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *paragraph C3
    {normal_text:F}

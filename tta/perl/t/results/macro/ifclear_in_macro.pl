@@ -18,12 +18,12 @@ $result_tree_text{'ifclear_in_macro'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {raw:note}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
      *argument C4
       {ignorable_delimiter:{}
       {raw:arg}
       {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:@ifclear notes \\n}
     {raw:\\arg\\\\n}
     {raw:@end ifclear\\n}
@@ -32,7 +32,7 @@ $result_tree_text{'ifclear_in_macro'} = '*document_root C1
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    >SOURCEMARKS
    >macro_expansion<start;1><p:1>
@@ -48,7 +48,7 @@ $result_tree_text{'ifclear_in_macro'} = '*document_root C1
       >*argument C3
        >{ignorable_leading_space: }
        >{normal_text:notes}
-       >{ignorable_space_after: \\n}
+       >{ignorable_leading_space: \\n}
   *paragraph C1
    {normal_text:arg\\n}
   {empty_line:\\n}
@@ -61,7 +61,7 @@ $result_tree_text{'ifclear_in_macro'} = '*document_root C1
      >{normal_text:ifclear}
      >>SOURCEMARKS
      >>macro_expansion<end;1><p:7>
-     >{ignorable_space_after:\\n}
+     >{ignorable_leading_space:\\n}
 ';
 
 

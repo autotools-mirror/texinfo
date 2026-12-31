@@ -18,7 +18,7 @@ $result_tree_text{'multiple_captions'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@top C2 l2 {top}
  |section_level:{0}
  |section_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'multiple_captions'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
  *normal_command@node C1 l4 {chap}
  |node_number:{2}
@@ -35,7 +35,7 @@ $result_tree_text{'multiple_captions'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@chapter C5 l5 {chap}
  |section_heading_number:{1}
  |section_level:{1}
@@ -44,7 +44,7 @@ $result_tree_text{'multiple_captions'} = '*document_root C5
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@float C6 l7
   |float_number:{1.1}
@@ -59,7 +59,7 @@ $result_tree_text{'multiple_captions'} = '*document_root C5
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:b}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@caption C1 l8
     *argument C3
      {ignorable_delimiter:{}
@@ -79,7 +79,7 @@ $result_tree_text{'multiple_captions'} = '*document_root C5
     *argument C3
      {ignorable_leading_space: }
      {normal_text:float}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@float C11 l12
   |float_number:{1.1}
@@ -94,7 +94,7 @@ $result_tree_text{'multiple_captions'} = '*document_root C5
      {ignorable_delimiter:,}
      {ignorable_leading_space: }
      {normal_text:d}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@shortcaption C1 l13
     *argument C3
      {ignorable_delimiter:{}
@@ -125,7 +125,7 @@ $result_tree_text{'multiple_captions'} = '*document_root C5
     *argument C3
      {ignorable_leading_space: }
      {normal_text:float}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

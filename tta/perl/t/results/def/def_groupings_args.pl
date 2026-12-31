@@ -31,13 +31,13 @@ $result_tree_text{'def_groupings_args'} = '*document_root C1
          {normal_text:aa}
          {ignorable_delimiter:}}
        {normal_text:c}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l2
    |text_arg:{deffn}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deffn}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deffn C2 l4
    *arguments_line C1 l4
@@ -53,13 +53,13 @@ $result_tree_text{'def_groupings_args'} = '*document_root C1
          {ignorable_delimiter:{}
          {normal_text:g1}
          {ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l5
    |text_arg:{deffn}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deffn}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@deffn C2 l7
    *arguments_line C1 l7
@@ -97,13 +97,13 @@ $result_tree_text{'def_groupings_args'} = '*document_root C1
          {normal_text:arg}
          {ignorable_delimiter:}}
      {delimiter:)}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l8
    |text_arg:{deffn}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:deffn}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

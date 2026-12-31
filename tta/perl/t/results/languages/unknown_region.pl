@@ -17,7 +17,7 @@ $result_tree_text{'unknown_region'} = '*document_root C3
     *argument C3
      {ignorable_leading_space: }
      {normal_text:fr_NOWHERE}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    {empty_line:\\n}
  *normal_command@node C1 l3 {Top}
  |node_number:{1}
@@ -26,7 +26,7 @@ $result_tree_text{'unknown_region'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:Top}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
  *normal_command@node C3 l4 {chap}
  |node_number:{2}
  |target_identifier:{chap}
@@ -34,7 +34,7 @@ $result_tree_text{'unknown_region'} = '*document_root C3
    *argument C3
     {ignorable_leading_space: }
     {normal_text:chap}
-    {ignorable_space_after:\\n}
+    {ignorable_leading_space:\\n}
   {empty_line:\\n}
   *normal_command@defivar C2 l6
    *arguments_line C1 l6
@@ -63,13 +63,13 @@ $result_tree_text{'unknown_region'} = '*document_root C3
      *def_arg C1
       *def_line_arg C1
        {normal_text:CCC}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *normal_command@end C1 l7
    |text_arg:{defivar}
     *argument C3
      {ignorable_leading_space: }
      {normal_text:defivar}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 

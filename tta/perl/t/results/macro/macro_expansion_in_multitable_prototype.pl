@@ -18,14 +18,14 @@ $result_tree_text{'macro_expansion_in_multitable_prototype'} = '*document_root C
      *argument C3
       {ignorable_leading_space: }
       {raw:simple}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:ab\\n}
     *normal_command@end C1 l3
     |text_arg:{macro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
    *normal_command@macro C3 l5
    |formal_args:A{arg}
@@ -34,19 +34,19 @@ $result_tree_text{'macro_expansion_in_multitable_prototype'} = '*document_root C
      *argument C3
       {ignorable_leading_space: }
       {raw:endbrace}
-      {ignorable_space_after: }
+      {ignorable_leading_space: }
      *argument C4
       {ignorable_delimiter:{}
       {raw:arg}
       {ignorable_delimiter:}}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
     {raw:c\\arg\\d}\\n}
     *normal_command@end C1 l7
     |text_arg:{macro}
      *argument C3
       {ignorable_leading_space: }
       {normal_text:macro}
-      {ignorable_space_after:\\n}
+      {ignorable_leading_space:\\n}
    {empty_line:\\n}
   *normal_command@multitable C3 l9
   |max_columns:{5}
@@ -118,7 +118,7 @@ $result_tree_text{'macro_expansion_in_multitable_prototype'} = '*document_root C
          >{ignorable_delimiter:{}
          >{raw:T}
          >{ignorable_delimiter:}}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
    *multitable_body C1
     *row C5
     |row_number:{1}
@@ -152,7 +152,7 @@ $result_tree_text{'macro_expansion_in_multitable_prototype'} = '*document_root C
     *argument C3
      {ignorable_leading_space: }
      {normal_text:multitable}
-     {ignorable_space_after:\\n}
+     {ignorable_leading_space:\\n}
 ';
 
 
