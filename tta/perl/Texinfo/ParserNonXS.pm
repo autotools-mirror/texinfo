@@ -6738,16 +6738,15 @@ sub _handle_open_brace($$$$) {
     push @{$self->{'nesting_context'}->{'basic_inline_stack'}}, $command
       if (defined($self->{'basic_inline_commands'})
           and $self->{'basic_inline_commands'}->{$command});
+
+    my $arg = Texinfo::TreeElement::new({'type' => 'argument',
+                                        'parent' => $current});
+    push @{$current->{'contents'}}, $arg;
+    $current = $arg;
+    push @{$current->{'contents'}},
+          Texinfo::TreeElement::new({'type' => 'ignorable_delimiter',
+                                     'text' => '{',});
     if ($command eq 'verb') {
-      # FIXME arg creation is the same for the different case, rewrite to
-      # avoid redundant code
-      my $arg = Texinfo::TreeElement::new({'type' => 'argument',
-                                           'parent' => $current});
-      push @{$current->{'contents'}}, $arg;
-      $current = $arg;
-      push @{$current->{'contents'}},
-            Texinfo::TreeElement::new({'type' => 'ignorable_delimiter',
-                                       'text' => '{',});
       while ($line eq '') {
         # the delimiter may be in macro expansion
         ($line, $source_info) = _next_text($self, $current);
@@ -6767,13 +6766,6 @@ sub _handle_open_brace($$$$) {
         push @{$current->{'contents'}}, $delimiter_element;
       }
     } elsif ($self->{'brace_commands'}->{$command} eq 'context') {
-      my $arg = Texinfo::TreeElement::new({'type' => 'argument',
-                                           'parent' => $current});
-      push @{$current->{'contents'}}, $arg;
-      $current = $arg;
-      push @{$current->{'contents'}},
-            Texinfo::TreeElement::new({'type' => 'ignorable_delimiter',
-                                       'text' => '{',});
       if ($command eq 'caption' or $command eq 'shortcaption') {
         $self->{'nesting_context'}->{'caption'} += 1;
         if (!exists($current->{'parent'}->{'parent'})
@@ -6813,19 +6805,11 @@ sub _handle_open_brace($$$$) {
       $line =~ s/([ \t\cK\f]*)//;
       $spaces_e->{'text'} = $1;
     } else {
-      my $arg;
       if ($command eq 'inlineraw') {
         _push_context($self, 'ct_inlineraw', $command);
       } elsif ($math_commands{$command}) {
         _push_context($self, 'ct_math', $command);
       }
-      $arg = Texinfo::TreeElement::new({'type' => 'argument',
-                                        'parent' => $current});
-      push @{$current->{'contents'}}, $arg;
-      $current = $arg;
-      push @{$current->{'contents'}},
-            Texinfo::TreeElement::new({'type' => 'ignorable_delimiter',
-                                       'text' => '{',});
     }
     print STDERR "OPENED \@$current->{'parent'}->{'cmdname'}, remaining: "
       .(defined($current->{'parent'}->{'remaining_args'})

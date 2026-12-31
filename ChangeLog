@@ -1,5 +1,12 @@
 2026-12-31  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/C/parsetexi/separator.c (handle_open_brace),
+	tta/perl/Texinfo/ParserNonXS.pm (_handle_open_brace): create argument
+	before command specific code now that the type is the same for all the
+	brace commands.
+
+2026-12-31  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/perl/Texinfo/ManipulateTree.pm (_reference_to_arg): call
 	non_leading_trailing_indices to determine the content that is kept.
 

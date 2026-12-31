@@ -68,15 +68,16 @@ handle_open_brace (ELEMENT *current, const char **line_inout)
                     parsed_command_data(cmd).args_number);
       counter_dec (&count_remaining_args);
 
+      arg = new_element (ET_argument);
+      add_to_element_contents (current, arg);
+      current = arg;
+      ELEMENT *open_brace = new_text_element (ET_ignorable_delimiter);
+      text_append_n (open_brace->e.text, "{", 1);
+      add_to_contents_as_array (current, open_brace);
+
       if (cmd == CM_verb)
         {
           static char *alloc_line;
-          arg = new_element (ET_argument);
-          add_to_element_contents (current, arg);
-          current = arg;
-          ELEMENT *open_brace = new_text_element (ET_ignorable_delimiter);
-          text_append_n (open_brace->e.text, "{", 1);
-          add_to_contents_as_array (current, open_brace);
 
           /* the delimiter may be in macro expansion */
           while (!*line)
@@ -109,12 +110,6 @@ handle_open_brace (ELEMENT *current, const char **line_inout)
           ELEMENT *space_e;
           int n;
 
-          arg = new_element (ET_argument);
-          add_to_element_contents (current, arg);
-          current = arg;
-          ELEMENT *open_brace = new_text_element (ET_ignorable_delimiter);
-          text_append_n (open_brace->e.text, "{", 1);
-          add_to_contents_as_array (current, open_brace);
           if (cmd == CM_caption || cmd == CM_shortcaption)
             {
               const char *caption_cmdname = command_name(cmd);
@@ -160,13 +155,6 @@ handle_open_brace (ELEMENT *current, const char **line_inout)
             push_context (ct_inlineraw, cmd);
           else if (parsed_command_data(cmd).flags & CF_math)
             push_context (ct_math, cmd);
-
-          arg = new_element (ET_argument);
-          add_to_element_contents (current, arg);
-          current = arg;
-          ELEMENT *open_brace = new_text_element (ET_ignorable_delimiter);
-          text_append_n (open_brace->e.text, "{", 1);
-          add_to_contents_as_array (current, open_brace);
         }
       debug_nonl ("C|OPENED @%s, remaining: %d ",
                   parser_element_command_name (current->e.c->parent),
