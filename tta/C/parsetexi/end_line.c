@@ -2083,12 +2083,17 @@ end_line (ELEMENT *current)
                 {
                   const ELEMENT *command = argument_command (current);
                   enum command_id cmd = command->e.c->cmd;
+                  /* do not close line here, but let the argument be closed
+                     below by the call to end_line. */
                   if (parsed_command_data(cmd).flags & CF_block
                       || parsed_command_data(cmd).flags & CF_line
                       || cmd == CM_item
                       || command->type == ET_index_entry_command)
                     break;
                 }
+
+              /* in addition to brace command argument there could be brace
+                 commands not closed. */
               current = close_current (current, 0, 0);
             }
         }

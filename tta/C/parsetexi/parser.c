@@ -800,11 +800,10 @@ merge_text (ELEMENT *current, const char *text, size_t len_text,
   ELEMENT *last_element = last_contents_child (current);
 
   /* paragraphs are mainly started in empty lines, in context brace
-     commands or after some commands, if there is nothing in the current
-     element, we cannot be in a case where a paragraph is started.
-     Also, elements without anything in them are only brace_container
-     or menu_entry_name, otherwise a text element is added for leading
-     spaces when the element is created */
+     commands or after no_paragraph commands; if there is nothing in the
+     current element, we cannot be in a case where a paragraph is started.
+     Also, elements could already have something in them, such as
+     ignorable delimiter for brace arg or ignorable leading spaces. */
   if (!last_element)
     goto new_text;
 
@@ -841,7 +840,7 @@ merge_text (ELEMENT *current, const char *text, size_t len_text,
               len_text -= leading_spaces;
             }
           else if (last_element->e.text->end == 0)
-            { /* empty special space.  Reuse it as normal text element.
+            { /* empty leading space.  Reuse it as normal text element.
                  This is different from calling do_abort_empty_line and
                  afterwards adding a new element if there are source marks:
                  we avoid an empty element being added by reusing.
@@ -873,24 +872,20 @@ merge_text (ELEMENT *current, const char *text, size_t len_text,
               last_element->type = ET_normal_text;
             }
           else
-            {/* other special spaces, in general in paragraph begin context */
+            {/* ignorable leading space, in general in paragraph begin context */
               if (in_begin_paragraph (current))
                 current = begin_paragraph (current);
-              /* we do not merge these special types */
+              /* we do not merge special types */
               goto new_text;
             }
         }
       else if (in_begin_paragraph (current))
         {
-          /* NOTE a new paragraph happens necessarily after a special
-             space as handled just above, or after a no_paragraph
-             command outside of a paragraph or after a non expanded @value
-             outside of a paragraph (here), because
-              - there is always an element where a paragraph can begin
-              - if the element is not a special space nor a no_paragraph
-                command, we are already in a paragraph if a paragraph can
-                be opened.
-            */
+          /* NOTE here we are not at the beginning of a line (case handled
+             just above), but in the main context, not already in a
+             paragraph.  This only happens outside of a paragraph after
+             something on a line that does not already starts a
+             paragraph: a no_paragraph command or a non expanded @value. */
           current = begin_paragraph (current);
           /* shortcut the case with text as last content child as
              it cannot happen if a new paragraph is started */

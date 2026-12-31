@@ -274,31 +274,35 @@ parse_rawline_command (const char *line, enum command_id cmd,
               if (line_arg->e.c->contents.list[idx]->type == ET_raw)
                 break;
             }
-          ELEMENT *misc_line_args = new_element (ET_argument);
-          add_to_element_contents (element, misc_line_args);
+          ELEMENT *argument = new_element (ET_argument);
+          add_to_element_contents (element, argument);
 
-          insert_slice_into_contents (misc_line_args, 0,
+          /* start with the remaining of the line, without leading space, with
+             possibly trailing space and comment. */
+          insert_slice_into_contents (argument, 0,
                                       line_arg, idx, content_nr);
           remove_slice_from_contents (line_arg, idx, content_nr);
 
+          /* new element for the name */
           ELEMENT *name_e = new_element_at_begin_reloc (
-             misc_line_args->e.c->contents.list[0], p - line, ET_raw);
+             argument->e.c->contents.list[0], p - line, ET_raw);
           add_to_contents_as_array (line_arg, name_e);
 
+          /* new element for the spaces before the value */
           ELEMENT *space_e = new_element_at_begin_reloc (
-             misc_line_args->e.c->contents.list[0], spaces_nr,
+             argument->e.c->contents.list[0], spaces_nr,
              ET_ignorable_leading_space);
+          insert_into_contents_as_array (argument, space_e, 0);
 
           store_parser_value_parsed_document (name_e->e.text->text,
-                     misc_line_args->e.c->contents.list[0]->e.text->text);
+                     argument->e.c->contents.list[0]->e.text->text);
 
-          insert_into_contents_as_array (misc_line_args, space_e, 0);
-
-          for (idx = 0; idx < misc_line_args->e.c->contents.number; idx++)
+          for (idx = 0; idx < argument->e.c->contents.number; idx++)
             {
-              ELEMENT *content = misc_line_args->e.c->contents.list[idx];
+              /* not actually useful, as there are only text elements */
+              ELEMENT *content = argument->e.c->contents.list[idx];
               if (!(type_data[content->type].flags & TF_text))
-                content->e.c->parent = misc_line_args;
+                content->e.c->parent = argument;
             }
         }
       break;

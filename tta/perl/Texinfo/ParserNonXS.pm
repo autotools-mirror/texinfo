@@ -2532,13 +2532,13 @@ sub _merge_text($$$;$) {
   my ($self, $current, $text, $transfer_marks_element) = @_;
 
   # paragraphs are only started in empty lines or in context brace
-  # commands, if there is nothing in the current element, cannot
-  # be in a case where a paragraph is started.
-  # TODO following still true?
-  # Also, elements without anything in them are rare,
-  # there is often some kind of element
-  # leading added for leading spaces when the element is created
+  # commands or after no_paragraph commands; if there is nothing in the
+  # current element, we cannot be in a case where a paragraph is started.
+  # Also, elements could already have something in them, such as
+  # ignorable delimiter for brace arg or ignorable leading spaces.
   if (!exists($current->{'contents'})
+    # after a delimiter we are on a line or directly in a brace command
+    # so no paragraph started
       or $current->{'contents'}->[-1]->{'type'} eq 'ignorable_delimiter') {
     my $new_element = Texinfo::TreeElement::new({'text' => $text,
                                                  'type' => 'normal_text'});
@@ -2570,7 +2570,7 @@ sub _merge_text($$$;$) {
         $last_element->{'text'} .= $leading_spaces;
         $text =~ s/^(\s+)//;
       } elsif ($last_element->{'text'} eq '') {
-        # empty special space.  Reuse it as normal text element.
+        # empty leading space.  Reuse it as normal text element.
         # This is different from calling _abort_empty_line and
         # afterwards adding a new element if there are source marks:
         # we avoid an empty element being added by reusing.
@@ -2604,15 +2604,20 @@ sub _merge_text($$$;$) {
           $last_element->{'type'} = 'normal_text';
         }
       } else {
-        # other special spaces, in general in paragraph begin context
+        # ignorable leading space, in general in paragraph begin context
         if (_in_begin_paragraph($self, $current)) {
           $current = _begin_paragraph($self, $current);
         }
-        # we do not merge these special types
+        # we do not merge special types
         $last_element = undef;
       }
     } else {
       if (_in_begin_paragraph($self, $current)) {
+        # NOTE here we are not at the beginning of a line (case handled
+        # just above), but in the main context, not already in a
+        # paragraph.  This only happens outside of a paragraph after
+        # something on a line that does not already starts a
+        # paragraph: a no_paragraph command or a non expanded @value.
         $paragraph = _begin_paragraph($self, $current);
         $current = $paragraph;
       }
@@ -3302,7 +3307,7 @@ sub _abort_empty_line($$) {
             .": $type; |$last_element->{'text'}|\n";
       }
 
-      # remove empty 'empty*before'.  Happens in many situations.
+      # remove empty 'empty*before'.
       if ($last_element->{'text'} eq '') {
         my $popped_element = _pop_element_from_contents($self, $current);
         # if first in parent and with source mark, placing a source mark
@@ -3314,9 +3319,10 @@ sub _abort_empty_line($$) {
         # Note that an empty text string first in parent does not happen often,
         # as it cannot happen in paragraph, as there is some command or text that
         # started the paragraph before, and being first in the main text out of
-        # paragraph does not happen often either.  The situation in which it
+        # paragraph does not happen often either.  For brace commands there is
+        # a brace or comma delimiter.  The situation in which it
         # happens is a macro expansion to an empty string right after an
-        # @-command opening (block or brace command).
+        # @-command opening (block command).
         if (exists($popped_element->{'source_marks'})) {
           foreach my $source_mark (@{$popped_element->{'source_marks'}}) {
             _place_source_mark($self, $current, $source_mark);
@@ -3448,6 +3454,8 @@ sub _isolate_leading_trailing($$;$) {
     my $last_element = $current->{'contents'}->[$i];
     if (exists($last_element->{'text'})) {
       my $e_type = $last_element->{'type'};
+      # NOTE we could also ignore ignorable_delimiter here,
+      # but they are not added already.
       # not necessarily at the beginning of contents, if the
       # "ignorable_leading_space" appears after a command with space
       # ignored after its close brace
@@ -5128,11 +5136,11 @@ sub _end_line($$$) {
       }
     } else {
       while (exists($current->{'parent'})) {
-        # FIXME check if it can be something else than argument
-        # when all the arguments have become argument
         if ($current->{'type'} eq 'argument') {
           my $command = _argument_command($current);
           my $cmdname = $command->{'cmdname'};
+          # do not close line here, but let the argument be closed
+          # below by the call to end_line.
           if ($command->{'type'} eq 'index_entry_command'
               or exists($line_commands{$cmdname})
               or exists($block_commands{$cmdname})
@@ -5140,6 +5148,9 @@ sub _end_line($$$) {
             last;
           }
         }
+
+        # in addition to brace command argument there could be brace
+        # commands not closed.
         $current = _close_current($self, $current, $source_info);
       }
     }
@@ -7153,7 +7164,7 @@ sub _handle_comma($$$$) {
           if (exists($content->{'text'})) {
             $inline_type = $content->{'text'};
             last;
-          } 
+          }
         }
       }
 
@@ -8328,7 +8339,7 @@ sub _parse_rawline_command($$$$$) {
       if (!defined($arg)) {
         $arg = '';
       } else {
-        # add a new following_arg for the value argument
+        # add the value argument
 
         my $idx;
         my $line_arg = $element->{'contents'}->[0];
@@ -8340,23 +8351,31 @@ sub _parse_rawline_command($$$$$) {
             last;
           }
         }
-        my $misc_line_args
+        # start with the remaining of the line, without leading space, with
+        # possibly trailing space and comment.
+        my $argument
           = Texinfo::TreeElement::new({'type' => 'argument',
                                        'parent' => $element});
-        $misc_line_args->{'contents'} = [splice(@{$line_arg->{'contents'}},
+        $argument->{'contents'} = [splice(@{$line_arg->{'contents'}},
                                                 $idx, $content_nr - $idx)];
+        # new element for the name
         my $name_e = _new_element_at_begin_reloc(
-          $misc_line_args->{'contents'}->[0], $name, 'raw');
+          $argument->{'contents'}->[0], $name, 'raw');
         push @{$line_arg->{'contents'}}, $name_e;
+
+        # new element for the spaces before the value
         my $space_e = _new_element_at_begin_reloc(
-          $misc_line_args->{'contents'}->[0], $3, 'ignorable_leading_space');
-        $misc_line_args->{'contents'}->[0]->{'text'} = $arg;
-        unshift @{$misc_line_args->{'contents'}}, $space_e;
-        foreach my $content (@{$misc_line_args->{'contents'}}) {
-          $content->{'parent'} = $misc_line_args
+          $argument->{'contents'}->[0], $3, 'ignorable_leading_space');
+
+        # reset the argument text with the argument only
+        $argument->{'contents'}->[0]->{'text'} = $arg;
+        unshift @{$argument->{'contents'}}, $space_e;
+        foreach my $content (@{$argument->{'contents'}}) {
+          # not actually useful, as there are only text elements
+          $content->{'parent'} = $argument
             if (exists($content->{'parent'}));
         }
-        push @{$element->{'contents'}}, $misc_line_args;
+        push @{$element->{'contents'}}, $argument;
       }
       $self->{'values'}->{$name} = $arg;
     } elsif ($line !~ /\S/) {
