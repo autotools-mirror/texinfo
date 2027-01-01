@@ -1,5 +1,9 @@
 2027-01-01  Gavin Smith <gavinsmith0123@gmail.com>
 
+	* README-hacking: add note re year updates under man/.
+
+2027-01-01  Gavin Smith <gavinsmith0123@gmail.com>
+
 	copyright years 2027
 	
 	* grand-replace.sh: update

@@ -269,6 +269,15 @@ with "git diff" before committing.
 For now, update years in configure.ac and all the Makefile.am files
 manually,
 
+Update copyright years in usage notices (can also be done at release
+time but may as well do at New Year's as well):
+$EDITOR util/texi2dvi util/texi2pdf tta/perl/texi2any.pl tta/C/texi2any.c \
+  info/info.c install-info/install-info.c texindex/texindex.awk \
+  Pod-Simple-Texinfo/pod2texi.pl
+
+Pages under man/ should update automatically after running "make" at
+top level.
+
 Look for omissions by running, e.g.
 
 ./grand-replace.sh --missed .
@@ -276,11 +285,6 @@ Look for omissions by running, e.g.
 at the top level.  It's likely that the script doesn't find all the
 years that should be updated yet.
 
-Update copyright years in usage notices (can also be done at release
-time but may as well do at New Year's as well):
-$EDITOR util/texi2dvi util/texi2pdf tta/perl/texi2any.pl tta/C/texi2any.c \
-  info/info.c install-info/install-info.c texindex/texindex.awk \
-  Pod-Simple-Texinfo/pod2texi.pl
 
 
 - Note on "reproducible builds"
