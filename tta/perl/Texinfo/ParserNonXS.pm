@@ -1342,9 +1342,7 @@ sub _place_source_mark($$$) {
         = length($argument->{'contents'}->[0]->{'text'});
     }
     $mark_element = $argument->{'contents'}->[0];
-  } elsif (exists($element->{'contents'})
-      # FIXME should alwyas be true
-      and scalar(@{$element->{'contents'}}) > 0) {
+  } elsif (exists($element->{'contents'})) {
     my $current = $element->{'contents'}->[-1];
     if ($current->{'type'} eq 'arguments_line') {
       $mark_element = $current->{'contents'}->[-1];
@@ -8254,7 +8252,6 @@ sub _parse_texi($$) {
     print STDERR "GATHER AFTER BYE\n" if ($self->{'conf'}->{'DEBUG'});
     my $element_after_bye
       = Texinfo::TreeElement::new({'type' => 'after_end',
-                                   'contents' => [],
                                    'parent' => $current});
     while (1) {
       my $line;
@@ -8264,7 +8261,7 @@ sub _parse_texi($$) {
         Texinfo::TreeElement::new({'text' => $line,
                                    'type' => 'raw',});
     }
-    if (scalar(@{$element_after_bye->{'contents'}})) {
+    if (exists($element_after_bye->{'contents'})) {
       push @{$current->{'contents'}}, $element_after_bye;
     }
   }

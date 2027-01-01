@@ -1,5 +1,13 @@
 2027-01-01  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/perl/Texinfo/ParserNonXS.pm (_parse_texi): set after_end
+	contents only if there are actually contents.
+
+	* tta/perl/Texinfo/ParserNonXS.pm (_place_source_mark): remove a
+	useless condition.
+
+2027-01-01  Patrice Dumas  <pertusus@free.fr>
+
 	put space_after_cmd_before_arg in argument and set as ignorable_space
 
 	* tta/C/main/element_types.txt, tta/C/main/utils.c
