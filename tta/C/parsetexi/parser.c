@@ -1026,57 +1026,6 @@ isolate_trailing_space (ELEMENT *current, enum element_type spaces_type)
   return 1;
 }
 
-static ELEMENT *
-isolate_leading_spaces_element (enum element_type spaces_type,
-                                ELEMENT *element)
-{
-  ELEMENT *spaces_element = 0;
-  size_t spaces_len;
-  size_t text_len = element->e.text->end;
-  char *text = element->e.text->text;
-
-  spaces_len = strspn (text, whitespace_chars);
-
-  /* only spaces in input element text, return the element */
-  if (spaces_len == text_len)
-    {
-      element->type = spaces_type;
-      return element;
-    }
-
-  if (spaces_len)
-    {
-      char *temp;
-
-      spaces_element = new_text_element (spaces_type);
-      text_append_n (spaces_element->e.text,
-                     text, spaces_len);
-
-      temp = strndup (text + spaces_len, text_len - spaces_len);
-      element->e.text->end = 0;
-      text_append_n (element->e.text, temp, text_len - spaces_len);
-      free (temp);
-
-      if (element->source_mark_list)
-        {
-          relocate_source_marks (element->source_mark_list,
-                                 spaces_element, 0,
-                                 spaces_len);
-          
-          destroy_element_empty_source_mark_list (element);
-          if (element->source_mark_list)
-            {
-              SOURCE_MARK_LIST *source_mark_list = element->source_mark_list;
-
-              size_t i;
-              for (i = 0; i < source_mark_list->number; i++)
-                source_mark_list->list[i]->position -= spaces_len;
-            }
-        }
-    }
-  return spaces_element;
-}
-
 void
 isolate_leading_trailing (ELEMENT *current, int isolate_leading_only)
 {
@@ -1093,15 +1042,20 @@ isolate_leading_trailing (ELEMENT *current, int isolate_leading_only)
         {}
       else if (type_data[content->type].flags & TF_text)
         {
-          ELEMENT *spaces_element
-            = isolate_leading_spaces_element (ET_ignorable_space,
-                                              content);
-          if (spaces_element == content)
-            spaces_element->type = ET_ignorable_space;
+          size_t spaces_len = strspn (content->e.text->text, whitespace_chars);
+
+          /* only spaces in input content text, reuse */
+          if (spaces_len == content->e.text->end)
+            content->type = ET_ignorable_space;
           else
             {
-              if (spaces_element)
-                insert_into_contents_as_array (current, spaces_element, i);
+              if (spaces_len)
+                {
+                  ELEMENT *spaces_element
+                   = new_element_at_begin_reloc (content, spaces_len,
+                                                 ET_ignorable_space);
+                  insert_into_contents_as_array (current, spaces_element, i);
+                }
               break;
             }
         }
@@ -1130,17 +1084,11 @@ isolate_leading_trailing (ELEMENT *current, int isolate_leading_only)
                                                last_element);
           if (spaces_element == last_element)
             {
+            /* keep "empty_line" as it is relevant information, and
+               should not be ignored in most cases, while ignorable_space should
+             */
               if (last_element->type != ET_empty_line)
-                /* keep some special spaces as is when they carry an interesting
-                   information and should not be ignored in most cases as
-                   ignorable_space should */
-                /* FIXME resetting to the same value? */
                 spaces_element->type = ET_ignorable_space;
-              else
-                {
-                  debug ("C|NOT ISOLATING SPACES ONLY %zu %s", i,
-                                    type_data[last_element->type].name);
-                }
             }
           else
             {

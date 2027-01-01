@@ -198,21 +198,27 @@ skip_to_comment_if_comment_or_spaces (const char *after_argument,
   return r;
 }
 
-static ELEMENT *
+/* create a new element with text of LEADING_LEN length taken from
+   from the beginning of TEXT_ELEMENT.
+   Relocate source marks from TEXT_ELEMENT to this element.
+ */
+ELEMENT *
 new_element_at_begin_reloc (ELEMENT *text_element, size_t leading_len,
                             enum element_type type)
 {
   ELEMENT *new_e = new_text_element (type);
-  char *text_text = strdup (text_element->e.text->text);
+  const char *input_text = text_element->e.text->text;
   size_t text_len = text_element->e.text->end;
 
+  text_append_n (new_e->e.text, input_text, leading_len);
+
+  char *tmp_text = strndup (input_text + leading_len,
+                            text_len - leading_len);
+
   text_reset (text_element->e.text);
-  text_append_n (text_element->e.text, text_text + leading_len,
+  text_append_n (text_element->e.text, tmp_text,
                  text_len - leading_len);
-
-  text_append_n (new_e->e.text, text_text, leading_len);
-
-  free (text_text);
+  free (tmp_text);
 
   if (text_element->source_mark_list)
     {

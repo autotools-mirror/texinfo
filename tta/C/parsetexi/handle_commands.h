@@ -2,7 +2,10 @@
 #ifndef HANDLE_COMMANDS_H
 #define HANDLE_COMMANDS_H
 
+#include <stddef.h>
+
 #include "command_ids.h"
+#include "element_types.h"
 #include "tree_types.h"
 
 ELEMENT *handle_other_command (ELEMENT *current, const char **line_inout,
@@ -19,4 +22,6 @@ int check_no_text (const ELEMENT *current);
 
 int parser_format_expanded_p (const char *format);
 
+ELEMENT *new_element_at_begin_reloc (ELEMENT *text_element, size_t leading_len,
+                            enum element_type type);
 #endif

@@ -1,5 +1,20 @@
 2026-12-31  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/C/parsetexi/handle_commands.c (new_element_at_begin_reloc):
+	duplicate memory only for the text that is kept.
+
+	* tta/perl/Texinfo/ParserNonXS.pm (_new_element_at_begin_reloc): make
+	the type a mandatory argument.  Change variable name.  Remove unused
+	variable.
+
+	* tta/C/parsetexi/parser.c (isolate_leading_trailing),
+	tta/perl/Texinfo/ParserNonXS.pm (_isolate_leading_trailing): use
+	new_element_at_begin_reloc in isolate_leading_spaces_element, inline
+	isolate_leading_spaces_element and remove the function.  Remove the
+	debug message when empty_line is kept.
+
+2026-12-31  Patrice Dumas  <pertusus@free.fr>
+
 	rename ignorable_leading_space as ignorable_space
 
 	* tta/swig/perl/parse_refold.pl (_convert): check

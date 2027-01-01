@@ -3383,46 +3383,12 @@ sub _isolate_trailing_space($$) {
   return 0;
 }
 
-sub _isolate_leading_spaces_element($$) {
-  my ($element, $type) = @_;
-
-  my $new_space_element;
-
-  if ($element->{'text'} =~ s/^(\s+)//) {
-    if ($element->{'text'} eq '') {
-      # only text, reuse the element
-      $element->{'text'} = $1;
-      $element->{'type'} = $type;
-      return $element;
-    }
-    $new_space_element = Texinfo::TreeElement::new({'text' => $1,
-                                                    'type' => $type});
-    if (exists($element->{'source_marks'})) {
-      my $spaces_len = length($1);
-      Texinfo::Common::relocate_source_marks(
-                          $element->{'source_marks'}, $new_space_element,
-                          0, $spaces_len);
-      if (scalar(@{$element->{'source_marks'}})) {
-        foreach my $source_mark (@{$element->{'source_marks'}}) {
-          $source_mark->{'position'} -= $spaces_len;
-          delete $source_mark->{'position'}
-            if ($source_mark->{'position'} == 0);
-        }
-      } else {
-        delete $element->{'source_marks'};
-      }
-    }
-  }
-  return $new_space_element;
-}
-
 sub _isolate_leading_trailing($$;$) {
   my ($self, $current, $isolate_leading_only) = @_;
 
   return if (!exists($current->{'contents'}));
 
-  # $current is a container element of type line_arg, block_line_arg,
-  # brace_arg, bracketed_arg
+  # $current is a container element of type argument, bracketed_arg
 
   my $content_len = scalar(@{$current->{'contents'}});
   for (my $i = 0; $i < $content_len; $i++) {
@@ -3432,9 +3398,9 @@ sub _isolate_leading_trailing($$;$) {
       } elsif ($content->{'text'} !~ /\S/) {
         $content->{'type'} = 'ignorable_space';
       } else {
-        my $new_space_element = _isolate_leading_spaces_element($content,
-                                                 'ignorable_space');
-        if (defined($new_space_element)) {
+        if ($content->{'text'} =~ s/^(\s+)//) {
+          my $new_space_element
+            = _new_element_at_begin_reloc($content, $1, 'ignorable_space');
           splice(@{$current->{'contents'}}, $i, 0, $new_space_element);
         }
         last;
@@ -3454,21 +3420,16 @@ sub _isolate_leading_trailing($$;$) {
     my $last_element = $current->{'contents'}->[$i];
     if (exists($last_element->{'text'})) {
       my $e_type = $last_element->{'type'};
-      # NOTE we could also ignore ignorable_delimiter here,
+      # NOTE we could ignore ignorable_delimiter here,
       # but they are not added already.
       if ($e_type eq 'ignorable_space') {
         return;
       }
       if ($last_element->{'text'} !~ /\S/) {
-        # keep some special spaces as is when they carry an interesting
-        # information and should not be ignored in most cases as
-        # ignorable_space should
+        # keep "empty_line" as it is relevant information, and
+        # should not be ignored in most cases, while ignorable_space should
         if ($e_type ne 'empty_line') {
-          # FIXME resetting to the same?
           $last_element->{'type'} = 'ignorable_space';
-        } else {
-          print STDERR "NOT ISOLATING SPACES ONLY $i $e_type\n"
-            if (defined($self) and $self->{'conf'}->{'DEBUG'});
         }
       } else {
         my $new_space_element
@@ -6091,23 +6052,20 @@ sub _handle_other_command($$$$$) {
   return ($current, $line, $retval, $command_e);
 }
 
-sub _new_element_at_begin_reloc($$;$) {
-  my ($text_element, $spaces_text, $type) = @_;
+# create a new element and relocate source marks from $TEXT_ELEMENT
+# to this element, considering that the text is taken from the
+# beginning of $TEXT_ELEMENT text.
+sub _new_element_at_begin_reloc($$$) {
+  my ($text_element, $text, $type) = @_;
 
-  my $new_e;
-  if (defined($type)) {
-    $new_e = Texinfo::TreeElement::new({'text' => $spaces_text,
-                                        'type' => $type});
-  } else {
-    $new_e = Texinfo::TreeElement::new({'text' => $spaces_text,
-                                        'type' => 'normal_text'});
-  }
+  my $new_e = Texinfo::TreeElement::new({'text' => $text,
+                                         'type' => $type});
+
   if (exists($text_element->{'source_marks'})) {
     my $remaining_source_marks = $text_element->{'source_marks'};
-    my $text_len = length($spaces_text);
-    my $current_position
-      = Texinfo::Common::relocate_source_marks($remaining_source_marks,
-                                          $new_e, 0, $text_len);
+    my $text_len = length($text);
+    Texinfo::Common::relocate_source_marks($remaining_source_marks,
+                                           $new_e, 0, $text_len);
     if (scalar(@{$remaining_source_marks})) {
       foreach my $source_mark (@{$remaining_source_marks}) {
         $source_mark->{'position'} -= $text_len;
