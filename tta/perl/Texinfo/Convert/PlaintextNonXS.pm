@@ -2910,8 +2910,22 @@ sub _convert($$) {
       if ($type eq 'ignorable_space'
           and $element->{'text'} =~ /\f/) {
         my $result = _get_form_feeds($element->{'text'});
-        #_stream_output_add_next($self, $result);
-        _stream_output($self, $result);
+        # the ignorable spaces can happen in diverse situations, both in
+        # top main context and in inline contexts (paragraphs, arguments).
+        # * With _stream_output_add_next the ones in inline contexts appear
+        #   correctly within the flow, while the ones in the top main
+        #   context are accumulated in the top paragraph container which
+        #   content is never output.
+        # * With _stream_output, the ones in the top main context would be
+        #   added in the right the ones in inline contexts would appear
+        #   before a preceding word that is still held in a container and
+        #   will be output when there are spaces.
+        # The Texinfo manual says that other than terminating open paragraphs
+        # (done in parser), form feed are treated as space characters with
+        # output format-specific result.
+        # We use the option that avoids out of order output.
+        _stream_output_add_next($self, $result);
+        #_stream_output($self, $result);
       }
       return;
     }

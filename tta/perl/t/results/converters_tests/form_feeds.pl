@@ -456,44 +456,44 @@ aa
 
    ‘middle in code’
 
-   something fff <aaa>(1) (2).
+   something fff <aaa>(1) (2).
 
    See chap node
 
      in example
 
-                             around center
+                             around center
                                in center
 
    ‘ in indicateurl’
 
- -- truc: machin bidule chose arg
- -- xtruc: xmachin xbidule xchose xarg
+ -- truc: machin bidule chose arg
+ -- xtruc: xmachin xbidule xchose xarg
      T
 
 a float
-Toto
-After shc
+Toto
+After shc
 
-within
+within
 
 cation
 
 
 in float
 
-type 1
+type 1
 
 * Menu:
 
-* type 1: fl.                            
+* type 1: fl.                            
 
    ---------- Footnotes ----------
 
    (1) f1
 
 
-   (2) gg
+   (2) gg
 
    jj
 
