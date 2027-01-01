@@ -1,5 +1,11 @@
 2027-01-01  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/perl/Texinfo/Common.pm (block_line_argument_command): remove a
+	condition that should always be true, as there are now only arguments in
+	argument command argument lines.
+
+2027-01-01  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/perl/Texinfo/ParserNonXS.pm (_parse_texi): set after_end
 	contents only if there are actually contents.
 

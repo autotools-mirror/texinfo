@@ -1255,22 +1255,17 @@ sub block_line_argument_command($) {
       }
       # NOTE we accept an empty command like @mycom{,}
       foreach my $command_arg (@{$arg->{'contents'}}) {
-        # FIXME this condition seems always true?
-        if (!defined($command_arg->{'text'})) {
-          next if (!exists($command_arg->{'contents'}));
-          my $start_idx = 0;
-          if ($command_arg->{'contents'}->[0]->{'type'} eq 'ignorable_space') {
-            $start_idx = 1;
-          }
-          for (my $i = $start_idx; $i < scalar(@{$command_arg->{'contents'}}); $i++) {
-            my $inside_arg = $command_arg->{'contents'}->[$i];
-            if ($inside_arg->{'type'} ne 'ignorable_delimiter') {
-              return undef;
-            }
-          }
-          next;
+        next if (!exists($command_arg->{'contents'}));
+        my $start_idx = 0;
+        if ($command_arg->{'contents'}->[0]->{'type'} eq 'ignorable_space') {
+          $start_idx = 1;
         }
-        return undef;
+        for (my $i = $start_idx; $i < scalar(@{$command_arg->{'contents'}}); $i++) {
+          my $inside_arg = $command_arg->{'contents'}->[$i];
+          if ($inside_arg->{'type'} ne 'ignorable_delimiter') {
+            return undef;
+          }
+        }
       }
       return $arg;
     }
