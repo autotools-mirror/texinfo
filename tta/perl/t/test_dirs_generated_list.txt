@@ -198,6 +198,7 @@ t/results/formats_encodings/char_latin2_latin2_in_refs/res_info
 t/results/formats_encodings/char_us_ascii_latin1_in_refs
 t/results/formats_encodings/char_us_ascii_latin1_in_refs/res_html
 t/results/formats_encodings/char_us_ascii_latin1_in_refs/res_info
+t/results/formats_encodings/char_us_ascii_latin1_in_refs_no_translit_files
 t/results/formats_encodings/char_utf8_latin1_in_refs
 t/results/formats_encodings/char_utf8_latin1_in_refs/res_html
 t/results/formats_encodings/char_utf8_latin1_in_refs/res_info
@@ -376,6 +377,7 @@ t/results/html_tests/set_unit_file_name_filepath
 t/results/html_tests/set_unit_file_name_filepath/res_html
 t/results/html_tests/simple_only_special_spaces_node
 t/results/html_tests/simple_only_special_spaces_node/res_html
+t/results/html_tests/simple_only_special_spaces_node_no_translit_files
 t/results/html_tests/simple_only_special_spaces_node_test_split_section
 t/results/html_tests/simple_only_special_spaces_node_test_split_section/res_html
 t/results/html_tests/simplest_test_date_in_header
