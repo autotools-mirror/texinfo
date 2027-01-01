@@ -1762,25 +1762,6 @@ info_move_to_xref (WINDOW *window, int dir)
 
 void info_move_to_next_xref (WINDOW *, int count);
 
-/* Remove history entries from START inclusive to END exclusive.
-   Warning: be careful about removing the last history entry, as
-   info_set_node_of_window includes the currently displayed node in
-   the history. */
-static void
-cleanup_history (WINDOW *window, int start, int end)
-{
-  int i;
-  for (i = start; i < end; i++)
-    {
-      free_node (window->hist[i]->node);
-      free (window->hist[i]);
-    }
-  memmove (&window->hist[start], &window->hist[end],
-           (window->hist_index - end) * sizeof (WINDOW_STATE *));
-  window->hist_index -= end - start;
-  window->hist[window->hist_index] = 0;
-}
-
 DECLARE_INFO_COMMAND (info_move_to_prev_xref,
                       _("Move to the previous cross reference"))
 {
@@ -2833,10 +2814,21 @@ DECLARE_INFO_COMMAND (info_history_node,
                       _("Select the most recently selected node"))
 {
   if (window->hist_index > 1)
-    forget_node (window);
+    history_back (window);
   else
     info_error (_("No earlier node in history"));
 }
+
+
+DECLARE_INFO_COMMAND (info_history_forward,
+                      _("Go forward in window history"))
+{
+  if (window->hist_index < window->hist_front)
+    history_forward (window);
+  else
+    info_error (_("No later node in history"));
+}
+
 
 /* Read the name of a file and select the entire file. */
 DECLARE_INFO_COMMAND (info_view_file, _("Read the name of a file and select it"))

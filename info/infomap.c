@@ -188,7 +188,7 @@ static int default_emacs_like_info_keys[] =
   'b', NUL,                       A_info_beginning_of_node,
   'd', NUL,                       A_info_dir_node,
   'e', NUL,                       A_info_end_of_node,
-  'f', NUL,                       A_info_xref_item,
+  'f', NUL,                       A_info_xref_item, /* "follow" */
   'g', NUL,                       A_info_goto_node,
   'G', NUL,                       A_info_menu_sequence,
   'h', NUL,                       A_info_get_info_help_node,
@@ -199,7 +199,7 @@ static int default_emacs_like_info_keys[] =
   'n', NUL,                       A_info_next_node,
   'O', NUL,                       A_info_goto_invocation_node,
   'p', NUL,                       A_info_prev_node,
-  'r', NUL,                       A_info_xref_item,
+  'r', NUL,                       A_info_history_forward, /* "revisit" */
   'R', NUL,                       A_info_toggle_regexp,
   's', NUL,                       A_info_search,
   'S', NUL,                       A_info_search_case_sensitively,

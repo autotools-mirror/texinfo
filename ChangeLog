@@ -1,5 +1,49 @@
 2027-01-01  Gavin Smith <gavinsmith0123@gmail.com>
 
+	info: implement forward history
+
+	* info/window.h (WINDOW): Add extra field 'hist_front' in
+	addition to the others dealing with window history.  This means
+	that the node currently in the window is not necessarily the
+	last in the window history.
+
+	* info/session.c (clear_window_history_from_index): New
+	function for wiping the later node history for a window, to
+	be used when we are going to a new node in the window and the
+	later history is becoming invalid.
+	(info_set_node_of_window_fast): Call clear_window_history_from_index
+	and update 'hist_front'.
+	(forget_node_fast): Call clear_window_history_from_index instead
+	of just destroying the last history entry, as there may now be
+	several.  Any code still using forget_node or forget_node_fast
+	will lose the later window history.
+
+	* info/session.c (history_back, history_forward): New.  Only
+	change the node from the history displayed in the window, not
+	adding or removing entries from the history.
+
+	* info/session-cmd.c (info_history_node): Call history_back
+	instead of forget_node.
+	(info_history_forward): New user command.
+
+	* info/infomap.c (default_emacs_lis_info_keys): "r" is now
+	for history-forward, not xref-item.  This matches the key bindings
+	in Emacs Info mode.
+
+	* info/session-cmd.c, info/session.c (cleanup_history):
+	Move to session.c in order not to have code writing to window
+	history data structures in too many places.  Update the new
+	'hist_front' field appropriately.
+
+	* doc/info-stnd.texi (Selecting Xrefs) <xref-item>:
+	Remove documentation of "r" for this command.
+	* doc/info-stnd.texi (Node Commands): Document 'r'/history-forward.
+	* NEWS: update.
+
+	Suggestion from Aidan, bug-texinfo 2026-10-18.
+
+2027-01-01  Gavin Smith <gavinsmith0123@gmail.com>
+
 	* README-hacking: add note re year updates under man/.
 
 2027-01-01  Gavin Smith <gavinsmith0123@gmail.com>

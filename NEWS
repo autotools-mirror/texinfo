@@ -82,6 +82,8 @@ X.Y ()
   . Deprecate --align and --calign and make these options do nothing.
 
 * info
+  . typing 'r' now takes you forward in the history, to the node you just
+    left by typing 'l'.  this matches the behaviour of Emacs Info mode.
   . remove support for info files compressed with the "yabba" program.
 
 * texindex

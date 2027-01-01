@@ -884,6 +884,78 @@ put_node_in_window (WINDOW *win, NODE *node)
   win->flags |= W_UpdateWindow;
 }
 
+int
+history_back (WINDOW *win)
+{
+  int i = win->hist_index;
+  if (i == 0)
+    return 0;
+
+  i = --win->hist_index;
+
+  if (i == 0)
+    /* Window history is empty. */
+    win->node = 0;
+  else
+    {
+      put_node_in_window (win, win->hist[i - 1]->node);
+      win->point = win->hist[i - 1]->point;
+    }
+  return i;
+}
+
+int
+history_forward (WINDOW *win)
+{
+  int i = win->hist_index;
+  if (i == win->hist_front)
+    return 0;
+
+  i = ++win->hist_index;
+
+  put_node_in_window (win, win->hist[i - 1]->node);
+  win->point = win->hist[i - 1]->point;
+
+  return i;
+}
+
+/* Remove history entries from START inclusive to END exclusive.
+   Warning: be careful about removing the last history entry, as
+   info_set_node_of_window includes the currently displayed node in
+   the history. */
+void
+cleanup_history (WINDOW *window, int start, int end)
+{
+  int i;
+  for (i = start; i < end; i++)
+    {
+      free_node (window->hist[i]->node);
+      free (window->hist[i]);
+    }
+  memmove (&window->hist[start], &window->hist[end],
+           (window->hist_index - end) * sizeof (WINDOW_STATE *));
+  window->hist_index -= end - start;
+  window->hist_front -= end - start;
+  window->hist[window->hist_index] = 0;
+}
+
+/* Clear window history from INDEX onward. */
+static void
+clear_window_history_from_index (WINDOW *win, int index)
+{
+  int j;
+  for (j = index; j < win->hist_front; j++)
+    {
+      free_node (win->hist[j]->node);
+      free (win->hist[j]);
+      win->hist[j] = 0;
+    }
+
+  /* No going forward in history. */
+  win->hist_index = index;
+  win->hist_front = index;
+}
+
 /* Go back one in the node history. */
 int
 forget_node_fast (WINDOW *win)
@@ -892,11 +964,9 @@ forget_node_fast (WINDOW *win)
   if (i == 0)
     return 0;
 
-  free_node (win->hist[i - 1]->node);
-  free (win->hist[i - 1]);
-  win->hist[i - 1] = 0;
-  i = --win->hist_index;
+  clear_window_history_from_index (win, i - 1);
 
+  i = win->hist_index;
   if (i == 0)
     /* Window history is empty. */
     win->node = 0;
@@ -943,10 +1013,14 @@ forget_window_and_nodes (WINDOW *win)
 
 /* Like info_set_node_of_window, but only do enough so to extend the
    window history, avoiding calculating line starts. */
+/* TODO merge implementation with info_set_node_of_window. */
 void
 info_set_node_of_window_fast (WINDOW *win, NODE *node)
 {
   WINDOW_STATE *new;
+
+  /* Clear any future history. */
+  clear_window_history_from_index (win, win->hist_index);
 
   if (win->hist_index && win->hist[win->hist_index - 1]->node == win->node)
     {
@@ -960,6 +1034,7 @@ info_set_node_of_window_fast (WINDOW *win, NODE *node)
   new->pagetop = win->pagetop;
   new->point = win->point;
   add_pointer_to_array (new, win->hist_index, win->hist, win->hist_slots, 16);
+  win->hist_front = win->hist_index;
 }
 
 /* Set WINDOW to show NODE.  Remember the new window in our list of
@@ -969,6 +1044,10 @@ void
 info_set_node_of_window (WINDOW *win, NODE *node)
 {
   WINDOW_STATE *new;
+
+  /* Clear any later nodes in the window history that we might have gone forward
+     to. */
+  clear_window_history_from_index (win, win->hist_index);
 
   /* Remember the current values of pagetop and point if the remembered node
      is the same as the current one being displayed. */
@@ -988,6 +1067,7 @@ info_set_node_of_window (WINDOW *win, NODE *node)
   new->pagetop = win->pagetop;
   new->point = win->point;
   add_pointer_to_array (new, win->hist_index, win->hist, win->hist_slots, 16);
+  win->hist_front = win->hist_index;
 
   /* If doing auto-footnote display/undisplay, show the footnotes belonging
      to this window's node.  Don't do that if it is a footnote node itself. */

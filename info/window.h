@@ -99,7 +99,8 @@ typedef struct window_struct
 
   /* History of nodes visited in this window. */
   WINDOW_STATE **hist;  /* Nodes visited in this window, including current. */  
-  size_t hist_index;    /* Index where to add the next node. */
+  size_t hist_index;    /* One after position of current node. */
+  size_t hist_front;    /* One more than latest valid history entry. */
   size_t hist_slots;    /* Number of slots allocated to HIST. */
 } WINDOW;
 

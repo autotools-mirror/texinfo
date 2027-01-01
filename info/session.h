@@ -84,9 +84,12 @@ char *program_name_from_file_name (char *file_name);
    associated nodes. */
 void info_delete_window_internal (WINDOW *window);
 
+void cleanup_history (WINDOW *window, int start, int end);
 void forget_window_and_nodes (WINDOW *window);
 void forget_node (WINDOW *win);
 int forget_node_fast (WINDOW *win);
+int history_back (WINDOW *win);
+int history_forward (WINDOW *win);
 
 /* Tell Info that input is coming from the file FILENAME. */
 void info_set_input_from_file (char *filename);

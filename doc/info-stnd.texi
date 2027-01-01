@@ -625,19 +625,28 @@ structure; for example, the `Next' pointer in a section of a chapter
 takes you to the next section in the same chapter, while the `Up' pointer
 takes you to the higher-level node for the chapter as a whole.
 
-You can select a node that you have already viewed
-by using the @samp{l} command---this stands for ``last'':
+Info saves a history of the nodes viewed in the window during your session:
 
 @table @asis
 @item @kbd{l} (@code{history-node})
 @kindex l
 @findex history-node
 Move backwards through the history of visited nodes for this
-window.  The current node is discarded from the history.
+window.  (The @samp{l} stands for ``last''.)
 
 This is useful when you follow a reference to another node
 to read about a related issue, and would like then to resume
 reading at the same place where you started.
+
+@item @kbd{r} (@code{history-forward})
+@kindex r
+@findex history-forward
+Move forwards through the history of visited nodes for this
+window.  This means that Info returns to the node you were viewing
+before you typed @samp{l}.
+
+Navigating to other nodes after typing @samp{l} loses any ``forward
+history''; @samp{r} will do nothing in that case.
 @end table
 
 @noindent
@@ -1157,9 +1166,7 @@ This table lists the Info commands which operate on cross-references.
 
 @table @asis
 @item @kbd{f} (@code{xref-item})
-@itemx @kbd{r}
 @kindex f
-@kindex r
 @findex xref-item
 Reads the name of a note cross-reference in the echo area and selects
 its node.  Completion is available while reading the cross-reference
