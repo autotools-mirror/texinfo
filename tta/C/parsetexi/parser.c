@@ -821,8 +821,10 @@ merge_text (ELEMENT *current, const char *text, size_t len_text,
   /* Is there a non-whitespace character in the line? */
   if (leading_spaces < len_text)
     {
-      /* empty_line, ignorable_leading_space */
-      if (type_data[last_elt_type].flags & TF_leading_space)
+      /* leading spaces elements that can have spaces merged; also
+         to abort an empty line for empty_line */
+      if (last_elt_type == ET_empty_line
+          || last_elt_type == ET_ignorable_space)
         {
           if (leading_spaces)
             {
@@ -867,14 +869,16 @@ merge_text (ELEMENT *current, const char *text, size_t len_text,
              it cannot happen if a new paragraph is started */
                   goto new_text;
                 }
-              /* in that case, we can merge */
+              /* in that case, we can merge and have the spaces from both
+                 the empty_line and the new spaces at the beginning of the
+                 new element */
               last_element->type = ET_normal_text;
             }
           else
             {/* ignorable leading space, in general in paragraph begin context */
               if (in_begin_paragraph (current))
                 current = begin_paragraph (current);
-              /* we do not merge special types */
+              /* we do not merge ignorable leading space */
               goto new_text;
             }
         }
@@ -948,8 +952,9 @@ abort_empty_line (ELEMENT *current)
   ELEMENT *last_child = last_contents_child (current);
 
   if (last_child
-      /* empty_line, ignorable_leading_space */
-      && type_data[last_child->type].flags & TF_leading_space)
+      /* types that could be aborted */
+      && (last_child->type == ET_empty_line
+          || last_child->type == ET_ignorable_space))
     {
       do_abort_empty_line (current, last_child);
     }

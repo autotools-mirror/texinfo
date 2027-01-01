@@ -29,9 +29,8 @@ extern const TYPE_DATA type_data[];
 #define TF_text               0x0001
 #define TF_command            0x0002
 #define TF_container          0x0004
-#define TF_leading_space      0x0008
 /*
-#define TF_     0x0010
+#define TF_     0x0008
  */
 
 #endif

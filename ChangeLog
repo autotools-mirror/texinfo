@@ -1,5 +1,15 @@
 2027-01-01  Patrice Dumas  <pertusus@free.fr>
 
+	remove the leading_space type flag
+
+	* tta/C/parsetexi/parser.c (merge_text, abort_empty_line),
+	tta/perl/Texinfo/ParserNonXS.pm (_merge_text, _abort_empty_line),
+	tta/C/main/element_types.txt, tta/C/main/types_data.h: use the type
+	names instead of %leading_space_types or leading_space type flag.
+	Remove %leading_space_types and leading_space type flag.
+
+2027-01-01  Patrice Dumas  <pertusus@free.fr>
+
 	remove the ignorable_text type flag
 
 	* tta/perl/Texinfo/Reader.pm (read), tta/C/main/reader.c

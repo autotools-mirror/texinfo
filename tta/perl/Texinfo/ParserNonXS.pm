@@ -361,12 +361,6 @@ my @set_flag_index_char_ignore = (
    ['txiindexatsignignore', '@'],
 );
 
-# To keep in sync with XS main/element_types.txt leading_space flag
-my %leading_space_types;
-foreach my $type ('empty_line', 'ignorable_space') {
-  $leading_space_types{$type} = 1;
-}
-
 my %command_ignore_space_after;
 foreach my $command ('anchor', 'hyphenation', 'caption', 'namedanchor',
                      'shortcaption', 'sortas', 'seeentry', 'seealso') {
@@ -2562,7 +2556,10 @@ sub _merge_text($$$;$) {
       $leading_spaces = $1;
     }
     my $last_elt_type = $last_element->{'type'};
-    if (exists($leading_space_types{$last_elt_type})) {
+    # leading spaces elements that can have spaces merged; also
+    # to abort an empty line for empty_line
+    if ($last_elt_type eq 'empty_line'
+        or $last_elt_type eq 'ignorable_space') {
       if ($leading_spaces) {
         print STDERR "MERGE_TEXT ADD leading empty |$leading_spaces|"
                   ." to $last_elt_type\n"
@@ -3308,7 +3305,7 @@ sub _abort_empty_line($$) {
   if (exists($current->{'contents'})) {
     my $last_element = $current->{'contents'}->[-1];
     my $type = $last_element->{'type'};
-    if (exists($leading_space_types{$type})) {
+    if ($type eq 'empty_line' or $type eq 'ignorable_space') {
       if ($self->{'conf'}->{'DEBUG'}) {
         print STDERR "ABORT EMPTY in "
            .Texinfo::Common::debug_print_element($current)
@@ -6768,7 +6765,7 @@ sub _handle_open_brace($$$$) {
 
       _push_context($self, 'ct_base', $command);
 
-      # It is important to have a leading_space_types text element
+      # It is important to have a leading space type text element
       # here, even if empty, such that a paragraph is started in
       # merge_text (in most cases this role is played by an empty_line).
       my $spaces_e

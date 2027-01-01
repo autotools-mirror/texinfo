@@ -24,12 +24,6 @@
 #          it is in general better to test if cmd is != 0/CM_NONE
 # container: other element
 
-# Flags for text elements:
-#  leading_space: text elements with spaces possibly appearing before actual
-#                 text.  To keep in sync with Perl parser %leading_space_types.
-#  ignorable_text: used in reader to determine the token category.
-
-
 # Types for @-commands
 index_entry_command                  command    index_entry_command
 definfoenclose_command               command    definfoenclose_command
@@ -38,7 +32,7 @@ normal_command                       command
 
 
 # Text elements types
-empty_line                                text,leading_space
+empty_line                                text
 # macro body, ignored inline and block arg, lineraw command arg, verb,
 # macro and linemacro definition and call arguments texts
 raw                                       text
@@ -60,7 +54,7 @@ untranslated                              text
 # @-command without argument with spaces skipped after the @-command,
 # after a closing brace for commands with ignorable spaces after closing brace
 # and spaces after command name before argument or braces.
-ignorable_space                           text,leading_space
+ignorable_space                           text
 ignorable_delimiter                       text
 
 # Used internally
