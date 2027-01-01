@@ -10,13 +10,14 @@ find_missed () {
     -name .git -prune -o \
     -wholename ./tta/maintain/lib -prune -o \
     -name test -prune -o \
-    -name "test-infodir" -prune -o \
     -name "gnulib" -prune -o \
     -name "po" -prune -o \
     -name "po_document" -prune -o \
     -name "build-aux" -prune -o \
     -name "contrib" -prune -o \
+    -wholename "./doc/translations" -prune -o \
     -wholename "./js/node_modules" -prune -o \
+    -wholename "./js/examples" -prune -o \
     -wholename "./tta/perl/t/results" -prune -o \
     -wholename "./tta/tests/*/{res,out}_*" -prune -o \
     -type f \
@@ -35,9 +36,7 @@ find_missed () {
     -not -wholename "./doc/texinfo-ja.tex" \
     -not -wholename "./doc/texinfo-zh.tex" \
     -not -wholename "./doc/short-sample-*.texi" \
-    -not -wholename "./doc/refcard/txirefcard.tex" \
     -not -wholename "./doc/texi2oldapi.texi" \
-    -not -wholename "./texindex/ti.texi" \
     -not -name "ChangeLog.*" \
     -not -name "COPYING" \
     -not -name "fdl.texi" \

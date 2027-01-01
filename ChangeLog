@@ -1,5 +1,19 @@
 2027-01-01  Gavin Smith <gavinsmith0123@gmail.com>
 
+	copyright years 2027
+	
+	* grand-replace.sh: update
+	* README-hacking: minor edit
+
+	* install-info/install-info.c (main),
+	* tta/C/texi2any.c (main),
+	* info/info.c (main),
+	* tta/perl/texi2any.pl,
+	* texindex/texindex.awk:
+	update version message year.
+
+2027-01-01  Gavin Smith <gavinsmith0123@gmail.com>
+
 	* README-hacking: add note re updating Makefile.am and configure.ac
 	for new copyright years.
 

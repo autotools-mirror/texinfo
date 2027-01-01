@@ -255,7 +255,7 @@ function version()
 {
 	print "texindex (GNU texinfo)", Texindex_version
 	print ""
-	printf _"Copyright (C) %s Free Software Foundation, Inc.\n", "2026"
+	printf _"Copyright (C) %s Free Software Foundation, Inc.\n", "2027"
 	print _"License GPLv3+: GNU GPL version 3 or later <https://gnu.org/licenses/gpl.html>"
 	print _"This is free software: you are free to change and redistribute it."
 	print _"There is NO WARRANTY, to the extent permitted by law."
