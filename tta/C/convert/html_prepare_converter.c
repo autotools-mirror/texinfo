@@ -2482,7 +2482,6 @@ typedef struct TYPE_INTERNAL_CONVERSION {
 static const TYPE_INTERNAL_CONVERSION types_internal_conversion_table[] = {
   {ET_paragraph, &html_convert_paragraph_type},
   {ET_preformatted, &html_convert_preformatted_type},
-  {ET_balanced_braces, &html_convert_balanced_braces_type},
   {ET_index_entry_command, &html_convert_index_entry_command_type},
   {ET_definfoenclose_command, &html_convert_definfoenclose_type},
   {ET_untranslated_def_line_arg,

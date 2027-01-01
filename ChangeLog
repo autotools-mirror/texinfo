@@ -1,3 +1,11 @@
+2027-01-01  Patrice Dumas  <pertusus@free.fr>
+
+	remove specific balanced_braces type conversion in HTML
+
+	* tta/C/convert/format_html.c, tta/perl/Texinfo/Convert/HTML.pm:
+	remove _convert_balanced_braces_type, the default formatting of
+	unknown container can handle it.
+
 2027-01-01  Gavin Smith <gavinsmith0123@gmail.com>
 
 	info: implement forward history

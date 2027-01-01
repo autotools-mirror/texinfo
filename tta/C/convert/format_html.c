@@ -12544,16 +12544,6 @@ html_convert_preformatted_type (CONVERTER *self, const enum element_type type,
 }
 
 void
-html_convert_balanced_braces_type (CONVERTER *self,
-                                   const enum element_type type,
-                                   const ELEMENT *element, const char *content,
-                                   TEXT *result)
-{
-  if (content)
-    text_append (result, content);
-}
-
-void
 html_convert_index_entry_command_type (CONVERTER *self,
                                        const enum element_type type,
                                        const ELEMENT *element,
