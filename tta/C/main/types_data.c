@@ -46,7 +46,6 @@ const TYPE_DATA type_data[] = {
 {"multitable_head", TF_container, CM_NONE},
 {"multitable_body", TF_container, CM_NONE},
 {"row", TF_container, CM_NONE},
-{"balanced_braces", TF_container, CM_NONE},
 {"bracketed_arg", TF_container, CM_NONE},
 {"def_line_arg", TF_container, CM_NONE},
 {"untranslated_def_line_arg", TF_container, CM_NONE},

@@ -129,6 +129,7 @@ extern enum kbd_enum global_kbdinputstyle;
 int register_global_command (ELEMENT *current, enum command_id cmd_in);
 
 extern COUNTER count_remaining_args, count_items, count_cells;
+extern COUNTER count_balanced_braces;
 void reset_parser_counters (void);
 
 /* In multitable.c */

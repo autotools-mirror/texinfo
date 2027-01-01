@@ -35,7 +35,7 @@ $result_tree_text{'anchor_in_math'} = '*document_root C2
      {ignorable_delimiter:}}
    {normal_text: and after.\\n}
   {empty_line:\\n}
-  *normal_command@displaymath C11 l5
+  *normal_command@displaymath C8 l5
    *arguments_line C1
     *argument C1
      {ignorable_space:\\n}
@@ -47,12 +47,7 @@ $result_tree_text{'anchor_in_math'} = '*document_root C2
      {normal_text:equal point}
      {ignorable_delimiter:}}
    {ignorable_space: }
-   {normal_text:\\frac}
-   *balanced_braces C1 l6
-    {normal_text:{a}}
-   *balanced_braces C1 l6
-    {normal_text:{b}}
-   {normal_text: }
+   {normal_text:\\frac{a}{b} }
    *normal_command@anchor C1 l6
    |target_identifier:{displm-point}
     *argument C3

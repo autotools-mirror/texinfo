@@ -13,13 +13,9 @@ $result_tree_text{'math_bracketed_inside_not_closed'} = '*document_root C1
   *preamble
   *paragraph C1
    *normal_command@math C1 l1
-    *argument C4
+    *argument C2
      {ignorable_delimiter:{}
-     *balanced_braces C1 l1
-      {normal_text:{x^i}}
-     {normal_text:\\over}
-     *balanced_braces C1 l1
-      {normal_text:{\\tan}}
+     {normal_text:{x^i}\\over{\\tan}}
 ';
 
 

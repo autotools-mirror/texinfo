@@ -14,14 +14,9 @@ $result_tree_text{'math'} = '*document_root C1
   *paragraph C3
    {normal_text:Simple math\\n}
    *normal_command@math C1 l2
-    *argument C6
+    *argument C3
      {ignorable_delimiter:{}
-     {normal_text:--}
-     *balanced_braces C1 l2
-      {normal_text:{x^i}}
-     {normal_text:\\over}
-     *balanced_braces C1 l2
-      {normal_text:{\\tan y}}
+     {normal_text:--{x^i}\\over{\\tan y}}
      {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -55,30 +50,18 @@ $result_tree_text{'math'} = '*document_root C1
   *paragraph C3
    {normal_text:Complex\\n}
    *normal_command@math C1 l8
-    *argument C10
+    *argument C8
      {ignorable_delimiter:{}
      {ignorable_space: }
-     {normal_text:\\underline}
-     *balanced_braces C3 l8
-      {normal_text:{}
-      *normal_command@code C1 l8
-       *argument C4
-        {ignorable_delimiter:{}
-        {normal_text:math \\hbox}
-        *balanced_braces C1 l8
-         {normal_text:{ code }}
-        {ignorable_delimiter:}}
-      {normal_text:}}
-     {normal_text: }
+     {normal_text:\\underline{}
+     *normal_command@code C1 l8
+      *argument C3
+       {ignorable_delimiter:{}
+       {normal_text:math \\hbox{ code }}
+       {ignorable_delimiter:}}
+     {normal_text:} }
      *normal_command@\\
-     {normal_text:i \\sum_}
-     *balanced_braces C1 l8
-      {normal_text:{i}}
-     *balanced_braces C3 l8
-      {normal_text:{\\underline}
-      *balanced_braces C1 l8
-       {normal_text:{f}}
-      {normal_text:}}
+     {normal_text:i \\sum_{i}{\\underline{f}}}
      {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}

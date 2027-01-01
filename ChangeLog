@@ -1,5 +1,28 @@
 2027-01-01  Patrice Dumas  <pertusus@free.fr>
 
+	use a counter instead of an element for balanced braces in math/raw
+
+	* tta/C/parsetexi/parser.c (count_balanced_braces)
+	(reset_parser_counters), tta/C/main/element_types.txt,
+	tta/C/parsetexi/close.c (close_current), tta/C/parsetexi/separator.c
+	(handle_open_brace, handle_close_brace): instead of an element for
+	balanced braces, add a counter to count balanced braces in an argument
+	element.  Push/create in handle_open_brace, decrease/pop in
+	handle_close_brace.  Do not output an error message for misplaced {,
+	as there is already a message for missing closing brace that is equaly
+	relevant.  Remove the balanced_braces type.
+
+	* tta/perl/Texinfo/ParserNonXS.pm (handle_open_brace)
+	(handle_close_brace, _close_current): instead of an element for
+	balanced braces add a 'balanced_braces' field for an opening brace in
+	an element in math/rawpreformatted/inlineraw, or increase an existing
+	counter.  Decrease/remove 'balanced_braces' when encountering a
+	closing brace.  Do not output an error message for misplaced {, as
+	there is already a message for missing closing brace that is equaly
+	relevant.
+
+2027-01-01  Patrice Dumas  <pertusus@free.fr>
+
 	remove specific balanced_braces type conversion in HTML
 
 	* tta/C/convert/format_html.c, tta/perl/Texinfo/Convert/HTML.pm:

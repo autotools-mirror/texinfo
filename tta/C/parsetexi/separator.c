@@ -200,15 +200,19 @@ handle_open_brace (ELEMENT *current, const char **line_inout)
            || current_context () == ct_rawpreformatted
            || current_context () == ct_inlineraw)
     {
-      ELEMENT *b = new_element (ET_balanced_braces);
-      ELEMENT *open_brace = new_text_element (ET_normal_text);
       abort_empty_line (current);
-      b->e.c->source_info = current_source_info;
-      add_to_element_contents (current, b);
-      current = b;
-      text_append (open_brace->e.text, "{");
-      add_to_contents_as_array (current, open_brace);
-      debug ("C|BALANCED BRACES in math/rawpreformatted/inlineraw");
+      if (counter_value (&count_balanced_braces, current) != -1)
+        {
+          counter_inc (&count_balanced_braces);
+          debug ("C|BALANCED BRACES %d\n",
+                 counter_value (&count_balanced_braces, current));
+        }
+      else
+        {
+          counter_push (&count_balanced_braces, current, 1);
+          debug ("C|NEW BALANCED BRACES in math/rawpreformatted/inlineraw");
+        }
+      current = merge_text (current, "{", 1, 0);
     }
   else
     {
@@ -262,11 +266,21 @@ handle_close_brace (ELEMENT *current, const char **line_inout)
       current = close_container (current);
     }
 
-  if (current->type == ET_balanced_braces)
+  if (counter_value (&count_balanced_braces, current) != -1)
     {/* balanced_braces happens in non paragraph context only, so merge_text
         should not change current */
       current = merge_text (current, "}", 1, 0);
-      current = current->e.c->parent;
+      counter_dec (&count_balanced_braces);
+      if (counter_value (&count_balanced_braces, current) == 0)
+        {
+          counter_pop (&count_balanced_braces);
+          debug ("C|REMOVE BALANCED BRACES");
+        }
+      else
+        {
+          debug ("C|ONE LESS BALANCED BRACES %d",
+                 counter_value (&count_balanced_braces, current));
+        }
     }
   else if (current->type == ET_bracketed_arg)
     {

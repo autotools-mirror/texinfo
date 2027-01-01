@@ -2419,18 +2419,12 @@ sub _close_current($$$;$$) {
       _command_error($self, $current, __("misplaced {"));
       _isolate_leading_trailing($self, $current);
       $current = $current->{'parent'};
-    } elsif ($current->{'type'} eq 'balanced_braces') {
-      # unclosed braces in contexts accepting lone braces
-      _command_error($self, $current, __("misplaced {"));
-      # We prefer adding an element to merging because we may
-      # be at the end of the document after an empty line we
-      # do not want to modify
-      #$current = _merge_text($self, $current, '}');
-      my $close_brace
-       = Texinfo::TreeElement::new({'text' => '}', 'type' => 'normal_text'});
-      push @{$current->{'contents'}}, $close_brace;
-      $current = $current->{'parent'};
     } elsif ($current->{'type'} eq 'argument') {
+      if (exists($current->{'balanced_braces'})) {
+        # missing closing brace.  No additional message, a message
+        # about erroneous closing should already have been output
+        delete($current->{'balanced_braces'});
+      }
       my $command = _argument_command($current);
       my $cmdname = $command->{'cmdname'};
       if (exists($block_commands{$cmdname})) {
@@ -6820,18 +6814,16 @@ sub _handle_open_brace($$$$) {
            or _top_context($self) eq 'ct_rawpreformatted'
            or _top_context($self) eq 'ct_inlineraw') {
     _abort_empty_line($self, $current);
-    my $balanced_braces
-      = Texinfo::TreeElement::new({'type' => 'balanced_braces',
-                                   'contents' => [],
-                                   'parent' => $current,
-                                   'source_info' => {%{$source_info}}});
-    push @{$current->{'contents'}}, $balanced_braces;
-    $current = $balanced_braces;
-    my $open_brace
-      = Texinfo::TreeElement::new({'text' => '{', 'type' => 'normal_text'});#}
-    push @{$current->{'contents'}}, $open_brace;
-    print STDERR "BALANCED BRACES in math/rawpreformatted/inlineraw\n"
-       if ($self->{'conf'}->{'DEBUG'});
+    if (exists($current->{'balanced_braces'})) {
+      $current->{'balanced_braces'} += 1;
+      print STDERR "BALANCED BRACES $current->{'balanced_braces'}\n"
+         if ($self->{'conf'}->{'DEBUG'});
+    } else {
+      $current->{'balanced_braces'} = 1;
+      print STDERR "NEW BALANCED BRACES in math/rawpreformatted/inlineraw\n"
+         if ($self->{'conf'}->{'DEBUG'});
+    }
+    $current = _merge_text($self, $current, '{');
   } else {
     _line_error($self, sprintf(__("misplaced {")), $source_info); #}
   }
@@ -6860,11 +6852,18 @@ sub _handle_close_brace($$$) {
     $current = _close_container($self, $current, $source_info);
   }
 
-  if ($current->{'type'} eq 'balanced_braces') {
+  if (exists($current->{'balanced_braces'})) {
     # balanced_braces happens in non paragraph context only, so merge_text
     # should not change $current
     $current = _merge_text($self, $current, '}');
-    $current = $current->{'parent'};
+    $current->{'balanced_braces'} -= 1;
+    if (!$current->{'balanced_braces'}) {
+      delete($current->{'balanced_braces'});
+      print STDERR "REMOVE BALANCED BRACES\n"
+         if ($self->{'conf'}->{'DEBUG'});
+    } elsif ($self->{'conf'}->{'DEBUG'}) {
+      print STDERR "ONE LESS BALANCED BRACES $current->{'balanced_braces'}\n"
+    }
   } elsif ($current->{'type'} eq 'bracketed_arg') {
     _abort_empty_line($self, $current);
     $current = $current->{'parent'};

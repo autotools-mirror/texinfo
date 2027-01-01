@@ -16,13 +16,11 @@ $result_tree_text{'section_in_math'} = '*document_root C3
   *paragraph C2
    {normal_text:Some }
    *normal_command@math C1 l2
-    *argument C3
+    *argument C4
      {ignorable_delimiter:{}
-     {normal_text:aa }
-     *balanced_braces C3 l2
-      {normal_text:{x^2\\n}
-      {empty_line:\\n}
-      {normal_text:}}
+     {normal_text:aa {x^2}
+     {ignorable_space:\\n}
+     {empty_line:\\n}
  *normal_command@section C3 l4 {sec1}
  |section_heading_number:{1}
  |section_level:{2}
@@ -59,7 +57,7 @@ $result_tree_text{'section_in_math'} = '*document_root C3
 $result_texis{'section_in_math'} = '
 Some @math{aa {x^2
 
-}@section sec1
+@section sec1
 
 More @math{ in math
 
@@ -68,8 +66,7 @@ More @math{ in math
 
 
 $result_texts{'section_in_math'} = 'Some aa {x^2
-
-}1 sec1
+1 sec1
 ======
 
 More in math
@@ -79,9 +76,6 @@ More in math
 
 $result_errors{'section_in_math'} = '* W l4|@section should not appear anywhere inside @math
  warning: @section should not appear anywhere inside @math
-
-* E l2|misplaced {
- misplaced {
 
 * E l2|@section seen before @math closing brace
  @section seen before @math closing brace

@@ -15,12 +15,9 @@ $result_tree_text{'empty_line_in_braces_in_math'} = '*document_root C1
    *normal_command@math C1 l1
     *argument C5
      {ignorable_delimiter:{}
-     {normal_text:a}
-     *balanced_braces C3 l1
-      {normal_text:{bb\\n}
-      {empty_line:\\n}
-      {normal_text:c}}
-     {normal_text:d}
+     {normal_text:a{bb\\n}
+     {empty_line:\\n}
+     {normal_text:c}d}
      {ignorable_delimiter:}}
 ';
 

@@ -255,27 +255,17 @@ $result_tree_text{'documentation_examples'} = '*document_root C11
      {normal_text:display}
      {ignorable_space:\\n}
   {empty_line:\\n}
-  *normal_command@displaymath C9 l33
+  *normal_command@displaymath C5 l33
    *arguments_line C1
     *argument C1
      {ignorable_space:\\n}
-   {normal_text:\\frac}
-   *balanced_braces C1 l34
-    {normal_text:{h}}
-   *balanced_braces C3 l34
-    {normal_text:{j}
-    *normal_command@sup C1 l34
-     *argument C3
-      {ignorable_delimiter:{}
-      {normal_text:2}
-      {ignorable_delimiter:}}
-    {normal_text:}}
-   {normal_text: \\dv[n]}
-   *balanced_braces C1 l34
-    {normal_text:{f}}
-   *balanced_braces C1 l34
-    {normal_text:{x}}
-   {normal_text:\\n}
+   {normal_text:\\frac{h}{j}
+   *normal_command@sup C1 l34
+    *argument C3
+     {ignorable_delimiter:{}
+     {normal_text:2}
+     {ignorable_delimiter:}}
+   {normal_text:} \\dv[n]{f}{x}\\n}
    *normal_command@end C1 l35
    |text_arg:{displaymath}
     *argument C3

@@ -76,19 +76,13 @@ $result_tree_text{'inline'} = '*document_root C1
      *normal_command@math C1 l7
       *argument C5
        {ignorable_delimiter:{}
-       {normal_text:\\frac}
-       *balanced_braces C3 l7
-        {normal_text:{a < b }
-        *normal_command@code C1 l7
-         *argument C4
-          {ignorable_delimiter:{}
-          {normal_text:tex \\hbox}
-          *balanced_braces C1 l7
-           {normal_text:{ code }}
-          {ignorable_delimiter:}}
-        {normal_text:}}
-       *balanced_braces C1 l7
-        {normal_text:{b}}
+       {normal_text:\\frac{a < b }
+       *normal_command@code C1 l7
+        *argument C3
+         {ignorable_delimiter:{}
+         {normal_text:tex \\hbox{ code }}
+         {ignorable_delimiter:}}
+       {normal_text:}{b}}
        {ignorable_delimiter:}}
      {normal_text: ``}
      {ignorable_delimiter:}}
@@ -152,23 +146,16 @@ $result_tree_text{'inline'} = '*document_root C1
     *argument C2
      {ignorable_delimiter:{}
      {normal_text:latex}
-    *argument C7
+    *argument C6
      {ignorable_delimiter:,}
      {ignorable_space: }
-     {normal_text:raw $\\frac}
-     *balanced_braces C3 l15
-      {normal_text:{a < b }
-      *normal_command@code C1 l15
-       *argument C4
-        {ignorable_delimiter:{}
-        {normal_text:tex \\hbox}
-        *balanced_braces C1 l15
-         {normal_text:{ code }}
-        {ignorable_delimiter:}}
-      {normal_text:}}
-     *balanced_braces C1 l15
-      {normal_text:{b}}
-     {normal_text:$ ``}
+     {normal_text:raw $\\frac{a < b }
+     *normal_command@code C1 l15
+      *argument C3
+       {ignorable_delimiter:{}
+       {normal_text:tex \\hbox{ code }}
+       {ignorable_delimiter:}}
+     {normal_text:}{b}$ ``}
      {ignorable_delimiter:}}
    {normal_text:\\n}
 ';

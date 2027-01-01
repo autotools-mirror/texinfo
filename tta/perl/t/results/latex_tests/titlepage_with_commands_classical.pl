@@ -76,16 +76,11 @@ $result_tree_text{'titlepage_with_commands_classical'} = '*document_root C5
         {empty_line:\\n}
         *paragraph C1
          {normal_text:Something about the life. \\n}
-        *normal_command@displaymath C6 l14
+        *normal_command@displaymath C3 l14
          *arguments_line C1
           *argument C1
            {ignorable_space:\\n}
-         {normal_text:\\frac}
-         *balanced_braces C1 l15
-          {normal_text:{a}}
-         *balanced_braces C1 l15
-          {normal_text:{b}}
-         {normal_text:\\n}
+         {normal_text:\\frac{a}{b}\\n}
          *normal_command@end C1 l16
          |text_arg:{displaymath}
           *argument C3

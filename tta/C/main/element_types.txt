@@ -102,7 +102,6 @@ multitable_head                            container
 multitable_body                            container
 row                                        container
 
-balanced_braces                            container
 bracketed_arg                              container
 
 # container of definition line argument content

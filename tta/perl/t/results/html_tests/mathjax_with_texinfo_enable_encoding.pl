@@ -19,16 +19,12 @@ $result_tree_text{'mathjax_with_texinfo_enable_encoding'} = '*document_root C1
    *normal_command@sup C1 l2
     *argument C5
      {ignorable_delimiter:{}
-     {normal_text:b - \\frac}
-     *balanced_braces C1 l2
-      {normal_text:{\\xi}}
-     *balanced_braces C3 l2
-      {normal_text:{phi }
-      *normal_command@copyright C1 l2
-       *argument C2
-        {ignorable_delimiter:{}
-        {ignorable_delimiter:}}
-      {normal_text:}}
+     {normal_text:b - \\frac{\\xi}{phi }
+     *normal_command@copyright C1 l2
+      *argument C2
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
+     {normal_text:}}
      {ignorable_delimiter:}}
    {normal_text: }
    *normal_command@dotless C1 l2

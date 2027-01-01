@@ -11,17 +11,11 @@ use Encode;
 $result_tree_text{'displaymath'} = '*document_root C1
  *before_node_section C6
   *preamble
-  *normal_command@displaymath C7 l1
+  *normal_command@displaymath C3 l1
    *arguments_line C1
     *argument C1
      {ignorable_space:\\n}
-   {normal_text:\\int_D (}
-   *balanced_braces C1 l2
-    {normal_text:{\\nabla\\cdot}}
-   {normal_text: F)dV=\\int_}
-   *balanced_braces C1 l2
-    {normal_text:{\\partial D}}
-   {normal_text: F\\cdot ndS\\n}
+   {normal_text:\\int_D ({\\nabla\\cdot} F)dV=\\int_{\\partial D} F\\cdot ndS\\n}
    *normal_command@end C1 l3
    |text_arg:{displaymath}
     *argument C3
@@ -31,17 +25,11 @@ $result_tree_text{'displaymath'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C1
    {normal_text:before\\n}
-  *normal_command@displaymath C7 l6
+  *normal_command@displaymath C3 l6
    *arguments_line C1
     *argument C1
      {ignorable_space:\\n}
-   {normal_text:\\int_D (}
-   *balanced_braces C1 l7
-    {normal_text:{\\nabla\\cdot}}
-   {normal_text: F)dV=\\int_}
-   *balanced_braces C1 l7
-    {normal_text:{\\partial D}}
-   {normal_text: F\\cdot ndS\\n}
+   {normal_text:\\int_D ({\\nabla\\cdot} F)dV=\\int_{\\partial D} F\\cdot ndS\\n}
    *normal_command@end C1 l8
    |text_arg:{displaymath}
     *argument C3

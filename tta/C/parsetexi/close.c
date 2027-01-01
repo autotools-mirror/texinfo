@@ -501,23 +501,10 @@ close_current (ELEMENT *current,
     }
   else if (current->type != ET_NONE)
     {
-      ELEMENT *close_brace;
-
       debug ("C|CLOSING type %s", type_data[current->type].name);
 
       switch (current->type)
         {
-        case ET_balanced_braces:
-          close_brace = new_text_element (ET_normal_text);
-          command_error (current, "misplaced {");
-          /* We prefer adding an element to merging because we may
-             be at the end of the document after an empty line we
-             do not want to modify */
-          /* current = merge_text (current, "}", 0); */
-          text_append_n (close_brace->e.text, "}", 1);
-          add_to_contents_as_array (current, close_brace);
-          current = current->e.c->parent;
-          break;
         case ET_bracketed_arg:
           command_error (current, "misplaced {");
           isolate_leading_trailing (current, 0);
@@ -525,6 +512,10 @@ close_current (ELEMENT *current,
           break;
         case ET_argument:
           {
+            if (counter_value (&count_balanced_braces, current) != -1)
+              /* missing closing brace.  No additional message, a message
+                 about erroneous closing should already have been output */
+              counter_pop (&count_balanced_braces);
             const ELEMENT *command = argument_command (current);
             enum command_id cmd = command->e.c->cmd;
             if (parsed_command_data(cmd).flags & CF_block)

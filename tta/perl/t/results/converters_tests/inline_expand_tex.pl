@@ -122,18 +122,13 @@ $result_tree_text{'inline_expand_tex'} = '*document_root C1
     *argument C6
      {ignorable_delimiter:,}
      {ignorable_space: }
-     {normal_text:raw $\\underline}
-     *balanced_braces C3 l14
-      {normal_text:{a < b }
-      *normal_command@code C1 l14
-       *argument C4
-        {ignorable_delimiter:{}
-        {normal_text:tex \\hbox}
-        *balanced_braces C1 l14
-         {normal_text:{ code }}
-        {ignorable_delimiter:}}
-      {normal_text:}}
-     {normal_text:$ ``}
+     {normal_text:raw $\\underline{a < b }
+     *normal_command@code C1 l14
+      *argument C3
+       {ignorable_delimiter:{}
+       {normal_text:tex \\hbox{ code }}
+       {ignorable_delimiter:}}
+     {normal_text:}$ ``}
      {ignorable_delimiter:}}
    {normal_text:\\n}
    *normal_command@inlineraw C2 l15

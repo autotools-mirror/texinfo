@@ -268,6 +268,7 @@ static COMMAND_STACK macro_block_stack;
 COUNTER count_remaining_args;
 COUNTER count_items;
 COUNTER count_cells;
+COUNTER count_balanced_braces;
 
 void
 reset_parser_counters (void)
@@ -275,6 +276,7 @@ reset_parser_counters (void)
   counter_reset (&count_remaining_args, "count_remaining_args");
   counter_reset (&count_items, "count_items");
   counter_reset (&count_cells, "count_cells");
+  counter_reset (&count_balanced_braces, "count_balanced_braces");
 }
 
 

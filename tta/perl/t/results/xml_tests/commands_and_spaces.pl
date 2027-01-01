@@ -312,12 +312,10 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
   *paragraph C3
    {normal_text:Math }
    *normal_command@math C1 l58
-    *argument C6
+    *argument C5
      {ignorable_delimiter:{}
      {ignorable_space: }
-     {normal_text:\\underline}
-     *balanced_braces C1 l58
-      {normal_text:{ a, b}}
+     {normal_text:\\underline{ a, b}}
      {ignorable_space: }
      {ignorable_delimiter:}}
    {normal_text:.\\n}

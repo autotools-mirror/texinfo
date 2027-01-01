@@ -13,26 +13,19 @@ $result_tree_text{'math_bracketed_not_closed'} = '*document_root C1
   *preamble
   *paragraph C1
    *normal_command@math C1 l1
-    *argument C4
+    *argument C3
      {ignorable_delimiter:{}
-     *balanced_braces C1 l1
-      {normal_text:{x^i}}
-     {normal_text:\\over}
-     *balanced_braces C2 l1
-      {normal_text:{\\tan }
-      {normal_text:}}
+     {normal_text:{x^i}\\over{\\tan}
+     {ignorable_space: }
 ';
 
 
-$result_texis{'math_bracketed_not_closed'} = '@math{{x^i}\\over{\\tan }';
+$result_texis{'math_bracketed_not_closed'} = '@math{{x^i}\\over{\\tan ';
 
 
-$result_texts{'math_bracketed_not_closed'} = '{x^i}\\over{\\tan }';
+$result_texts{'math_bracketed_not_closed'} = '{x^i}\\over{\\tan';
 
-$result_errors{'math_bracketed_not_closed'} = '* E l1|misplaced {
- misplaced {
-
-* E l1|@math missing closing brace
+$result_errors{'math_bracketed_not_closed'} = '* E l1|@math missing closing brace
  @math missing closing brace
 
 ';
