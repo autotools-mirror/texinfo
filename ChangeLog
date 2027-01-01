@@ -1,5 +1,22 @@
 2027-01-01  Gavin Smith <gavinsmith0123@gmail.com>
 
+	Remove support for "yabba" compression
+	
+	* info/filesys.c (compress_suffixes): Remove .Y with "unyabba"
+	program.
+	* doc/info-stnd.texi (Invoking Info), TODO: update.
+
+	There's very little information online about this format.
+	It appears to have been a format/program by Daniel Bernstein
+	from around 1991, that never caught on.  It appears to have been
+	posted to the comp.sources.unix newsgroup as part of a package
+	called "yabbawhap".(*)  Possibly people in the GNU project were
+	considering it as a replacement for the Unix compress program.
+
+	(*) https://www.tuhs.org/Usenet/comp.sources.unix/1991-March/006338.html
+
+2027-01-01  Gavin Smith <gavinsmith0123@gmail.com>
+
 	* info/nodemenu.c (format_node_info): declare NODE argument as const.
 
 2027-01-01  Patrice Dumas  <pertusus@free.fr>

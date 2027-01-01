@@ -155,9 +155,9 @@ with the file extensions @file{.info}, @file{-info}, and @file{.inf}.
 For each of these known extensions, if a regular file is not found,
 Info looks for a compressed file.@footnote{Info supports files
 compressed with @code{gzip}, @code{xz}, @code{bzip2}, @code{lzip},
-@code{lzma}, @code{compress} and @code{yabba} programs, assumed
-to have extensions @file{.z}, @file{.gz}, @file{.xz}, @file{.bz2},
-@file{.lz}, @file{.lzma}, @file{.Z}, and @file{.Y} respectively.
+@code{lzma}, and @code{compress} programs, assumed to have extensions
+@file{.z}, @file{.gz}, @file{.xz}, @file{.bz2}, @file{.lz}, @file{.lzma},
+and @file{.Z} respectively.
 
 On MS-DOS, Info allows for the Info
 extension, such as @code{.inf}, and the short compressed file extensions,

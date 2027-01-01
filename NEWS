@@ -81,6 +81,9 @@ X.Y ()
 * install-info
   . Deprecate --align and --calign and make these options do nothing.
 
+* info
+  . remove support for info files compressed with the "yabba" program.
+
 * texindex
   . texindex is now a plain awk program, based on the awk output from
     the prevous "literate programming" implemention with TexiWeb Jr.
