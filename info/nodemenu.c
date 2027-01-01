@@ -46,7 +46,7 @@ nodemenu_format_info (void)
 * (dir)Top::                        40      589    /usr/gnu/info/dir
 */
 static char *
-format_node_info (NODE *node)
+format_node_info (const NODE *node)
 {
   register int i;
   char *containing_file;
@@ -126,7 +126,7 @@ get_visited_nodes (void)
     {
       for (i = 0; i < info_win->hist_index; i++)
         {
-          NODE *history_node = info_win->hist[i]->node;
+          const NODE *history_node = info_win->hist[i]->node;
 
           /* We skip mentioning "*Node Menu*" nodes. */
           if (strcmp (history_node->nodename, nodemenu_nodename) == 0)

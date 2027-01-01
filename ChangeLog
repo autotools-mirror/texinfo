@@ -1,3 +1,7 @@
+2027-01-01  Gavin Smith <gavinsmith0123@gmail.com>
+
+	* info/nodemenu.c (format_node_info): declare NODE argument as const.
+
 2027-01-01  Patrice Dumas  <pertusus@free.fr>
 
 	* tta/C/convert/convert_to_plaintext.c
