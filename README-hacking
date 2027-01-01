@@ -266,6 +266,9 @@ they edit a file for the first time in a new year.
 In a new year, run "make grand-replace" from the top level.  Check changes
 with "git diff" before committing.
 
+For now, update years in configure.ac and all the Makefile.am files
+manually,
+
 Look for omissions by running, e.g.
 
 ./grand-replace.sh --missed .
