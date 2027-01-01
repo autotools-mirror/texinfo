@@ -52,9 +52,9 @@ $result_tree_text{'comma_value_in_macro_arg'} = '*document_root C1
    {normal_text:result: }
    >SOURCEMARKS
    >macro_expansion<start;1>
-    >*macro_call@macro1 C2
-     >{space_after_cmd_before_arg: }
-     >*argument C4
+    >*macro_call@macro1 C1
+     >*argument C5
+      >{ignorable_space: }
       >{ignorable_delimiter:{}
       >{ignorable_space: }
       >{raw:arg1 @value{comma} arg2 }

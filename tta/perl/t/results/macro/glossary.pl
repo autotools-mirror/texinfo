@@ -203,9 +203,9 @@ $result_tree_text{'glossary'} = '*document_root C5
    |macro_name:{expandglossary}
    >SOURCEMARKS
    >macro_expansion<start;2>
-    >*macro_call@expandglossary C2
-     >{space_after_cmd_before_arg: }
-     >*argument C3
+    >*macro_call@expandglossary C1
+     >*argument C4
+      >{ignorable_space: }
       >{ignorable_delimiter:{}
       >{raw:@glossarytext{}}
       >{ignorable_delimiter:}}
@@ -318,9 +318,9 @@ $result_tree_text{'glossary'} = '*document_root C5
    |macro_name:{expandglossary}
    >SOURCEMARKS
    >macro_expansion<start;4>
-    >*macro_call@expandglossary C2
-     >{space_after_cmd_before_arg: }
-     >*argument C3
+    >*macro_call@expandglossary C1
+     >*argument C4
+      >{ignorable_space: }
       >{ignorable_delimiter:{}
       >{raw:@glossarytext{}}
       >{ignorable_delimiter:}}

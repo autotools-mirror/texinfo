@@ -1324,11 +1324,27 @@ sub _place_source_mark($$$) {
   $source_mark->{'position'} = 0;
   # the element that holds the source mark
   my $mark_element;
-  if (exists($element->{'contents'})
-      and scalar(@{$element->{'contents'}}) > 0
-      and not (scalar(@{$element->{'contents'}}) == 1
-               and $element->{'contents'}->[0]->{'type'}
-                                     eq 'space_after_cmd_before_arg')) {
+  if (exists($element->{'cmdname'})
+      and exists($self->{'brace_commands'}->{$element->{'cmdname'}})) {
+    # can only be before the opening brace
+    my $argument;
+    if (!exists($element->{'contents'})) {
+      $argument = Texinfo::TreeElement::new({'type' => 'argument',
+                           'contents' => [], 'parent' => $element});
+      push @{$element->{'contents'}}, $argument;
+      push @{$argument->{'contents'}},
+       Texinfo::TreeElement::new({'text' => '',
+                                  'type' => 'ignorable_space'});
+      $add_element_string = 'add';
+    } else {
+      $argument = $element->{'contents'}->[0];
+      $source_mark->{'position'}
+        = length($argument->{'contents'}->[0]->{'text'});
+    }
+    $mark_element = $argument->{'contents'}->[0];
+  } elsif (exists($element->{'contents'})
+      # FIXME should alwyas be true
+      and scalar(@{$element->{'contents'}}) > 0) {
     my $current = $element->{'contents'}->[-1];
     if ($current->{'type'} eq 'arguments_line') {
       $mark_element = $current->{'contents'}->[-1];
@@ -1340,19 +1356,6 @@ sub _place_source_mark($$$) {
     if (exists($mark_element->{'text'}) and $mark_element->{'text'} ne '') {
       $source_mark->{'position'} = length($mark_element->{'text'});
     }
-  } elsif (exists($element->{'cmdname'})
-           and exists($self->{'brace_commands'}->{$element->{'cmdname'}})) {
-    # can only be before the opening brace
-    if (!exists($element->{'contents'})) {
-      push @{$element->{'contents'}},
-       Texinfo::TreeElement::new({'text' => '',
-                                  'type' => 'space_after_cmd_before_arg'});
-      $add_element_string = 'add';
-    } else {
-      $source_mark->{'position'}
-        = length($element->{'contents'}->[0]->{'text'});
-    }
-    $mark_element = $element->{'contents'}->[0];
   } else {
     # add an empty element only used for source marks
     # 'text' is here to have merge_text work as expected
@@ -2906,29 +2909,36 @@ sub _expand_macro_arguments($$$$$) {
 
   my $braces_level = 1;
 
-  my $argument
-    = Texinfo::TreeElement::new({'type' => 'argument',
-                                 'contents' => [],
-                                 'parent' => $current});
-  push @{$current->{'contents'}}, $argument;
-  my $argument_content
-    = Texinfo::TreeElement::new({'text' => '',
-                                 'type' => 'raw'});
-
   my $args_total = scalar(@{$macro->{'extra'}->{'formal_args'}});
   my $name = $macro->{'extra'}->{'macro_name'};
 
   my $source_info_orig = $source_info;
 
-  $line =~ s/^{(\s*)//;
-  push @{$argument->{'contents'}},
-    Texinfo::TreeElement::new({'text' => '{',
-                            'type' => 'ignorable_delimiter'});
+  my $argument
+    = Texinfo::TreeElement::new({'type' => 'argument',
+                                 'contents' => [],
+                                 'parent' => $current});
+  push @{$current->{'contents'}}, $argument;
+
+  $line =~ s/^(\s*)\{(\s*)//;
   if ($1 ne '') {
     push @{$argument->{'contents'}},
       Texinfo::TreeElement::new({'text' => $1,
                       'type' => 'ignorable_space'});
   }
+  push @{$argument->{'contents'}},
+    Texinfo::TreeElement::new({'text' => '{',
+                            'type' => 'ignorable_delimiter'});
+  if ($2 ne '') {
+    push @{$argument->{'contents'}},
+      Texinfo::TreeElement::new({'text' => $2,
+                      'type' => 'ignorable_space'});
+  }
+
+  my $argument_content
+    = Texinfo::TreeElement::new({'text' => '',
+                                 'type' => 'raw'});
+
   push @{$argument->{'contents'}}, $argument_content;
 
   my $args_nr = 1;
@@ -5500,11 +5510,11 @@ sub _new_value_element($$;$$) {
   my $argument
     = Texinfo::TreeElement::new({'type' => 'argument',
                                  'contents' => [], 'parent' => $value_elt});
+  push @{$argument->{'contents'}}, $spaces_element
+    if (defined($spaces_element));
   push @{$argument->{'contents'}},
     Texinfo::TreeElement::new({'type' => 'ignorable_delimiter',
                                'text' => '{'});
-  push @{$value_elt->{'contents'}}, $spaces_element
-    if (defined($spaces_element));
   push @{$value_elt->{'contents'}}, $argument;
   push @{$argument->{'contents'}},
             Texinfo::TreeElement::new({'text' => $flag,
@@ -5572,11 +5582,6 @@ sub _handle_macro($$$$$$) {
   } else {
     my $args_number = scalar(@{$expanded_macro->{'extra'}->{'formal_args'}});
     if ($line =~ /^\s*{/) { # } macro with args
-      if ($line =~ s/^(\s+)//) {
-        my $spaces_element = Texinfo::TreeElement::new({'text' => $1,
-                                     'type' => 'space_after_cmd_before_arg'});
-        push @{$macro_call_element->{'contents'}}, $spaces_element;
-      }
       ($line, $source_info)
        = _expand_macro_arguments($self, $expanded_macro, $line, $source_info,
                                  $macro_call_element);
@@ -6705,10 +6710,15 @@ sub _handle_open_brace($$$$) {
       if (defined($self->{'basic_inline_commands'})
           and $self->{'basic_inline_commands'}->{$command});
 
-    my $arg = Texinfo::TreeElement::new({'type' => 'argument',
-                                        'parent' => $current});
-    push @{$current->{'contents'}}, $arg;
-    $current = $arg;
+    if (!exists($current->{'contents'})) {
+      my $arg = Texinfo::TreeElement::new({'type' => 'argument',
+                                          'parent' => $current});
+      push @{$current->{'contents'}}, $arg;
+      $current = $arg;
+    } else {
+      # already an argument with leading spaces
+      $current = $current->{'contents'}->[0];
+    }
     push @{$current->{'contents'}},
           Texinfo::TreeElement::new({'type' => 'ignorable_delimiter',
                                      'text' => '{',});
@@ -7039,7 +7049,12 @@ sub _handle_close_brace($$$) {
              and Texinfo::Common::empty_spaces_argument($current)) {
       _register_command_as_argument($self, $brace_command);
     } elsif ($brace_command_type eq 'noarg') {
-      foreach my $arg (@{$current->{'contents'}}) {
+      my $start_idx = 0;
+      if ($current->{'contents'}->[0]->{'type'} eq 'ignorable_space') {
+        $start_idx = 1;
+      }
+      for (my $i = $start_idx; $i < scalar(@{$current->{'contents'}}); $i++) {
+        my $arg = $current->{'contents'}->[$i];
         if ($arg->{'type'} ne 'ignorable_delimiter') {
           _line_warn($self, sprintf(__(
                           "command \@%s does not accept arguments"),
@@ -7588,7 +7603,7 @@ sub _process_remaining_on_line($$$$) {
         if ($self->{'conf'}->{'IGNORE_SPACE_AFTER_BRACED_COMMAND_NAME'}
             and $remaining_line =~ s/^(\s+)//) {
           $spaces_element = Texinfo::TreeElement::new({'text' => $1,
-                                'type' => 'space_after_cmd_before_arg'});
+                                          'type' => 'ignorable_space'});
         }
         # REVALUE
         if ($remaining_line =~ s/^{([\w\-][^\s{\\}~`\^+"<>|@]*)}//) {
@@ -7716,11 +7731,17 @@ sub _process_remaining_on_line($$$$) {
         $additional_newline = 1;
       }
       if (!exists($current->{'contents'})) {
+        # We add the argument of the brace command, but do not set
+        # current to the argument right now, such that it can be determined
+        # that the opening brace or argument has not been seen yet
+        my $argument = Texinfo::TreeElement::new({'type' => 'argument',
+                                   'contents' => [], 'parent' => $current});
+        push @{$current->{'contents'}}, $argument;
         $line =~ s/^(\s+)//;
         my $spaces_after_command = $1;
-        push @{$current->{'contents'}},
+        push @{$argument->{'contents'}},
           Texinfo::TreeElement::new({'text' => $spaces_after_command,
-                                  'type' => 'space_after_cmd_before_arg'});
+                                     'type' => 'ignorable_space'});
         if ($self->{'conf'}->{'DEBUG'}) {
           my $spaces_after_command_str = $spaces_after_command;
           $spaces_after_command_str =~ s/\n/\\n/g;
@@ -7728,9 +7749,12 @@ sub _process_remaining_on_line($$$$) {
                  "'$spaces_after_command_str'\n";
         }
       } else {
-        # contents, at this point can only be for space_after_cmd_before_arg
+        # contents, at this point can only be for argument with
+        # space after command before arg
+        my $space_after_cmd_before_arg
+          = $current->{'contents'}->[0]->{'contents'}->[0];
         if ($additional_newline
-            and $current->{'contents'}->[0]->{'text'} =~ /\n/) {
+            and $space_after_cmd_before_arg->{'text'} =~ /\n/) {
           # only ignore spaces and one newline, two newlines lead to
           # an empty line before the brace or argument which is incorrect.
           print STDERR "BRACE CMD before brace second newline stops spaces\n"
@@ -7740,7 +7764,7 @@ sub _process_remaining_on_line($$$$) {
           $current = $current->{'parent'};
         } else {
           $line =~ s/^(\s+)//;
-          $current->{'contents'}->[0]->{'text'} .= $added_space;
+          $space_after_cmd_before_arg->{'text'} .= $added_space;
           print STDERR "BRACE CMD before brace add spaces '$added_space'\n"
             if $self->{'conf'}->{'DEBUG'};
         }
@@ -7754,14 +7778,19 @@ sub _process_remaining_on_line($$$$) {
       my $arg_char = $1;
       print STDERR "ACCENT \@$current->{'cmdname'} following_arg: $arg_char\n"
         if ($self->{'conf'}->{'DEBUG'});
-      my $following_arg
-        = Texinfo::TreeElement::new({'type' => 'argument',
-                                     'parent' => $current});
-      push @{$current->{'contents'}}, $following_arg;
+      my $following_arg;
+      if (!exists($current->{'contents'})) {
+        $following_arg
+          = Texinfo::TreeElement::new({'type' => 'argument',
+                       'contents' => [], 'parent' => $current});
+        push @{$current->{'contents'}}, $following_arg;
+      } else {
+        $following_arg = $current->{'contents'}->[0];
+      }
       my $accent_arg
         = Texinfo::TreeElement::new({'text' => $arg_char,
                                      'type' => 'normal_text'});
-      $following_arg->{'contents'} = [ $accent_arg ];
+      push @{$following_arg->{'contents'}}, $accent_arg;
 
       if ($current->{'cmdname'} eq 'dotless'
           and $arg_char ne 'i' and $arg_char ne 'j') {
@@ -7793,7 +7822,7 @@ sub _process_remaining_on_line($$$$) {
       if ($self->{'conf'}->{'IGNORE_SPACE_AFTER_BRACED_COMMAND_NAME'}
           and $line =~ s/^(\s+)//) {
         $spaces_element = Texinfo::TreeElement::new({'text' => $1,
-                                  'type' => 'space_after_cmd_before_arg'});
+                                  'type' => 'ignorable_space'});
       }
       # REVALUE
       if ($line =~ s/^{([\w\-][^\s{\\}~`\^+"<>|@]*)}//) {

@@ -46,9 +46,9 @@ $result_tree_text{'macro_expansion'} = '*document_root C1
    {normal_text:2 simple args. result of a macro with first arg and \\n}
    >SOURCEMARKS
    >macro_expansion<start;1><p:15>
-    >*macro_call@macroone C3
-     >{space_after_cmd_before_arg: }
-     >*argument C2
+    >*macro_call@macroone C2
+     >*argument C3
+      >{ignorable_space: }
       >{ignorable_delimiter:{}
       >{raw:first arg}
      >*argument C4

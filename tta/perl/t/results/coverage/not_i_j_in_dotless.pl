@@ -12,9 +12,9 @@ $result_tree_text{'not_i_j_in_dotless'} = '*document_root C1
  *before_node_section C2
   *preamble
   *paragraph C4
-   *normal_command@dotless C2 l1
-    {space_after_cmd_before_arg: }
-    *argument C1
+   *normal_command@dotless C1 l1
+    *argument C2
+     {ignorable_space: }
      {normal_text:a}
    {normal_text: bc, }
    *normal_command@^ C1 l1

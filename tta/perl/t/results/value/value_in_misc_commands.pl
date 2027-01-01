@@ -358,11 +358,11 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
      >{normal_text:strong_macro}
      >{ignorable_delimiter:}}
   *paragraph C2
-   *normal_command@strong C2 l50
-    {space_after_cmd_before_arg:}
-    >SOURCEMARKS
-    >value_expansion<end;12>
-    *argument C3
+   *normal_command@strong C1 l50
+    *argument C4
+     {ignorable_space:}
+     >SOURCEMARKS
+     >value_expansion<end;12>
      {ignorable_delimiter:{}
      {normal_text:very strong}
      {ignorable_delimiter:}}
@@ -399,13 +399,13 @@ $result_tree_text{'value_in_misc_commands'} = '*document_root C5
      >{normal_text:strong_macro}
      >{ignorable_delimiter:}}
   *paragraph C2
-   *definfoenclose_command@strong C2 l54
+   *definfoenclose_command@strong C1 l54
    |infoenclose_begin:{(strong:}
    |infoenclose_end:{:)}
-    {space_after_cmd_before_arg:}
-    >SOURCEMARKS
-    >value_expansion<end;15>
-    *argument C3
+    *argument C4
+     {ignorable_space:}
+     >SOURCEMARKS
+     >value_expansion<end;15>
      {ignorable_delimiter:{}
      {normal_text: is it really strong? }
      {ignorable_delimiter:}}

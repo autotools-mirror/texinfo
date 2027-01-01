@@ -662,9 +662,12 @@ sub _convert($$;$) {
           my $bracketed;
           if (exists($element->{'contents'}->[0]->{'contents'})) {
             foreach my $content (@{$element->{'contents'}->[0]->{'contents'}}) {
-              if ($content->{'type'} eq 'ignorable_delimiter'
+              if ($content->{'type'} eq 'ignorable_space') {
+              } elsif ($content->{'type'} eq 'ignorable_delimiter'
                   and $content->{'text'} =~ /\{/) {
                 $bracketed = 1;
+                last;
+              } else {
                 last;
               }
             }

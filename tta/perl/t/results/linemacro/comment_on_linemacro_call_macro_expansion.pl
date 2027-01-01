@@ -63,9 +63,9 @@ $result_tree_text{'comment_on_linemacro_call_macro_expansion'} = '*document_root
    {normal_text:macro first |a|\\n}
    >SOURCEMARKS
    >macro_expansion<start;1>
-    >*macro_call@mymacro C2
-     >{space_after_cmd_before_arg: }
-     >*argument C4
+    >*macro_call@mymacro C1
+     >*argument C5
+      >{ignorable_space: }
       >{ignorable_delimiter:{}
       >{ignorable_space:\\n}
       >{raw:@lm {a} @c in comment}

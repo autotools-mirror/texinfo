@@ -12,35 +12,35 @@ $result_tree_text{'spaces_after_braced_command'} = '*document_root C1
  *before_node_section C11
   *preamble
   *paragraph C2
-   *normal_command@code C2 l1
-    {space_after_cmd_before_arg: }
-    *argument C3
+   *normal_command@code C1 l1
+    *argument C4
+     {ignorable_space: }
      {ignorable_delimiter:{}
      {normal_text:b}
      {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
-   *normal_command@samp C2 l3
-    {space_after_cmd_before_arg:\\n}
-    *argument C3
+   *normal_command@samp C1 l3
+    *argument C4
+     {ignorable_space:\\n}
      {ignorable_delimiter:{}
      {normal_text:v}
      {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
-   *normal_command@AA C2 l6
-    {space_after_cmd_before_arg:\\n }
-    *argument C2
+   *normal_command@AA C1 l6
+    *argument C3
+     {ignorable_space:\\n }
      {ignorable_delimiter:{}
      {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
-   *normal_command@email C3 l9
-    {space_after_cmd_before_arg:\\n}
-    *argument C2
+   *normal_command@email C2 l9
+    *argument C3
+     {ignorable_space:\\n}
      {ignorable_delimiter:{}
      {normal_text:a}
     *argument C6
@@ -54,7 +54,8 @@ $result_tree_text{'spaces_after_braced_command'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C2
    *normal_command@TeX C1 l13
-    {space_after_cmd_before_arg:\\n}
+    *argument C1
+     {ignorable_space:\\n}
    {normal_text:\\n}
   {empty_line:\\n}
 ';

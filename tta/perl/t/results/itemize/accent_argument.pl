@@ -57,9 +57,9 @@ $result_tree_text{'accent_argument'} = '*document_root C1
    *arguments_line C1
     *argument C3
      {ignorable_space: }
-     *normal_command@ringaccent C2 l9
-      {space_after_cmd_before_arg: }
-      *argument C1
+     *normal_command@ringaccent C1 l9
+      *argument C2
+       {ignorable_space: }
        {normal_text:a}
      {ignorable_space:\\n}
    *normal_command@item C2 l10
@@ -138,8 +138,8 @@ $result_converted{'xml'}->{'accent_argument'} = '<itemize endspaces=" "><itempre
 <listitem><prepend><accent type="tilde">e</accent></prepend> <para>item
 </para></listitem></itemize>
 
-<itemize endspaces=" "><itemprepend> <accent type="ring" bracketed="off"> </accent></itemprepend>
-<listitem><prepend><accent type="ring" bracketed="off"> </accent></prepend> <para>item
+<itemize endspaces=" "><itemprepend> <accent type="ring" bracketed="off"> a</accent></itemprepend>
+<listitem><prepend><accent type="ring" bracketed="off"> a</accent></prepend> <para>item
 </para></listitem></itemize>
 ';
 

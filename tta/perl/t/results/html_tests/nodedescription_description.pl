@@ -69,9 +69,9 @@ $result_tree_text{'nodedescription_description'} = '*document_root C9
       {ignorable_delimiter::}
       {ignorable_delimiter:}}
     {normal_text: }
-    *normal_command@ringaccent C2 l7
-     {space_after_cmd_before_arg: }
-     *argument C1
+    *normal_command@ringaccent C1 l7
+     *argument C2
+      {ignorable_space: }
       {normal_text:a}
     {normal_text:nexpected}
     {ignorable_space:\\n}

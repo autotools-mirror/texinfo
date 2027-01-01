@@ -1174,11 +1174,11 @@ new_value_element (enum command_id cmd, const char *flag,
   text_append_n (open_brace->e.text, "{", 1);
   text_append_n (close_brace->e.text, "}", 1);
 
-  add_to_contents_as_array (argument, open_brace);
-  if (spaces_element)
-    add_to_contents_as_array (value_elt, spaces_element);
-  text_append_n (value_text->e.text, flag, flag_len);
   add_to_element_contents (value_elt, argument);
+  if (spaces_element)
+    add_to_contents_as_array (argument, spaces_element);
+  add_to_contents_as_array (argument, open_brace);
+  text_append_n (value_text->e.text, flag, flag_len);
   add_to_contents_as_array (argument, value_text);
   add_to_contents_as_array (argument, close_brace);
   return value_elt;
@@ -1957,10 +1957,8 @@ process_remaining_on_line (ELEMENT **current_inout, const char **line_inout)
         {
           int whitespaces_len = strspn (remaining_line, whitespace_chars);
           if (whitespaces_len > 0)
-            {
-              /* special text in "space_after_cmd_before_arg" */
-              spaces_element
-                = new_text_element (ET_space_after_cmd_before_arg);
+            {/* space after command before brace */
+              spaces_element = new_text_element (ET_ignorable_space);
               text_append_n (spaces_element->e.text,
                              remaining_line, whitespaces_len);
               remaining_line += whitespaces_len;
@@ -2057,13 +2055,6 @@ process_remaining_on_line (ELEMENT **current_inout, const char **line_inout)
      @-command was found.  This means that the current->e.c->cmd
      argument (an opening brace, or a character after spaces for
      accent commands) was not found and there is already a new command.
-
-     NOTE the element with type space_after_cmd_before_arg
-     in the current command holds the spaces before the opening brace.
-     It could be possible to accept an @comment here and put it in this
-     element.  It would not necessarily be a good idea, as it would mean
-     having an element in info that holds something more complex
-     than text and source marks.
    */
 
   if (command_flags(current) & CF_brace && (cmd || command))
@@ -2160,11 +2151,17 @@ process_remaining_on_line (ELEMENT **current_inout, const char **line_inout)
 
            if (current->e.c->contents.number <= 0)
              {
+               /* We add the argument of the brace command, but do not set
+                  current to the argument right now, such that it can be determined
+                  that the opening brace or argument has not been seen yet */
+               ELEMENT *argument = new_element (ET_argument);
+               add_to_element_contents (current, argument);
+
                ELEMENT *e_space_after_cmd_before_arg
-                 = new_text_element (ET_space_after_cmd_before_arg);
+                 = new_text_element (ET_ignorable_space);
                text_append_n (e_space_after_cmd_before_arg->e.text,
                               line, whitespaces_len);
-               add_to_contents_as_array (current,
+               add_to_contents_as_array (argument,
                                          e_space_after_cmd_before_arg);
 
                debug_nonl ("C|BRACE CMD before brace init spaces '");
@@ -2176,11 +2173,14 @@ process_remaining_on_line (ELEMENT **current_inout, const char **line_inout)
              }
            else
              {
-       /* contents, at this point can only be for space_after_cmd_before_arg */
+            /* contents, at this point can only be for argument with
+               space after command before arg */
             /* only ignore spaces and one newline, two newlines lead to
                an empty line before the brace or argument which is incorrect. */
+               ELEMENT *e_space_after_cmd_before_arg
+                 = current->e.c->contents.list[0]->e.c->contents.list[0];
                char *previous_value
-                  = current->e.c->contents.list[0]->e.text->text;
+                  = e_space_after_cmd_before_arg->e.text->text;
                if (additional_newline && strchr (previous_value, '\n'))
                  {
                    debug ("C|BRACE CMD before brace second newline stops spaces");
@@ -2190,11 +2190,11 @@ process_remaining_on_line (ELEMENT **current_inout, const char **line_inout)
                  }
                else
                  {
-                   text_append_n (current->e.c->contents.list[0]->e.text,
+                   text_append_n (e_space_after_cmd_before_arg->e.text,
                                   line, whitespaces_len);
                    debug ("C|BRACE CMD before brace add spaces '%s'",
-                          current->e.c->contents.list[0]->e.text->text
-                          + strlen (current->e.c->contents.list[0]->e.text->text)
+                          e_space_after_cmd_before_arg->e.text->text
+                          + strlen (e_space_after_cmd_before_arg->e.text->text)
                                                          - whitespaces_len);
                    line += whitespaces_len;
                  }
@@ -2206,11 +2206,17 @@ process_remaining_on_line (ELEMENT **current_inout, const char **line_inout)
                 && parsed_command_data(current->e.c->cmd).data == BRACE_accent)
                && *line != '@')
         {
-          ELEMENT *e, *e2;
+          ELEMENT *e2;
           int char_len;
+          ELEMENT *argument;
 
-          e = new_element (ET_argument);
-          add_to_element_contents (current, e);
+          if (current->e.c->contents.number <= 0)
+            {
+              argument = new_element (ET_argument);
+              add_to_element_contents (current, argument);
+            }
+          else
+            argument = current->e.c->contents.list[0];
 
           /* Count any UTF-8 continuation bytes. */
           char_len = 1;
@@ -2221,7 +2227,7 @@ process_remaining_on_line (ELEMENT **current_inout, const char **line_inout)
           text_append_n (e2->e.text, line, char_len);
           debug ("C|ACCENT @%s following_arg: %s",
                  command_name(current->e.c->cmd), e2->e.text->text);
-          add_to_contents_as_array (e, e2);
+          add_to_contents_as_array (argument, e2);
 
           if (current->e.c->cmd == CM_dotless
               && *line != 'i' && *line != 'j')
@@ -2266,9 +2272,8 @@ process_remaining_on_line (ELEMENT **current_inout, const char **line_inout)
               int whitespaces_len = strspn (line, whitespace_chars);
               if (whitespaces_len > 0)
                 {
-                  /* special text in "space_after_cmd_before_arg" */
-                  spaces_element
-                    = new_text_element (ET_space_after_cmd_before_arg);
+                  /* space after command before brace */
+                  spaces_element = new_text_element (ET_ignorable_space);
                   text_append_n (spaces_element->e.text,
                                  line, whitespaces_len);
                   line += whitespaces_len;

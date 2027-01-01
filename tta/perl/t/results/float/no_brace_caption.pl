@@ -63,7 +63,8 @@ $result_tree_text{'no_brace_caption'} = '*document_root C5
    *paragraph C1
     {normal_text:HH\\n}
    *normal_command@caption C1 l9
-    {space_after_cmd_before_arg:\\n}
+    *argument C1
+     {ignorable_space:\\n}
    *normal_command@end C1 l10
    |text_arg:{float}
     *argument C3

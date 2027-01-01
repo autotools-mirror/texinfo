@@ -788,7 +788,6 @@ convert_to_text_internal (const ELEMENT *element, TEXT_OPTIONS *text_options,
               if (command_data[data_cmd].other_flags & CF_inline_format)
                 {
                   const char *format = 0;
-                  size_t j;
                   if (args->list[0])
                     {
                       size_t j;

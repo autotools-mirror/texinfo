@@ -185,9 +185,9 @@ $result_tree_text{'accent'} = '*document_root C3
      {normal_text:e}
      {ignorable_delimiter:}}
    {normal_text: }
-   *normal_command@H C2 l26
-    {space_after_cmd_before_arg: }
-    *argument C1
+   *normal_command@H C1 l26
+    *argument C2
+     {ignorable_space: }
      {normal_text:e}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -199,9 +199,9 @@ $result_tree_text{'accent'} = '*document_root C3
      {normal_text:e}
      {ignorable_delimiter:}}
    {normal_text: }
-   *normal_command@dotaccent C2 l28
-    {space_after_cmd_before_arg: }
-    *argument C1
+   *normal_command@dotaccent C1 l28
+    *argument C2
+     {ignorable_space: }
      {normal_text:e}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -213,9 +213,9 @@ $result_tree_text{'accent'} = '*document_root C3
      {normal_text:e}
      {ignorable_delimiter:}}
    {normal_text: }
-   *normal_command@ringaccent C2 l30
-    {space_after_cmd_before_arg: }
-    *argument C1
+   *normal_command@ringaccent C1 l30
+    *argument C2
+     {ignorable_space: }
      {normal_text:e}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -236,9 +236,9 @@ $result_tree_text{'accent'} = '*document_root C3
      {normal_text:e}
      {ignorable_delimiter:}}
    {normal_text: }
-   *normal_command@u C2 l34
-    {space_after_cmd_before_arg: }
-    *argument C1
+   *normal_command@u C1 l34
+    *argument C2
+     {ignorable_space: }
      {normal_text:e}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -250,9 +250,9 @@ $result_tree_text{'accent'} = '*document_root C3
      {normal_text:e}
      {ignorable_delimiter:}}
    {normal_text: }
-   *normal_command@ubaraccent C2 l36
-    {space_after_cmd_before_arg: }
-    *argument C1
+   *normal_command@ubaraccent C1 l36
+    *argument C2
+     {ignorable_space: }
      {normal_text:e}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -264,9 +264,9 @@ $result_tree_text{'accent'} = '*document_root C3
      {normal_text:e}
      {ignorable_delimiter:}}
    {normal_text: }
-   *normal_command@udotaccent C2 l38
-    {space_after_cmd_before_arg: }
-    *argument C1
+   *normal_command@udotaccent C1 l38
+    *argument C2
+     {ignorable_space: }
      {normal_text:e}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -278,9 +278,9 @@ $result_tree_text{'accent'} = '*document_root C3
      {normal_text:e}
      {ignorable_delimiter:}}
    {normal_text: }
-   *normal_command@v C2 l40
-    {space_after_cmd_before_arg: }
-    *argument C1
+   *normal_command@v C1 l40
+    *argument C2
+     {ignorable_space: }
      {normal_text:e}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -292,9 +292,9 @@ $result_tree_text{'accent'} = '*document_root C3
      {normal_text:a}
      {ignorable_delimiter:}}
    {normal_text: }
-   *normal_command@ogonek C2 l42
-    {space_after_cmd_before_arg: }
-    *argument C1
+   *normal_command@ogonek C1 l42
+    *argument C2
+     {ignorable_space: }
      {normal_text:a}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -306,9 +306,9 @@ $result_tree_text{'accent'} = '*document_root C3
      {normal_text:e}
      {ignorable_delimiter:}}
    {normal_text: }
-   *normal_command@ogonek C2 l44
-    {space_after_cmd_before_arg: }
-    *argument C1
+   *normal_command@ogonek C1 l44
+    *argument C2
+     {ignorable_space: }
      {normal_text:e}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -897,25 +897,25 @@ $result_converted{'xml'}->{'accent'} = '<node identifier="first"><nodename> firs
 </para>
 <para>should be e=: <accent type="macr">e</accent> <accent type="macr" bracketed="off">e</accent>
 </para>
-<para>should be e<w>&textrsquo;</w>&textrsquo;: <accent type="dblac">e</accent> <accent type="dblac" bracketed="off"> </accent>
+<para>should be e<w>&textrsquo;</w>&textrsquo;: <accent type="dblac">e</accent> <accent type="dblac" bracketed="off"> e</accent>
 </para>
-<para>should be e.: <accent type="dot">e</accent> <accent type="dot" bracketed="off"> </accent>
+<para>should be e.: <accent type="dot">e</accent> <accent type="dot" bracketed="off"> e</accent>
 </para>
-<para>should be e*: <accent type="ring">e</accent> <accent type="ring" bracketed="off"> </accent>
+<para>should be e*: <accent type="ring">e</accent> <accent type="ring" bracketed="off"> e</accent>
 </para>
 <para>should be ee[: <accent type="tieaccent">ee</accent>
 </para>
-<para>should be e(: <accent type="breve">e</accent> <accent type="breve" bracketed="off"> </accent>
+<para>should be e(: <accent type="breve">e</accent> <accent type="breve" bracketed="off"> e</accent>
 </para>
-<para>should be e_: <accent type="ubaraccent">e</accent> <accent type="ubaraccent" bracketed="off"> </accent>
+<para>should be e_: <accent type="ubaraccent">e</accent> <accent type="ubaraccent" bracketed="off"> e</accent>
 </para>
-<para>should be .e: <accent type="udotaccent">e</accent> <accent type="udotaccent" bracketed="off"> </accent>
+<para>should be .e: <accent type="udotaccent">e</accent> <accent type="udotaccent" bracketed="off"> e</accent>
 </para>
-<para>should be e&lt;: <accent type="caron">e</accent> <accent type="caron" bracketed="off"> </accent>
+<para>should be e&lt;: <accent type="caron">e</accent> <accent type="caron" bracketed="off"> e</accent>
 </para>
-<para>should be a; : <accent type="ogon">a</accent> <accent type="ogon" bracketed="off"> </accent>
+<para>should be a; : <accent type="ogon">a</accent> <accent type="ogon" bracketed="off"> a</accent>
 </para>
-<para>should be e; : <accent type="ogon">e</accent> <accent type="ogon" bracketed="off"> </accent>
+<para>should be e; : <accent type="ogon">e</accent> <accent type="ogon" bracketed="off"> e</accent>
 </para>
 <para>upside down: &iquest; &iexcl;
 </para>

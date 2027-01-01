@@ -179,19 +179,7 @@ convert_to_normalized_internal (const ELEMENT *e, TEXT *result)
       else if (command_data[cmd].flags & CF_brace)
         {
           if (e->e.c->contents.number > 0)
-            {
-              size_t i;
-              for (i = 0; i < e->e.c->contents.number; i++)
-                {
-                  ELEMENT *content = e->e.c->contents.list[i];
-
-                  if (content->type != ET_space_after_cmd_before_arg)
-                    {
-                      convert_to_normalized_internal (content, result);
-                      break;
-                    }
-                }
-            }
+            convert_to_normalized_internal (e->e.c->contents.list[0], result);
           return;
         }
     }

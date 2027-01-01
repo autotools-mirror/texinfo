@@ -13,7 +13,8 @@ $result_tree_text{'spaces_no_brace_after_braced_command'} = '*document_root C1
   *preamble
   *paragraph C2
    *normal_command@code C1 l1
-    {space_after_cmd_before_arg: }
+    *argument C1
+     {ignorable_space: }
    {normal_text:b\\n}
 ';
 

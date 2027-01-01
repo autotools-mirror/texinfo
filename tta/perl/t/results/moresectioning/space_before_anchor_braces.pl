@@ -11,10 +11,10 @@ use Encode;
 $result_tree_text{'space_before_anchor_braces'} = '*document_root C1
  *before_node_section C5
   *preamble
-  *normal_command@anchor C2 l1
+  *normal_command@anchor C1 l1
   |target_identifier:{point}
-   {space_after_cmd_before_arg: }
-   *argument C3
+   *argument C4
+    {ignorable_space: }
     {ignorable_delimiter:{}
     {normal_text:point}
     {ignorable_delimiter:}}

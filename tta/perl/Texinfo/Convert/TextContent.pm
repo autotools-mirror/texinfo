@@ -55,7 +55,6 @@ my %ignored_types;
 
 foreach my $type (
             'spaces_before_paragraph',
-            'space_after_cmd_before_arg',
             'ignorable_space',
             'ignorable_delimiter',
     ) {

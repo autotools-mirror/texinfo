@@ -8818,9 +8818,6 @@ sub _convert($$;$) {
         my $arg_idx = -1;
         foreach my $arg (@{$arguments_list}) {
           $arg = Texinfo::TreeElement::check_tree_element($arg);
-          if ($arg->{'type'} eq 'space_after_cmd_before_arg') {
-            next;
-          }
           $arg_idx++;
           my $arg_spec;
           if ($arg_idx < $spec_nr) {

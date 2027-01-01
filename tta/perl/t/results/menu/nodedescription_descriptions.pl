@@ -159,9 +159,9 @@ $result_tree_text{'nodedescription_descriptions'} = '*document_root C17
       {ignorable_delimiter::}
       {ignorable_delimiter:}}
     {normal_text: }
-    *normal_command@ringaccent C2 l18
-     {space_after_cmd_before_arg: }
-     *argument C1
+    *normal_command@ringaccent C1 l18
+     *argument C2
+      {ignorable_space: }
       {normal_text:a}
     {normal_text:nexpected}
     {ignorable_space:\\n}
@@ -755,7 +755,7 @@ $result_converted{'xml'}->{'nodedescription_descriptions'} = '<node identifier="
 <node identifier="toto"><nodename> toto</nodename><nodenext automatic="on"> titi</nodenext><nodeprev automatic="on"> Top</nodeprev><nodeup automatic="on"> Top</nodeup></node>
 <chapter><sectiontitle> Toto</sectiontitle>
 
-<nodedescription> toto is there:: and the <emph>is a description</emph><w>slightly long</w> and <verb delimiter=":">vv somewhat</verb> <accent type="ring" bracketed="off"> </accent>nexpected</nodedescription>
+<nodedescription> toto is there:: and the <emph>is a description</emph><w>slightly long</w> and <verb delimiter=":">vv somewhat</verb> <accent type="ring" bracketed="off"> a</accent>nexpected</nodedescription>
 
 </chapter>
 <node identifier="titi"><nodename> titi</nodename><nodenext automatic="on"> other</nodenext><nodeprev automatic="on"> toto</nodeprev><nodeup automatic="on"> Top</nodeup></node>

@@ -13,10 +13,10 @@ $result_tree_text{'inlinefmtspaces'} = '*document_root C1
   *preamble
   *paragraph C5
    {normal_text:A }
-   *normal_command@inlinefmt C3 l1
+   *normal_command@inlinefmt C2 l1
    |inline_index:{1}
-    {space_after_cmd_before_arg: }
-    *argument C4
+    *argument C5
+     {ignorable_space: }
      {ignorable_delimiter:{}
      {ignorable_space: }
      {normal_text:plaintext}
@@ -83,7 +83,7 @@ in &lt;i&gt;<abbr class="acronym">HTML</abbr>&lt;/i&gt;.
 </p>';
 
 
-$result_converted{'xml'}->{'inlinefmtspaces'} = '<para>A <inlinefmt><inlinefmtformat> </inlinefmtformat><inlinefmtcontent> plaintext </inlinefmtcontent></inlinefmt> a.  Now html
+$result_converted{'xml'}->{'inlinefmtspaces'} = '<para>A <inlinefmt><inlinefmtformat>  plaintext </inlinefmtformat><inlinefmtcontent> plaintext &textldquo; &lbracechar; </inlinefmtcontent></inlinefmt> a.  Now html
 <inlinefmt><inlinefmtformat> html </inlinefmtformat><inlinefmtcontent> in &lt;i&gt;<acronym><acronymword>HTML</acronymword></acronym>&lt;/i&gt;</inlinefmtcontent></inlinefmt>.
 </para>';
 

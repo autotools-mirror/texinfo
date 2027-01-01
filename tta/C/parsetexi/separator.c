@@ -59,7 +59,6 @@ handle_open_brace (ELEMENT *current, const char **line_inout)
   if (command_flags(current) & CF_brace)
     {
       enum command_id cmd = current->e.c->cmd;
-      ELEMENT *arg;
 
       if (parsed_command_data(cmd).flags & CF_contain_basic_inline)
         add_(command) (&nesting_context.basic_inline_stack, cmd);
@@ -68,9 +67,16 @@ handle_open_brace (ELEMENT *current, const char **line_inout)
                     parsed_command_data(cmd).args_number);
       counter_dec (&count_remaining_args);
 
-      arg = new_element (ET_argument);
-      add_to_element_contents (current, arg);
-      current = arg;
+      if (current->e.c->contents.number <= 0)
+        {
+          ELEMENT *arg = new_element (ET_argument);
+          add_to_element_contents (current, arg);
+          current = arg;
+        }
+      else
+        /* already an argument with leading spaces */
+        current = current->e.c->contents.list[0];
+
       ELEMENT *open_brace = new_text_element (ET_ignorable_delimiter);
       text_append_n (open_brace->e.text, "{", 1);
       add_to_contents_as_array (current, open_brace);
@@ -500,8 +506,11 @@ handle_close_brace (ELEMENT *current, const char **line_inout)
         {
           if (current->e.c->contents.number > 0)
             {
+              size_t start_idx = 0;
+              if (current->e.c->contents.list[0]->type == ET_ignorable_space)
+                start_idx++;
               size_t i;
-              for (i = 0; i < current->e.c->contents.number; i++)
+              for (i = start_idx; i < current->e.c->contents.number; i++)
                 {
                   if (current->e.c->contents.list[i]->type
                              != ET_ignorable_delimiter)

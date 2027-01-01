@@ -49,9 +49,29 @@ place_source_mark (ELEMENT *e, SOURCE_MARK *source_mark)
   const char *add_element_string = "no-add";
 
   source_mark->position = 0;
-  if (e->e.c->contents.number > 0
-      && !(e->e.c->contents.number == 1
-           && e->e.c->contents.list[0]->type == ET_space_after_cmd_before_arg))
+
+  if (!(type_data[e->type].flags & TF_text)
+      && command_flags(e) & CF_brace)
+    {
+      ELEMENT *argument;
+      /* can only be before the opening brace */
+      if (e->e.c->contents.number <= 0)
+        {
+          argument = new_element (ET_argument);
+          add_to_element_contents (e, argument);
+          ELEMENT *spaces = new_text_element (ET_ignorable_space);
+          add_to_contents_as_array (argument, spaces);
+          add_element_string = "add";
+        }
+      else
+        {
+          argument = e->e.c->contents.list[0];
+          source_mark->position = count_multibyte (
+                         argument->e.c->contents.list[0]->e.text->text);
+        }
+      mark_element = argument->e.c->contents.list[0];
+    }
+  else if (e->e.c->contents.number > 0)
     {
       ELEMENT *last_child = last_contents_child (e);
       if (last_child->type == ET_arguments_line)
@@ -61,21 +81,6 @@ place_source_mark (ELEMENT *e, SOURCE_MARK *source_mark)
       if (type_data[mark_element->type].flags & TF_text
           && mark_element->e.text->end > 0)
         source_mark->position = count_multibyte (mark_element->e.text->text);
-    }
-  else if (!(type_data[e->type].flags & TF_text)
-           && command_flags(e) & CF_brace)
-    {
-      /* can only be before the opening brace */
-      if (e->e.c->contents.number <= 0)
-        {
-          ELEMENT *spaces = new_text_element (ET_space_after_cmd_before_arg);
-          add_to_contents_as_array (e, spaces);
-          add_element_string = "add";
-        }
-      else
-        source_mark->position = count_multibyte (
-                               e->e.c->contents.list[0]->e.text->text);
-      mark_element = e->e.c->contents.list[0];
     }
   else
     {

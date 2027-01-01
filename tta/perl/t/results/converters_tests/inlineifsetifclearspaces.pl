@@ -12,10 +12,10 @@ $result_tree_text{'inlineifsetifclearspaces'} = '*document_root C1
  *before_node_section C10
   *preamble
   *paragraph C2
-   *normal_command@inlineifclear C3 l1
+   *normal_command@inlineifclear C2 l1
    |inline_index:{1}
-    {space_after_cmd_before_arg:\\n}
-    *argument C4
+    *argument C5
+     {ignorable_space:\\n}
      {ignorable_delimiter:{}
      {ignorable_space: }
      {normal_text:aaa}
@@ -28,9 +28,9 @@ $result_tree_text{'inlineifsetifclearspaces'} = '*document_root C1
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C2
-   *normal_command@inlineifset C3 l4
-    {space_after_cmd_before_arg:\\n}
-    *argument C4
+   *normal_command@inlineifset C2 l4
+    *argument C5
+     {ignorable_space:\\n}
      {ignorable_delimiter:{}
      {ignorable_space: }
      {normal_text:aaa}
@@ -48,9 +48,9 @@ $result_tree_text{'inlineifsetifclearspaces'} = '*document_root C1
     {ignorable_space:\\n}
   {empty_line:\\n}
   *paragraph C2
-   *normal_command@inlineifclear C3 l9
-    {space_after_cmd_before_arg: }
-    *argument C4
+   *normal_command@inlineifclear C2 l9
+    *argument C5
+     {ignorable_space: }
      {ignorable_delimiter:{}
      {ignorable_space: }
      {normal_text:aaa}
@@ -62,10 +62,10 @@ $result_tree_text{'inlineifsetifclearspaces'} = '*document_root C1
    {normal_text:.\\n}
   {empty_line:\\n}
   *paragraph C2
-   *normal_command@inlineifset C3 l11
+   *normal_command@inlineifset C2 l11
    |inline_index:{1}
-    {space_after_cmd_before_arg: }
-    *argument C4
+    *argument C5
+     {ignorable_space: }
      {ignorable_delimiter:{}
      {ignorable_space: }
      {normal_text:aaa}
@@ -142,16 +142,16 @@ $result_converted{'html_text'}->{'inlineifsetifclearspaces'} = '<p>iclear first 
 
 
 $result_converted{'xml'}->{'inlineifsetifclearspaces'} = '<para><inlineifclear><inlineifclearformat>
-</inlineifclearformat><inlineifclearcontent> aaa </inlineifclearcontent></inlineifclear>.
+ aaa </inlineifclearformat><inlineifclearcontent> iclear first </inlineifclearcontent></inlineifclear>.
 </para>
 <para><inlineifset><inlineifsetformat>
-</inlineifsetformat><inlineifsetcontent> aaa </inlineifsetcontent></inlineifset>.
+ aaa </inlineifsetformat><inlineifsetcontent> ifset first </inlineifsetcontent></inlineifset>.
 </para>
 <set> aaa</set>
 
-<para><inlineifclear><inlineifclearformat> </inlineifclearformat><inlineifclearcontent> aaa </inlineifclearcontent></inlineifclear>.
+<para><inlineifclear><inlineifclearformat>  aaa </inlineifclearformat><inlineifclearcontent> ifclear second </inlineifclearcontent></inlineifclear>.
 </para>
-<para><inlineifset><inlineifsetformat> </inlineifsetformat><inlineifsetcontent> aaa </inlineifsetcontent></inlineifset>.
+<para><inlineifset><inlineifsetformat>  aaa </inlineifsetformat><inlineifsetcontent> ifset second </inlineifsetcontent></inlineifset>.
 </para>';
 
 

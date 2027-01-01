@@ -138,12 +138,7 @@ sub _associate_internal_references($) {
     if ($ref->{'type'} eq 'menu_entry_node') {
       $label_element = $ref;
     } else {
-      foreach my $content (@{$ref->{'contents'}}) {
-        if ($content->{'type'} ne 'space_after_cmd_before_arg') {
-          $label_element = $content;
-          last;
-        }
-      }
+      $label_element = $ref->{'contents'}->[0];
     }
 
     if (exists($label_element->{'extra'})

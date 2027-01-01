@@ -92,10 +92,10 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     {ignorable_delimiter:}}
   {ignorable_space:\\n}
   {empty_line:\\n}
-  *normal_command@namedanchor C2 l12
+  *normal_command@namedanchor C1 l12
   |target_identifier:{chap-space-before-brace-no-name}
-   {space_after_cmd_before_arg: }
-   *argument C3
+   *argument C4
+    {ignorable_space: }
     {ignorable_delimiter:{}
     {normal_text:chap space before brace no name}
     {ignorable_delimiter:}}
@@ -121,10 +121,10 @@ $result_tree_text{'namedanchor'} = '*document_root C11
     {normal_text:here we are}
     {ignorable_delimiter:}}
   {ignorable_space:\\n}
-  *normal_command@namedanchor C3 l18
+  *normal_command@namedanchor C2 l18
   |target_identifier:{space-before-brace}
-   {space_after_cmd_before_arg:  }
-   *argument C2
+   *argument C3
+    {ignorable_space:  }
     {ignorable_delimiter:{}
     {normal_text:space before brace}
    *argument C4
@@ -950,13 +950,13 @@ $result_converted{'xml'}->{'namedanchor'} = '<node identifier="Top"><nodename> T
 <namedanchor><anchoridentifier identifier="in-chap-no-name">in chap no name</anchoridentifier></namedanchor>
 <namedanchor><anchoridentifier identifier="in-chap-empty-name">in chap empty name</anchoridentifier><anchorname> </anchorname></namedanchor>
 
-<namedanchor><anchoridentifier identifier="chap-space-before-brace-no-name"> </anchoridentifier><anchorname>chap space before brace no name</anchorname></namedanchor>
+<namedanchor><anchoridentifier identifier="chap-space-before-brace-no-name"> chap space before brace no name</anchoridentifier></namedanchor>
 
 <para>Empty namedanchor
 <namedanchor><anchoridentifier identifier=""> </anchoridentifier></namedanchor>.
 </para>
 <namedanchor><anchoridentifier identifier="normal">normal</anchoridentifier><anchorname> here we are</anchorname></namedanchor>
-<namedanchor><anchoridentifier identifier="space-before-brace">  </anchoridentifier><anchorname>space before brace</anchorname></namedanchor>
+<namedanchor><anchoridentifier identifier="space-before-brace">  space before brace</anchoridentifier><anchorname> point</anchorname></namedanchor>
 
 <node identifier="secc1"><nodename> secc1</nodename><nodeup automatic="on"> chap</nodeup></node>
 <section><sectiontitle> secc1</sectiontitle>
@@ -1126,8 +1126,8 @@ See \\hyperref[anchor:normal]{[here we are], page~\\pageref*{anchor:normal}}
 See \\hyperref[anchor:normal]{[here we are], page~\\pageref*{anchor:normal}}
 See \\hyperref[anchor:normal]{[xat on no], page~\\pageref*{anchor:normal}}
 
-See \\hyperref[anchor:space-before-brace]{[space before brace], page~\\pageref*{anchor:space-before-brace}}
-See \\hyperref[anchor:space-before-brace]{[space before brace], page~\\pageref*{anchor:space-before-brace}}
+See \\hyperref[anchor:space-before-brace]{[point], page~\\pageref*{anchor:space-before-brace}}
+See \\hyperref[anchor:space-before-brace]{[point], page~\\pageref*{anchor:space-before-brace}}
 See \\hyperref[anchor:space-before-brace]{[xat on no], page~\\pageref*{anchor:space-before-brace}}
 
 See \\hyperref[anchor:in-Top]{[\\emph{n in Top}], page~\\pageref*{anchor:in-Top}}

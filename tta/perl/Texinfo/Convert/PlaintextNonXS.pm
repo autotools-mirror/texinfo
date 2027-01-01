@@ -1635,8 +1635,8 @@ sub _align_lines($$$$) {
       }
     }
     my $line_width = _pending_texts_width($line);
-    # NOTE a lone @anchor is followed by a spaces_after_close_brace
-    # ignored type containing the end of line,
+    # NOTE a lone @anchor is followed by an ignorable_space containing
+    # the end of line,
     # such that the end of line is removed.  Therefore the @anchor is
     # on the same line as the next text.  If there is an end of line,
     # it is outside of a paragraph and therefore converted as if not in

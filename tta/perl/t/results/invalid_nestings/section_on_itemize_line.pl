@@ -72,7 +72,8 @@ $result_tree_text{'section_on_itemize_line'} = '*document_root C5
     *argument C2
      {ignorable_space: }
      *normal_command@ringaccent C1 l7
-      {space_after_cmd_before_arg: }
+      *argument C1
+       {ignorable_space: }
  *normal_command@section C1 l7 {fourth}
  |section_heading_number:{4}
  |section_level:{2}

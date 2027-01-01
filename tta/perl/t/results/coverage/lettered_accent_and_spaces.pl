@@ -12,60 +12,60 @@ $result_tree_text{'lettered_accent_and_spaces'} = '*document_root C1
  *before_node_section C17
   *preamble
   *paragraph C2
-   *normal_command@ringaccent C2 l1
-    {space_after_cmd_before_arg:    }
-    *argument C1
+   *normal_command@ringaccent C1 l1
+    *argument C2
+     {ignorable_space:    }
      {normal_text:a}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
-   *normal_command@ringaccent C2 l3
-    {space_after_cmd_before_arg:\\n}
-    *argument C3
+   *normal_command@ringaccent C1 l3
+    *argument C4
+     {ignorable_space:\\n}
      {ignorable_delimiter:{}
      {normal_text:a}
      {ignorable_delimiter:}}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
-   *normal_command@ringaccent C2 l6
-    {space_after_cmd_before_arg:\\n}
-    *argument C1
+   *normal_command@ringaccent C1 l6
+    *argument C2
+     {ignorable_space:\\n}
      {normal_text:a}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
-   *normal_command@ringaccent C2 l9
-    {space_after_cmd_before_arg:\\n  }
-    *argument C1
+   *normal_command@ringaccent C1 l9
+    *argument C2
+     {ignorable_space:\\n  }
      {normal_text:a}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
-   *normal_command@^ C2 l12
-    {space_after_cmd_before_arg: }
-    *argument C1
+   *normal_command@^ C1 l12
+    *argument C2
+     {ignorable_space: }
      {normal_text:a}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
-   *normal_command@^ C2 l14
-    {space_after_cmd_before_arg:\\n}
-    *argument C1
+   *normal_command@^ C1 l14
+    *argument C2
+     {ignorable_space:\\n}
      {normal_text:a}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
-   *normal_command@^ C2 l17
-    {space_after_cmd_before_arg:\\n }
-    *argument C1
+   *normal_command@^ C1 l17
+    *argument C2
+     {ignorable_space:\\n }
      {normal_text:a}
    {normal_text:\\n}
   {empty_line:\\n}
   *paragraph C2
-   *normal_command@^ C2 l20
-    {space_after_cmd_before_arg: }
-    *argument C3
+   *normal_command@^ C1 l20
+    *argument C4
+     {ignorable_space: }
      {ignorable_delimiter:{}
      {normal_text:a\\n}
      {ignorable_delimiter:}}
@@ -183,26 +183,27 @@ $result_converted{'html_text'}->{'lettered_accent_and_spaces'} = '<p>&aring;
 ';
 
 
-$result_converted{'xml'}->{'lettered_accent_and_spaces'} = '<para><accent type="ring" bracketed="off">    </accent>
+$result_converted{'xml'}->{'lettered_accent_and_spaces'} = '<para><accent type="ring" bracketed="off">    a</accent>
+</para>
+<para><accent type="ring">
+a</accent>
 </para>
 <para><accent type="ring" bracketed="off">
-</accent>
+a</accent>
 </para>
 <para><accent type="ring" bracketed="off">
-</accent>
+  a</accent>
 </para>
-<para><accent type="ring" bracketed="off">
-  </accent>
-</para>
-<para><accent type="circ" bracketed="off"> </accent>
+<para><accent type="circ" bracketed="off"> a</accent>
 </para>
 <para><accent type="circ" bracketed="off">
-</accent>
+a</accent>
 </para>
 <para><accent type="circ" bracketed="off">
- </accent>
+ a</accent>
 </para>
-<para><accent type="circ" bracketed="off"> </accent>
+<para><accent type="circ"> a
+</accent>
 </para>
 ';
 

@@ -3824,12 +3824,13 @@ sub _convert($$) {
               if (defined($self->get_conf('xrefautomaticsectiontitle'))
                   and $self->get_conf('xrefautomaticsectiontitle') eq 'on') {
                 if (exists($reference->{'cmdname'})
-                    and $reference->{'cmdname'} eq 'namedanchor'
-                    and scalar(@{$reference->{'contents'}}) > 1
-                    and not Texinfo::Common::empty_spaces_argument(
-                                            $reference->{'contents'}->[1])) {
-                  $name = $reference->{'contents'}->[1];
-                } elsif (defined($section_command)) {
+                    and $reference->{'cmdname'} eq 'namedanchor') {
+                  my $args = Texinfo::Common::get_non_empty_brace_args($reference);
+                  if (defined($args) and defined($args->[1])) {
+                    $name = $args->[1];
+                  }
+                }
+                if (!defined($name) and defined($section_command)) {
                   if ($section_command->{'contents'}->[0]->{'type'}
                                                        eq 'arguments_line') {
                     my $arguments_line = $section_command->{'contents'}->[0];

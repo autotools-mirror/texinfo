@@ -446,11 +446,11 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
      >{ignorable_delimiter:{}
      >{ignorable_delimiter:}}
   *paragraph C2
-   *normal_command@strong C2 l76:@strongmacro
-    {space_after_cmd_before_arg:}
-    >SOURCEMARKS
-    >macro_expansion<end;15>
-    *argument C3
+   *normal_command@strong C1 l76:@strongmacro
+    *argument C4
+     {ignorable_space:}
+     >SOURCEMARKS
+     >macro_expansion<end;15>
      {ignorable_delimiter:{}
      {normal_text:very strong}
      {ignorable_delimiter:}}
@@ -484,13 +484,13 @@ $result_tree_text{'macro_in_misc_commands'} = '*document_root C6
      >{ignorable_delimiter:{}
      >{ignorable_delimiter:}}
   *paragraph C2
-   *definfoenclose_command@strong C2 l80:@strongmacro
+   *definfoenclose_command@strong C1 l80:@strongmacro
    |infoenclose_begin:{(strong:}
    |infoenclose_end:{:)}
-    {space_after_cmd_before_arg:}
-    >SOURCEMARKS
-    >macro_expansion<end;18>
-    *argument C3
+    *argument C4
+     {ignorable_space:}
+     >SOURCEMARKS
+     >macro_expansion<end;18>
      {ignorable_delimiter:{}
      {normal_text: is it really strong? }
      {ignorable_delimiter:}}

@@ -285,11 +285,7 @@ sub _convert($) {
     } elsif (exists($Texinfo::Commands::brace_commands{$cmdname})
              or $element->{'type'} eq 'definfoenclose_command') {
       if (exists($element->{'contents'})) {
-        foreach my $content (@{$element->{'contents'}}) {
-          if ($content->{'type'} ne 'space_after_cmd_before_arg') {
-            return _convert($content);
-          }
-        }
+        return _convert($element->{'contents'}->[0]);
       }
       return '';
     }

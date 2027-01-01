@@ -121,9 +121,9 @@ $result_tree_text{'two_macros_on_a_line'} = '*document_root C1
    {normal_text:in with args\\n}
    >SOURCEMARKS
    >macro_expansion<start;7>
-    >*macro_call@mymacrowithargs C2
-     >{space_after_cmd_before_arg: }
-     >*argument C3
+    >*macro_call@mymacrowithargs C1
+     >*argument C4
+      >{ignorable_space: }
       >{ignorable_delimiter:{}
       >{raw:an\\narg\\n\\nin macro}
       >{ignorable_delimiter:}}

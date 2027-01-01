@@ -62,9 +62,9 @@ $result_tree_text{'space_before_brace_caption'} = '*document_root C5
      {ignorable_space:\\n}
    *paragraph C1
     {normal_text:HH\\n}
-   *normal_command@caption C2 l9
-    {space_after_cmd_before_arg: }
-    *argument C3
+   *normal_command@caption C1 l9
+    *argument C4
+     {ignorable_space: }
      {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:about something}
@@ -87,9 +87,9 @@ $result_tree_text{'space_before_brace_caption'} = '*document_root C5
      {ignorable_space:\\n}
    *paragraph C1
     {normal_text:GG\\n}
-   *normal_command@shortcaption C2 l14
-    {space_after_cmd_before_arg: }
-    *argument C3
+   *normal_command@shortcaption C1 l14
+    *argument C4
+     {ignorable_space: }
      {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:no label}
@@ -117,9 +117,9 @@ $result_tree_text{'space_before_brace_caption'} = '*document_root C5
      {ignorable_space:\\n}
    *paragraph C1
     {normal_text:II\\n}
-   *normal_command@caption C2 l19
-    {space_after_cmd_before_arg: }
-    *argument C3
+   *normal_command@caption C1 l19
+    *argument C4
+     {ignorable_space: }
      {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:no type}
@@ -140,9 +140,9 @@ $result_tree_text{'space_before_brace_caption'} = '*document_root C5
      {ignorable_space: \\n}
    *paragraph C1
     {normal_text:JJ\\n}
-   *normal_command@caption C2 l24
-    {space_after_cmd_before_arg: }
-    *argument C3
+   *normal_command@caption C1 l24
+    *argument C4
+     {ignorable_space: }
      {ignorable_delimiter:{}
      *paragraph C1
       {normal_text:nothing}
@@ -383,22 +383,22 @@ $result_converted{'xml'}->{'space_before_brace_caption'} = '<node identifier="To
 
 <float identifier="b" type="a" number="1.1" endspaces=" "><floattype> a</floattype><floatname> b</floatname>
 <para>HH
-</para><caption> </caption>
+</para><caption> <para>about something</para></caption>
 </float>
 
 <float type="a" endspaces=" "><floattype> a</floattype>
 <para>GG
-</para><shortcaption> </shortcaption>
+</para><shortcaption> <para>no label</para></shortcaption>
 </float>
 
 <float identifier="clab" type="" number="1.1" endspaces=" "><floattype> </floattype><floatname> clab</floatname>
 <para>II
-</para><caption> </caption>
+</para><caption> <para>no type</para></caption>
 </float>
 
 <float type="" endspaces=" "> 
 <para>JJ
-</para><caption> </caption>
+</para><caption> <para>nothing</para></caption>
 </float>
 
 <listoffloats type="a"> a</listoffloats>

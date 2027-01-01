@@ -1120,7 +1120,6 @@ sub get_non_empty_brace_args($) {
 
   my @args;
   foreach my $arg (@{$element->{'contents'}}) {
-    next if ($arg->{'type'} eq 'space_after_cmd_before_arg');
     if (empty_spaces_argument($arg)) {
       push @args, undef;
     } else {
@@ -1140,12 +1139,17 @@ sub get_verb_delimiter($) {
   my $element = shift;
 
   if (exists($element->{'contents'})) {
-    foreach my $content (@{$element->{'contents'}}) {
-      if ($content->{'type'} eq 'argument'
-          and exists($content->{'contents'})
-          and scalar(@{$content->{'contents'}} > 1)
-          and $content->{'contents'}->[1]->{'type'} eq 'ignorable_delimiter') {
-        return $content->{'contents'}->[1]->{'text'};
+    # argument type
+    my $argument = $element->{'contents'}->[0];
+    if (exists($argument->{'contents'})) {
+      my $delimiter_idx = 1;
+      if ($argument->{'contents'}->[0]->{'type'} eq 'ignorable_space') {
+        $delimiter_idx = 2;
+      }
+      if (scalar(@{$argument->{'contents'}}) > $delimiter_idx
+          and $argument->{'contents'}->[$delimiter_idx]->{'type'}
+                                          eq 'ignorable_delimiter') {
+        return $argument->{'contents'}->[$delimiter_idx]->{'text'};
       }
     }
   }
@@ -1250,12 +1254,17 @@ sub block_line_argument_command($) {
         return $arg;
       }
       # NOTE we accept an empty command like @mycom{,}
-      foreach my $content (@{$arg->{'contents'}}) {
-        next if ($content->{'type'} eq 'space_after_cmd_before_arg');
-        if (!defined($content->{'text'})) {
-          next if (!exists($content->{'contents'}));
-          foreach my $inside_brace (@{$content->{'contents'}}) {
-            if ($inside_brace->{'type'} ne 'ignorable_delimiter') {
+      foreach my $command_arg (@{$arg->{'contents'}}) {
+        # FIXME this condition seems always true?
+        if (!defined($command_arg->{'text'})) {
+          next if (!exists($command_arg->{'contents'}));
+          my $start_idx = 0;
+          if ($command_arg->{'contents'}->[0]->{'type'} eq 'ignorable_space') {
+            $start_idx = 1;
+          }
+          for (my $i = $start_idx; $i < scalar(@{$command_arg->{'contents'}}); $i++) {
+            my $inside_arg = $command_arg->{'contents'}->[$i];
+            if ($inside_arg->{'type'} ne 'ignorable_delimiter') {
               return undef;
             }
           }

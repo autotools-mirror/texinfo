@@ -12,9 +12,9 @@ $result_tree_text{'no_brace_space_end_line'} = '*document_root C1
  *before_node_section C4
   *preamble
   *paragraph C2
-   *normal_command@code C2 l1
-    {space_after_cmd_before_arg: }
-    *argument C3
+   *normal_command@code C1 l1
+    *argument C4
+     {ignorable_space: }
      {ignorable_delimiter:{}
      {normal_text:c}
      {ignorable_delimiter:}}
@@ -22,10 +22,12 @@ $result_tree_text{'no_brace_space_end_line'} = '*document_root C1
   {empty_line:\\n}
   *paragraph C4
    *normal_command@TeX C1 l3
-    {space_after_cmd_before_arg:\\n}
+    *argument C1
+     {ignorable_space:\\n}
    {normal_text:text\\n}
    *normal_command@code C1 l5
-    {space_after_cmd_before_arg:\\n}
+    *argument C1
+     {ignorable_space:\\n}
    {normal_text:Arg.}
 ';
 

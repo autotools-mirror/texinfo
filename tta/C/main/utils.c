@@ -1301,8 +1301,6 @@ get_non_empty_brace_args (const ELEMENT *element)
   for (i = 0; i < element->e.c->contents.number; i++)
     {
       const ELEMENT *arg = element->e.c->contents.list[i];
-      if (arg->type == ET_space_after_cmd_before_arg)
-        continue;
       if (empty_spaces_argument (arg))
         add_(const_element) (args, 0);
       else
@@ -1318,14 +1316,19 @@ get_non_empty_brace_args (const ELEMENT *element)
 const TEXT *
 get_verb_delimiter (const ELEMENT *element)
 {
-  size_t i;
-  for (i = 0; i < element->e.c->contents.number; i++)
+  if (element->e.c->contents.number > 0)
     {
-      const ELEMENT *content = element->e.c->contents.list[i];
-      if (content->type == ET_argument
-          && content->e.c->contents.number > 1
-          && content->e.c->contents.list[1]->type == ET_ignorable_delimiter)
-        return content->e.c->contents.list[1]->e.text;
+      const ELEMENT *argument = element->e.c->contents.list[0];
+      if (argument->e.c->contents.number > 0)
+        {
+          unsigned int delimiter_idx = 1;
+          if (argument->e.c->contents.list[0]->type == ET_ignorable_space)
+            delimiter_idx = 2;
+          if (argument->e.c->contents.number > delimiter_idx
+              && argument->e.c->contents.list[delimiter_idx]->type
+                                               == ET_ignorable_delimiter)
+            return argument->e.c->contents.list[delimiter_idx]->e.text;
+        }
     }
   return 0;
 }
@@ -2536,17 +2539,19 @@ block_line_argument_command (const ELEMENT *block_line_arg)
           size_t i;
           for (i = 0; i < arg->e.c->contents.number; i++)
             {
-              const ELEMENT *content = arg->e.c->contents.list[i];
-              if (content->type == ET_space_after_cmd_before_arg)
-                continue;
-              if (!(type_data[content->type].flags & TF_text))
+              const ELEMENT *command_arg = arg->e.c->contents.list[i];
+              if (!(type_data[command_arg->type].flags & TF_text))
                 {
-                  if (content->e.c->contents.number == 0)
+                  if (command_arg->e.c->contents.number == 0)
                     continue;
+                  size_t start_idx = 0;
+                  if (command_arg->e.c->contents.list[0]->type
+                         == ET_ignorable_space)
+                    start_idx++;
                   size_t j;
-                  for (j = 0; j < content->e.c->contents.number; j++)
+                  for (j = start_idx; j < command_arg->e.c->contents.number; j++)
                     {
-                      if (content->e.c->contents.list[j]->type
+                      if (command_arg->e.c->contents.list[j]->type
                              != ET_ignorable_delimiter)
                         return 0;
                     }

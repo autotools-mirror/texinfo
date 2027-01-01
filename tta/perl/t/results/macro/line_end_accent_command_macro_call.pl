@@ -42,9 +42,10 @@ $result_tree_text{'line_end_accent_command_macro_call'} = '*document_root C1
     {ignorable_space: }
     {normal_text:A }
     *normal_command@ringaccent C1 l5:@expand
-     {space_after_cmd_before_arg: }
-     >SOURCEMARKS
-     >macro_expansion<end;1><p:1>
+     *argument C1
+      {ignorable_space: }
+      >SOURCEMARKS
+      >macro_expansion<end;1><p:1>
     {ignorable_space:\\n}
   {spaces_before_paragraph: }
   *paragraph C1
@@ -81,9 +82,10 @@ $result_tree_text{'line_end_accent_command_macro_call'} = '*document_root C1
     {ignorable_space: }
     {normal_text:B }
     *normal_command@ringaccent C1 l12:@nospace
-     {space_after_cmd_before_arg:}
-     >SOURCEMARKS
-     >macro_expansion<end;2>
+     *argument C1
+      {ignorable_space:}
+      >SOURCEMARKS
+      >macro_expansion<end;2>
     {ignorable_space:\\n}
   {spaces_before_paragraph: }
   *paragraph C1

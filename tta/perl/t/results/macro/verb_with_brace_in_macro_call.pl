@@ -44,9 +44,9 @@ $result_tree_text{'verb_with_brace_in_macro_call'} = '*document_root C1
    {empty_line:\\n}
    >SOURCEMARKS
    >macro_expansion<start;1><p:1>
-    >*macro_call@mycommand C3
-     >{space_after_cmd_before_arg: }
-     >*argument C2
+    >*macro_call@mycommand C2
+     >*argument C3
+      >{ignorable_space: }
       >{ignorable_delimiter:{}
       >{raw:@verb{: in }}
      >*argument C4

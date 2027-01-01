@@ -20,32 +20,32 @@ $result_tree_text{'value_after_accent'} = '*document_root C1
      {raw:a}
      {ignorable_space:\\n}
   *paragraph C3
-   *normal_command@ringaccent C2 l2
+   *normal_command@ringaccent C1 l2
    >SOURCEMARKS
    >value_expansion<end;1>
-    {space_after_cmd_before_arg: }
-    >SOURCEMARKS
-    >value_expansion<start;1><p:1>{a}
-     >*normal_command@value C1
-      >*argument C3
-       >{ignorable_delimiter:{}
-       >{normal_text:a_letter}
-       >{ignorable_delimiter:}}
-    *argument C1
+    *argument C2
+     {ignorable_space: }
+     >SOURCEMARKS
+     >value_expansion<start;1><p:1>{a}
+      >*normal_command@value C1
+       >*argument C3
+        >{ignorable_delimiter:{}
+        >{normal_text:a_letter}
+        >{ignorable_delimiter:}}
      {normal_text:a}
    {normal_text:\\n}
-   *normal_command@~ C2 l3
+   *normal_command@~ C1 l3
    >SOURCEMARKS
    >value_expansion<end;2>
-    {space_after_cmd_before_arg:}
-    >SOURCEMARKS
-    >value_expansion<start;2>{a}
-     >*normal_command@value C1
-      >*argument C3
-       >{ignorable_delimiter:{}
-       >{normal_text:a_letter}
-       >{ignorable_delimiter:}}
-    *argument C1
+    *argument C2
+     {ignorable_space:}
+     >SOURCEMARKS
+     >value_expansion<start;2>{a}
+      >*normal_command@value C1
+       >*argument C3
+        >{ignorable_delimiter:{}
+        >{normal_text:a_letter}
+        >{ignorable_delimiter:}}
      {normal_text:a}
 ';
 

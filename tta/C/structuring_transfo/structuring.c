@@ -2822,15 +2822,7 @@ associate_internal_references (DOCUMENT *document)
       if (ref->type == ET_menu_entry_node)
         label_element = ref;
       else
-        {
-          size_t i;
-          for (i = 0; i < ref->e.c->contents.number; i++)
-            {
-              label_element = ref->e.c->contents.list[i];
-              if (label_element->type != ET_space_after_cmd_before_arg)
-                break;
-            }
-        }
+        label_element = ref->e.c->contents.list[0];
 
       label_node_content
         = lookup_extra_integer_list (label_element, AI_key_node_content);

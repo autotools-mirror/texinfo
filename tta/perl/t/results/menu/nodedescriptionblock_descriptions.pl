@@ -136,9 +136,9 @@ $result_tree_text{'nodedescriptionblock_descriptions'} = '*document_root C13
       {ignorable_delimiter::}
       {ignorable_delimiter:}}
     {normal_text: }
-    *normal_command@ringaccent C2 l16
-     {space_after_cmd_before_arg: }
-     *argument C1
+    *normal_command@ringaccent C1 l16
+     *argument C2
+      {ignorable_space: }
       {normal_text:a}
     {normal_text:nexpected}
     {ignorable_space:\\n}
@@ -716,7 +716,7 @@ $result_converted{'xml'}->{'nodedescriptionblock_descriptions'} = '<node identif
 <node identifier="toto"><nodename> toto</nodename><nodenext automatic="on"> titi</nodenext><nodeprev automatic="on"> Top</nodeprev><nodeup automatic="on"> Top</nodeup></node>
 <chapter><sectiontitle> Toto</sectiontitle>
 
-<nodedescription> toto is there:: and the <emph>is a description</emph><w>slightly long</w> and <verb delimiter=":">vv somewhat</verb> <accent type="ring" bracketed="off"> </accent>nexpected</nodedescription>
+<nodedescription> toto is there:: and the <emph>is a description</emph><w>slightly long</w> and <verb delimiter=":">vv somewhat</verb> <accent type="ring" bracketed="off"> a</accent>nexpected</nodedescription>
 
 <nodedescriptionblock endspaces=" ">
 <para>Block along line node description for toto

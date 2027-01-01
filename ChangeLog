@@ -1,3 +1,43 @@
+2027-01-01  Patrice Dumas  <pertusus@free.fr>
+
+	put space_after_cmd_before_arg in argument and set as ignorable_space
+
+	* tta/C/main/element_types.txt, tta/C/main/utils.c
+	(get_verb_delimiter, block_line_argument_command),
+	tta/C/parsetexi/macro.c (expand_macro_arguments, handle_macro),
+	tta/C/parsetexi/parser.c (new_value_element)
+	(process_remaining_on_line), tta/C/parsetexi/separator.c
+	(handle_open_brace, handle_close_brace),
+	tta/C/parsetexi/source_marks.c (place_source_mark),
+	tta/perl/Texinfo/Common.pm (get_verb_delimiter)
+	(block_line_argument_command), tta/perl/Texinfo/ParserNonXS.pm
+	(_place_source_mark, _expand_macro_arguments, _new_value_element)
+	(_handle_macro, _handle_open_brace, _handle_close_brace)
+	(_process_remaining_on_line): when a space after command before brace,
+	or before argument for accent command is found, add an argument in the
+	command and put the space in the argument, and not right in the
+	command.  Do not set current to the argument yet, however, to keep the
+	same condition of being right in the command to determine that the
+	brace or argument has not been seen already.  Update non matching
+	value command creation, place_source_mark, get_verb_delimiter and
+	block_line_argument_command for the new organization of the tree.
+
+	* tta/C/convert/convert_html.c (html_convert_tree_append),
+	tta/C/main/node_name_normalization.c (convert_to_normalized_internal),
+	tta/C/main/utils.c (get_non_empty_brace_args),
+	tta/C/structuring_transfo/structuring.c
+	(associate_internal_references), tta/perl/Texinfo/Common.pm
+	(get_non_empty_brace_args), tta/perl/Texinfo/Convert/HTML.pm
+	(_convert), tta/perl/Texinfo/Convert/NodeNameNormalization.pm
+	(_convert), tta/perl/Texinfo/Structuring.pm
+	(_associate_internal_references): update for change in tree with
+	removal of leading space_after_cmd_before_arg directly in brace
+	command contents.  Remove space_after_cmd_before_arg from the list of
+	ignored types.
+
+	* tta/perl/Texinfo/Convert/LaTeX.pm (_convert): use
+	get_non_empty_brace_args to determine if namedanchor argument is empty.
+
 2026-12-31  Patrice Dumas  <pertusus@free.fr>
 
 	* tta/C/parsetexi/handle_commands.c (new_element_at_begin_reloc):

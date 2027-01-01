@@ -31,10 +31,10 @@ $result_tree_text{'inlinerawspaces'} = '*document_root C1
      {normal_text: }
      {ignorable_delimiter:}}
    {normal_text: a.  Now html\\n}
-   *normal_command@inlineraw C3 l2
+   *normal_command@inlineraw C2 l2
    |inline_index:{1}
-    {space_after_cmd_before_arg: }
-    *argument C4
+    *argument C5
+     {ignorable_space: }
      {ignorable_delimiter:{}
      {ignorable_space: }
      {normal_text:html}
@@ -84,7 +84,7 @@ in <i><abbr class="acronym">HTML</abbr></i>.
 
 
 $result_converted{'xml'}->{'inlinerawspaces'} = '<para>A <inlineraw><inlinerawformat> plaintext </inlinerawformat><inlinerawcontent> plaintext &textldquo; &lbracechar; </inlinerawcontent></inlineraw> a.  Now html
-<inlineraw><inlinerawformat> </inlinerawformat><inlinerawcontent> html </inlinerawcontent></inlineraw>.
+<inlineraw><inlinerawformat>  html </inlinerawformat><inlinerawcontent> in &lt;i&gt;<acronym><acronymword>HTML</acronymword></acronym>&lt;/i&gt;</inlinerawcontent></inlineraw>.
 </para>';
 
 

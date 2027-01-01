@@ -43,9 +43,9 @@ $result_tree_text{'protect_in_body_one_arg'} = '*document_root C1
    {normal_text:result: }
    >SOURCEMARKS
    >macro_expansion<start;1>
-    >*macro_call@macroone C2
-     >{space_after_cmd_before_arg: }
-     >*argument C4
+    >*macro_call@macroone C1
+     >*argument C5
+      >{ignorable_space: }
       >{ignorable_delimiter:{}
       >{ignorable_space: }
       >{raw:@samp{f\\irst arg}}

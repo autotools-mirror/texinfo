@@ -29,18 +29,18 @@ $result_tree_text{'value_after_brace_command'} = '*document_root C1
      {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C12
-   *normal_command@ringaccent C2 l4
+   *normal_command@ringaccent C1 l4
    >SOURCEMARKS
    >value_expansion<end;1>
-    {space_after_cmd_before_arg: }
-    >SOURCEMARKS
-    >value_expansion<start;1><p:1>{{a}}
-     >*normal_command@value C1
-      >*argument C3
-       >{ignorable_delimiter:{}
-       >{normal_text:bracedletter}
-       >{ignorable_delimiter:}}
-    *argument C3
+    *argument C4
+     {ignorable_space: }
+     >SOURCEMARKS
+     >value_expansion<start;1><p:1>{{a}}
+      >*normal_command@value C1
+       >*argument C3
+        >{ignorable_delimiter:{}
+        >{normal_text:bracedletter}
+        >{ignorable_delimiter:}}
      {ignorable_delimiter:{}
      {normal_text:a}
      {ignorable_delimiter:}}
@@ -48,27 +48,28 @@ $result_tree_text{'value_after_brace_command'} = '*document_root C1
    *normal_command@ringaccent C1 l5
    >SOURCEMARKS
    >value_expansion<end;2>
-    {space_after_cmd_before_arg: }
-    >SOURCEMARKS
-    >value_expansion<start;2><p:1>{@unknown}
-     >*normal_command@value C1
-      >*argument C3
-       >{ignorable_delimiter:{}
-       >{normal_text:unknowncmd}
-       >{ignorable_delimiter:}}
+    *argument C1
+     {ignorable_space: }
+     >SOURCEMARKS
+     >value_expansion<start;2><p:1>{@unknown}
+      >*normal_command@value C1
+       >*argument C3
+        >{ignorable_delimiter:{}
+        >{normal_text:unknowncmd}
+        >{ignorable_delimiter:}}
    {normal_text:\\n}
-   *normal_command@^ C2 l6
+   *normal_command@^ C1 l6
    >SOURCEMARKS
    >value_expansion<end;3>
-    {space_after_cmd_before_arg: }
-    >SOURCEMARKS
-    >value_expansion<start;3><p:1>{{a}}
-     >*normal_command@value C1
-      >*argument C3
-       >{ignorable_delimiter:{}
-       >{normal_text:bracedletter}
-       >{ignorable_delimiter:}}
-    *argument C3
+    *argument C4
+     {ignorable_space: }
+     >SOURCEMARKS
+     >value_expansion<start;3><p:1>{{a}}
+      >*normal_command@value C1
+       >*argument C3
+        >{ignorable_delimiter:{}
+        >{normal_text:bracedletter}
+        >{ignorable_delimiter:}}
      {ignorable_delimiter:{}
      {normal_text:a}
      {ignorable_delimiter:}}
@@ -76,27 +77,28 @@ $result_tree_text{'value_after_brace_command'} = '*document_root C1
    *normal_command@^ C1 l7
    >SOURCEMARKS
    >value_expansion<end;4>
-    {space_after_cmd_before_arg: }
-    >SOURCEMARKS
-    >value_expansion<start;4><p:1>{@unknown}
-     >*normal_command@value C1
-      >*argument C3
-       >{ignorable_delimiter:{}
-       >{normal_text:unknowncmd}
-       >{ignorable_delimiter:}}
+    *argument C1
+     {ignorable_space: }
+     >SOURCEMARKS
+     >value_expansion<start;4><p:1>{@unknown}
+      >*normal_command@value C1
+       >*argument C3
+        >{ignorable_delimiter:{}
+        >{normal_text:unknowncmd}
+        >{ignorable_delimiter:}}
    {normal_text:\\n}
-   *normal_command@code C2 l8
+   *normal_command@code C1 l8
    >SOURCEMARKS
    >value_expansion<end;5>
-    {space_after_cmd_before_arg: }
-    >SOURCEMARKS
-    >value_expansion<start;5><p:1>{{a}}
-     >*normal_command@value C1
-      >*argument C3
-       >{ignorable_delimiter:{}
-       >{normal_text:bracedletter}
-       >{ignorable_delimiter:}}
-    *argument C3
+    *argument C4
+     {ignorable_space: }
+     >SOURCEMARKS
+     >value_expansion<start;5><p:1>{{a}}
+      >*normal_command@value C1
+       >*argument C3
+        >{ignorable_delimiter:{}
+        >{normal_text:bracedletter}
+        >{ignorable_delimiter:}}
      {ignorable_delimiter:{}
      {normal_text:a}
      {ignorable_delimiter:}}
@@ -104,14 +106,15 @@ $result_tree_text{'value_after_brace_command'} = '*document_root C1
    *normal_command@code C1 l9
    >SOURCEMARKS
    >value_expansion<end;6>
-    {space_after_cmd_before_arg: }
-    >SOURCEMARKS
-    >value_expansion<start;6><p:1>{@unknown}
-     >*normal_command@value C1
-      >*argument C3
-       >{ignorable_delimiter:{}
-       >{normal_text:unknowncmd}
-       >{ignorable_delimiter:}}
+    *argument C1
+     {ignorable_space: }
+     >SOURCEMARKS
+     >value_expansion<start;6><p:1>{@unknown}
+      >*normal_command@value C1
+       >*argument C3
+        >{ignorable_delimiter:{}
+        >{normal_text:unknowncmd}
+        >{ignorable_delimiter:}}
    {normal_text:\\n}
 ';
 

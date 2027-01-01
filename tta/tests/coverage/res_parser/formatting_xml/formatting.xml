@@ -6078,14 +6078,14 @@ Various deff lines
 <para>tp
 </para><printindex value="tp" line=" tp"></printindex>
 
-<para><inlinefmtifelse><inlinefmtifelseformat> </inlinefmtifelseformat><inlinefmtifelsecontentif>html</inlinefmtifelsecontentif><inlinefmtifelsecontentelse>if html</inlinefmtifelsecontentelse></inlinefmtifelse>.
-<inlinefmtifelse><inlinefmtifelseformat> </inlinefmtifelseformat><inlinefmtifelsecontentif>plaintext</inlinefmtifelsecontentif><inlinefmtifelsecontentelse>if plaintext</inlinefmtifelsecontentelse></inlinefmtifelse>.
+<para><inlinefmtifelse><inlinefmtifelseformat> html</inlinefmtifelseformat><inlinefmtifelsecontentif>if html</inlinefmtifelsecontentif><inlinefmtifelsecontentelse>else html</inlinefmtifelsecontentelse></inlinefmtifelse>.
+<inlinefmtifelse><inlinefmtifelseformat> plaintext</inlinefmtifelseformat><inlinefmtifelsecontentif>if plaintext</inlinefmtifelsecontentif><inlinefmtifelsecontentelse>else plaintext</inlinefmtifelsecontentelse></inlinefmtifelse>.
 <inlinefmt><inlinefmtformat>plaintext</inlinefmtformat><inlinefmtcontent> plaintext ``</inlinefmtcontent></inlinefmt>,
 <inlineraw><inlinerawformat>latex</inlinerawformat><inlinerawcontent> raw $\frac{a &lt; b @code{tex \hbox{ code }}}{b}$ ``</inlinerawcontent></inlineraw>
 </para>
 <para><footnote><para>in footnote</para></footnote>
 </para>
-<para><strong> </strong>
+<para><strong> space before strong brace</strong>
 </para>
 <format endspaces=" ">
 <menu endspaces=" "> 

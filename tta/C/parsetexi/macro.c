@@ -419,9 +419,19 @@ expand_macro_arguments (const ELEMENT *macro, const char **line_inout,
                                                        AI_key_formal_args);
 
   add_to_element_contents (current, argument);
-  arg = argument_content->e.text;
 
   args_total = formal_args_list->number;
+
+  /* spaces before { */
+  whitespaces_len = strspn (pline, whitespace_chars);
+
+  if (whitespaces_len > 0)
+    {
+      ELEMENT *spaces_element = new_text_element (ET_ignorable_space);
+      text_append_n (spaces_element->e.text, pline, whitespaces_len);
+      pline += whitespaces_len;
+      add_to_contents_as_array (argument, spaces_element);
+    }
 
   ELEMENT *open_brace = new_text_element (ET_ignorable_delimiter);
   text_append_n (open_brace->e.text, "{", 1);
@@ -438,6 +448,8 @@ expand_macro_arguments (const ELEMENT *macro, const char **line_inout,
       add_to_contents_as_array (argument, spaces_element);
     }
   add_to_contents_as_array (argument, argument_content);
+
+  arg = argument_content->e.text;
 
   while (braces_level > 0)
     {
@@ -1006,14 +1018,6 @@ handle_macro (ELEMENT *current, const char **line_inout,
             macro_call_element = new_command_type_element (ET_rmacro_call,
                                             type_data[ET_rmacro_call].cmd,
                                              command_name(cmd));
-          if (p - line > 0)
-            {
-              ELEMENT *spaces_element
-                = new_text_element (ET_space_after_cmd_before_arg);
-              text_append_n (spaces_element->e.text, line, p - line);
-              add_to_contents_as_array (macro_call_element, spaces_element);
-            }
-          line = p;
           expand_macro_arguments (macro, &line, cmd, macro_call_element);
         }
       /* Warning depending on the number of arguments this macro

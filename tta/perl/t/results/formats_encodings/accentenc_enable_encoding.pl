@@ -194,9 +194,9 @@ $result_tree_text{'accentenc_enable_encoding'} = '*document_root C3
      {normal_text:e}
      {ignorable_delimiter:}}
    {normal_text: }
-   *normal_command@H C2 l28
-    {space_after_cmd_before_arg: }
-    *argument C1
+   *normal_command@H C1 l28
+    *argument C2
+     {ignorable_space: }
      {normal_text:e}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -208,9 +208,9 @@ $result_tree_text{'accentenc_enable_encoding'} = '*document_root C3
      {normal_text:e}
      {ignorable_delimiter:}}
    {normal_text: }
-   *normal_command@dotaccent C2 l30
-    {space_after_cmd_before_arg: }
-    *argument C1
+   *normal_command@dotaccent C1 l30
+    *argument C2
+     {ignorable_space: }
      {normal_text:e}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -222,9 +222,9 @@ $result_tree_text{'accentenc_enable_encoding'} = '*document_root C3
      {normal_text:e}
      {ignorable_delimiter:}}
    {normal_text: }
-   *normal_command@ringaccent C2 l32
-    {space_after_cmd_before_arg: }
-    *argument C1
+   *normal_command@ringaccent C1 l32
+    *argument C2
+     {ignorable_space: }
      {normal_text:e}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -245,9 +245,9 @@ $result_tree_text{'accentenc_enable_encoding'} = '*document_root C3
      {normal_text:e}
      {ignorable_delimiter:}}
    {normal_text: }
-   *normal_command@u C2 l36
-    {space_after_cmd_before_arg: }
-    *argument C1
+   *normal_command@u C1 l36
+    *argument C2
+     {ignorable_space: }
      {normal_text:e}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -259,9 +259,9 @@ $result_tree_text{'accentenc_enable_encoding'} = '*document_root C3
      {normal_text:e}
      {ignorable_delimiter:}}
    {normal_text: }
-   *normal_command@ubaraccent C2 l38
-    {space_after_cmd_before_arg: }
-    *argument C1
+   *normal_command@ubaraccent C1 l38
+    *argument C2
+     {ignorable_space: }
      {normal_text:e}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -273,9 +273,9 @@ $result_tree_text{'accentenc_enable_encoding'} = '*document_root C3
      {normal_text:e}
      {ignorable_delimiter:}}
    {normal_text: }
-   *normal_command@udotaccent C2 l40
-    {space_after_cmd_before_arg: }
-    *argument C1
+   *normal_command@udotaccent C1 l40
+    *argument C2
+     {ignorable_space: }
      {normal_text:e}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -287,9 +287,9 @@ $result_tree_text{'accentenc_enable_encoding'} = '*document_root C3
      {normal_text:e}
      {ignorable_delimiter:}}
    {normal_text: }
-   *normal_command@v C2 l42
-    {space_after_cmd_before_arg: }
-    *argument C1
+   *normal_command@v C1 l42
+    *argument C2
+     {ignorable_space: }
      {normal_text:e}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -301,9 +301,9 @@ $result_tree_text{'accentenc_enable_encoding'} = '*document_root C3
      {normal_text:a}
      {ignorable_delimiter:}}
    {normal_text: }
-   *normal_command@ogonek C2 l44
-    {space_after_cmd_before_arg: }
-    *argument C1
+   *normal_command@ogonek C1 l44
+    *argument C2
+     {ignorable_space: }
      {normal_text:a}
    {normal_text:\\n}
   {empty_line:\\n}
@@ -315,9 +315,9 @@ $result_tree_text{'accentenc_enable_encoding'} = '*document_root C3
      {normal_text:e}
      {ignorable_delimiter:}}
    {normal_text: }
-   *normal_command@ogonek C2 l46
-    {space_after_cmd_before_arg: }
-    *argument C1
+   *normal_command@ogonek C1 l46
+    *argument C2
+     {ignorable_space: }
      {normal_text:e}
    {normal_text:\\n}
   {empty_line:\\n}

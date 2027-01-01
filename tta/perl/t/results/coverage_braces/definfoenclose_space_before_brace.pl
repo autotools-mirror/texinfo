@@ -19,11 +19,11 @@ $result_tree_text{'definfoenclose_space_before_brace'} = '*document_root C1
      {ignorable_space:\\n}
    {empty_line:\\n}
   *paragraph C2
-   *definfoenclose_command@phoo C2 l3
+   *definfoenclose_command@phoo C1 l3
    |infoenclose_begin:{;}
    |infoenclose_end:{!}
-    {space_after_cmd_before_arg: }
-    *argument C3
+    *argument C4
+     {ignorable_space: }
      {ignorable_delimiter:{}
      {normal_text:h}
      {ignorable_delimiter:}}

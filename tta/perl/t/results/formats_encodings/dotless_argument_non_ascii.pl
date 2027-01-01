@@ -52,9 +52,9 @@ $result_tree_text{'dotless_argument_non_ascii'} = '*document_root C5
      {normal_text:ê}
      {ignorable_delimiter:}}
    {normal_text:\\n}
-   *normal_command@dotless C2 l7
-    {space_after_cmd_before_arg: }
-    *argument C1
+   *normal_command@dotless C1 l7
+    *argument C2
+     {ignorable_space: }
      {normal_text:ê}
    {normal_text:\\n}
 ';
@@ -158,7 +158,7 @@ $result_converted{'xml'}->{'dotless_argument_non_ascii'} = '<node identifier="To
 <node identifier="chap"><nodename> chap</nodename><nodeprev automatic="on"> Top</nodeprev><nodeup automatic="on"> Top</nodeup></node>
 <chapter><sectiontitle> Chapter</sectiontitle>
 <para><dotless>ê</dotless>
-<dotless> </dotless>
+<dotless> ê</dotless>
 </para></chapter>
 ';
 
