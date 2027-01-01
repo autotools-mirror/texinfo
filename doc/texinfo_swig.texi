@@ -8,7 +8,7 @@
 This manual is for the GNU @code{Texinfo} SWIG module based
 on @command{texi2any} code (interface version 1, @value{UPDATED}).
 
-Copyright @copyright{} 2026 Free Software Foundation, Inc.
+Copyright @copyright{} 2027 Free Software Foundation, Inc.
 
 @quotation
 Permission is granted to copy, distribute and/or modify this document
