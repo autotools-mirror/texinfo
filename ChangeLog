@@ -1,5 +1,15 @@
 2027-01-01  Patrice Dumas  <pertusus@free.fr>
 
+	remove the ignorable_text type flag
+
+	* tta/perl/Texinfo/Reader.pm (read), tta/C/main/reader.c
+	(txi_reader_read), tta/C/main/element_types.txt,
+	tta/C/main/types_data.h: use the types directly in reader to determine
+	if the token category is READ_IGNORABLE_TEXT.  Remove the
+	ignorable_text type flag.
+
+2027-01-01  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/perl/Texinfo/Common.pm (block_line_argument_command): remove a
 	condition that should always be true, as there are now only arguments in
 	argument command argument lines.

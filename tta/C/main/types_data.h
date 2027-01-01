@@ -33,6 +33,5 @@ extern const TYPE_DATA type_data[];
 /*
 #define TF_     0x0010
  */
-#define TF_ignorable_text     0x0020
 
 #endif

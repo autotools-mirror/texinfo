@@ -59,13 +59,6 @@ our %token_category_name = (
   Texinfo::Reader::TXI_READ_EMPTY => 'EMPTY',
 );
 
-my %ignorable_text_types;
-foreach my $text_type (
-            'ignorable_space',
-    ) {
-  $ignorable_text_types{$text_type} = 1;
-}
-
 # The stack holds pair of the children array and the index in this array.
 # The index is the index of the previous element, starting at -1 when
 # pushing on the stack.  When popping the stack, the parent element is
@@ -130,7 +123,7 @@ sub read($) {
 
   if (exists($element->{'text'})) {
     my $type = $element->{'type'};
-    if ($ignorable_text_types{$type}) {
+    if ($type eq 'ignorable_space' or $type eq 'ignorable_delimiter') {
       $token->{'category'} = Texinfo::Reader->TXI_READ_IGNORABLE_TEXT;
     } else {
       $token->{'category'} = Texinfo::Reader->TXI_READ_TEXT;

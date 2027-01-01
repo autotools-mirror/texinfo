@@ -49,15 +49,19 @@ normal_text                               text
 delimiter                                 text
 spaces                                    text
 
+# special type of text element inserted in untranslated_def_line_arg
+untranslated                              text
+
+# ignorable spaces and delimiters syntactically important but without
+# relevant content that can be ignored in converters that do not
+# convert back to Texinfo.
 # after @-command arguments, after @-command opening if interrupted by
 # an @-command on an index line, after opening brace, comma or @-command line,
 # @-command without argument with spaces skipped after the @-command,
 # after a closing brace for commands with ignorable spaces after closing brace
 # and spaces after command name before argument or braces.
-ignorable_space                           text,leading_space,ignorable_text
-ignorable_delimiter                       text,ignorable_text
-# special type of text element inserted in untranslated_def_line_arg
-untranslated                              text
+ignorable_space                           text,leading_space
+ignorable_delimiter                       text
 
 # Used internally
 internal_menu_star                         text

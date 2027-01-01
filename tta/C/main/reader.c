@@ -210,7 +210,8 @@ txi_reader_read (READER *reader)
 
   token->element = element;
 
-  if (type_data[element->type].flags & TF_ignorable_text)
+  if (element->type == ET_ignorable_space
+      || element->type == ET_ignorable_delimiter)
     {
       token->category = TXI_READ_IGNORABLE_TEXT;
     }
