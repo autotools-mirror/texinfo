@@ -31,7 +31,7 @@
 @end ifdocbook
 
 @copying
-Copyright @copyright{} 2014-2026 Free Software Foundation, Inc.
+Copyright @copyright{} 2014-2027 Free Software Foundation, Inc.
 
 @quotation
 This program is free software: you can redistribute it and/or modify

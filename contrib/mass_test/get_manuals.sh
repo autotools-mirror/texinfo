@@ -1,5 +1,5 @@
 #! /bin/sh
-# Copyright 2024-2026 Free Software Foundation.
+# Copyright 2024-2027 Free Software Foundation.
 #
 # Copying and distribution of this file, with or without modification,
 # are permitted in any medium without royalty provided the copyright

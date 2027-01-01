@@ -1,7 +1,7 @@
 /* plaintext_converter_state.h - plaintext-specific converter state */
 #ifndef PLAINTEXT_CONVERTER_STATE_H
 #define PLAINTEXT_CONVERTER_STATE_H
-/* Copyright 2026 Free Software Foundation, Inc.
+/* Copyright 2026-2027 Free Software Foundation, Inc.
 
    This program is free software: you can redistribute it and/or modify
    it under the terms of the GNU General Public License as published by

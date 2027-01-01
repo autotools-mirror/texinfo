@@ -1,7 +1,7 @@
 /* list_macros.h: generic macros for handling list data structures */
 #ifndef LIST_MACROS_H
 #define LIST_MACROS_H
-/* Copyright 2026 Free Software Foundation, Inc.
+/* Copyright 2026-2027 Free Software Foundation, Inc.
 
    This program is free software: you can redistribute it and/or modify
    it under the terms of the GNU General Public License as published by

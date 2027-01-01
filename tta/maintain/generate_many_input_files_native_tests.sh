@@ -2,7 +2,7 @@
 # generate_many_input_files_native_tests.sh: for each script in argument,
 # generate a wrapper calling the script with -native argument.
 
-# Copyright 2012-2026 Free Software Foundation, Inc.
+# Copyright 2012-2027 Free Software Foundation, Inc.
 #
 # This file is free software; as a special exception the author gives
 # unlimited permission to copy and/or distribute it, with or without

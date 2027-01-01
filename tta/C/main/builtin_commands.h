@@ -1,7 +1,7 @@
 /* builtin_commands.h - declarations for builtin_commands.c and command_data.c */
 #ifndef BUILTIN_COMMANDS_H
 #define BUILTIN_COMMANDS_H
-/* Copyright 2010-2026 Free Software Foundation, Inc.
+/* Copyright 2010-2027 Free Software Foundation, Inc.
 
    This program is free software: you can redistribute it and/or modify
    it under the terms of the GNU General Public License as published by

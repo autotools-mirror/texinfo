@@ -1,6 +1,6 @@
 # TexinfoNonXS.pm: no-op non XS implementation of XS conversion to Texinfo.
 #
-# Copyright 2010-2026 Free Software Foundation, Inc.
+# Copyright 2010-2027 Free Software Foundation, Inc.
 #
 # This program is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by

@@ -3,7 +3,7 @@
 # generate_code_convert_data.pl: generate perl hashes and C structures
 # based on data information relevant for conversion, mainly to HTML.
 #
-# Copyright 2024-2026 Free Software Foundation, Inc.
+# Copyright 2024-2027 Free Software Foundation, Inc.
 #
 # This program is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by

@@ -2,7 +2,7 @@
 #ifndef XS_UTILS_H
 #define XS_UTILS_H
 
-/* Copyright 2010-2026 Free Software Foundation, Inc.
+/* Copyright 2010-2027 Free Software Foundation, Inc.
 
    This program is free software: you can redistribute it and/or modify
    it under the terms of the GNU General Public License as published by

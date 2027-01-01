@@ -2,7 +2,7 @@
 # This is input for the script config/srclist-update in the gnulib
 # project on savannah, and the wrapper srclist-txi in this directory.
 # 
-# Copyright 2002-2026 Free Software Foundation, Inc.
+# Copyright 2002-2027 Free Software Foundation, Inc.
 #
 # This file is free software; as a special exception the author gives
 # unlimited permission to copy and/or distribute it, with or without

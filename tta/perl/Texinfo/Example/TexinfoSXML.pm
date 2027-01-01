@@ -1,6 +1,6 @@
 # TexinfoSXML.pm: output tree as Texinfo SXML.
 #
-# Copyright 2013-2026 Free Software Foundation, Inc.
+# Copyright 2013-2027 Free Software Foundation, Inc.
 #
 # This program is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by

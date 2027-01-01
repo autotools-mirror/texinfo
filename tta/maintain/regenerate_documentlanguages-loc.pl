@@ -4,7 +4,7 @@
 # and ISO 3166-1 alpha-2 codes and regenerate perl/Texinfo/Documentlanguages.pm
 # list of languages and regions
 #
-# Copyright 2022-2026 Free Software Foundation, Inc.
+# Copyright 2022-2027 Free Software Foundation, Inc.
 # 
 # Copying and distribution of this file, with or without modification,
 # are permitted in any medium without royalty provided the copyright

@@ -1,6 +1,6 @@
 # -*- shell-script -*-
 #
-# Copyright (C) 1996-2026 Free Software Foundation, Inc.
+# Copyright (C) 1996-2027 Free Software Foundation, Inc.
 #
 # (This file was originally part of GNU Automake.)
 #

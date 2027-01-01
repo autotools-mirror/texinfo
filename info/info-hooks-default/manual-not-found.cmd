@@ -1,5 +1,5 @@
 @echo off
-Rem Copyright 2026 Free Software Foundation, Inc.
+Rem Copyright 2026-2027 Free Software Foundation, Inc.
 
 Rem Copying and distribution of this file, with or without modification,
 Rem are permitted in any medium without royalty provided the copyright
