@@ -1,5 +1,26 @@
 2027-01-02  Patrice Dumas  <pertusus@free.fr>
 
+	use argument container with extra for bracketed prototype on multitable line
+
+	* tta/C/main/tree_types.h (AI_FLAGS_LIST), tta/C/parsetexi/end_line.c
+	(end_line_starting_block), tta/C/parsetexi/separator.c
+	(handle_open_brace, handle_close_brace),
+	tta/perl/Texinfo/ParserNonXS.pm (_end_line_starting_block)
+	(_handle_open_brace, _handle_close_brace): do not create a bracketed_arg
+	for an opening brace on @multitable line, instead set the extra
+	bracketed_prototype flag on the argument.  When a closing brace is
+	encountered, start a new argument.  Update end_line_starting_block
+	code to this new tree structure.
+
+	* tta/C/convert/convert_to_plaintext.c
+	(convert_to_plaintext_internal), tta/perl/Texinfo/Convert/DocBook.pm
+	(_convert), tta/perl/Texinfo/Convert/LaTeX.pm (_convert),
+	tta/perl/Texinfo/Convert/PlaintextNonXS.pm (_convert),
+	tta/perl/Texinfo/Example/TexinfoMarkup.pm (_convert): update for
+	change in tree.
+
+2027-01-02  Patrice Dumas  <pertusus@free.fr>
+
 	* tta/C/parsetexi/def.c (split_def_args), tta/C/parsetexi/separator.c
 	(handle_close_brace), tta/perl/Texinfo/ParserNonXS.pm
 	(_split_element_def_args, _handle_close_brace): call

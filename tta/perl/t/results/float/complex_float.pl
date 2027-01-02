@@ -314,18 +314,20 @@ $result_tree_text{'complex_float'} = '*document_root C5
       {normal_text:A multitable.\\n}
      *normal_command@multitable C3 l66
      |max_columns:{2}
-      *arguments_line C1
-       *argument C5
+      *arguments_line C3
+       *argument C4 l66
+       |bracketed_prototype:{1}
         {ignorable_space: }
-        *bracketed_arg C3 l66
-         {ignorable_delimiter:{}
-         {normal_text:truc}
-         {ignorable_delimiter:}}
-        {normal_text: }
-        *bracketed_arg C3 l66
-         {ignorable_delimiter:{}
-         {normal_text:bidule}
-         {ignorable_delimiter:}}
+        {ignorable_delimiter:{}
+        {normal_text:truc}
+        {ignorable_delimiter:}}
+       *argument C4 l66
+       |bracketed_prototype:{1}
+        {ignorable_space: }
+        {ignorable_delimiter:{}
+        {normal_text:bidule}
+        {ignorable_delimiter:}}
+       *argument C1
         {ignorable_space:\\n}
       *multitable_body C2
        *row C2
@@ -636,18 +638,20 @@ $result_tree_text{'complex_float'} = '*document_root C5
       {normal_text:A multitable 2.\\n}
      *normal_command@multitable C3 l111
      |max_columns:{2}
-      *arguments_line C1
-       *argument C5
+      *arguments_line C3
+       *argument C4 l111
+       |bracketed_prototype:{1}
         {ignorable_space: }
-        *bracketed_arg C3 l111
-         {ignorable_delimiter:{}
-         {normal_text:truc}
-         {ignorable_delimiter:}}
-        {normal_text: }
-        *bracketed_arg C3 l111
-         {ignorable_delimiter:{}
-         {normal_text:bidule}
-         {ignorable_delimiter:}}
+        {ignorable_delimiter:{}
+        {normal_text:truc}
+        {ignorable_delimiter:}}
+       *argument C4 l111
+       |bracketed_prototype:{1}
+        {ignorable_space: }
+        {ignorable_delimiter:{}
+        {normal_text:bidule}
+        {ignorable_delimiter:}}
+       *argument C1
         {ignorable_space:\\n}
       *multitable_body C2
        *row C2
@@ -1489,7 +1493,7 @@ An example.
 </para></tableitem></tableentry></table>
 
 <para>A multitable.
-</para><multitable endspaces=" "><columnprototypes> <columnprototype bracketed="on">truc</columnprototype> <columnprototype bracketed="on">bidule</columnprototype>
+</para><multitable endspaces=" "><columnprototypes><columnprototype bracketed="on"> truc</columnprototype><columnprototype bracketed="on"> bidule</columnprototype>
 </columnprototypes>
 <tbody><row><entry command="item"> <para>truc </para></entry><entry command="tab"> <para>bidule
 </para></entry></row><row><entry command="item"> <para>truc </para></entry><entry command="tab"> <para>bidule
@@ -1536,7 +1540,7 @@ An example 2.
 </para></tableitem></tableentry></table>
 
 <para>A multitable 2.
-</para><multitable endspaces=" "><columnprototypes> <columnprototype bracketed="on">truc</columnprototype> <columnprototype bracketed="on">bidule</columnprototype>
+</para><multitable endspaces=" "><columnprototypes><columnprototype bracketed="on"> truc</columnprototype><columnprototype bracketed="on"> bidule</columnprototype>
 </columnprototypes>
 <tbody><row><entry command="item"> <para>truc 2 </para></entry><entry command="tab"> <para>bidule
 </para></entry></row><row><entry command="item"> <para>truc 2 </para></entry><entry command="tab"> <para>bidule

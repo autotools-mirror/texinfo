@@ -15,20 +15,22 @@ $result_tree_text{'nested_multitable'} = '*document_root C1
   *preamble
   *normal_command@multitable C3 l2
   |max_columns:{2}
-   *arguments_line C1
-    *argument C5
+   *arguments_line C3
+    *argument C6 l2
+    |bracketed_prototype:{1}
      {ignorable_space: }
-     *bracketed_arg C5 l2
-      {ignorable_delimiter:{}
-      {normal_text:truc AAAA }
-      *normal_command@ 
-      {normal_text: machin}
-      {ignorable_delimiter:}}
-     {normal_text:    }
-     *bracketed_arg C3 l2
-      {ignorable_delimiter:{}
-      {normal_text:bidule}
-      {ignorable_delimiter:}}
+     {ignorable_delimiter:{}
+     {normal_text:truc AAAA }
+     *normal_command@ 
+     {normal_text: machin}
+     {ignorable_delimiter:}}
+    *argument C4 l2
+    |bracketed_prototype:{1}
+     {ignorable_space:    }
+     {ignorable_delimiter:{}
+     {normal_text:bidule}
+     {ignorable_delimiter:}}
+    *argument C1
      {ignorable_space:\\n}
    *multitable_body C2
     *row C2
@@ -38,18 +40,20 @@ $result_tree_text{'nested_multitable'} = '*document_root C1
       {ignorable_space:\\n}
       *normal_command@multitable C3 l4
       |max_columns:{2}
-       *arguments_line C1
-        *argument C5
+       *arguments_line C3
+        *argument C4 l4
+        |bracketed_prototype:{1}
          {ignorable_space: }
-         *bracketed_arg C3 l4
-          {ignorable_delimiter:{}
-          {normal_text:AAAA}
-          {ignorable_delimiter:}}
-         {normal_text: }
-         *bracketed_arg C3 l4
-          {ignorable_delimiter:{}
-          {normal_text:machin}
-          {ignorable_delimiter:}}
+         {ignorable_delimiter:{}
+         {normal_text:AAAA}
+         {ignorable_delimiter:}}
+        *argument C4 l4
+        |bracketed_prototype:{1}
+         {ignorable_space: }
+         {ignorable_delimiter:{}
+         {normal_text:machin}
+         {ignorable_delimiter:}}
+        *argument C1
          {ignorable_space:\\n}
        *multitable_body C1
         *row C2

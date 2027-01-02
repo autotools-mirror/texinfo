@@ -1723,7 +1723,7 @@ mmmmmmm.  Some random text to see the indentation.
 </para></entry></row><row><entry command="item"> <para>lone mu&textndash;ltitable item
 </para></entry></row></tbody></multitable>
 
-<multitable endspaces=" "><columnprototypes> <columnprototype bracketed="on">truc</columnprototype> <columnprototype bracketed="on">bidule</columnprototype>
+<multitable endspaces=" "><columnprototypes><columnprototype bracketed="on"> truc</columnprototype><columnprototype bracketed="on"> bidule</columnprototype>
 </columnprototypes>
 <tbody><row><entry command="item"> <para>truc </para></entry><entry command="tab"> <para>bidule
 </para></entry></row></tbody></multitable>
@@ -2905,7 +2905,7 @@ mmmmmmm.  Some random text to see the indentation.
 </para></entry></row><row><entry command="item"> <para>lone mu&textndash;ltitable item
 </para></entry></row></tbody></multitable>
 
-<multitable endspaces=" "><columnprototypes> <columnprototype bracketed="on">truc</columnprototype> <columnprototype bracketed="on">bidule</columnprototype>
+<multitable endspaces=" "><columnprototypes><columnprototype bracketed="on"> truc</columnprototype><columnprototype bracketed="on"> bidule</columnprototype>
 </columnprototypes>
 <tbody><row><entry command="item"> <para>truc </para></entry><entry command="tab"> <para>bidule
 </para></entry></row></tbody></multitable>
@@ -4131,7 +4131,7 @@ mmmmmmm.  Some random text to see the indentation.
 </para></entry></row><row><entry command="item"> <para>lone mu&textndash;ltitable item
 </para></entry></row></tbody></multitable>
 
-<multitable endspaces=" "><columnprototypes> <columnprototype bracketed="on">truc</columnprototype> <columnprototype bracketed="on">bidule</columnprototype>
+<multitable endspaces=" "><columnprototypes><columnprototype bracketed="on"> truc</columnprototype><columnprototype bracketed="on"> bidule</columnprototype>
 </columnprototypes>
 <tbody><row><entry command="item"> <para>truc </para></entry><entry command="tab"> <para>bidule
 </para></entry></row></tbody></multitable>
@@ -5307,7 +5307,7 @@ mmmmmmm.  Some random text to see the indentation.
 </pre></entry></row><row><entry command="item"><pre xml:space="preserve"> lone mu--ltitable item
 </pre></entry></row></tbody></multitable>
 <pre xml:space="preserve">
-</pre><multitable endspaces=" "><columnprototypes> <columnprototype bracketed="on">truc</columnprototype> <columnprototype bracketed="on">bidule</columnprototype>
+</pre><multitable endspaces=" "><columnprototypes><columnprototype bracketed="on"> truc</columnprototype><columnprototype bracketed="on"> bidule</columnprototype>
 </columnprototypes>
 <tbody><row><entry command="item"><pre xml:space="preserve"> truc </pre></entry><entry command="tab"><pre xml:space="preserve"> bidule
 </pre></entry></row></tbody></multitable>

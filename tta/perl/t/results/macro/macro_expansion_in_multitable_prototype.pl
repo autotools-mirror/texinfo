@@ -50,85 +50,90 @@ $result_tree_text{'macro_expansion_in_multitable_prototype'} = '*document_root C
    {empty_line:\\n}
   *normal_command@multitable C3 l9
   |max_columns:{5}
-   *arguments_line C1
-    *argument C11
+   *arguments_line C6
+    *argument C4 l9
+    |bracketed_prototype:{1}
      {ignorable_space: }
-     *bracketed_arg C3 l9
-      {ignorable_delimiter:{}
-      {normal_text:h ab i}
-      >SOURCEMARKS
-      >macro_expansion<start;1><p:2>
-       >*macro_call@simple C1
-        >*argument C2
-         >{ignorable_delimiter:{}
-         >{ignorable_delimiter:}}
-      >macro_expansion<end;1><p:4>
-      {ignorable_delimiter:}}
-     {normal_text: }
-     *bracketed_arg C3 l9
-      {ignorable_delimiter:{}
-      {normal_text:j ab}
-      >SOURCEMARKS
-      >macro_expansion<start;2><p:2>
-       >*macro_call@simple C1
-        >*argument C2
-         >{ignorable_delimiter:{}
-         >{ignorable_delimiter:}}
-      >macro_expansion<end;2><p:4>
-      {ignorable_delimiter:}}
-     {normal_text: }
-     *bracketed_arg C5 l9
-      {ignorable_delimiter:{}
-      {normal_text:k }
-      *normal_command@emph C1 l9
-       *argument C3
-        {ignorable_delimiter:{}
-        {normal_text:s}
-        {ignorable_delimiter:}}
-      {normal_text:nab}
-      >SOURCEMARKS
-      >macro_expansion<start;3><p:1>
-       >*macro_call@simple C1
-        >*argument C2
-         >{ignorable_delimiter:{}
-         >{ignorable_delimiter:}}
-      >macro_expansion<end;3><p:3>
-      {ignorable_delimiter:}}
-     {normal_text: }
-     *bracketed_arg C5 l9
+     {ignorable_delimiter:{}
+     {normal_text:h ab i}
+     >SOURCEMARKS
+     >macro_expansion<start;1><p:2>
+      >*macro_call@simple C1
+       >*argument C2
+        >{ignorable_delimiter:{}
+        >{ignorable_delimiter:}}
+     >macro_expansion<end;1><p:4>
+     {ignorable_delimiter:}}
+    *argument C4 l9
+    |bracketed_prototype:{1}
+     {ignorable_space: }
+     {ignorable_delimiter:{}
+     {normal_text:j ab}
+     >SOURCEMARKS
+     >macro_expansion<start;2><p:2>
+      >*macro_call@simple C1
+       >*argument C2
+        >{ignorable_delimiter:{}
+        >{ignorable_delimiter:}}
+     >macro_expansion<end;2><p:4>
+     {ignorable_delimiter:}}
+    *argument C6 l9
+    |bracketed_prototype:{1}
+     {ignorable_space: }
+     {ignorable_delimiter:{}
+     {normal_text:k }
+     *normal_command@emph C1 l9
+      *argument C3
+       {ignorable_delimiter:{}
+       {normal_text:s}
+       {ignorable_delimiter:}}
+     {normal_text:nab}
+     >SOURCEMARKS
+     >macro_expansion<start;3><p:1>
+      >*macro_call@simple C1
+       >*argument C2
+        >{ignorable_delimiter:{}
+        >{ignorable_delimiter:}}
+     >macro_expansion<end;3><p:3>
+     {ignorable_delimiter:}}
+    *argument C6 l9
+    |bracketed_prototype:{1}
+     {ignorable_space: }
+     {ignorable_delimiter:{}
+     {normal_text:g c}
+     >SOURCEMARKS
+     >macro_expansion<start;4><p:2>
+      >*macro_call@endbrace C1
+       >*argument C3
+        >{ignorable_delimiter:{}
+        >{raw:@code{l}}
+        >{ignorable_delimiter:}}
+     *normal_command@code C1 l9:@endbrace
+      *argument C3
+       {ignorable_delimiter:{}
+       {normal_text:l}
+       {ignorable_delimiter:}}
+     {normal_text:d}
+     {ignorable_delimiter:}}
+    *argument C4 l9
+    |bracketed_prototype:{1}
+     {ignorable_space: }
      >SOURCEMARKS
      >macro_expansion<end;4>
-      {ignorable_delimiter:{}
-      {normal_text:g c}
-      >SOURCEMARKS
-      >macro_expansion<start;4><p:2>
-       >*macro_call@endbrace C1
-        >*argument C3
-         >{ignorable_delimiter:{}
-         >{raw:@code{l}}
-         >{ignorable_delimiter:}}
-      *normal_command@code C1 l9:@endbrace
-       *argument C3
-        {ignorable_delimiter:{}
-        {normal_text:l}
-        {ignorable_delimiter:}}
-      {normal_text:d}
-      {ignorable_delimiter:}}
-     {normal_text: }
-     *bracketed_arg C3 l9
+     {ignorable_delimiter:{}
+     {normal_text:h cTd}
+     >SOURCEMARKS
+     >macro_expansion<start;5><p:2>
+      >*macro_call@endbrace C1
+       >*argument C3
+        >{ignorable_delimiter:{}
+        >{raw:T}
+        >{ignorable_delimiter:}}
+     {ignorable_delimiter:}}
+    *argument C1
+     {ignorable_space:\\n}
      >SOURCEMARKS
      >macro_expansion<end;5>
-      {ignorable_delimiter:{}
-      {normal_text:h cTd}
-      >SOURCEMARKS
-      >macro_expansion<start;5><p:2>
-       >*macro_call@endbrace C1
-        >*argument C3
-         >{ignorable_delimiter:{}
-         >{raw:T}
-         >{ignorable_delimiter:}}
-      {ignorable_delimiter:}}
-     {ignorable_space:\\n}
    *multitable_body C1
     *row C5
     |row_number:{1}

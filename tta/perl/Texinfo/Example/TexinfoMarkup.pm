@@ -1489,12 +1489,11 @@ sub _convert($$;$) {
               } else {
                 # arguments_line type element
                 my $arguments_line = $element->{'contents'}->[0];
-                my $block_line_arg = $arguments_line->{'contents'}->[0];
-                if ($block_line_arg->{'contents'}) {
+                if (exists($arguments_line->{'contents'})) {
                   $result .= $self->txi_markup_open_element('columnprototypes');
-                  foreach my $arg (@{$block_line_arg->{'contents'}}) {
-                    if ($arg->{'type'}
-                        and $arg->{'type'} eq 'bracketed_arg') {
+                  foreach my $arg (@{$arguments_line->{'contents'}}) {
+                    if (exists($arg->{'extra'})
+                        and $arg->{'extra'}->{'bracketed_prototype'}) {
                       my $attributes = [];
                       push @$attributes, ['bracketed', 'on'];
                       $result .= $self->txi_markup_open_element('columnprototype',

@@ -193,18 +193,20 @@ $result_tree_text{'center'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@multitable C3 l39
   |max_columns:{2}
-   *arguments_line C1
-    *argument C5
+   *arguments_line C3
+    *argument C4 l39
+    |bracketed_prototype:{1}
      {ignorable_space: }
-     *bracketed_arg C3 l39
-      {ignorable_delimiter:{}
-      {normal_text:AAA}
-      {ignorable_delimiter:}}
-     {normal_text:  }
-     *bracketed_arg C3 l39
-      {ignorable_delimiter:{}
-      {normal_text:BBB}
-      {ignorable_delimiter:}}
+     {ignorable_delimiter:{}
+     {normal_text:AAA}
+     {ignorable_delimiter:}}
+    *argument C4 l39
+    |bracketed_prototype:{1}
+     {ignorable_space:  }
+     {ignorable_delimiter:{}
+     {normal_text:BBB}
+     {ignorable_delimiter:}}
+    *argument C1
      {ignorable_space:\\n}
    *multitable_body C1
     *row C2

@@ -13,18 +13,20 @@ $result_tree_text{'multitable_figure_space'} = '*document_root C1
   *preamble
   *normal_command@multitable C3 l1
   |max_columns:{2}
-   *arguments_line C1
-    *argument C5
+   *arguments_line C3
+    *argument C4 l1
+    |bracketed_prototype:{1}
      {ignorable_space: }
-     *bracketed_arg C3 l1
-      {ignorable_delimiter:{}
-      {normal_text:999999999}
-      {ignorable_delimiter:}}
-     {normal_text: }
-     *bracketed_arg C3 l1
-      {ignorable_delimiter:{}
-      {normal_text:xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx}
-      {ignorable_delimiter:}}
+     {ignorable_delimiter:{}
+     {normal_text:999999999}
+     {ignorable_delimiter:}}
+    *argument C4 l1
+    |bracketed_prototype:{1}
+     {ignorable_space: }
+     {ignorable_delimiter:{}
+     {normal_text:xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx}
+     {ignorable_delimiter:}}
+    *argument C1
      {ignorable_space:\\n}
    *multitable_body C3
     *row C2
@@ -111,7 +113,7 @@ $result_converted{'html_text'}->{'multitable_figure_space'} = '<table class="mul
 ';
 
 
-$result_converted{'xml'}->{'multitable_figure_space'} = '<multitable endspaces=" "><columnprototypes> <columnprototype bracketed="on">999999999</columnprototype> <columnprototype bracketed="on">xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx</columnprototype>
+$result_converted{'xml'}->{'multitable_figure_space'} = '<multitable endspaces=" "><columnprototypes><columnprototype bracketed="on"> 999999999</columnprototype><columnprototype bracketed="on"> xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx</columnprototype>
 </columnprototypes>
 <tbody><row><entry command="item"> <para>   55 </para></entry><entry command="tab"> <para>explanation
 </para></entry></row><row><entry command="item"> <para>  535 </para></entry><entry command="tab"> <para>explanation

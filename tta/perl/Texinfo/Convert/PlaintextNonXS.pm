@@ -3667,10 +3667,10 @@ sub _convert($$) {
         } else {
           # arguments_line type element
           my $arguments_line = $element->{'contents'}->[0];
-          my $block_line_arg = $arguments_line->{'contents'}->[0];
-          if (exists($block_line_arg->{'contents'})) {
-            foreach my $content (@{$block_line_arg->{'contents'}}) {
-              if ($content->{'type'} eq 'bracketed_arg') {
+          if (exists($arguments_line->{'contents'})) {
+            foreach my $content (@{$arguments_line->{'contents'}}) {
+              if (exists($content->{'extra'})
+                  and $content->{'extra'}->{'bracketed_prototype'}) {
                 my $column_size = 0;
                 if (exists($content->{'contents'})) {
                   my (undef, $width)

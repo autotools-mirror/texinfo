@@ -13,13 +13,14 @@ $result_tree_text{'inter_item_commands_in_multitable'} = '*document_root C1
   *preamble
   *normal_command@multitable C4 l1
   |max_columns:{1}
-   *arguments_line C1
-    *argument C3
+   *arguments_line C2
+    *argument C4 l1
+    |bracketed_prototype:{1}
      {ignorable_space: }
-     *bracketed_arg C3 l1
-      {ignorable_delimiter:{}
-      {normal_text:truc}
-      {ignorable_delimiter:}}
+     {ignorable_delimiter:{}
+     {normal_text:truc}
+     {ignorable_delimiter:}}
+    *argument C1
      {ignorable_space:\\n}
    *before_item C2
     *normal_command@c C1
@@ -139,13 +140,14 @@ $result_tree_text{'inter_item_commands_in_multitable'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@multitable C4 l21
   |max_columns:{1}
-   *arguments_line C1
-    *argument C3
+   *arguments_line C2
+    *argument C4 l21
+    |bracketed_prototype:{1}
      {ignorable_space: }
-     *bracketed_arg C3 l21
-      {ignorable_delimiter:{}
-      {normal_text:thing}
-      {ignorable_delimiter:}}
+     {ignorable_delimiter:{}
+     {normal_text:thing}
+     {ignorable_delimiter:}}
+    *argument C1
      {ignorable_space:\\n}
    *before_item C1
     *paragraph C2
@@ -294,7 +296,7 @@ $result_converted{'html_text'}->{'inter_item_commands_in_multitable'} = '<table 
 ';
 
 
-$result_converted{'xml'}->{'inter_item_commands_in_multitable'} = '<multitable endspaces=" "><columnprototypes> <columnprototype bracketed="on">truc</columnprototype>
+$result_converted{'xml'}->{'inter_item_commands_in_multitable'} = '<multitable endspaces=" "><columnprototypes><columnprototype bracketed="on"> truc</columnprototype>
 </columnprototypes>
 <beforefirstitem><!-- c comment before first item -->
 
@@ -315,7 +317,7 @@ $result_converted{'xml'}->{'inter_item_commands_in_multitable'} = '<multitable e
 </para></entry></row><row><entry command="item"> <para>lone mu&textndash;ltitable item
 </para></entry></row></tbody></multitable>
 
-<multitable endspaces=" "><columnprototypes> <columnprototype bracketed="on">thing</columnprototype>
+<multitable endspaces=" "><columnprototypes><columnprototype bracketed="on"> thing</columnprototype>
 </columnprototypes>
 <beforefirstitem><para>Title
 <cindex index="cp"> <indexterm index="cp" number="3">cindex</indexterm></cindex>

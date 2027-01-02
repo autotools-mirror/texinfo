@@ -13,23 +13,26 @@ $result_tree_text{'fullwidth_in_prototype'} = '*document_root C1
   *preamble
   *normal_command@multitable C3 l1
   |max_columns:{3}
-   *arguments_line C1
-    *argument C7
+   *arguments_line C4
+    *argument C4 l1
+    |bracketed_prototype:{1}
      {ignorable_space: }
-     *bracketed_arg C3 l1
-      {ignorable_delimiter:{}
-      {normal_text:éééé éééé éééé éééé}
-      {ignorable_delimiter:}}
-     {normal_text: }
-     *bracketed_arg C3 l1
-      {ignorable_delimiter:{}
-      {normal_text:xxxx xxxx xxxx xxxx}
-      {ignorable_delimiter:}}
-     {normal_text: }
-     *bracketed_arg C3 l1
-      {ignorable_delimiter:{}
-      {normal_text:人人 人人 人人 人人}
-      {ignorable_delimiter:}}
+     {ignorable_delimiter:{}
+     {normal_text:éééé éééé éééé éééé}
+     {ignorable_delimiter:}}
+    *argument C4 l1
+    |bracketed_prototype:{1}
+     {ignorable_space: }
+     {ignorable_delimiter:{}
+     {normal_text:xxxx xxxx xxxx xxxx}
+     {ignorable_delimiter:}}
+    *argument C4 l1
+    |bracketed_prototype:{1}
+     {ignorable_space: }
+     {ignorable_delimiter:{}
+     {normal_text:人人 人人 人人 人人}
+     {ignorable_delimiter:}}
+    *argument C1
      {ignorable_space:\\n}
    *multitable_body C1
     *row C3
@@ -163,7 +166,7 @@ aaa aà aaa aa aaa aa</td></tr>
 ';
 
 
-$result_converted{'xml'}->{'fullwidth_in_prototype'} = '<multitable endspaces=" "><columnprototypes> <columnprototype bracketed="on">éééé éééé éééé éééé</columnprototype> <columnprototype bracketed="on">xxxx xxxx xxxx xxxx</columnprototype> <columnprototype bracketed="on">人人 人人 人人 人人</columnprototype>
+$result_converted{'xml'}->{'fullwidth_in_prototype'} = '<multitable endspaces=" "><columnprototypes><columnprototype bracketed="on"> éééé éééé éééé éééé</columnprototype><columnprototype bracketed="on"> xxxx xxxx xxxx xxxx</columnprototype><columnprototype bracketed="on"> 人人 人人 人人 人人</columnprototype>
 </columnprototypes>
 <tbody><row><entry command="item">
 <para>aaa aà aaa aa aaa aa

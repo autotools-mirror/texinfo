@@ -1841,11 +1841,11 @@ sub _convert($$;$) {
         } else {
           # @multitable line arguments_line type element
           my $arguments_line = $element->{'contents'}->[0];
-          my $block_line_arg = $arguments_line->{'contents'}->[0];
-          if (exists($block_line_arg->{'contents'})) {
+          if (exists($arguments_line->{'contents'})) {
             $multiply = 1;
-            foreach my $content (@{$block_line_arg->{'contents'}}) {
-              if ($content->{'type'} eq 'bracketed_arg') {
+            foreach my $content (@{$arguments_line->{'contents'}}) {
+              if (exists($content->{'extra'})
+                  and $content->{'extra'}->{'bracketed_prototype'}) {
                 my $prototype_text = '';
                 if (exists($content->{'contents'})) {
                   Texinfo::Convert::Text::set_options_encoding_if_not_ascii(

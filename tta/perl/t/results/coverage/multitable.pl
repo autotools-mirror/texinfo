@@ -89,18 +89,20 @@ $result_tree_text{'multitable'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@multitable C3 l11
   |max_columns:{2}
-   *arguments_line C1
-    *argument C5
+   *arguments_line C3
+    *argument C4 l11
+    |bracketed_prototype:{1}
      {ignorable_space: }
-     *bracketed_arg C3 l11
-      {ignorable_delimiter:{}
-      {normal_text:truc}
-      {ignorable_delimiter:}}
-     {normal_text: }
-     *bracketed_arg C3 l11
-      {ignorable_delimiter:{}
-      {normal_text:bidule}
-      {ignorable_delimiter:}}
+     {ignorable_delimiter:{}
+     {normal_text:truc}
+     {ignorable_delimiter:}}
+    *argument C4 l11
+    |bracketed_prototype:{1}
+     {ignorable_space: }
+     {ignorable_delimiter:{}
+     {normal_text:bidule}
+     {ignorable_delimiter:}}
+    *argument C1
      {ignorable_space:\\n}
    *multitable_body C1
     *row C2
@@ -206,7 +208,7 @@ $result_converted{'xml'}->{'multitable'} = '<preamblebeforebeginning>
 </para></entry></row><row><entry command="item"> <para>lone mu&textndash;ltitable item
 </para></entry></row></tbody></multitable>
 
-<multitable endspaces=" "><columnprototypes> <columnprototype bracketed="on">truc</columnprototype> <columnprototype bracketed="on">bidule</columnprototype>
+<multitable endspaces=" "><columnprototypes><columnprototype bracketed="on"> truc</columnprototype><columnprototype bracketed="on"> bidule</columnprototype>
 </columnprototypes>
 <tbody><row><entry command="item"> <para>truc </para></entry><entry command="tab"> <para>bidule
 </para></entry></row></tbody></multitable>

@@ -13,18 +13,20 @@ $result_tree_text{'paragraph_in_cells'} = '*document_root C1
   *preamble
   *normal_command@multitable C3 l1
   |max_columns:{2}
-   *arguments_line C1
-    *argument C5
+   *arguments_line C3
+    *argument C4 l1
+    |bracketed_prototype:{1}
      {ignorable_space: }
-     *bracketed_arg C3 l1
-      {ignorable_delimiter:{}
-      {normal_text:AAA}
-      {ignorable_delimiter:}}
-     {normal_text:  }
-     *bracketed_arg C3 l1
-      {ignorable_delimiter:{}
-      {normal_text:BBB}
-      {ignorable_delimiter:}}
+     {ignorable_delimiter:{}
+     {normal_text:AAA}
+     {ignorable_delimiter:}}
+    *argument C4 l1
+    |bracketed_prototype:{1}
+     {ignorable_space:  }
+     {ignorable_delimiter:{}
+     {normal_text:BBB}
+     {ignorable_delimiter:}}
+    *argument C1
      {ignorable_space:\\n}
    *multitable_body C2
     *row C2
@@ -125,7 +127,7 @@ $result_converted{'html_text'}->{'paragraph_in_cells'} = '<table class="multitab
 ';
 
 
-$result_converted{'xml'}->{'paragraph_in_cells'} = '<multitable endspaces=" "><columnprototypes> <columnprototype bracketed="on">AAA</columnprototype>  <columnprototype bracketed="on">BBB</columnprototype>
+$result_converted{'xml'}->{'paragraph_in_cells'} = '<multitable endspaces=" "><columnprototypes><columnprototype bracketed="on"> AAA</columnprototype><columnprototype bracketed="on">  BBB</columnprototype>
 </columnprototypes>
 <tbody><row><entry command="item"> <para>truc </para></entry><entry command="tab"> <para>bidule
 </para></entry></row><row><entry command="item"> <para>begin item

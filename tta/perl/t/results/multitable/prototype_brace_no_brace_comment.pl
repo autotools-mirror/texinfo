@@ -13,14 +13,16 @@ $result_tree_text{'prototype_brace_no_brace_comment'} = '*document_root C1
   *preamble
   *normal_command@multitable C2 l1
   |max_columns:{1}
-   *arguments_line C1
-    *argument C4
+   *arguments_line C2
+    *argument C4 l1
+    |bracketed_prototype:{1}
      {ignorable_space: }
-     *bracketed_arg C3 l1
-      {ignorable_delimiter:{}
-      {normal_text:aa}
-      {ignorable_delimiter:}}
-     {normal_text: bb}
+     {ignorable_delimiter:{}
+     {normal_text:aa}
+     {ignorable_delimiter:}}
+    *argument C3
+     {ignorable_space: }
+     {normal_text:bb}
      *normal_command@comment C1
       *argument C3
        {ignorable_space: }
@@ -59,7 +61,7 @@ $result_converted{'plaintext'}->{'prototype_brace_no_brace_comment'} = '';
 $result_converted{'html_text'}->{'prototype_brace_no_brace_comment'} = '';
 
 
-$result_converted{'xml'}->{'prototype_brace_no_brace_comment'} = '<multitable endspaces=" "><columnprototypes> <columnprototype bracketed="on">aa</columnprototype> bb<!-- comment cc -->
+$result_converted{'xml'}->{'prototype_brace_no_brace_comment'} = '<multitable endspaces=" "><columnprototypes><columnprototype bracketed="on"> aa</columnprototype> bb<!-- comment cc -->
 </columnprototypes><!-- comment cc -->
 </multitable>
 ';

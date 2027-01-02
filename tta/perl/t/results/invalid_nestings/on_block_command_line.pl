@@ -13,19 +13,20 @@ $result_tree_text{'on_block_command_line'} = '*document_root C1
   *preamble
   *normal_command@multitable C3 l1
   |max_columns:{1}
-   *arguments_line C1
-    *argument C5
+   *arguments_line C2
+    *argument C4 l1
+    |bracketed_prototype:{1}
      {ignorable_space: }
-     *bracketed_arg C3 l1
-      {ignorable_delimiter:{}
-      *normal_command@anchor C1 l1
-      |target_identifier:{in-anchor}
-       *argument C3
-        {ignorable_delimiter:{}
-        {normal_text:in anchor}
-        {ignorable_delimiter:}}
-      {ignorable_delimiter:}}
-     {normal_text: }
+     {ignorable_delimiter:{}
+     *normal_command@anchor C1 l1
+     |target_identifier:{in-anchor}
+      *argument C3
+       {ignorable_delimiter:{}
+       {normal_text:in anchor}
+       {ignorable_delimiter:}}
+     {ignorable_delimiter:}}
+    *argument C3
+     {ignorable_space: }
      *normal_command@titlefont C1 l1
      |global_command_number:{1}
       *argument C3

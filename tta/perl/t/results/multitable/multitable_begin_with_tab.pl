@@ -13,18 +13,20 @@ $result_tree_text{'multitable_begin_with_tab'} = '*document_root C1
   *preamble
   *normal_command@multitable C3 l1
   |max_columns:{2}
-   *arguments_line C1
-    *argument C5
+   *arguments_line C3
+    *argument C4 l1
+    |bracketed_prototype:{1}
      {ignorable_space: }
-     *bracketed_arg C3 l1
-      {ignorable_delimiter:{}
-      {normal_text:a}
-      {ignorable_delimiter:}}
-     {normal_text: }
-     *bracketed_arg C3 l1
-      {ignorable_delimiter:{}
-      {normal_text:b}
-      {ignorable_delimiter:}}
+     {ignorable_delimiter:{}
+     {normal_text:a}
+     {ignorable_delimiter:}}
+    *argument C4 l1
+    |bracketed_prototype:{1}
+     {ignorable_space: }
+     {ignorable_delimiter:{}
+     {normal_text:b}
+     {ignorable_delimiter:}}
+    *argument C1
      {ignorable_space:\\n}
    *before_item C2
     {ignorable_space: }
@@ -39,18 +41,20 @@ $result_tree_text{'multitable_begin_with_tab'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@multitable C4 l5
   |max_columns:{2}
-   *arguments_line C1
-    *argument C5
+   *arguments_line C3
+    *argument C4 l5
+    |bracketed_prototype:{1}
      {ignorable_space: }
-     *bracketed_arg C3 l5
-      {ignorable_delimiter:{}
-      {normal_text:c}
-      {ignorable_delimiter:}}
-     {normal_text: }
-     *bracketed_arg C3 l5
-      {ignorable_delimiter:{}
-      {normal_text:d}
-      {ignorable_delimiter:}}
+     {ignorable_delimiter:{}
+     {normal_text:c}
+     {ignorable_delimiter:}}
+    *argument C4 l5
+    |bracketed_prototype:{1}
+     {ignorable_space: }
+     {ignorable_delimiter:{}
+     {normal_text:d}
+     {ignorable_delimiter:}}
+    *argument C1
      {ignorable_space:\\n}
    *before_item C2
     {ignorable_space: }

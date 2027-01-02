@@ -392,18 +392,20 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
   {empty_line:\\n}
   *normal_command@multitable C3 l65
   |max_columns:{2}
-   *arguments_line C1
-    *argument C6
+   *arguments_line C3
+    *argument C4 l65
+    |bracketed_prototype:{1}
      {ignorable_space: }
-     *bracketed_arg C3 l65
-      {ignorable_delimiter:{}
-      {normal_text:aaa}
-      {ignorable_delimiter:}}
-     {normal_text: }
-     *bracketed_arg C3 l65
-      {ignorable_delimiter:{}
-      {normal_text:bbb}
-      {ignorable_delimiter:}}
+     {ignorable_delimiter:{}
+     {normal_text:aaa}
+     {ignorable_delimiter:}}
+    *argument C4 l65
+    |bracketed_prototype:{1}
+     {ignorable_space: }
+     {ignorable_delimiter:{}
+     {normal_text:bbb}
+     {ignorable_delimiter:}}
+    *argument C2
      {ignorable_space: }
      *normal_command@c C1
       *argument C3
@@ -702,7 +704,7 @@ $result_converted{'xml'}->{'comments_on_block_command_lines'} = '<itemize endspa
 <tbody><row><entry command="item"> <para>a </para></entry><entry command="tab"> <para>b
 </para></entry></row></tbody></multitable>
 
-<multitable endspaces=" "><columnprototypes> <columnprototype bracketed="on">aaa</columnprototype> <columnprototype bracketed="on">bbb</columnprototype> <!-- c c -->
+<multitable endspaces=" "><columnprototypes><columnprototype bracketed="on"> aaa</columnprototype><columnprototype bracketed="on"> bbb</columnprototype> <!-- c c -->
 </columnprototypes><!-- c c -->
 <tbody><row><entry command="item"> <para>aaa </para></entry><entry command="tab"> <para>bbb
 </para></entry></row></tbody></multitable>

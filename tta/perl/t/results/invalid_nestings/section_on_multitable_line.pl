@@ -51,18 +51,20 @@ $result_tree_text{'section_on_multitable_line'} = '*document_root C4
   {empty_line:\\n}
   *normal_command@multitable C1 l5
   |max_columns:{2}
-   *arguments_line C1
-    *argument C5
+   *arguments_line C3
+    *argument C4 l5
+    |bracketed_prototype:{1}
      {ignorable_space: }
-     *bracketed_arg C3 l5
-      {ignorable_delimiter:{}
-      {normal_text:aaa}
-      {ignorable_delimiter:}}
-     {normal_text: }
-     *bracketed_arg C3 l5
-      {ignorable_delimiter:{}
-      {normal_text:bbb}
-      {ignorable_delimiter:}}
+     {ignorable_delimiter:{}
+     {normal_text:aaa}
+     {ignorable_delimiter:}}
+    *argument C4 l5
+    |bracketed_prototype:{1}
+     {ignorable_space: }
+     {ignorable_delimiter:{}
+     {normal_text:bbb}
+     {ignorable_delimiter:}}
+    *argument C1
      {ignorable_space: }
  *normal_command@section C1 l5 {third}
  |section_heading_number:{3}
@@ -185,7 +187,7 @@ $result_converted{'xml'}->{'section_on_multitable_line'} = '<multitable><columnp
 </section>
 <section><sectiontitle> second</sectiontitle>
 
-<multitable><columnprototypes> <columnprototype bracketed="on">aaa</columnprototype> <columnprototype bracketed="on">bbb</columnprototype> </columnprototypes>
+<multitable><columnprototypes><columnprototype bracketed="on"> aaa</columnprototype><columnprototype bracketed="on"> bbb</columnprototype> </columnprototypes>
 </multitable>
 </section>
 <section><sectiontitle> third</sectiontitle>

@@ -861,46 +861,54 @@ end_line_starting_block (ELEMENT *current)
       /* NOTE max_columns could overflow, as in general INT_MAX < SIZE_MAX.
          We ignore as this would be for unrealistic column numbers */
           ELEMENT *multitable = current->e.c->parent->e.c->parent;
-          int non_empty;
-          ARG_INDICES arg_indices;
-
-          non_empty = non_leading_trailing_indices (current,
-                                                    &arg_indices);
-
-          if (non_empty)
+          const ELEMENT *arguments_line = multitable->e.c->contents.list[0];
+          if (arguments_line->e.c->contents.number > 0)
             {
-              for (i = arg_indices.start;
-                   i < current->e.c->contents.number; i++)
+              for (i = 0; i < arguments_line->e.c->contents.number; i++)
                 {
-                  ELEMENT *e = current->e.c->contents.list[i];
+                  const ELEMENT *e = arguments_line->e.c->contents.list[i];
 
-                  if (e->type == ET_bracketed_arg)
+                  if (e->flags & EF_bracketed_prototype)
                     {
                       max_columns++;
                     }
-                  else if (type_data[e->type].flags & TF_text)
+                  else if (!empty_spaces_argument (e))
                     {
-              /*
-              TODO: this should be a warning or an error - all prototypes
-              on a @multitable line should be in braces, as documented in the
-              Texinfo manual.
-              if (e->e.text->end > 0)
-                 .....
-               */
-                    }
-                  else
-                    {
-                      if (e->e.c->cmd != CM_c && e->e.c->cmd != CM_comment)
+                      size_t j;
+                      for (j = 0; j < e->e.c->contents.number; j++)
                         {
-                          char *texi;
-                          texi = convert_to_texinfo (e);
-                          command_warn (multitable,
+                          const ELEMENT *content = e->e.c->contents.list[j];
+                          if (!(type_data[content->type].flags & TF_text))
+                            {
+                              if (content->e.c->cmd != CM_c
+                                  && content->e.c->cmd != CM_comment)
+                                {
+                                  char *texi;
+                                  texi = convert_to_texinfo (content);
+                                  command_warn (multitable,
                                         "unexpected argument on @%s line: %s",
                                         command_name(multitable->e.c->cmd), texi);
-                          free (texi);
+                                  free (texi);
+                                }
+                            }
                         }
+   /*
+     TODO: non ignorable text  should be a warning or an error - all prototypes
+           on a @multitable line should be in braces, as documented in the
+           Texinfo manual.
+           if (e->e.text->end > 0)
+              .....
+    */
                     }
                 }
+       /* current is the last argument.  A new element is added when
+          a closing bracket is found.  The last argument should only
+          contain space (or trailing text) in that case; if the last argument has
+          bracketed_prototype, it means that there was a brace opened and
+          not closed. */
+
+              if (current->flags & EF_bracketed_prototype)
+                command_error (current, "misplaced {");
             }
 
           if (max_columns == 0)

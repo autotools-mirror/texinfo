@@ -15,17 +15,19 @@ $result_tree_text{'multitable_empty_bracketed_prototype'} = '*document_root C1
   *preamble
   *normal_command@multitable C2 l2
   |max_columns:{2}
-   *arguments_line C1
-    *argument C5
+   *arguments_line C3
+    *argument C3 l2
+    |bracketed_prototype:{1}
      {ignorable_space: }
-     *bracketed_arg C2 l2
-      {ignorable_delimiter:{}
-      {ignorable_delimiter:}}
-     {normal_text: }
-     *bracketed_arg C3 l2
-      {ignorable_delimiter:{}
-      {normal_text:a}
-      {ignorable_delimiter:}}
+     {ignorable_delimiter:{}
+     {ignorable_delimiter:}}
+    *argument C4 l2
+    |bracketed_prototype:{1}
+     {ignorable_space: }
+     {ignorable_delimiter:{}
+     {normal_text:a}
+     {ignorable_delimiter:}}
+    *argument C1
      {ignorable_space:\\n}
    *normal_command@end C1 l3
    |text_arg:{multitable}

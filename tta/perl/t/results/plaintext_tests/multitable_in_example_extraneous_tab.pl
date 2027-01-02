@@ -17,13 +17,14 @@ $result_tree_text{'multitable_in_example_extraneous_tab'} = '*document_root C1
      {ignorable_space:\\n}
    *normal_command@multitable C3 l2
    |max_columns:{1}
-    *arguments_line C1
-     *argument C3
+    *arguments_line C2
+     *argument C4 l2
+     |bracketed_prototype:{1}
       {ignorable_space: }
-      *bracketed_arg C3 l2
-       {ignorable_delimiter:{}
-       {normal_text:a}
-       {ignorable_delimiter:}}
+      {ignorable_delimiter:{}
+      {normal_text:a}
+      {ignorable_delimiter:}}
+     *argument C1
       {ignorable_space:\\n}
     *multitable_body C2
      *row C1

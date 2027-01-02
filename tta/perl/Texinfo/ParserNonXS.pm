@@ -4599,29 +4599,39 @@ sub _end_line_starting_block($$$) {
       }
     } else {
       # determine max columns based on prototypes
-      my ($first_idx, $end_idx)
-        = Texinfo::Common::non_leading_trailing_indices($current);
-
-      if (defined($first_idx)) {
-        for (my $i = $first_idx;
-             $i < scalar(@{$current->{'contents'}}); $i++) {
-          my $content = $current->{'contents'}->[$i];
-          if ($content->{'type'} eq 'bracketed_arg') {
+      my $arguments_line = $multitable->{'contents'}->[0];
+      if (exists($arguments_line->{'contents'})) {
+        for (my $i = 0; $i < scalar(@{$arguments_line->{'contents'}}); $i++) {
+          my $argument = $arguments_line->{'contents'}->[$i];
+          if (exists($argument->{'extra'})
+              and $argument->{'extra'}->{'bracketed_prototype'}) {
             $max_columns++;
-          } elsif (exists($content->{'text'})) {
-            # TODO this should be a warning or an error - all prototypes
-            # on a @multitable line should be in braces, as documented in the
-            # Texinfo manual.
-          } else {
-            if (!exists($content->{'cmdname'})
-                  or ($content->{'cmdname'} ne 'c'
-                      and $content->{'cmdname'} ne 'comment')) {
-              _command_warn($self, $multitable,
+          } elsif (!Texinfo::Common::empty_spaces_argument($argument)) {
+            foreach my $content (@{$argument->{'contents'}}) {
+              if (!exists($content->{'text'})) {
+                if (!exists($content->{'cmdname'})
+                    or ($content->{'cmdname'} ne 'c'
+                        and $content->{'cmdname'} ne 'comment')) {
+                _command_warn($self, $multitable,
                      __("unexpected argument on \@%s line: %s"),
                      $command,
                      Texinfo::Convert::Texinfo::convert_to_texinfo($content));
+                }
+              }
+            # TODO non ignorable text should be a warning or an error - all prototypes
+            # on a @multitable line should be in braces, as documented in the
+            # Texinfo manual.
             }
           }
+        }
+        # current is the last argument.  A new element is added when
+        # a closing bracket is found.  The last argument should only
+        # contain space (or trailing text) in that case; if the last argument has
+        # bracketed_prototype, it means that there was a brace opened and
+        # not closed.
+        if (exists($current->{'extra'})
+            and $current->{'extra'}->{'bracketed_prototype'}) {
+          _command_error($self, $current, __("misplaced {"));
         }
       }
       if (!$max_columns) {
@@ -6779,12 +6789,23 @@ sub _handle_open_brace($$$$) {
       #.Texinfo::ManipulateTree::tree_print_details($current)."\n"
        if ($self->{'conf'}->{'DEBUG'});
   } elsif (exists($current->{'parent'})
-           and
-           ((exists($current->{'parent'}->{'parent'})
-             and exists($current->{'parent'}->{'parent'}->{'cmdname'})
-             and $current->{'parent'}->{'parent'}->{'cmdname'} eq 'multitable')
-            or (exists($current->{'parent'}->{'extra'})
-                and exists($current->{'parent'}->{'extra'}->{'def_command'})))) {
+           and exists($current->{'parent'}->{'parent'})
+           and exists($current->{'parent'}->{'parent'}->{'cmdname'})
+           and $current->{'parent'}->{'parent'}->{'cmdname'} eq 'multitable') {
+    _abort_empty_line($self, $current);
+    _isolate_leading_trailing($self, $current, 1);
+    # mark multitable prototype argument as being a bracketed_prototype
+    $current->{'extra'}->{'bracketed_prototype'} = 1;
+    push @{$current->{'contents'}},
+        Texinfo::TreeElement::new({'type' => 'ignorable_delimiter',
+                                     'text' => '{'});
+    # possibly needed for misplaced { errors.
+    $current->{'source_info'} = {%$source_info};
+    print STDERR "BRACKETED in multitable\n"
+                             if ($self->{'conf'}->{'DEBUG'});
+  } elsif (exists($current->{'parent'})
+           and exists($current->{'parent'}->{'extra'})
+           and exists($current->{'parent'}->{'extra'}->{'def_command'})) {
     _abort_empty_line($self, $current);
     my $bracketed_arg = Texinfo::TreeElement::new({'type' => 'bracketed_arg',
                                       'contents' => [], 'parent' => $current});
@@ -6797,7 +6818,7 @@ sub _handle_open_brace($$$$) {
     # and also for misplaced { errors.
     $current->{'source_info'} = {%$source_info};
 
-    print STDERR "BRACKETED in def/multitable\n"
+    print STDERR "BRACKETED in def\n"
                              if ($self->{'conf'}->{'DEBUG'});
 
   # lone braces accepted right in a rawpreformatted
@@ -6863,17 +6884,21 @@ sub _handle_close_brace($$$) {
     } elsif ($self->{'conf'}->{'DEBUG'}) {
       print STDERR "ONE LESS BALANCED BRACES $current->{'balanced_braces'}\n"
     }
+  } elsif (exists($current->{'extra'})
+           and $current->{'extra'}->{'bracketed_prototype'}) {
+    _abort_empty_line($self, $current);
+    push @{$current->{'contents'}},
+        Texinfo::TreeElement::new({'type' => 'ignorable_delimiter',
+                                   'text' => '}'});
+
+    my $arguments_line = $current->{'parent'};
+    my $argument = Texinfo::TreeElement::new({'type' => 'argument',
+                                              'parent' => $arguments_line});
+    push @{$arguments_line->{'contents'}}, $argument;
+    $current = $argument;
   } elsif ($current->{'type'} eq 'bracketed_arg') {
     _abort_empty_line($self, $current);
-    # isolate trailing spaces on definition command lines, not for multitable
-    # prototypes
-    # FIXME argument is probably unneeded here, bracketed_arg should play
-    # that role
-    if ($current->{'parent'}->{'type'} ne 'argument'
-        or $current->{'parent'}->{'parent'}->{'type'} ne 'arguments_line'
-        or $current->{'parent'}->{'parent'}->{'parent'}->{'cmdname'} ne 'multitable') {
-      _isolate_leading_trailing($self, $current);
-    }
+    _isolate_leading_trailing($self, $current);
     push @{$current->{'contents'}},
         Texinfo::TreeElement::new({'type' => 'ignorable_delimiter',
                                    'text' => '}'});

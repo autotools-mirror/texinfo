@@ -16,13 +16,13 @@ $result_tree_text{'multitable_bracketed_prototype_not_closed'} = '*document_root
   *normal_command@multitable C2 l2
   |max_columns:{1}
    *arguments_line C1
-    *argument C2
+    *argument C5 l2
+    |bracketed_prototype:{1}
      {ignorable_space: }
-     *bracketed_arg C4 l2
-      {ignorable_delimiter:{}
-      {ignorable_space: }
-      {normal_text:a}
-      {ignorable_space:\\n}
+     {ignorable_delimiter:{}
+     {ignorable_space: }
+     {normal_text:a}
+     {ignorable_space:\\n}
    *normal_command@end C1 l3
    |text_arg:{multitable}
     *argument C3

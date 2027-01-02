@@ -17,18 +17,20 @@ $result_tree_text{'multitable_in_example'} = '*document_root C1
      {ignorable_space:\\n}
    *normal_command@multitable C3 l2
    |max_columns:{2}
-    *arguments_line C1
-     *argument C5
+    *arguments_line C3
+     *argument C4 l2
+     |bracketed_prototype:{1}
       {ignorable_space: }
-      *bracketed_arg C3 l2
-       {ignorable_delimiter:{}
-       {normal_text:AAA}
-       {ignorable_delimiter:}}
-      {normal_text:  }
-      *bracketed_arg C3 l2
-       {ignorable_delimiter:{}
-       {normal_text:BBB}
-       {ignorable_delimiter:}}
+      {ignorable_delimiter:{}
+      {normal_text:AAA}
+      {ignorable_delimiter:}}
+     *argument C4 l2
+     |bracketed_prototype:{1}
+      {ignorable_space:  }
+      {ignorable_delimiter:{}
+      {normal_text:BBB}
+      {ignorable_delimiter:}}
+     *argument C1
       {ignorable_space:\\n}
     *multitable_body C2
      *row C2
@@ -132,7 +134,7 @@ new paragraph in tab. example</pre></td></tr>
 
 
 $result_converted{'xml'}->{'multitable_in_example'} = '<example endspaces=" ">
-<multitable endspaces=" "><columnprototypes> <columnprototype bracketed="on">AAA</columnprototype>  <columnprototype bracketed="on">BBB</columnprototype>
+<multitable endspaces=" "><columnprototypes><columnprototype bracketed="on"> AAA</columnprototype><columnprototype bracketed="on">  BBB</columnprototype>
 </columnprototypes>
 <tbody><row><entry command="item"><pre xml:space="preserve"> truc </pre></entry><entry command="tab"><pre xml:space="preserve"> bidule example
 </pre></entry></row><row><entry command="item"><pre xml:space="preserve"> begin item example

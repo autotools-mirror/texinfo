@@ -19,18 +19,20 @@ $result_tree_text{'multitable_in_style_command'} = '*document_root C1
      {normal_text:Multitable\\n}
   *normal_command@multitable C3 l3
   |max_columns:{2}
-   *arguments_line C1
-    *argument C5
+   *arguments_line C3
+    *argument C4 l3
+    |bracketed_prototype:{1}
      {ignorable_space: }
-     *bracketed_arg C3 l3
-      {ignorable_delimiter:{}
-      {normal_text:truc}
-      {ignorable_delimiter:}}
-     {normal_text: }
-     *bracketed_arg C3 l3
-      {ignorable_delimiter:{}
-      {normal_text:machin}
-      {ignorable_delimiter:}}
+     {ignorable_delimiter:{}
+     {normal_text:truc}
+     {ignorable_delimiter:}}
+    *argument C4 l3
+    |bracketed_prototype:{1}
+     {ignorable_space: }
+     {ignorable_delimiter:{}
+     {normal_text:machin}
+     {ignorable_delimiter:}}
+    *argument C1
      {ignorable_space:\\n}
    *multitable_body C1
     *row C2

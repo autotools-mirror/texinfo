@@ -5391,21 +5391,19 @@ convert_to_plaintext_internal (CONVERTER *self, const ELEMENT *element)
                 {/* arguments_line type element */
                   const ELEMENT *arguments_line
                     = element->e.c->contents.list[0];
-                  const ELEMENT *block_line_arg
-                    = arguments_line->e.c->contents.list[0];
-                  if (block_line_arg->e.c->contents.number)
+                  if (arguments_line->e.c->contents.number)
                     {
                       columns_size_nr = 0;
                       top_format_context->columns_size
                         = (int *) malloc (
-                             (block_line_arg->e.c->contents.number +0)
+                             (arguments_line->e.c->contents.number +0)
                                                            * sizeof (int));
-                      for (i = 0; i < block_line_arg->e.c->contents.number;
+                      for (i = 0; i < arguments_line->e.c->contents.number;
                            i++)
                         {
                           const ELEMENT *content
-                            = block_line_arg->e.c->contents.list[i];
-                          if (content->type == ET_bracketed_arg)
+                            = arguments_line->e.c->contents.list[i];
+                          if (content->flags & EF_bracketed_prototype)
                             {
                               int column_size = 0;
                               if (content->e.c->contents.number)

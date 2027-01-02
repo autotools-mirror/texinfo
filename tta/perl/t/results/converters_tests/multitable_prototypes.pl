@@ -13,30 +13,33 @@ $result_tree_text{'multitable_prototypes'} = '*document_root C1
   *preamble
   *normal_command@multitable C3 l1
   |max_columns:{3}
-   *arguments_line C1
-    *argument C10
+   *arguments_line C4
+    *argument C4 l1
+    |bracketed_prototype:{1}
      {ignorable_space:  }
-     *bracketed_arg C3 l1
-      {ignorable_delimiter:{}
-      {normal_text:aa b}
-      {ignorable_delimiter:}}
-     {normal_text:  }
-     *bracketed_arg C3 l1
-      {ignorable_delimiter:{}
-      {normal_text: r }
-      {ignorable_delimiter:}}
+     {ignorable_delimiter:{}
+     {normal_text:aa b}
+     {ignorable_delimiter:}}
+    *argument C4 l1
+    |bracketed_prototype:{1}
+     {ignorable_space:  }
+     {ignorable_delimiter:{}
+     {normal_text: r }
+     {ignorable_delimiter:}}
+    *argument C6 l1
+    |bracketed_prototype:{1}
+     {ignorable_space: }
+     {ignorable_delimiter:{}
+     {normal_text:j }
+     *normal_command@code C1 l1
+      *argument C3
+       {ignorable_delimiter:{}
+       {normal_text:some code}
+       {ignorable_delimiter:}}
      {normal_text: }
-     *bracketed_arg C5 l1
-      {ignorable_delimiter:{}
-      {normal_text:j }
-      *normal_command@code C1 l1
-       *argument C3
-        {ignorable_delimiter:{}
-        {normal_text:some code}
-        {ignorable_delimiter:}}
-      {normal_text: }
-      {ignorable_delimiter:}}
-     {normal_text: }
+     {ignorable_delimiter:}}
+    *argument C4
+     {ignorable_space: }
      *normal_command@var C1 l1
       *argument C3
        {ignorable_delimiter:{}
@@ -131,7 +134,7 @@ $result_converted{'html_text'}->{'multitable_prototypes'} = '<table class="multi
 ';
 
 
-$result_converted{'xml'}->{'multitable_prototypes'} = '<multitable endspaces=" "><columnprototypes>  <columnprototype bracketed="on">aa b</columnprototype>  <columnprototype bracketed="on"> r </columnprototype> <columnprototype bracketed="on">j <code>some code</code> </columnprototype> <var>cmd</var>gg hh j 
+$result_converted{'xml'}->{'multitable_prototypes'} = '<multitable endspaces=" "><columnprototypes><columnprototype bracketed="on">  aa b</columnprototype><columnprototype bracketed="on">   r </columnprototype><columnprototype bracketed="on"> j <code>some code</code> </columnprototype> <var>cmd</var>gg hh j 
 </columnprototypes>
 <tbody><row><entry command="item"> <para>cc d
 </para></entry><entry command="tab"> <para>s

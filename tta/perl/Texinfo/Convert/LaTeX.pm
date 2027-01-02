@@ -4249,12 +4249,12 @@ sub _convert($$) {
         } else {
           # arguments_line type element
           my $arguments_line = $element->{'contents'}->[0];
-          my $block_line_arg = $arguments_line->{'contents'}->[0];
-          if ($block_line_arg->{'contents'}) {
+          if (exists($arguments_line->{'contents'})) {
             my @prototypes_length;
             my $total_length = 0.;
-            foreach my $content (@{$block_line_arg->{'contents'}}) {
-              if ($content->{'type'} eq 'bracketed_arg') {
+            foreach my $content (@{$arguments_line->{'contents'}}) {
+              if (exists($content->{'extra'})
+                  and $content->{'extra'}->{'bracketed_prototype'}) {
                 my $prototype_text = '';
                 if ($content->{'contents'}) {
                   $prototype_text

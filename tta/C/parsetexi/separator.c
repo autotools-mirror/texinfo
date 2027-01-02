@@ -171,9 +171,24 @@ handle_open_brace (ELEMENT *current, const char **line_inout)
       debug_parser_print_element (current, 0); debug ("");
     }
   else if (current->e.c->parent
-           && ((current->e.c->parent->e.c->parent
-                && current->e.c->parent->e.c->parent->e.c->cmd == CM_multitable)
-               || element_is_def_line (current->e.c->parent)))
+           && current->e.c->parent->e.c->parent
+           && current->e.c->parent->e.c->parent->e.c->cmd == CM_multitable)
+    {
+      abort_empty_line (current);
+      isolate_leading_trailing (current, 1);
+      /* mark multitable prototype argument as being a bracketed_prototype */
+      current->flags |= EF_bracketed_prototype;
+
+      ELEMENT *open_brace = new_text_element (ET_ignorable_delimiter);
+      text_append_n (open_brace->e.text, "{", 1);
+      add_to_contents_as_array (current, open_brace);
+      /* possibly needed for misplaced { errors. */
+      current->e.c->source_info = current_source_info;
+
+      debug ("C|BRACKETED in multitable");
+    }
+  else if (current->e.c->parent
+           && element_is_def_line (current->e.c->parent))
     {
       ELEMENT *b;
       abort_empty_line (current);
@@ -188,7 +203,7 @@ handle_open_brace (ELEMENT *current, const char **line_inout)
          end of the line and also for misplaced { errors.  */
       current->e.c->source_info = current_source_info;
 
-      debug ("C|BRACKETED in def/multitable");
+      debug ("C|BRACKETED in def");
     }
   else if (current->type == ET_rawpreformatted)
     {
@@ -285,17 +300,24 @@ handle_close_brace (ELEMENT *current, const char **line_inout)
                  counter_value (&count_balanced_braces, current));
         }
     }
-  else if (current->type == ET_bracketed_arg)
+  else if (current->flags & EF_bracketed_prototype)
     {
       abort_empty_line (current);
 
-      /* isolate trailing spaces on definition command lines, not for multitable
-         prototypes */
-      if (current->e.c->parent->type != ET_argument
-          || current->e.c->parent->e.c->parent->type != ET_arguments_line
-          || current->e.c->parent->e.c->parent->e.c->parent->e.c->cmd
-                                                              != CM_multitable)
-        isolate_leading_trailing (current, 0);
+      ELEMENT *close_brace = new_text_element (ET_ignorable_delimiter);
+      text_append_n (close_brace->e.text, "}", 1);
+      add_to_contents_as_array (current, close_brace);
+
+      ELEMENT *arguments_line = current->e.c->parent;
+      ELEMENT *argument = new_element (ET_argument);
+      add_to_element_contents (arguments_line, argument);
+
+      current = argument;
+    }
+  else if (current->type == ET_bracketed_arg)
+    {
+      abort_empty_line (current);
+      isolate_leading_trailing (current, 0);
 
       ELEMENT *close_brace = new_text_element (ET_ignorable_delimiter);
       text_append_n (close_brace->e.text, "}", 1);

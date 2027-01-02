@@ -13,13 +13,14 @@ $result_tree_text{'multitable_one_column_too_much_cells'} = '*document_root C1
   *preamble
   *normal_command@multitable C3 l1
   |max_columns:{1}
-   *arguments_line C1
-    *argument C3
+   *arguments_line C2
+    *argument C4 l1
+    |bracketed_prototype:{1}
      {ignorable_space: }
-     *bracketed_arg C3 l1
-      {ignorable_delimiter:{}
-      {normal_text:a}
-      {ignorable_delimiter:}}
+     {ignorable_delimiter:{}
+     {normal_text:a}
+     {ignorable_delimiter:}}
+    *argument C1
      {ignorable_space:\\n}
    *multitable_body C4
     *row C1

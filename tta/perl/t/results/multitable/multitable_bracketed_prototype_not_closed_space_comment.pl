@@ -16,17 +16,17 @@ $result_tree_text{'multitable_bracketed_prototype_not_closed_space_comment'} = '
   *normal_command@multitable C2 l2
   |max_columns:{1}
    *arguments_line C1
-    *argument C2
+    *argument C5 l2
+    |bracketed_prototype:{1}
      {ignorable_space: }
-     *bracketed_arg C4 l2
-      {ignorable_delimiter:{}
-      {normal_text:a}
-      {ignorable_space: }
-      *normal_command@c C1
-       *argument C3
-        {ignorable_space: }
-        {raw:comment}
-        {ignorable_space:\\n}
+     {ignorable_delimiter:{}
+     {normal_text:a}
+     {ignorable_space: }
+     *normal_command@c C1
+      *argument C3
+       {ignorable_space: }
+       {raw:comment}
+       {ignorable_space:\\n}
    *normal_command@end C1 l3
    |text_arg:{multitable}
     *argument C3

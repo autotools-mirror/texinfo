@@ -216,19 +216,21 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
   {empty_line:\\n}
   *normal_command@multitable C2 l37
   |max_columns:{2}
-   *arguments_line C1
-    *argument C8
+   *arguments_line C3
+    *argument C4 l37
+    |bracketed_prototype:{1}
      {ignorable_space:  }
-     *bracketed_arg C3 l37
-      {ignorable_delimiter:{}
-      {normal_text:aa b}
-      {ignorable_delimiter:}}
-     {normal_text:  }
-     *bracketed_arg C3 l37
-      {ignorable_delimiter:{}
-      {normal_text: r }
-      {ignorable_delimiter:}}
-     {normal_text:  }
+     {ignorable_delimiter:{}
+     {normal_text:aa b}
+     {ignorable_delimiter:}}
+    *argument C4 l37
+    |bracketed_prototype:{1}
+     {ignorable_space:  }
+     {ignorable_delimiter:{}
+     {normal_text: r }
+     {ignorable_delimiter:}}
+    *argument C4
+     {ignorable_space:  }
      *normal_command@var C1 l37
       *argument C3
        {ignorable_delimiter:{}
@@ -569,7 +571,7 @@ $result_converted{'xml'}->{'commands_and_spaces'} = '<preamblebeforebeginning><s
 <multitable endspaces=" "><columnfractions line="  0.4  0.6  "><columnfraction value="0.4"></columnfraction><columnfraction value="0.6"></columnfraction></columnfractions>
 </multitable>
 
-<multitable endspaces=" "><columnprototypes>  <columnprototype bracketed="on">aa b</columnprototype>  <columnprototype bracketed="on"> r </columnprototype>  <var>cmd</var>gg hh j 
+<multitable endspaces=" "><columnprototypes><columnprototype bracketed="on">  aa b</columnprototype><columnprototype bracketed="on">   r </columnprototype>  <var>cmd</var>gg hh j 
 </columnprototypes>
 </multitable>
 

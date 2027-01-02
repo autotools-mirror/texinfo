@@ -54,6 +54,7 @@ enum extra_type {
 #define AI_FLAGS_LIST \
   ai_flag(added_element) \
   ai_flag(added_for_definition) \
+  ai_flag(bracketed_prototype) \
   ai_flag(command_as_argument_kbd_code) \
   ai_flag(kbd_code) \
   ai_flag(node_isindex) \
@@ -210,6 +211,7 @@ typedef struct ELEMENT {
 #define EF_paragraph_indent              0x0020
 #define EF_paragraph_noindent            0x0040
 #define EF_node_isindex                  0x0080
+#define EF_bracketed_prototype           0x0100
 /* an added element, not in the initial tree.  Not systematically set,
    only when useful */
 #define EF_added_element                 0x0200

@@ -13,18 +13,20 @@ $result_tree_text{'w_in_multitable'} = '*document_root C1
   *preamble
   *normal_command@multitable C3 l1
   |max_columns:{2}
-   *arguments_line C1
-    *argument C5
+   *arguments_line C3
+    *argument C4 l1
+    |bracketed_prototype:{1}
      {ignorable_space: }
-     *bracketed_arg C3 l1
-      {ignorable_delimiter:{}
-      {normal_text:aaaaaaaaa}
-      {ignorable_delimiter:}}
-     {normal_text: }
-     *bracketed_arg C3 l1
-      {ignorable_delimiter:{}
-      {normal_text:bbbbbbbbbbb}
-      {ignorable_delimiter:}}
+     {ignorable_delimiter:{}
+     {normal_text:aaaaaaaaa}
+     {ignorable_delimiter:}}
+    *argument C4 l1
+    |bracketed_prototype:{1}
+     {ignorable_space: }
+     {ignorable_delimiter:{}
+     {normal_text:bbbbbbbbbbb}
+     {ignorable_delimiter:}}
+    *argument C1
      {ignorable_space:\\n}
    *multitable_body C1
     *row C2
@@ -89,7 +91,7 @@ $result_converted{'html_text'}->{'w_in_multitable'} = '<table class="multitable"
 ';
 
 
-$result_converted{'xml'}->{'w_in_multitable'} = '<multitable endspaces=" "><columnprototypes> <columnprototype bracketed="on">aaaaaaaaa</columnprototype> <columnprototype bracketed="on">bbbbbbbbbbb</columnprototype>
+$result_converted{'xml'}->{'w_in_multitable'} = '<multitable endspaces=" "><columnprototypes><columnprototype bracketed="on"> aaaaaaaaa</columnprototype><columnprototype bracketed="on"> bbbbbbbbbbb</columnprototype>
 </columnprototypes>
 <tbody><row><entry command="item"> <para><w>aaaaaaaa
 bbbbbbbbbb</w>
