@@ -3421,11 +3421,10 @@ sub _isolate_leading_trailing($$;$) {
       my $e_type = $last_element->{'type'};
       if ($e_type eq 'ignorable_space') {
         return;
-      } elsif ($e_type eq 'ignorable_delimiter') {
       # ignorable_delimiter are not added already for brace commands,
-      # they are for bracketed_arg.
-      # TODO call _isolate_leading_trailing before adding the ignorable_delimiter? 
-        next;
+      # nor for bracketed_arg.
+      #} elsif ($e_type eq 'ignorable_delimiter') {
+      #  next;
       }
       if ($last_element->{'text'} !~ /\S/) {
         # keep "empty_line" as it is relevant information, and
@@ -3561,8 +3560,6 @@ sub _split_element_def_args($$$$) {
     }
     $element = undef;
     return @elements;
-  } elsif ($element->{'type'} eq 'bracketed_arg') {
-    _isolate_leading_trailing($self, $element);
   }
   return $element;
 }
@@ -6868,6 +6865,15 @@ sub _handle_close_brace($$$) {
     }
   } elsif ($current->{'type'} eq 'bracketed_arg') {
     _abort_empty_line($self, $current);
+    # isolate trailing spaces on definition command lines, not for multitable
+    # prototypes
+    # FIXME argument is probably unneeded here, bracketed_arg should play
+    # that role
+    if ($current->{'parent'}->{'type'} ne 'argument'
+        or $current->{'parent'}->{'parent'}->{'type'} ne 'arguments_line'
+        or $current->{'parent'}->{'parent'}->{'parent'}->{'cmdname'} ne 'multitable') {
+      _isolate_leading_trailing($self, $current);
+    }
     push @{$current->{'contents'}},
         Texinfo::TreeElement::new({'type' => 'ignorable_delimiter',
                                    'text' => '}'});

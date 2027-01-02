@@ -288,6 +288,15 @@ handle_close_brace (ELEMENT *current, const char **line_inout)
   else if (current->type == ET_bracketed_arg)
     {
       abort_empty_line (current);
+
+      /* isolate trailing spaces on definition command lines, not for multitable
+         prototypes */
+      if (current->e.c->parent->type != ET_argument
+          || current->e.c->parent->e.c->parent->type != ET_arguments_line
+          || current->e.c->parent->e.c->parent->e.c->parent->e.c->cmd
+                                                              != CM_multitable)
+        isolate_leading_trailing (current, 0);
+
       ELEMENT *close_brace = new_text_element (ET_ignorable_delimiter);
       text_append_n (close_brace->e.text, "}", 1);
       add_to_contents_as_array (current, close_brace);

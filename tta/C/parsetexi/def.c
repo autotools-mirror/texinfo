@@ -314,10 +314,7 @@ split_def_args (ELEMENT *current, size_t starting_idx)
       size_t u8_len;
 
       if (e->type == ET_bracketed_arg)
-        {
-          isolate_leading_trailing (e, 0);
-          continue;
-        }
+        continue;
       else if (!(type_data[e->type].flags & TF_text))
         continue;
 

@@ -1,5 +1,18 @@
 2027-01-02  Patrice Dumas  <pertusus@free.fr>
 
+	* tta/C/parsetexi/def.c (split_def_args), tta/C/parsetexi/separator.c
+	(handle_close_brace), tta/perl/Texinfo/ParserNonXS.pm
+	(_split_element_def_args, _handle_close_brace): call
+	isolate_leading_trailing for bracketed_arg before closing, similar to
+	other braced constructs.
+
+	* tta/C/parsetexi/parser.c (isolate_leading_trailing),
+	tta/perl/Texinfo/ParserNonXS.pm (_isolate_leading_trailing): do not test for
+	an ignorable_delimiter when isolating trailing spaces (reverts previous
+	commit effect).
+
+2027-01-02  Patrice Dumas  <pertusus@free.fr>
+
 	add brace delimiter as ignorable text in bracketed_arg
 
 	* tta/C/parsetexi/end_line.c (end_line_def_line),
