@@ -26,8 +26,10 @@ $result_tree_text{'block_not_matching'} = '*document_root C1
     *argument C7
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l5
+      *bracketed_arg C3 l5
+       {ignorable_delimiter:{}
        {normal_text:Function Reference}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1

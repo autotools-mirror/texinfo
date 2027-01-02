@@ -79,17 +79,23 @@ $result_tree_text{'empty_string_index_entry'} = '*document_root C3
        {normal_text:Function}
      {spaces: }
      *def_name C1
-      *bracketed_arg C1 l10
+      *bracketed_arg C3 l10
+       {ignorable_delimiter:{}
        *normal_command@w C1 l10
         *argument C2
          {ignorable_delimiter:{}
          {ignorable_delimiter:}}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
-      *bracketed_arg l10
+      *bracketed_arg C2 l10
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
-      *bracketed_arg l10
+      *bracketed_arg C2 l10
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *normal_command@defunx C1 l11
    |def_command:{defun}
@@ -104,17 +110,23 @@ $result_tree_text{'empty_string_index_entry'} = '*document_root C3
        {normal_text:Function}
      {spaces: }
      *def_name C1
-      *bracketed_arg C1 l11
+      *bracketed_arg C3 l11
+       {ignorable_delimiter:{}
        *normal_command@w C1 l11
         *argument C2
          {ignorable_delimiter:{}
          {ignorable_delimiter:}}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
-      *bracketed_arg l11
+      *bracketed_arg C2 l11
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
-      *bracketed_arg l11
+      *bracketed_arg C2 l11
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *normal_command@end C1 l12
    |text_arg:{defun}

@@ -31,7 +31,8 @@ $result_tree_text{'wrong_braces_with_end_of_lines'} = '*document_root C1
        {normal_text:args}
      {spaces: }
      *def_arg C1
-      *bracketed_arg C3 l1
+      *bracketed_arg C4 l1
+       {ignorable_delimiter:{}
        {ignorable_space:   }
        >SOURCEMARKS
        >defline_continuation<1><p:1>
@@ -93,7 +94,7 @@ $result_tree_text{'wrong_braces_with_end_of_lines'} = '*document_root C1
 
 
 $result_texis{'wrong_braces_with_end_of_lines'} = '@deffn category name args {   more args
-}deffn with @{
+deffn with @{
 @end deffn 
 
 @deffn category name args    more args

@@ -219,11 +219,15 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
    *arguments_line C1
     *argument C8
      {ignorable_space:  }
-     *bracketed_arg C1 l37
+     *bracketed_arg C3 l37
+      {ignorable_delimiter:{}
       {normal_text:aa b}
+      {ignorable_delimiter:}}
      {normal_text:  }
-     *bracketed_arg C1 l37
+     *bracketed_arg C3 l37
+      {ignorable_delimiter:{}
       {normal_text: r }
+      {ignorable_delimiter:}}
      {normal_text:  }
      *normal_command@var C1 l37
       *argument C3
@@ -337,34 +341,44 @@ $result_tree_text{'commands_and_spaces'} = '*document_root C2
     *argument C11
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C3 l62
+      *bracketed_arg C5 l62
+       {ignorable_delimiter:{}
        {ignorable_space: }
        {normal_text:truc}
        {ignorable_space: }
+       {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
-      *bracketed_arg C3 l62
+      *bracketed_arg C5 l62
+       {ignorable_delimiter:{}
        {ignorable_space: }
        {normal_text:machin}
        {ignorable_space: }
+       {ignorable_delimiter:}}
      {spaces:  }
      *def_arg C1
-      *bracketed_arg C3 l62
+      *bracketed_arg C5 l62
+       {ignorable_delimiter:{}
        {ignorable_space: }
        {normal_text:bidule}
        {ignorable_space: }
+       {ignorable_delimiter:}}
      {spaces:  }
      *def_arg C1
-      *bracketed_arg C3 l62
+      *bracketed_arg C5 l62
+       {ignorable_delimiter:{}
        {ignorable_space:  }
        {normal_text:chose}
        {ignorable_space: }
+       {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
-      *bracketed_arg C3 l62
+      *bracketed_arg C5 l62
+       {ignorable_delimiter:{}
        {ignorable_space:  }
        {normal_text:arg}
        {ignorable_space: }
+       {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *def_item C1
     *paragraph C1

@@ -19,8 +19,10 @@ $result_tree_text{'ampchar'} = '*document_root C1
     *argument C11
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l1
+      *bracketed_arg C3 l1
+       {ignorable_delimiter:{}
        {normal_text:Constructor}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_class C1
       *def_line_arg C1

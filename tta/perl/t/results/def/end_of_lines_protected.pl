@@ -37,10 +37,12 @@ $result_tree_text{'end_of_lines_protected'} = '*document_root C1
        {normal_text:more}
      {spaces: }
      *def_arg C1
-      *bracketed_arg C1 l2
+      *bracketed_arg C3 l2
+       {ignorable_delimiter:{}
        {normal_text:args   with end of line within}
        >SOURCEMARKS
        >defline_continuation<2><p:5>
+       {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
@@ -61,8 +63,10 @@ $result_tree_text{'end_of_lines_protected'} = '*document_root C1
        >defline_continuation<3>
      {spaces: }
      *def_arg C1
-      *bracketed_arg C1 l4
+      *bracketed_arg C3 l4
+       {ignorable_delimiter:{}
        {normal_text:one last arg}
+       {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *def_item C1
     *paragraph C1

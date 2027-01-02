@@ -744,16 +744,10 @@ end_line_def_line (ELEMENT *current)
     {
       if (def_info_name)
         {
-          const char *t;
           ELEMENT *arg = def_info_name->e.c->contents.list[0];
           /* Set index_entry unless an empty ET_bracketed_arg. */
           if (arg->type == ET_bracketed_arg
-              && (arg->e.c->contents.number == 0
-                  || (arg->e.c->contents.number == 1
-                      /* text should be normal_text or ignorable_leading_space */
-                      && type_data[arg->e.c->contents.list[0]->type].flags & TF_text
-                      && (t = arg->e.c->contents.list[0]->e.text->text)
-                      && t[strspn (t, whitespace_chars)] == '\0')))
+              && empty_spaces_argument (arg))
             {
             }
           else

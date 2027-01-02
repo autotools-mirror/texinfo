@@ -162,34 +162,44 @@ $result_tree_text{'form_feeds'} = '*document_root C3
     *argument C11
      {ignorable_space: \\f }
      *def_category C1
-      *bracketed_arg C3 l31
+      *bracketed_arg C5 l31
+       {ignorable_delimiter:{}
        {ignorable_space: \\f}
        {normal_text:truc}
        {ignorable_space: }
+       {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
-      *bracketed_arg C3 l31
+      *bracketed_arg C5 l31
+       {ignorable_delimiter:{}
        {ignorable_space: }
        {normal_text:machin}
        {ignorable_space: }
+       {ignorable_delimiter:}}
      {spaces:  }
      *def_arg C1
-      *bracketed_arg C3 l31
+      *bracketed_arg C5 l31
+       {ignorable_delimiter:{}
        {ignorable_space: }
        {normal_text:bidule}
        {ignorable_space: }
+       {ignorable_delimiter:}}
      {spaces:  }
      *def_arg C1
-      *bracketed_arg C3 l31
+      *bracketed_arg C5 l31
+       {ignorable_delimiter:{}
        {ignorable_space: \\f }
        {normal_text:chose}
        {ignorable_space: \\f}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
-      *bracketed_arg C3 l31
+      *bracketed_arg C5 l31
+       {ignorable_delimiter:{}
        {ignorable_space:  }
        {normal_text:arg}
        {ignorable_space:\\f }
+       {ignorable_delimiter:}}
      {ignorable_space: \\f\\n}
    *normal_command@deffnx C1 l32
    |def_command:{deffn}
@@ -199,34 +209,44 @@ $result_tree_text{'form_feeds'} = '*document_root C3
     *argument C11
      {ignorable_space: \\f }
      *def_category C1
-      *bracketed_arg C3 l32
+      *bracketed_arg C5 l32
+       {ignorable_delimiter:{}
        {ignorable_space: \\f}
        {normal_text:xtruc}
        {ignorable_space: }
+       {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
-      *bracketed_arg C3 l32
+      *bracketed_arg C5 l32
+       {ignorable_delimiter:{}
        {ignorable_space: }
        {normal_text:xmachin}
        {ignorable_space: }
+       {ignorable_delimiter:}}
      {spaces:  }
      *def_arg C1
-      *bracketed_arg C3 l32
+      *bracketed_arg C5 l32
+       {ignorable_delimiter:{}
        {ignorable_space: }
        {normal_text:xbidule}
        {ignorable_space: }
+       {ignorable_delimiter:}}
      {spaces:  }
      *def_arg C1
-      *bracketed_arg C3 l32
+      *bracketed_arg C5 l32
+       {ignorable_delimiter:{}
        {ignorable_space: \\f }
        {normal_text:xchose}
        {ignorable_space: \\f}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
-      *bracketed_arg C3 l32
+      *bracketed_arg C5 l32
+       {ignorable_delimiter:{}
        {ignorable_space:  }
        {normal_text:xarg}
        {ignorable_space:\\f }
+       {ignorable_delimiter:}}
      {ignorable_space: \\f\\n}
    *def_item C1
     *paragraph C1

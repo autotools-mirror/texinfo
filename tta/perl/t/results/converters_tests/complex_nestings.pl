@@ -66,8 +66,10 @@ $result_tree_text{'complex_nestings'} = '*document_root C5
         {normal_text:Function}
       {spaces: }
       *def_name C1
-       *bracketed_arg C1 l9
+       *bracketed_arg C3 l9
+        {ignorable_delimiter:{}
         {normal_text:my def}
+        {ignorable_delimiter:}}
       {spaces: }
       *def_arg C1
        *def_line_arg C1
@@ -101,8 +103,10 @@ $result_tree_text{'complex_nestings'} = '*document_root C5
         {normal_text:Function}
       {spaces: }
       *def_name C1
-       *bracketed_arg C1 l10
+       *bracketed_arg C3 l10
+        {ignorable_delimiter:{}
         {normal_text:other def}
+        {ignorable_delimiter:}}
       {spaces: }
       *def_arg C1
        *def_line_arg C1
@@ -122,12 +126,16 @@ $result_tree_text{'complex_nestings'} = '*document_root C5
        *argument C13
         {ignorable_space: }
         *def_category C1
-         *bracketed_arg C1 l11
+         *bracketed_arg C3 l11
+          {ignorable_delimiter:{}
           {normal_text:type}
+          {ignorable_delimiter:}}
         {spaces: }
         *def_name C1
-         *bracketed_arg C1 l11
+         *bracketed_arg C3 l11
+          {ignorable_delimiter:{}
           {normal_text:name}
+          {ignorable_delimiter:}}
         {spaces: }
         *def_arg C1
          *def_line_arg C1
@@ -160,8 +168,10 @@ $result_tree_text{'complex_nestings'} = '*document_root C5
             {normal_text:Variable}
           {spaces: }
           *def_name C1
-           *bracketed_arg C1 l12
+           *bracketed_arg C3 l12
+            {ignorable_delimiter:{}
             {normal_text:variables}
+            {ignorable_delimiter:}}
           {spaces: }
           *def_arg C1
            *def_line_arg C1
@@ -183,8 +193,10 @@ $result_tree_text{'complex_nestings'} = '*document_root C5
             {normal_text:Variable}
           {spaces: }
           *def_name C1
-           *bracketed_arg C1 l14
+           *bracketed_arg C3 l14
+            {ignorable_delimiter:{}
             {normal_text:variables too}
+            {ignorable_delimiter:}}
           {spaces: }
           *def_arg C1
            *def_line_arg C1

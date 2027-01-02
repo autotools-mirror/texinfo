@@ -78,13 +78,15 @@ $result_tree_text{'def_groupings_args'} = '*document_root C1
        {normal_text:c}
      {spaces: }
      *def_name C1
-      *bracketed_arg C2 l7
+      *bracketed_arg C4 l7
+       {ignorable_delimiter:{}
        {normal_text:br }
        *normal_command@samp C1 l7
         *argument C3
          {ignorable_delimiter:{}
          {normal_text:s}
          {ignorable_delimiter:}}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1

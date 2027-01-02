@@ -395,11 +395,15 @@ $result_tree_text{'comments_on_block_command_lines'} = '*document_root C1
    *arguments_line C1
     *argument C6
      {ignorable_space: }
-     *bracketed_arg C1 l65
+     *bracketed_arg C3 l65
+      {ignorable_delimiter:{}
       {normal_text:aaa}
+      {ignorable_delimiter:}}
      {normal_text: }
-     *bracketed_arg C1 l65
+     *bracketed_arg C3 l65
+      {ignorable_delimiter:{}
       {normal_text:bbb}
+      {ignorable_delimiter:}}
      {ignorable_space: }
      *normal_command@c C1
       *argument C3

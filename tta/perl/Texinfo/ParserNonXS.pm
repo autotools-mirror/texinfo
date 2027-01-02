@@ -3419,10 +3419,13 @@ sub _isolate_leading_trailing($$;$) {
     my $last_element = $current->{'contents'}->[$i];
     if (exists($last_element->{'text'})) {
       my $e_type = $last_element->{'type'};
-      # NOTE we could ignore ignorable_delimiter here,
-      # but they are not added already.
       if ($e_type eq 'ignorable_space') {
         return;
+      } elsif ($e_type eq 'ignorable_delimiter') {
+      # ignorable_delimiter are not added already for brace commands,
+      # they are for bracketed_arg.
+      # TODO call _isolate_leading_trailing before adding the ignorable_delimiter? 
+        next;
       }
       if ($last_element->{'text'} !~ /\S/) {
         # keep "empty_line" as it is relevant information, and
@@ -4515,11 +4518,7 @@ sub _end_line_def_line($$$) {
       $index_entry = $name_element
        # empty bracketed
         unless ($arg->{'type'} eq 'bracketed_arg'
-                and (!exists($arg->{'contents'})
-                     or (!scalar(@{$arg->{'contents'}}))
-                     or (scalar(@{$arg->{'contents'}}) == 1
-                        and exists($arg->{'contents'}->[0]->{'text'})
-                        and $arg->{'contents'}->[0]->{'text'} !~ /\S/)));
+                and Texinfo::Common::empty_spaces_argument($arg));
     }
     if (defined($index_entry)) {
       # Delay getting the text until converters call
@@ -6790,10 +6789,13 @@ sub _handle_open_brace($$$$) {
             or (exists($current->{'parent'}->{'extra'})
                 and exists($current->{'parent'}->{'extra'}->{'def_command'})))) {
     _abort_empty_line($self, $current);
-    push @{$current->{'contents'}},
-       Texinfo::TreeElement::new({ 'type' => 'bracketed_arg',
-                                   'parent' => $current });
-    $current = $current->{'contents'}->[-1];
+    my $bracketed_arg = Texinfo::TreeElement::new({'type' => 'bracketed_arg',
+                                      'contents' => [], 'parent' => $current});
+    push @{$current->{'contents'}}, $bracketed_arg;
+    push @{$bracketed_arg->{'contents'}},
+          Texinfo::TreeElement::new({'type' => 'ignorable_delimiter',
+                                     'text' => '{'});
+    $current = $bracketed_arg;
     # we need the line number here in case @ protects end of line
     # and also for misplaced { errors.
     $current->{'source_info'} = {%$source_info};
@@ -6866,6 +6868,9 @@ sub _handle_close_brace($$$) {
     }
   } elsif ($current->{'type'} eq 'bracketed_arg') {
     _abort_empty_line($self, $current);
+    push @{$current->{'contents'}},
+        Texinfo::TreeElement::new({'type' => 'ignorable_delimiter',
+                                   'text' => '}'});
     $current = $current->{'parent'};
   } elsif (exists($current->{'parent'})
            and exists($current->{'parent'}->{'cmdname'})

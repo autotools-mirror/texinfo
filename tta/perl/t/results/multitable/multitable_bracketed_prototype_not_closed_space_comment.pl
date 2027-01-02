@@ -18,7 +18,8 @@ $result_tree_text{'multitable_bracketed_prototype_not_closed_space_comment'} = '
    *arguments_line C1
     *argument C2
      {ignorable_space: }
-     *bracketed_arg C3 l2
+     *bracketed_arg C4 l2
+      {ignorable_delimiter:{}
       {normal_text:a}
       {ignorable_space: }
       *normal_command@c C1
@@ -37,7 +38,7 @@ $result_tree_text{'multitable_bracketed_prototype_not_closed_space_comment'} = '
 
 $result_texis{'multitable_bracketed_prototype_not_closed_space_comment'} = '
 @multitable {a @c comment
-}@end multitable
+@end multitable
 ';
 
 

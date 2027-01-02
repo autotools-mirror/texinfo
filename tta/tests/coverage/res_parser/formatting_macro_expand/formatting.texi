@@ -2337,8 +2337,8 @@ l--ine
 @deffnx truc machin bidule chose and 
 @deffnx truc machin bidule chose and  after
 @deffnx truc machin bidule chose and {
-}@deffnx truc machin bidule chose and { and after
-}@deffnx {truc} followed by a comment
+@deffnx truc machin bidule chose and { and after
+@deffnx {truc} followed by a comment
 @c comment
 Various deff lines
 @deffnx {truc} after a deff item
@@ -3522,8 +3522,8 @@ l--ine
 @deffnx truc machin bidule chose and 
 @deffnx truc machin bidule chose and  after
 @deffnx truc machin bidule chose and {
-}@deffnx truc machin bidule chose and { and after
-}@deffnx {truc} followed by a comment
+@deffnx truc machin bidule chose and { and after
+@deffnx {truc} followed by a comment
 @c comment
 Various deff lines
 @deffnx {truc} after a deff item
@@ -4750,8 +4750,8 @@ l--ine
 @deffnx truc machin bidule chose and 
 @deffnx truc machin bidule chose and  after
 @deffnx truc machin bidule chose and {
-}@deffnx truc machin bidule chose and { and after
-}@deffnx {truc} followed by a comment
+@deffnx truc machin bidule chose and { and after
+@deffnx {truc} followed by a comment
 @c comment
 Various deff lines
 @deffnx {truc} after a deff item
@@ -5929,8 +5929,8 @@ l--ine
 @deffnx truc machin bidule chose and 
 @deffnx truc machin bidule chose and  after
 @deffnx truc machin bidule chose and {
-}@deffnx truc machin bidule chose and { and after
-}@deffnx {truc} followed by a comment
+@deffnx truc machin bidule chose and { and after
+@deffnx {truc} followed by a comment
 @c comment
 Various deff lines
 @deffnx {truc} after a deff item

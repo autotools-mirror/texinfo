@@ -51,7 +51,8 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
          {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
-      *bracketed_arg C1 l4
+      *bracketed_arg C3 l4
+       {ignorable_delimiter:{}
        *normal_command@pxref C1 l4
         *argument C3
         |node_content:A{1|1}
@@ -59,6 +60,7 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
          {ignorable_delimiter:{}
          {normal_text:myanchor}
          {ignorable_delimiter:}}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
@@ -108,7 +110,8 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
          {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
-      *bracketed_arg C1 l5
+      *bracketed_arg C3 l5
+       {ignorable_delimiter:{}
        *normal_command@pxref C1 l5
         *argument C3
         |node_content:A{1|1}
@@ -116,6 +119,7 @@ $result_tree_text{'ref_in_def'} = '*document_root C2
          {ignorable_delimiter:{}
          {normal_text:myanchor}
          {ignorable_delimiter:}}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1

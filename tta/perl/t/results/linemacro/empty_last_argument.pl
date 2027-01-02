@@ -142,9 +142,11 @@ $result_tree_text{'empty_last_argument'} = '*document_root C1
        {normal_text:foo}
      {spaces: }
      *def_arg C1
-      *bracketed_arg l12:@defbuiltin
+      *bracketed_arg C2 l12:@defbuiltin
       >SOURCEMARKS
       >linemacro_expansion<end;3>
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *normal_command@end C1 l13
    |text_arg:{defblock}

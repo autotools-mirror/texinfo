@@ -219,12 +219,16 @@ $result_tree_text{'block_begin_end_in_linemacro_call'} = '*document_root C1
        {normal_text:b}
      {spaces: }
      *def_name C1
-      *bracketed_arg C1 l38:@lm
+      *bracketed_arg C3 l38:@lm
+       {ignorable_delimiter:{}
        {normal_text:arg1}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
-      *bracketed_arg C1 l38:@lm
+      *bracketed_arg C3 l38:@lm
+       {ignorable_delimiter:{}
        {normal_text:arg2}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1

@@ -37,11 +37,15 @@ $result_tree_text{'empty_index_entry'} = '*document_root C3
     *argument C5
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg l5
+      *bracketed_arg C2 l5
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
-      *bracketed_arg C1 l5
+      *bracketed_arg C3 l5
+       {ignorable_delimiter:{}
        {ignorable_space: }
+       {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *normal_command@end C1 l6
    |text_arg:{deffn}

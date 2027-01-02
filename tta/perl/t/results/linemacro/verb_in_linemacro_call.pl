@@ -105,10 +105,12 @@ $result_tree_text{'verb_in_linemacro_call'} = '*document_root C1
        {normal_text:other}
      {spaces: }
      *def_arg C1
-      *bracketed_arg C1 l9:@mycommand
+      *bracketed_arg C3 l9:@mycommand
       >SOURCEMARKS
       >linemacro_expansion<end;1>
+       {ignorable_delimiter:{}
        {normal_text:j}
+       {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *normal_command@end C1 l10
    |text_arg:{defblock}

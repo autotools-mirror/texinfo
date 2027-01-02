@@ -99,16 +99,20 @@ $result_tree_text{'last_argument_with_braces'} = '*document_root C1
        {normal_text:last}
      {spaces: }
      *def_arg C1
-      *bracketed_arg l7:@defbuiltin
+      *bracketed_arg C2 l7:@defbuiltin
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        {normal_text:arg}
      *def_arg C1
-      *bracketed_arg C1 l7:@defbuiltin
+      *bracketed_arg C3 l7:@defbuiltin
       >SOURCEMARKS
       >linemacro_expansion<end;1>
+       {ignorable_delimiter:{}
        {normal_text:ument}
+       {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *def_item C1
     {empty_line:\\n}
@@ -162,12 +166,16 @@ $result_tree_text{'last_argument_with_braces'} = '*document_root C1
        {normal_text:and}
      {spaces: }
      *def_arg C1
-      *bracketed_arg l9:@defbuiltin
+      *bracketed_arg C2 l9:@defbuiltin
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
-      *bracketed_arg l9:@defbuiltin
+      *bracketed_arg C2 l9:@defbuiltin
       >SOURCEMARKS
       >linemacro_expansion<end;2>
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *def_item C1
     {empty_line:\\n}
@@ -221,8 +229,10 @@ $result_tree_text{'last_argument_with_braces'} = '*document_root C1
        {normal_text:and}
      {spaces: }
      *def_arg C1
-      *bracketed_arg C1 l11:@defbuiltin
+      *bracketed_arg C3 l11:@defbuiltin
+       {ignorable_delimiter:{}
        {normal_text:second arg}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
@@ -233,10 +243,12 @@ $result_tree_text{'last_argument_with_braces'} = '*document_root C1
        {normal_text:on}
      {spaces: }
      *def_arg C1
-      *bracketed_arg C1 l11:@defbuiltin
+      *bracketed_arg C3 l11:@defbuiltin
       >SOURCEMARKS
       >linemacro_expansion<end;3>
+       {ignorable_delimiter:{}
        {normal_text:line}
+       {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *normal_command@end C1 l12
    |text_arg:{defblock}

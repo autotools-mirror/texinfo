@@ -18,10 +18,14 @@ $result_tree_text{'multitable_empty_bracketed_prototype'} = '*document_root C1
    *arguments_line C1
     *argument C5
      {ignorable_space: }
-     *bracketed_arg l2
+     *bracketed_arg C2 l2
+      {ignorable_delimiter:{}
+      {ignorable_delimiter:}}
      {normal_text: }
-     *bracketed_arg C1 l2
+     *bracketed_arg C3 l2
+      {ignorable_delimiter:{}
       {normal_text:a}
+      {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *normal_command@end C1 l3
    |text_arg:{multitable}

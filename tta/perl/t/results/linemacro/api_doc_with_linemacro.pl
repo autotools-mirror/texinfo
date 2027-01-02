@@ -305,8 +305,10 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
       *argument C7
        {ignorable_space: }
        *def_category C1
-        *bracketed_arg C1 l29:@returns
+        *bracketed_arg C3 l29:@returns
+         {ignorable_delimiter:{}
          {normal_text:Return Value}
+         {ignorable_delimiter:}}
        {spaces: }
        *def_name C1
         *def_line_arg C1
@@ -343,8 +345,10 @@ $result_tree_text{'api_doc_with_linemacro'} = '*document_root C1
       *argument C5
        {ignorable_space: }
        *def_category C1
-        *bracketed_arg C1 l32:@raises
+        *bracketed_arg C3 l32:@raises
+         {ignorable_delimiter:{}
          {normal_text:Exception}
+         {ignorable_delimiter:}}
        {spaces: }
        *def_name C1
         *def_line_arg C1

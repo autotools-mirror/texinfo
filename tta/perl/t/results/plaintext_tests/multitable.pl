@@ -16,11 +16,15 @@ $result_tree_text{'multitable'} = '*document_root C1
    *arguments_line C1
     *argument C5
      {ignorable_space: }
-     *bracketed_arg C1 l1
+     *bracketed_arg C3 l1
+      {ignorable_delimiter:{}
       {normal_text:truc}
+      {ignorable_delimiter:}}
      {normal_text:    }
-     *bracketed_arg C1 l1
+     *bracketed_arg C3 l1
+      {ignorable_delimiter:{}
       {normal_text:bidule}
+      {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *multitable_body C2
     *row C2
@@ -59,11 +63,15 @@ $result_tree_text{'multitable'} = '*document_root C1
    *arguments_line C1
     *argument C5
      {ignorable_space: }
-     *bracketed_arg C1 l6
+     *bracketed_arg C3 l6
+      {ignorable_delimiter:{}
       {normal_text:t}
+      {ignorable_delimiter:}}
      {normal_text:    }
-     *bracketed_arg C1 l6
+     *bracketed_arg C3 l6
+      {ignorable_delimiter:{}
       {normal_text:b}
+      {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *multitable_body C13
     *row C2
@@ -247,11 +255,15 @@ $result_tree_text{'multitable'} = '*document_root C1
    *arguments_line C1
     *argument C5
      {ignorable_space: }
-     *bracketed_arg C1 l23
+     *bracketed_arg C3 l23
+      {ignorable_delimiter:{}
       {normal_text:AA}
+      {ignorable_delimiter:}}
      {normal_text: }
-     *bracketed_arg C1 l23
+     *bracketed_arg C3 l23
+      {ignorable_delimiter:{}
       {normal_text:BB}
+      {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *multitable_body C3
     *row C2
@@ -302,8 +314,10 @@ $result_tree_text{'multitable'} = '*document_root C1
    *arguments_line C1
     *argument C3
      {ignorable_space: }
-     *bracketed_arg C1 l29
+     *bracketed_arg C3 l29
+      {ignorable_delimiter:{}
       {normal_text:A}
+      {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *multitable_body C2
     *row C1
@@ -333,11 +347,15 @@ $result_tree_text{'multitable'} = '*document_root C1
    *arguments_line C1
     *argument C5
      {ignorable_space: }
-     *bracketed_arg C1 l35
+     *bracketed_arg C3 l35
+      {ignorable_delimiter:{}
       {normal_text:A}
+      {ignorable_delimiter:}}
      {normal_text: }
-     *bracketed_arg C1 l35
+     *bracketed_arg C3 l35
+      {ignorable_delimiter:{}
       {normal_text:B}
+      {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *multitable_body C2
     *row C2

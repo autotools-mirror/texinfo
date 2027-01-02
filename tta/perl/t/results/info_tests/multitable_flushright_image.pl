@@ -16,11 +16,15 @@ $result_tree_text{'multitable_flushright_image'} = '*document_root C1
    *arguments_line C1
     *argument C5
      {ignorable_space: }
-     *bracketed_arg C1 l1
+     *bracketed_arg C3 l1
+      {ignorable_delimiter:{}
       {normal_text:aaaaaaaaaaaaaaaaaaaaaa}
+      {ignorable_delimiter:}}
      {normal_text: }
-     *bracketed_arg C1 l1
+     *bracketed_arg C3 l1
+      {ignorable_delimiter:{}
       {normal_text:bbbbbbbbbbbbbbbbbbbbbbb}
+      {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *multitable_body C2
     *row C2

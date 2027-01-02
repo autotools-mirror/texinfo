@@ -69,12 +69,16 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
        {normal_text:cvdefault}
      {spaces: }
      *def_class C1
-      *bracketed_arg C1 customize_definition_index_translations.texi:l11
+      *bracketed_arg C3 customize_definition_index_translations.texi:l11
+       {ignorable_delimiter:{}
        {normal_text:cv class default}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
-      *bracketed_arg C1 customize_definition_index_translations.texi:l11
+      *bracketed_arg C3 customize_definition_index_translations.texi:l11
+       {ignorable_delimiter:{}
        {normal_text:default}
+       {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *normal_command@end C1 customize_definition_index_translations.texi:l12
    |text_arg:{defcv}
@@ -96,12 +100,16 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
        {normal_text:opdefault}
      {spaces: }
      *def_class C1
-      *bracketed_arg C1 customize_definition_index_translations.texi:l14
+      *bracketed_arg C3 customize_definition_index_translations.texi:l14
+       {ignorable_delimiter:{}
        {normal_text:op class default}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
-      *bracketed_arg C1 customize_definition_index_translations.texi:l14
+      *bracketed_arg C3 customize_definition_index_translations.texi:l14
+       {ignorable_delimiter:{}
        {normal_text:default}
+       {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *normal_command@end C1 customize_definition_index_translations.texi:l15
    |text_arg:{defop}
@@ -149,12 +157,16 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
        {normal_text:cvfr}
      {spaces: }
      *def_class C1
-      *bracketed_arg C1 customize_definition_index_translations.texi:l21
+      *bracketed_arg C3 customize_definition_index_translations.texi:l21
+       {ignorable_delimiter:{}
        {normal_text:cv class fr}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
-      *bracketed_arg C1 customize_definition_index_translations.texi:l21
+      *bracketed_arg C3 customize_definition_index_translations.texi:l21
+       {ignorable_delimiter:{}
        {normal_text:fr}
+       {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *normal_command@end C1 customize_definition_index_translations.texi:l22
    |text_arg:{defcv}
@@ -177,12 +189,16 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
        {normal_text:opfr}
      {spaces: }
      *def_class C1
-      *bracketed_arg C1 customize_definition_index_translations.texi:l24
+      *bracketed_arg C3 customize_definition_index_translations.texi:l24
+       {ignorable_delimiter:{}
        {normal_text:op class fr}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
-      *bracketed_arg C1 customize_definition_index_translations.texi:l24
+      *bracketed_arg C3 customize_definition_index_translations.texi:l24
+       {ignorable_delimiter:{}
        {normal_text:fr}
+       {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *normal_command@end C1 customize_definition_index_translations.texi:l25
    |text_arg:{defop}
@@ -248,12 +264,16 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
        {normal_text:cvde}
      {spaces: }
      *def_class C1
-      *bracketed_arg C1 customize_definition_index_translations.texi:l34
+      *bracketed_arg C3 customize_definition_index_translations.texi:l34
+       {ignorable_delimiter:{}
        {normal_text:cv class de}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
-      *bracketed_arg C1 customize_definition_index_translations.texi:l34
+      *bracketed_arg C3 customize_definition_index_translations.texi:l34
+       {ignorable_delimiter:{}
        {normal_text:de}
+       {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *normal_command@end C1 customize_definition_index_translations.texi:l35
    |text_arg:{defcv}
@@ -276,12 +296,16 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
        {normal_text:opde}
      {spaces: }
      *def_class C1
-      *bracketed_arg C1 customize_definition_index_translations.texi:l37
+      *bracketed_arg C3 customize_definition_index_translations.texi:l37
+       {ignorable_delimiter:{}
        {normal_text:op class de}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
-      *bracketed_arg C1 customize_definition_index_translations.texi:l37
+      *bracketed_arg C3 customize_definition_index_translations.texi:l37
+       {ignorable_delimiter:{}
        {normal_text:de}
+       {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *normal_command@end C1 customize_definition_index_translations.texi:l38
    |text_arg:{defop}
@@ -329,12 +353,16 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
        {normal_text:cvdeAT}
      {spaces: }
      *def_class C1
-      *bracketed_arg C1 customize_definition_index_translations.texi:l44
+      *bracketed_arg C3 customize_definition_index_translations.texi:l44
+       {ignorable_delimiter:{}
        {normal_text:cv class deAT}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
-      *bracketed_arg C1 customize_definition_index_translations.texi:l44
+      *bracketed_arg C3 customize_definition_index_translations.texi:l44
+       {ignorable_delimiter:{}
        {normal_text:deAT}
+       {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *normal_command@end C1 customize_definition_index_translations.texi:l45
    |text_arg:{defcv}
@@ -357,12 +385,16 @@ $result_tree_text{'customize_definition_index_translations'} = '*document_root C
        {normal_text:opdeAT}
      {spaces: }
      *def_class C1
-      *bracketed_arg C1 customize_definition_index_translations.texi:l47
+      *bracketed_arg C3 customize_definition_index_translations.texi:l47
+       {ignorable_delimiter:{}
        {normal_text:op class deAT}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
-      *bracketed_arg C1 customize_definition_index_translations.texi:l47
+      *bracketed_arg C3 customize_definition_index_translations.texi:l47
+       {ignorable_delimiter:{}
        {normal_text:deAT}
+       {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *normal_command@end C1 customize_definition_index_translations.texi:l48
    |text_arg:{defop}

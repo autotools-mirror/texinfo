@@ -63,8 +63,10 @@ $result_tree_text{'defx_after_empty_line_in_example'} = '*document_root C1
      *argument C7
       {ignorable_space: }
       *def_category C1
-       *bracketed_arg C1 l7
+       *bracketed_arg C3 l7
+        {ignorable_delimiter:{}
         {normal_text:truc}
+        {ignorable_delimiter:}}
       {spaces: }
       *def_name C1
        *def_line_arg C1

@@ -34,8 +34,10 @@ $result_tree_text{'no_category_or_no_name'} = '*document_root C1
     *argument C3
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l5
+      *bracketed_arg C3 l5
+       {ignorable_delimiter:{}
        {normal_text:only category}
+       {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *def_item C1
     *paragraph C1

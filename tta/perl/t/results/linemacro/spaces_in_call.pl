@@ -62,12 +62,18 @@ $result_tree_text{'spaces_in_call'} = '*document_root C1
      {spaces: }
      *def_name C1
       *def_line_arg C3
-       *bracketed_arg C1 l7:@mylinecommand
+       *bracketed_arg C3 l7:@mylinecommand
+        {ignorable_delimiter:{}
         {normal_text:a b}
-       *bracketed_arg C1 l7:@mylinecommand
+        {ignorable_delimiter:}}
+       *bracketed_arg C3 l7:@mylinecommand
+        {ignorable_delimiter:{}
         {normal_text:c d}
-       *bracketed_arg C1 l7:@mylinecommand
+        {ignorable_delimiter:}}
+       *bracketed_arg C3 l7:@mylinecommand
+        {ignorable_delimiter:{}
         {normal_text:rest}
+        {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1

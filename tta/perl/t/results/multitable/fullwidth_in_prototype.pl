@@ -16,14 +16,20 @@ $result_tree_text{'fullwidth_in_prototype'} = '*document_root C1
    *arguments_line C1
     *argument C7
      {ignorable_space: }
-     *bracketed_arg C1 l1
+     *bracketed_arg C3 l1
+      {ignorable_delimiter:{}
       {normal_text:éééé éééé éééé éééé}
+      {ignorable_delimiter:}}
      {normal_text: }
-     *bracketed_arg C1 l1
+     *bracketed_arg C3 l1
+      {ignorable_delimiter:{}
       {normal_text:xxxx xxxx xxxx xxxx}
+      {ignorable_delimiter:}}
      {normal_text: }
-     *bracketed_arg C1 l1
+     *bracketed_arg C3 l1
+      {ignorable_delimiter:{}
       {normal_text:人人 人人 人人 人人}
+      {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *multitable_body C1
     *row C3

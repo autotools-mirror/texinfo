@@ -1,3 +1,24 @@
+2027-01-02  Patrice Dumas  <pertusus@free.fr>
+
+	add brace delimiter as ignorable text in bracketed_arg
+
+	* tta/C/parsetexi/end_line.c (end_line_def_line),
+	tta/perl/Texinfo/ParserNonXS.pm (_end_line_def_line): call
+	empty_spaces_argument to determine if a bracketed_arg is empty.
+
+	* tta/C/parsetexi/parser.c (isolate_leading_trailing),
+	tta/perl/Texinfo/ParserNonXS.pm (_isolate_leading_trailing): pass
+	through an ignorable_delimiter when isolating trailing spaces.
+
+	* tta/C/main/convert_to_texinfo.c (convert_to_texinfo_internal),
+	tta/C/parsetexi/separator.c (handle_open_brace, handle_close_brace),
+	tta/perl/Texinfo/Convert/Texinfo.pm (_convert_to_texinfo),
+	tta/perl/Texinfo/ParserNonXS.pm (_handle_open_brace)
+	(_handle_close_brace): add braces as ignorable_delimiter in
+	bracketed_arg.  Update conversion to Texinfo.
+
+	* tta/swig/perl/parse_refold.pl (_convert): update for change in tree.
+
 2027-01-01  Patrice Dumas  <pertusus@free.fr>
 
 	use a counter instead of an element for balanced braces in math/raw

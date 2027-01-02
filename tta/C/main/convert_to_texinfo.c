@@ -130,11 +130,6 @@ convert_to_texinfo_internal (const ELEMENT *e, TEXT *result)
                        element_command_name (e));
             }
         }
-      else
-        {
-          if (e->type == ET_bracketed_arg)
-            ADD("{");
-        }
 
       if (e->e.c->contents.number > 0)
         {
@@ -142,9 +137,6 @@ convert_to_texinfo_internal (const ELEMENT *e, TEXT *result)
           for (i = 0; i < e->e.c->contents.number; i++)
             convert_to_texinfo_internal (e->e.c->contents.list[i], result);
         }
-
-      if (e->type == ET_bracketed_arg)
-        ADD("}");
     }
 
   return;

@@ -2279,8 +2279,10 @@ $result_tree_text{'definition_commands'} = '*document_root C5
     *argument C18
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l70
+      *bracketed_arg C3 l70
+       {ignorable_delimiter:{}
        {normal_text:Library Function}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
       *def_line_arg C1
@@ -2352,8 +2354,10 @@ $result_tree_text{'definition_commands'} = '*document_root C5
     *argument C18
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l74
+      *bracketed_arg C3 l74
+       {ignorable_delimiter:{}
        {normal_text:Library Function}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
       *def_line_arg C1
@@ -2438,8 +2442,10 @@ $result_tree_text{'definition_commands'} = '*document_root C5
     *argument C7
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l79
+      *bracketed_arg C3 l79
+       {ignorable_delimiter:{}
        {normal_text:Class Option}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_class C1
       *def_line_arg C1
@@ -2472,8 +2478,10 @@ $result_tree_text{'definition_commands'} = '*document_root C5
     *argument C9
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l83
+      *bracketed_arg C3 l83
+       {ignorable_delimiter:{}
        {normal_text:Class Option}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_class C1
       *def_line_arg C1
@@ -2518,8 +2526,10 @@ $result_tree_text{'definition_commands'} = '*document_root C5
      *argument C18
       {ignorable_space: }
       *def_category C1
-       *bracketed_arg C1 l88
+       *bracketed_arg C3 l88
+        {ignorable_delimiter:{}
         {normal_text:Library Function}
+        {ignorable_delimiter:}}
       {spaces: }
       *def_type C1
        *def_line_arg C1
@@ -2820,8 +2830,10 @@ $result_tree_text{'definition_commands'} = '*document_root C5
     *argument C22
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l106
+      *bracketed_arg C3 l106
+       {ignorable_delimiter:{}
        {normal_text:Library Function}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
       *def_line_arg C1
@@ -2872,8 +2884,10 @@ $result_tree_text{'definition_commands'} = '*document_root C5
     *argument C22
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l107
+      *bracketed_arg C3 l107
+       {ignorable_delimiter:{}
        {normal_text:Library Function}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
       *def_line_arg C1
@@ -2936,8 +2950,10 @@ $result_tree_text{'definition_commands'} = '*document_root C5
     *argument C22
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l108
+      *bracketed_arg C3 l108
+       {ignorable_delimiter:{}
        {normal_text:Library Function}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
       *def_line_arg C1
@@ -3000,8 +3016,10 @@ $result_tree_text{'definition_commands'} = '*document_root C5
     *argument C22
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l109
+      *bracketed_arg C3 l109
+       {ignorable_delimiter:{}
        {normal_text:Library Function}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
       *def_line_arg C1
@@ -3064,8 +3082,10 @@ $result_tree_text{'definition_commands'} = '*document_root C5
     *argument C22
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l110
+      *bracketed_arg C3 l110
+       {ignorable_delimiter:{}
        {normal_text:Library Function}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
       *def_line_arg C1
@@ -3128,8 +3148,10 @@ $result_tree_text{'definition_commands'} = '*document_root C5
     *argument C22
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l111
+      *bracketed_arg C3 l111
+       {ignorable_delimiter:{}
        {normal_text:Library Function}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
       *def_line_arg C1
@@ -3192,8 +3214,10 @@ $result_tree_text{'definition_commands'} = '*document_root C5
     *argument C22
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l112
+      *bracketed_arg C3 l112
+       {ignorable_delimiter:{}
        {normal_text:Library Function}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
       *def_line_arg C1
@@ -3264,8 +3288,10 @@ $result_tree_text{'definition_commands'} = '*document_root C5
     *argument C22
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l113
+      *bracketed_arg C3 l113
+       {ignorable_delimiter:{}
        {normal_text:Library Function}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
       *def_line_arg C1
@@ -3336,8 +3362,10 @@ $result_tree_text{'definition_commands'} = '*document_root C5
     *argument C22
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l114
+      *bracketed_arg C3 l114
+       {ignorable_delimiter:{}
        {normal_text:Library Function}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
       *def_line_arg C1
@@ -3408,8 +3436,10 @@ $result_tree_text{'definition_commands'} = '*document_root C5
     *argument C22
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l115
+      *bracketed_arg C3 l115
+       {ignorable_delimiter:{}
        {normal_text:Library Function}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
       *def_line_arg C1
@@ -3480,8 +3510,10 @@ $result_tree_text{'definition_commands'} = '*document_root C5
     *argument C22
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l116
+      *bracketed_arg C3 l116
+       {ignorable_delimiter:{}
        {normal_text:Library Function}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
       *def_line_arg C1
@@ -3552,8 +3584,10 @@ $result_tree_text{'definition_commands'} = '*document_root C5
     *argument C22
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l117
+      *bracketed_arg C3 l117
+       {ignorable_delimiter:{}
        {normal_text:Library Function}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
       *def_line_arg C1
@@ -3624,8 +3658,10 @@ $result_tree_text{'definition_commands'} = '*document_root C5
     *argument C22
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l118
+      *bracketed_arg C3 l118
+       {ignorable_delimiter:{}
        {normal_text:Library Function}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
       *def_line_arg C1
@@ -3696,8 +3732,10 @@ $result_tree_text{'definition_commands'} = '*document_root C5
     *argument C22
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l119
+      *bracketed_arg C3 l119
+       {ignorable_delimiter:{}
        {normal_text:Library Function}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
       *def_line_arg C1
@@ -3768,8 +3806,10 @@ $result_tree_text{'definition_commands'} = '*document_root C5
     *argument C22
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l120
+      *bracketed_arg C3 l120
+       {ignorable_delimiter:{}
        {normal_text:Library Function}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
       *def_line_arg C1
@@ -3851,8 +3891,10 @@ $result_tree_text{'definition_commands'} = '*document_root C5
     *argument C22
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l124
+      *bracketed_arg C3 l124
+       {ignorable_delimiter:{}
        {normal_text:Library Function}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
       *def_line_arg C1
@@ -3903,8 +3945,10 @@ $result_tree_text{'definition_commands'} = '*document_root C5
     *argument C22
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l125
+      *bracketed_arg C3 l125
+       {ignorable_delimiter:{}
        {normal_text:Library Function}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
       *def_line_arg C1
@@ -3959,8 +4003,10 @@ $result_tree_text{'definition_commands'} = '*document_root C5
     *argument C22
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l126
+      *bracketed_arg C3 l126
+       {ignorable_delimiter:{}
        {normal_text:Library Function}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
       *def_line_arg C1
@@ -4015,8 +4061,10 @@ $result_tree_text{'definition_commands'} = '*document_root C5
     *argument C22
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l127
+      *bracketed_arg C3 l127
+       {ignorable_delimiter:{}
        {normal_text:Library Function}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
       *def_line_arg C1
@@ -4071,8 +4119,10 @@ $result_tree_text{'definition_commands'} = '*document_root C5
     *argument C22
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l128
+      *bracketed_arg C3 l128
+       {ignorable_delimiter:{}
        {normal_text:Library Function}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
       *def_line_arg C1
@@ -4127,8 +4177,10 @@ $result_tree_text{'definition_commands'} = '*document_root C5
     *argument C22
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l129
+      *bracketed_arg C3 l129
+       {ignorable_delimiter:{}
        {normal_text:Library Function}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
       *def_line_arg C1
@@ -4183,8 +4235,10 @@ $result_tree_text{'definition_commands'} = '*document_root C5
     *argument C22
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l130
+      *bracketed_arg C3 l130
+       {ignorable_delimiter:{}
        {normal_text:Library Function}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
       *def_line_arg C1
@@ -4243,8 +4297,10 @@ $result_tree_text{'definition_commands'} = '*document_root C5
     *argument C22
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l131
+      *bracketed_arg C3 l131
+       {ignorable_delimiter:{}
        {normal_text:Library Function}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
       *def_line_arg C1
@@ -4303,8 +4359,10 @@ $result_tree_text{'definition_commands'} = '*document_root C5
     *argument C22
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l132
+      *bracketed_arg C3 l132
+       {ignorable_delimiter:{}
        {normal_text:Library Function}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
       *def_line_arg C1
@@ -4363,8 +4421,10 @@ $result_tree_text{'definition_commands'} = '*document_root C5
     *argument C22
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l133
+      *bracketed_arg C3 l133
+       {ignorable_delimiter:{}
        {normal_text:Library Function}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
       *def_line_arg C1
@@ -4423,8 +4483,10 @@ $result_tree_text{'definition_commands'} = '*document_root C5
     *argument C22
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l134
+      *bracketed_arg C3 l134
+       {ignorable_delimiter:{}
        {normal_text:Library Function}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
       *def_line_arg C1
@@ -4483,8 +4545,10 @@ $result_tree_text{'definition_commands'} = '*document_root C5
     *argument C22
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l135
+      *bracketed_arg C3 l135
+       {ignorable_delimiter:{}
        {normal_text:Library Function}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
       *def_line_arg C1
@@ -4543,8 +4607,10 @@ $result_tree_text{'definition_commands'} = '*document_root C5
     *argument C22
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l136
+      *bracketed_arg C3 l136
+       {ignorable_delimiter:{}
        {normal_text:Library Function}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
       *def_line_arg C1
@@ -4603,8 +4669,10 @@ $result_tree_text{'definition_commands'} = '*document_root C5
     *argument C22
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l137
+      *bracketed_arg C3 l137
+       {ignorable_delimiter:{}
        {normal_text:Library Function}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
       *def_line_arg C1
@@ -4663,8 +4731,10 @@ $result_tree_text{'definition_commands'} = '*document_root C5
     *argument C22
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l138
+      *bracketed_arg C3 l138
+       {ignorable_delimiter:{}
        {normal_text:Library Function}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
       *def_line_arg C1

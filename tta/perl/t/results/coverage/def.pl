@@ -21,8 +21,10 @@ $result_tree_text{'def'} = '*document_root C1
     *argument C7
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l2
+      *bracketed_arg C3 l2
+       {ignorable_delimiter:{}
        {normal_text:c--ategory}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1
@@ -131,15 +133,19 @@ $result_tree_text{'def'} = '*document_root C1
     *argument C7
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l12
+      *bracketed_arg C3 l12
+       {ignorable_delimiter:{}
        {normal_text:cmde}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1
        {normal_text:truc}
      {spaces: }
      *def_arg C1
-      *bracketed_arg l12
+      *bracketed_arg C2 l12
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *normal_command@deffnx C1 l13
    |def_command:{deffn}
@@ -152,11 +158,15 @@ $result_tree_text{'def'} = '*document_root C1
        {normal_text:Command}
      {spaces: }
      *def_name C1
-      *bracketed_arg C1 l13
+      *bracketed_arg C3 l13
+       {ignorable_delimiter:{}
        {normal_text:log trap}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
-      *bracketed_arg l13
+      *bracketed_arg C2 l13
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *normal_command@deffnx C1 l14
    |def_command:{deffn}
@@ -169,12 +179,16 @@ $result_tree_text{'def'} = '*document_root C1
        {normal_text:Command}
      {spaces: }
      *def_name C1
-      *bracketed_arg C2 l14
+      *bracketed_arg C4 l14
+       {ignorable_delimiter:{}
        {ignorable_space: }
        {normal_text:log trap1}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
-      *bracketed_arg l14
+      *bracketed_arg C2 l14
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
      {ignorable_space:  \\n}
    *normal_command@deffnx C1 l15
    |def_command:{deffn}
@@ -187,12 +201,16 @@ $result_tree_text{'def'} = '*document_root C1
        {normal_text:Command}
      {spaces: }
      *def_name C1
-      *bracketed_arg C2 l15
+      *bracketed_arg C4 l15
+       {ignorable_delimiter:{}
        {normal_text:log trap2}
        {ignorable_space: }
+       {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
-      *bracketed_arg l15
+      *bracketed_arg C2 l15
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *normal_command@deffnx C1 l16
    |def_command:{deffn}
@@ -250,7 +268,9 @@ $result_tree_text{'def'} = '*document_root C1
    |original_def_cmdname:{deffnx}
     *argument C4
      *def_category C1
-      *bracketed_arg l18
+      *bracketed_arg C2 l18
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1
@@ -262,11 +282,15 @@ $result_tree_text{'def'} = '*document_root C1
    |original_def_cmdname:{deffnx}
     *argument C4
      *def_category C1
-      *bracketed_arg l19
+      *bracketed_arg C2 l19
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
-      *bracketed_arg C1 l19
+      *bracketed_arg C3 l19
+       {ignorable_delimiter:{}
        {normal_text:bidule machin}
+       {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *normal_command@deffnx C1 l20
    |def_command:{deffn}
@@ -274,8 +298,10 @@ $result_tree_text{'def'} = '*document_root C1
    |original_def_cmdname:{deffnx}
     *argument C4
      *def_category C1
-      *bracketed_arg C1 l20
+      *bracketed_arg C3 l20
+       {ignorable_delimiter:{}
        {normal_text:truc}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1
@@ -288,8 +314,10 @@ $result_tree_text{'def'} = '*document_root C1
     *argument C11
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l21
+      *bracketed_arg C3 l21
+       {ignorable_delimiter:{}
        {normal_text:truc}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1
@@ -320,8 +348,10 @@ $result_tree_text{'def'} = '*document_root C1
     *argument C11
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l23
+      *bracketed_arg C3 l23
+       {ignorable_delimiter:{}
        {normal_text:truc}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1
@@ -352,8 +382,10 @@ $result_tree_text{'def'} = '*document_root C1
     *argument C11
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l25
+      *bracketed_arg C3 l25
+       {ignorable_delimiter:{}
        {normal_text:truc}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1

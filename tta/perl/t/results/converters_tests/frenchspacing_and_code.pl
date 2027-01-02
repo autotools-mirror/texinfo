@@ -89,20 +89,28 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
     *argument C19
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l18
+      *bracketed_arg C3 l18
+       {ignorable_delimiter:{}
        {normal_text:cat: r. a}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_class C1
-      *bracketed_arg C1 l18
+      *bracketed_arg C3 l18
+       {ignorable_delimiter:{}
        {normal_text:class: MyC. b}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
-      *bracketed_arg C1 l18
+      *bracketed_arg C3 l18
+       {ignorable_delimiter:{}
        {normal_text:type: t. c}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
-      *bracketed_arg C1 l18
+      *bracketed_arg C3 l18
+       {ignorable_delimiter:{}
        {normal_text:name? n. d}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_typearg C1
       *def_line_arg C1
@@ -151,16 +159,22 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
     *argument C17
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l22
+      *bracketed_arg C3 l22
+       {ignorable_delimiter:{}
        {normal_text:vcat: r. z}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_class C1
-      *bracketed_arg C1 l22
+      *bracketed_arg C3 l22
+       {ignorable_delimiter:{}
        {normal_text:vclass: MyC. u}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
-      *bracketed_arg C1 l22
+      *bracketed_arg C3 l22
+       {ignorable_delimiter:{}
        {normal_text:vname? n; d}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
@@ -258,20 +272,28 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
     *argument C19
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l38
+      *bracketed_arg C3 l38
+       {ignorable_delimiter:{}
        {normal_text:cat: r. a}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_class C1
-      *bracketed_arg C1 l38
+      *bracketed_arg C3 l38
+       {ignorable_delimiter:{}
        {normal_text:class: MyC. b}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_type C1
-      *bracketed_arg C1 l38
+      *bracketed_arg C3 l38
+       {ignorable_delimiter:{}
        {normal_text:type: t. c}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
-      *bracketed_arg C1 l38
+      *bracketed_arg C3 l38
+       {ignorable_delimiter:{}
        {normal_text:name? n. d}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_typearg C1
       *def_line_arg C1
@@ -320,16 +342,22 @@ $result_tree_text{'frenchspacing_and_code'} = '*document_root C7
     *argument C17
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l42
+      *bracketed_arg C3 l42
+       {ignorable_delimiter:{}
        {normal_text:vcat: r. z}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_class C1
-      *bracketed_arg C1 l42
+      *bracketed_arg C3 l42
+       {ignorable_delimiter:{}
        {normal_text:nvclass: MyC. u}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
-      *bracketed_arg C1 l42
+      *bracketed_arg C3 l42
+       {ignorable_delimiter:{}
        {normal_text:vname? n; d}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1

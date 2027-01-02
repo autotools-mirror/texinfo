@@ -179,6 +179,9 @@ handle_open_brace (ELEMENT *current, const char **line_inout)
       abort_empty_line (current);
       b = new_element (ET_bracketed_arg);
       add_to_element_contents (current, b);
+      ELEMENT *open_brace = new_text_element (ET_ignorable_delimiter);
+      text_append_n (open_brace->e.text, "{", 1);
+      add_to_contents_as_array (b, open_brace);
       current = b;
 
       /* We need the line number here in case @ protects the
@@ -285,6 +288,10 @@ handle_close_brace (ELEMENT *current, const char **line_inout)
   else if (current->type == ET_bracketed_arg)
     {
       abort_empty_line (current);
+      ELEMENT *close_brace = new_text_element (ET_ignorable_delimiter);
+      text_append_n (close_brace->e.text, "}", 1);
+      add_to_contents_as_array (current, close_brace);
+
       current = current->e.c->parent;
     }
   else if (command_flags(current->e.c->parent) & CF_brace)

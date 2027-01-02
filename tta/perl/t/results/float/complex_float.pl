@@ -317,11 +317,15 @@ $result_tree_text{'complex_float'} = '*document_root C5
       *arguments_line C1
        *argument C5
         {ignorable_space: }
-        *bracketed_arg C1 l66
+        *bracketed_arg C3 l66
+         {ignorable_delimiter:{}
          {normal_text:truc}
+         {ignorable_delimiter:}}
         {normal_text: }
-        *bracketed_arg C1 l66
+        *bracketed_arg C3 l66
+         {ignorable_delimiter:{}
          {normal_text:bidule}
+         {ignorable_delimiter:}}
         {ignorable_space:\\n}
       *multitable_body C2
        *row C2
@@ -635,11 +639,15 @@ $result_tree_text{'complex_float'} = '*document_root C5
       *arguments_line C1
        *argument C5
         {ignorable_space: }
-        *bracketed_arg C1 l111
+        *bracketed_arg C3 l111
+         {ignorable_delimiter:{}
          {normal_text:truc}
+         {ignorable_delimiter:}}
         {normal_text: }
-        *bracketed_arg C1 l111
+        *bracketed_arg C3 l111
+         {ignorable_delimiter:{}
          {normal_text:bidule}
+         {ignorable_delimiter:}}
         {ignorable_space:\\n}
       *multitable_body C2
        *row C2

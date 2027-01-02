@@ -18,7 +18,8 @@ $result_tree_text{'multitable_bracketed_prototype_empty_spaces_not_closed'} = '*
    *arguments_line C1
     *argument C2
      {ignorable_space: }
-     *bracketed_arg C1 l2
+     *bracketed_arg C2 l2
+      {ignorable_delimiter:{}
       {ignorable_space: \\n}
    *normal_command@end C1 l3
    |text_arg:{multitable}
@@ -31,7 +32,7 @@ $result_tree_text{'multitable_bracketed_prototype_empty_spaces_not_closed'} = '*
 
 $result_texis{'multitable_bracketed_prototype_empty_spaces_not_closed'} = '
 @multitable { 
-}@end multitable
+@end multitable
 ';
 
 

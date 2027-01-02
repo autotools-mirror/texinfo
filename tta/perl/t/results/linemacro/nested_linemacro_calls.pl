@@ -96,10 +96,10 @@ $result_tree_text{'nested_linemacro_calls'} = '*document_root C1
        {normal_text:type}
      {spaces: }
      *def_name C1
-      *bracketed_arg C1 l11:@outside
-       {normal_text:inside X operator Y}
+      *bracketed_arg C3 l11:@outside
+       {ignorable_delimiter:{}
        >SOURCEMARKS
-       >linemacro_expansion<start;2>
+       >linemacro_expansion<start;2><p:1>
         >*linemacro_call@inside C2
          >*argument C4
           >{ignorable_space: }
@@ -109,6 +109,8 @@ $result_tree_text{'nested_linemacro_calls'} = '*document_root C1
          >*argument C2
           >{ignorable_space: }
           >{raw:{Y}} ( remaining, type typed )}
+       {normal_text:inside X operator Y}
+       {ignorable_delimiter:}}
      {spaces: }
      {delimiter:(}
      {spaces: }

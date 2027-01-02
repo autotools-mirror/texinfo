@@ -50,8 +50,10 @@ $result_tree_text{'defx_after_paragraph_end'} = '*document_root C1
     *argument C7
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l4
+      *bracketed_arg C3 l4
+       {ignorable_delimiter:{}
        {normal_text:truc}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1

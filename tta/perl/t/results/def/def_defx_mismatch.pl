@@ -24,8 +24,10 @@ $result_tree_text{'def_defx_mismatch'} = '*document_root C1
        {normal_text:Function}
      {spaces: }
      *def_name C1
-      *bracketed_arg C1 l1
+      *bracketed_arg C3 l1
+       {ignorable_delimiter:{}
        {normal_text:my def}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
@@ -54,12 +56,16 @@ $result_tree_text{'def_defx_mismatch'} = '*document_root C1
     *argument C13
      {ignorable_space: }
      *def_category C1
-      *bracketed_arg C1 l2
+      *bracketed_arg C3 l2
+       {ignorable_delimiter:{}
        {normal_text:type}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
-      *bracketed_arg C1 l2
+      *bracketed_arg C3 l2
+       {ignorable_delimiter:{}
        {normal_text:name}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1

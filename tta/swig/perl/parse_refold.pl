@@ -504,21 +504,8 @@ sub _convert($$$;$) {
       }
       if ($category == $Texinfo::TXI_READ_ELEMENT_START
           or $category == $Texinfo::TXI_READ_EMPTY) {
-        if (!defined($current_smark)) {
-          if ($type eq 'bracketed_arg') {
-            $$result .= '{';
-          }
-        }
         if ($type eq 'argument' or $type eq 'elided_brace_command_arg') {
           $args_stack->[-1]++;
-        }
-      }
-    }
-    if ($category == $Texinfo::TXI_READ_EMPTY
-        or $category == $Texinfo::TXI_READ_ELEMENT_END) {
-      if (!defined($current_smark)) {
-        if ($type eq 'bracketed_arg') {
-          $$result .= '}';
         }
       }
     }

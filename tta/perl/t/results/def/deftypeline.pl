@@ -25,8 +25,10 @@ $result_tree_text{'deftypeline'} = '*document_root C1
        {normal_text:Function}
      {spaces: }
      *def_type C1
-      *bracketed_arg C1 l2
+      *bracketed_arg C3 l2
+       {ignorable_delimiter:{}
        {normal_text:long int}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1

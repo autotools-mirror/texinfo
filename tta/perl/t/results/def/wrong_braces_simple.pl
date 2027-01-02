@@ -111,7 +111,8 @@ $result_tree_text{'wrong_braces_simple'} = '*document_root C1
        {normal_text:and}
      {spaces: }
      *def_arg C1
-      *bracketed_arg C1 l7
+      *bracketed_arg C2 l7
+       {ignorable_delimiter:{}
        {ignorable_space:\\n}
    *normal_command@end C1 l8
    |text_arg:{deffn}
@@ -148,7 +149,8 @@ $result_tree_text{'wrong_braces_simple'} = '*document_root C1
        {normal_text:and}
      {spaces: }
      *def_arg C1
-      *bracketed_arg C3 l10
+      *bracketed_arg C4 l10
+       {ignorable_delimiter:{}
        {ignorable_space: }
        {normal_text:and after}
        {ignorable_space:\\n}
@@ -269,7 +271,8 @@ $result_tree_text{'wrong_braces_simple'} = '*document_root C1
        {normal_text:and}
      {spaces: }
      *def_arg C1
-      *bracketed_arg C1 l16
+      *bracketed_arg C2 l16
+       {ignorable_delimiter:{}
        {ignorable_space:\\n}
    *normal_command@deffnx C1 l17
    |def_command:{deffn}
@@ -298,7 +301,8 @@ $result_tree_text{'wrong_braces_simple'} = '*document_root C1
        {normal_text:and}
      {spaces: }
      *def_arg C1
-      *bracketed_arg C3 l17
+      *bracketed_arg C4 l17
+       {ignorable_delimiter:{}
        {ignorable_space: }
        {normal_text:and after}
        {ignorable_space:\\n}
@@ -318,17 +322,17 @@ $result_texis{'wrong_braces_simple'} = '@deffn truc machin bidule chose and
 @end deffn
 
 @deffn truc machin bidule chose and {
-}@end deffn
+@end deffn
 
 @deffn truc machin bidule chose and { and after
-}@end deffn
+@end deffn
 
 @deffn a b c d e
 @deffnx truc machin bidule chose and 
 @deffnx truc machin bidule chose and  after
 @deffnx truc machin bidule chose and {
-}@deffnx truc machin bidule chose and { and after
-}@end deffn
+@deffnx truc machin bidule chose and { and after
+@end deffn
 ';
 
 

@@ -255,10 +255,6 @@ sub _convert_to_texinfo($) {
       } else {
         warn "BUG: Unknown command type to convert to texinfo: $cmdname\n";
       }
-    } else {
-      if ($element->{'type'} eq 'bracketed_arg') {
-        $result .= '{';
-      }
     }
 
     if (exists($element->{'contents'})) {
@@ -266,8 +262,6 @@ sub _convert_to_texinfo($) {
         $result .= _convert_to_texinfo($child);
       }
     }
-
-    $result .= '}' if ($element->{'type'} eq 'bracketed_arg');
   }
   return $result;
 }

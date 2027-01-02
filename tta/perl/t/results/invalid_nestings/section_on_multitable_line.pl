@@ -54,11 +54,15 @@ $result_tree_text{'section_on_multitable_line'} = '*document_root C4
    *arguments_line C1
     *argument C5
      {ignorable_space: }
-     *bracketed_arg C1 l5
+     *bracketed_arg C3 l5
+      {ignorable_delimiter:{}
       {normal_text:aaa}
+      {ignorable_delimiter:}}
      {normal_text: }
-     *bracketed_arg C1 l5
+     *bracketed_arg C3 l5
+      {ignorable_delimiter:{}
       {normal_text:bbb}
+      {ignorable_delimiter:}}
      {ignorable_space: }
  *normal_command@section C1 l5 {third}
  |section_heading_number:{3}

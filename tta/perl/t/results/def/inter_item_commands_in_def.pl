@@ -56,12 +56,16 @@ $result_tree_text{'inter_item_commands_in_def'} = '*document_root C1
        {normal_text:Command}
      {spaces: }
      *def_name C1
-      *bracketed_arg C2 l4
+      *bracketed_arg C4 l4
+       {ignorable_delimiter:{}
        {ignorable_space: }
        {normal_text:log trap1}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
-      *bracketed_arg l4
+      *bracketed_arg C2 l4
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
      {ignorable_space:  \\n}
    *inter_def_item C1
     *index_entry_command@cindex C1 l5

@@ -66,14 +66,18 @@ $result_tree_text{'braces_after_text'} = '*document_root C1
      *def_category C1
       *def_line_arg C2
        {normal_text:text}
-       *bracketed_arg C1 l6:@mymacro
+       *bracketed_arg C3 l6:@mymacro
+        {ignorable_delimiter:{}
         {normal_text:in paren}
+        {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C2
        {normal_text:rest}
-       *bracketed_arg C1 l6:@mymacro
+       *bracketed_arg C3 l6:@mymacro
+        {ignorable_delimiter:{}
         {normal_text:in paren}
+        {ignorable_delimiter:}}
      {ignorable_space: \\n}
      >SOURCEMARKS
      >linemacro_expansion<end;1><p:1>

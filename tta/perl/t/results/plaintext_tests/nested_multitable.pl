@@ -18,13 +18,17 @@ $result_tree_text{'nested_multitable'} = '*document_root C1
    *arguments_line C1
     *argument C5
      {ignorable_space: }
-     *bracketed_arg C3 l2
+     *bracketed_arg C5 l2
+      {ignorable_delimiter:{}
       {normal_text:truc AAAA }
       *normal_command@ 
       {normal_text: machin}
+      {ignorable_delimiter:}}
      {normal_text:    }
-     *bracketed_arg C1 l2
+     *bracketed_arg C3 l2
+      {ignorable_delimiter:{}
       {normal_text:bidule}
+      {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *multitable_body C2
     *row C2
@@ -37,11 +41,15 @@ $result_tree_text{'nested_multitable'} = '*document_root C1
        *arguments_line C1
         *argument C5
          {ignorable_space: }
-         *bracketed_arg C1 l4
+         *bracketed_arg C3 l4
+          {ignorable_delimiter:{}
           {normal_text:AAAA}
+          {ignorable_delimiter:}}
          {normal_text: }
-         *bracketed_arg C1 l4
+         *bracketed_arg C3 l4
+          {ignorable_delimiter:{}
           {normal_text:machin}
+          {ignorable_delimiter:}}
          {ignorable_space:\\n}
        *multitable_body C1
         *row C2

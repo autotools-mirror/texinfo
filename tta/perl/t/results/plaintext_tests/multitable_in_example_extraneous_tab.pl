@@ -20,8 +20,10 @@ $result_tree_text{'multitable_in_example_extraneous_tab'} = '*document_root C1
     *arguments_line C1
      *argument C3
       {ignorable_space: }
-      *bracketed_arg C1 l2
+      *bracketed_arg C3 l2
+       {ignorable_delimiter:{}
        {normal_text:a}
+       {ignorable_delimiter:}}
       {ignorable_space:\\n}
     *multitable_body C2
      *row C1

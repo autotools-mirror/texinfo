@@ -18,7 +18,8 @@ $result_tree_text{'multitable_bracketed_prototype_not_closed'} = '*document_root
    *arguments_line C1
     *argument C2
      {ignorable_space: }
-     *bracketed_arg C3 l2
+     *bracketed_arg C4 l2
+      {ignorable_delimiter:{}
       {ignorable_space: }
       {normal_text:a}
       {ignorable_space:\\n}
@@ -33,7 +34,7 @@ $result_tree_text{'multitable_bracketed_prototype_not_closed'} = '*document_root
 
 $result_texis{'multitable_bracketed_prototype_not_closed'} = '
 @multitable { a
-}@end multitable
+@end multitable
 ';
 
 

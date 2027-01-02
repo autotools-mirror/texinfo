@@ -16,11 +16,15 @@ $result_tree_text{'multitable_figure_space'} = '*document_root C1
    *arguments_line C1
     *argument C5
      {ignorable_space: }
-     *bracketed_arg C1 l1
+     *bracketed_arg C3 l1
+      {ignorable_delimiter:{}
       {normal_text:999999999}
+      {ignorable_delimiter:}}
      {normal_text: }
-     *bracketed_arg C1 l1
+     *bracketed_arg C3 l1
+      {ignorable_delimiter:{}
       {normal_text:xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx}
+      {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *multitable_body C3
     *row C2

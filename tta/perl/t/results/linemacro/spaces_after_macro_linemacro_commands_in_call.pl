@@ -117,9 +117,9 @@ $result_tree_text{'spaces_after_macro_linemacro_commands_in_call'} = '*document_
      {spaces: }
      *def_name C1
       *bracketed_arg C3 l15:@mylinecommand
-       {ignorable_space:}
+       {ignorable_delimiter:{}
        >SOURCEMARKS
-       >macro_expansion<start;1>
+       >macro_expansion<start;1><p:1>
         >*macro_call_line@mymac C1
          >*argument C1
           >{normal_text:} A aa B @mymac {bb}}
@@ -168,16 +168,17 @@ $result_tree_text{'spaces_after_macro_linemacro_commands_in_call'} = '*document_
        {normal_text:category}
      {spaces: }
      *def_name C1
-      *bracketed_arg C1 l17:@mylinecommand
-       {ignorable_space:}
+      *bracketed_arg C2 l17:@mylinecommand
+       {ignorable_delimiter:{}
        >SOURCEMARKS
-       >linemacro_expansion<start;3>
+       >linemacro_expansion<start;3><p:1>
         >*linemacro_call@mylinemac C2
          >*argument C1
           >{raw:}}
          >*argument C2
           >{ignorable_space: }
           >{raw:A Fun B {other} and remaining}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
@@ -192,8 +193,10 @@ $result_tree_text{'spaces_after_macro_linemacro_commands_in_call'} = '*document_
        {normal_text:B}
      {spaces: }
      *def_arg C1
-      *bracketed_arg C1 l17:@mylinemac
+      *bracketed_arg C3 l17:@mylinemac
+       {ignorable_delimiter:{}
        {normal_text:other}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
@@ -233,7 +236,7 @@ $result_texis{'spaces_after_macro_linemacro_commands_in_call'} = '@linemacro myl
 
 @defblock
 @defline category {@samp{arg1}
-}@end defblock
+@end defblock
 
 @defblock
 @defline category {} A Fun B {other} and remaining

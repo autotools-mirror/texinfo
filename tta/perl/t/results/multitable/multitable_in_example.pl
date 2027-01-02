@@ -20,11 +20,15 @@ $result_tree_text{'multitable_in_example'} = '*document_root C1
     *arguments_line C1
      *argument C5
       {ignorable_space: }
-      *bracketed_arg C1 l2
+      *bracketed_arg C3 l2
+       {ignorable_delimiter:{}
        {normal_text:AAA}
+       {ignorable_delimiter:}}
       {normal_text:  }
-      *bracketed_arg C1 l2
+      *bracketed_arg C3 l2
+       {ignorable_delimiter:{}
        {normal_text:BBB}
+       {ignorable_delimiter:}}
       {ignorable_space:\\n}
     *multitable_body C2
      *row C2

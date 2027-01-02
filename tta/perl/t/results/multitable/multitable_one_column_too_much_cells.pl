@@ -16,8 +16,10 @@ $result_tree_text{'multitable_one_column_too_much_cells'} = '*document_root C1
    *arguments_line C1
     *argument C3
      {ignorable_space: }
-     *bracketed_arg C1 l1
+     *bracketed_arg C3 l1
+      {ignorable_delimiter:{}
       {normal_text:a}
+      {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *multitable_body C4
     *row C1

@@ -1085,6 +1085,14 @@ isolate_leading_trailing (ELEMENT *current, int isolate_leading_only)
 
           if (last_element->type == ET_ignorable_space)
             break;
+          /* ignorable_delimiter are not added already for brace commands,
+             they are for bracketed_arg. */
+          else if (last_element->type == ET_ignorable_delimiter)
+            {
+              if (i == 0)
+                break;
+              continue;
+            }
 
           spaces_element
             = isolate_trailing_spaces_element (ET_ignorable_space,

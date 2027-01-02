@@ -24,7 +24,9 @@ $result_tree_text{'empty_deftype'} = '*document_root C1
        {normal_text:Function}
      {spaces: }
      *def_type C1
-      *bracketed_arg l1
+      *bracketed_arg C2 l1
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1
@@ -111,7 +113,9 @@ $result_tree_text{'empty_deftype'} = '*document_root C1
        {normal_text:c}
      {spaces: }
      *def_type C1
-      *bracketed_arg l9
+      *bracketed_arg C2 l9
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C1

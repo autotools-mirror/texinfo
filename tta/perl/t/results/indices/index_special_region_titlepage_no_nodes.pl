@@ -200,30 +200,40 @@ $result_tree_text{'index_special_region_titlepage_no_nodes'} = '*document_root C
    |original_def_cmdname:{deffn}
     *argument C4
      *def_category C1
-      *bracketed_arg C1 index_special_region.texi:l45
+      *bracketed_arg C3 index_special_region.texi:l45
+       {ignorable_delimiter:{}
        {normal_text:truc}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
-      *bracketed_arg C1 index_special_region.texi:l45
+      *bracketed_arg C3 index_special_region.texi:l45
+       {ignorable_delimiter:{}
        {ignorable_space: }
+       {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *normal_command@deffnx C1 index_special_region.texi:l46
    |def_command:{deffn}
    |original_def_cmdname:{deffnx}
     *argument C2
      *def_category C1
-      *bracketed_arg C1 index_special_region.texi:l46
+      *bracketed_arg C3 index_special_region.texi:l46
+       {ignorable_delimiter:{}
        {normal_text:truc}
+       {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *normal_command@deffnx C1 index_special_region.texi:l47
    |def_command:{deffn}
    |original_def_cmdname:{deffnx}
     *argument C4
      *def_category C1
-      *bracketed_arg index_special_region.texi:l47
+      *bracketed_arg C2 index_special_region.texi:l47
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
-      *bracketed_arg index_special_region.texi:l47
+      *bracketed_arg C2 index_special_region.texi:l47
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *normal_command@end C1 index_special_region.texi:l48
    |text_arg:{deffn}

@@ -94,10 +94,12 @@ $result_tree_text{'newline_and_continuation_in_brace'} = '*document_root C1
        {normal_text:b}
      {spaces: }
      *def_arg C1
-      *bracketed_arg C1 l9:@mylinecommand
+      *bracketed_arg C3 l9:@mylinecommand
+       {ignorable_delimiter:{}
        {normal_text:next    last}
        >SOURCEMARKS
        >defline_continuation<2><p:5>
+       {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1

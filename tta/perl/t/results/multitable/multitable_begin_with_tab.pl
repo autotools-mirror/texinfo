@@ -16,11 +16,15 @@ $result_tree_text{'multitable_begin_with_tab'} = '*document_root C1
    *arguments_line C1
     *argument C5
      {ignorable_space: }
-     *bracketed_arg C1 l1
+     *bracketed_arg C3 l1
+      {ignorable_delimiter:{}
       {normal_text:a}
+      {ignorable_delimiter:}}
      {normal_text: }
-     *bracketed_arg C1 l1
+     *bracketed_arg C3 l1
+      {ignorable_delimiter:{}
       {normal_text:b}
+      {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *before_item C2
     {ignorable_space: }
@@ -38,11 +42,15 @@ $result_tree_text{'multitable_begin_with_tab'} = '*document_root C1
    *arguments_line C1
     *argument C5
      {ignorable_space: }
-     *bracketed_arg C1 l5
+     *bracketed_arg C3 l5
+      {ignorable_delimiter:{}
       {normal_text:c}
+      {ignorable_delimiter:}}
      {normal_text: }
-     *bracketed_arg C1 l5
+     *bracketed_arg C3 l5
+      {ignorable_delimiter:{}
       {normal_text:d}
+      {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *before_item C2
     {ignorable_space: }

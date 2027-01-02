@@ -22,11 +22,15 @@ $result_tree_text{'multitable_in_style_command'} = '*document_root C1
    *arguments_line C1
     *argument C5
      {ignorable_space: }
-     *bracketed_arg C1 l3
+     *bracketed_arg C3 l3
+      {ignorable_delimiter:{}
       {normal_text:truc}
+      {ignorable_delimiter:}}
      {normal_text: }
-     *bracketed_arg C1 l3
+     *bracketed_arg C3 l3
+      {ignorable_delimiter:{}
       {normal_text:machin}
+      {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *multitable_body C1
     *row C2

@@ -20,31 +20,43 @@ $result_tree_text{'bracketed_arg_no_space'} = '*document_root C1
      {ignorable_space: }
      *def_category C1
       *def_line_arg C2
-       *bracketed_arg C1 l1
+       *bracketed_arg C3 l1
+        {ignorable_delimiter:{}
         {normal_text:a b}
-       *bracketed_arg C1 l1
+        {ignorable_delimiter:}}
+       *bracketed_arg C3 l1
+        {ignorable_delimiter:{}
         {normal_text:c d}
+        {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
       *def_line_arg C2
-       *bracketed_arg C1 l1
+       *bracketed_arg C3 l1
+        {ignorable_delimiter:{}
         {normal_text:e g}
+        {ignorable_delimiter:}}
        {normal_text:h}
      {spaces: }
      *def_arg C1
       *def_line_arg C1
        {normal_text:m}
      *def_arg C1
-      *bracketed_arg C2 l1
+      *bracketed_arg C4 l1
+       {ignorable_delimiter:{}
        {normal_text:ll}
        {ignorable_space: }
+       {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
-      *bracketed_arg C1 l1
+      *bracketed_arg C3 l1
+       {ignorable_delimiter:{}
        {normal_text:rest}
+       {ignorable_delimiter:}}
      *def_arg C1
-      *bracketed_arg C1 l1
+      *bracketed_arg C3 l1
+       {ignorable_delimiter:{}
        {normal_text:and more}
+       {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *normal_command@end C1 l2
    |text_arg:{deffn}

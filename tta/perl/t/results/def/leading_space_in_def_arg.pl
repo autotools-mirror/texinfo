@@ -23,9 +23,11 @@ $result_tree_text{'leading_space_in_def_arg'} = '*document_root C1
        {normal_text:category}
      {spaces: }
      *def_name C1
-      *bracketed_arg C2 l1
+      *bracketed_arg C4 l1
+       {ignorable_delimiter:{}
        {ignorable_space: }
        {normal_text:name}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_arg C1
       *def_line_arg C1

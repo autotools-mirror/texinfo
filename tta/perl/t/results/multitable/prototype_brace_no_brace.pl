@@ -16,8 +16,10 @@ $result_tree_text{'prototype_brace_no_brace'} = '*document_root C1
    *arguments_line C1
     *argument C4
      {ignorable_space: }
-     *bracketed_arg C1 l1
+     *bracketed_arg C3 l1
+      {ignorable_delimiter:{}
       {normal_text:aa}
+      {ignorable_delimiter:}}
      {normal_text: bb}
      {ignorable_space:\\n}
    *normal_command@end C1 l2

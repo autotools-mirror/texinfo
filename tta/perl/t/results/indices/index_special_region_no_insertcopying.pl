@@ -216,30 +216,40 @@ $result_tree_text{'index_special_region_no_insertcopying'} = '*document_root C7
    |original_def_cmdname:{deffn}
     *argument C4
      *def_category C1
-      *bracketed_arg C1 index_special_region_no_insertcopying.texi:l48
+      *bracketed_arg C3 index_special_region_no_insertcopying.texi:l48
+       {ignorable_delimiter:{}
        {normal_text:truc}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
-      *bracketed_arg C1 index_special_region_no_insertcopying.texi:l48
+      *bracketed_arg C3 index_special_region_no_insertcopying.texi:l48
+       {ignorable_delimiter:{}
        {ignorable_space: }
+       {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *normal_command@deffnx C1 index_special_region_no_insertcopying.texi:l49
    |def_command:{deffn}
    |original_def_cmdname:{deffnx}
     *argument C2
      *def_category C1
-      *bracketed_arg C1 index_special_region_no_insertcopying.texi:l49
+      *bracketed_arg C3 index_special_region_no_insertcopying.texi:l49
+       {ignorable_delimiter:{}
        {normal_text:truc}
+       {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *normal_command@deffnx C1 index_special_region_no_insertcopying.texi:l50
    |def_command:{deffn}
    |original_def_cmdname:{deffnx}
     *argument C4
      *def_category C1
-      *bracketed_arg index_special_region_no_insertcopying.texi:l50
+      *bracketed_arg C2 index_special_region_no_insertcopying.texi:l50
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
      {spaces: }
      *def_name C1
-      *bracketed_arg index_special_region_no_insertcopying.texi:l50
+      *bracketed_arg C2 index_special_region_no_insertcopying.texi:l50
+       {ignorable_delimiter:{}
+       {ignorable_delimiter:}}
      {ignorable_space:\\n}
    *normal_command@end C1 index_special_region_no_insertcopying.texi:l51
    |text_arg:{deffn}
